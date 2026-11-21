@@ -4,27 +4,30 @@
   "option": "b",
   "type": "hanukkah",
   "format": "single",
-  "addressee": "mom",
-  "title": "מודעה: ליד שולחן החג, יש לה מה לעשות?",
-  "angle_he": "אמא שחושבת על שולחן החג: בזמן שמחכים לסופגניות, חוברת צביעה שהילדה בתוכה, מתנה",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: איך נראית הברכה? ברכה לחנוכה עם הפנים של הילדים!",
+  "angle_he": "ברכה: הסטורי של 30 / 11 (f2) כפוסט אחד",
   "topic_id": "",
   "book": 86,
   "comment_word": "מתנה",
   "emoji": "🕎",
   "slides": [
     {
-      "layout": "cta",
-      "bg": "two-girls-at-wood-table-reading-open-book",
-      "headline": "ליד שולחן החג\n**יש לה מה לעשות?**",
-      "no": "מחכה לסופגניות\nבלי כלום",
-      "yes": "חוברת צביעה\nשהיא בתוכה",
-      "body": "חמישה דפים להדפסה בבית,\nבמתנה מלומיבוק.\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-      "badge": "מתנה\nחינמית"
+      "layout": "story",
+      "bg": "st-story-hanukkah-gold-envelope",
+      "pos": "50% 30%",
+      "label": "איך נראית הברכה?",
+      "headline": "ברכה לחנוכה\n**עם הפנים של הילדים!**",
+      "badge": "🎁 מתנה חינמית",
+      "body": "שולחים בוואטסאפ לכל המשפחה\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#9CCBFF",
+      "zoom": 125,
+      "inset": "st-card-storybook-top"
     }
   ],
-  "caption": "ליד שולחן החג, יש לה מה לעשות?\nחוברת צביעה עם הפנים שלה, חמישה דפים להדפסה בבית.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצה את דפי הצביעה שלה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "cta": "רוצה את דפי הצביעה שלה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "fb_text": "ליד שולחן החג, יש לה מה לעשות?\n\nחוברת צביעה עם הפנים שלה, חמישה דפים להדפסה בבית.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "caption": "איך נראית הברכה? ברכה לחנוכה עם הפנים של הילדים!\nשולחים בוואטסאפ לכל המשפחה.\nלשמור ולשלוח לכל המשפחה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "איך נראית הברכה? ברכה לחנוכה עם הפנים של הילדים!\n\nשולחים בוואטסאפ לכל המשפחה.\nלשמור ולשלוח לכל המשפחה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -49,7 +52,7 @@
     }
   ],
   "pictures": {},
-  "_note": "No real greeting card or colouring booklet has been made yet: the pictures here are real children with their books and the store's Hanukkah covers, as stand-ins. Replace the card or booklet pictures with a real gift made on the page before posting.",
+  "_note": "Made from the Hanukkah story hanukkah-2026-11-30 f2 (media/projects/2026-11-19-story-series/series.json), one topic a day (greeting), 21 Nov 2026. Earlier versions in versions/hn-2026-11-30-b/.",
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261130",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261130"

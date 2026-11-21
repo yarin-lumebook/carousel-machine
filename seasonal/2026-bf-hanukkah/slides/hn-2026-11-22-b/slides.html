@@ -100,6 +100,27 @@ em{font-style:normal}
 .t-bf .l-offer.s7 .pat{background:repeating-linear-gradient(-45deg,rgba(0,0,0,.045) 0 3px,transparent 3px 30px)}
 .offer .realbook.m-real-flat img,.offer .realbook.m-real-stack img{max-width:600px}
 .offer .realbook.m-real-open img,.offer .realbook.m-real-standing img,.offer .realbook.m-real-standing-2 img{max-width:620px}
+/* a Hanukkah story frame as a 4:5 post (21 Nov 2026): the story's picture, its pink pill and headline, the gift example in the middle */
+.slide.l-story{padding:56px 64px 122px;background:#2B0E6E;color:#fff}
+.l-story .pat,.l-story .glow{display:none}
+.l-story .sbg{position:absolute;inset:0;z-index:0;margin:0;padding:0;height:auto;max-width:none;aspect-ratio:auto;background:none;box-shadow:none;border-radius:0;transform:none}
+.l-story .sbg img{width:100%;height:100%;object-fit:cover;display:block;border-radius:0}
+.l-story .sscrim{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(14,4,48,.82) 0%,rgba(14,4,48,.45) 24%,rgba(14,4,48,0) 42%,rgba(14,4,48,0) 56%,rgba(14,4,48,.6) 76%,rgba(14,4,48,.92) 100%)}
+.l-story .stop{z-index:2}
+.l-story .pill{display:inline-block;font:700 calc(var(--k)*46px)/1.1 "Heebo LB";background:var(--ac);color:#2B1A5C;padding:.34em .8em .38em;border-radius:999px;margin-bottom:calc(var(--k)*20px)}
+.l-story .h{font:900 calc(var(--k)*104px)/1.08 "Heebo LB";color:#fff;text-shadow:0 4px 24px rgba(10,2,40,.65),0 2px 4px rgba(10,2,40,.5)}
+.slide.l-story em{color:var(--ac);text-shadow:0 4px 24px rgba(10,2,40,.65),0 2px 4px rgba(10,2,40,.5)}
+.l-story .smid{flex:1 1 0;min-height:0;width:100%;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;margin:calc(var(--k)*20px) 0}
+.l-story .sinset{margin:0;height:100%;display:flex;align-items:center;justify-content:center}
+.l-story .sinset img{display:block;max-height:100%;max-width:600px;width:auto;height:auto;border-radius:24px;background:#fff;transform:rotate(-2deg);
+  box-shadow:0 0 0 8px #fff,0 26px 70px rgba(10,2,40,.6),0 4px 14px rgba(10,2,40,.4)}
+.l-story .foot{z-index:2;margin-top:0}
+.l-story .b{margin:0;font:700 calc(var(--k)*44px)/1.38 "Heebo LB";color:#fff;text-shadow:0 3px 16px rgba(10,2,40,.75)}
+.l-story .word{background:var(--ac);color:#2B1A5C}
+.l-story .badge{display:table;margin:0 auto calc(var(--k)*18px);padding:.3em .9em .34em;border-radius:999px;background:var(--ac);color:#1E0B4F;
+  font:900 calc(var(--k)*46px)/1.1 "Heebo LB";white-space:nowrap;box-shadow:0 10px 28px rgba(10,2,40,.5)}
+.l-story .badge br{display:none}
+
 /* black friday: black and white */
 .t-bf .slide{--fg:#FFFFFF;--em-bg:#FFFFFF;--em-fg:#0B0B0B;--em-c:#FFFFFF;--pill-bg:#FFFFFF;--pill-fg:#0B0B0B;--chip-bg:#FFFFFF;--chip-fg:#0B0B0B;
   --disc-bg:#FFFFFF;--disc-fg:#0B0B0B;--frame-bg:#FFFFFF;--bw:14px;--fr:10px;--frame-shadow:0 34px 70px rgba(0,0,0,.65);--arrow-bg:#FFFFFF;--arrow-fg:#0B0B0B;
@@ -142,7 +163,7 @@ em{font-style:normal}
 .t-hanukkah em{color:var(--em-c);text-shadow:0 0 .35em rgba(255,186,73,.8),0 4px 22px rgba(0,0,0,.4)}
 .t-hanukkah .l-cover .frame,.t-hanukkah .l-cover .frame img{border-radius:999px 999px 34px 34px}
 .t-hanukkah .frame:not(.todo){--rot:0deg}
-</style></head><body dir="rtl" class="t-hanukkah"><section class="slide l-cta ad" data-min="440" data-n="1"><div class="pat"></div><div class="glow"></div><div class="txt"><h1 class="h" data-f="headline">מתנה קטנה לחנוכה.<br><em>בלי לצאת לקניון</em></h1></div><div class="vs"><div class="opt no"><div class="nobox"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></i><p data-f="no">עוד צעצוע<br>מהקניון</p></div></div><div class="opt yes"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><div class="badge" data-f="badge"><span>מתנה<br>חינמית</span></div><figure class="frame " data-k="two-girls-at-wood-table-reading-open-book"><img src="../../../../../../media/projects/2026-11-10-test-carousel-batch/frames/two-girls-at-wood-table-reading-open-book.jpg" alt="" style="object-position:50% 45%"></figure><p class="cap" data-f="yes">חוברת צביעה<br>שהיא בתוכה</p></div></div><div class="foot"><p class="b" data-f="body">במתנה מלומיבוק לחנוכה.<br>חמישה דפים להדפסה בבית.<br>תכתבי <span class="nw"><b class="word">״מתנה״</b></span> ואשלח לך את הקישור</p></div></section><pre id="report"></pre><script>
+</style></head><body dir="rtl" class="t-hanukkah"><section class="slide l-story ad" data-min="420" data-n="1" style="--ac:#7FE3C4"><figure class="frame sbg" data-k="st-story-hanukkah-crayons-table"><img src="../../../../../../media/projects/2026-11-19-story-series/art/story-hanukkah-crayons-table.png" alt="" style="object-position:50% 30%;transform:scale(1.25);transform-origin:50% 30%"></figure><div class="sscrim"></div><div class="txt stop"><div class="pill" data-f="label">איך נראית החוברת?</div><h1 class="h" data-f="headline">חוברת צביעה<br><em>שהילדים הגיבורים שלה!</em></h1></div><div class="vs smid"><figure class="sinset" data-k="st-coloring-page-1"><img src="../../../../../../media/projects/2026-11-19-story-series/examples/coloring-page-1.png" alt=""></figure></div><div class="foot"><div class="badge" data-f="badge"><span>🎁 מתנה חינמית</span></div><p class="b" data-f="body">חמישה דפים להדפסה בבית<br>תכתבו <span class="nw"><b class="word">״מתנה״</b></span> ואשלח לכם את הקישור</p></div></section><pre id="report"></pre><script>
 (function(){
   const q = new URLSearchParams(location.search), one = q.get('s') || (window.LB_S ? String(window.LB_S) : null);
   const slides = [...document.querySelectorAll('.slide')];

@@ -4,27 +4,28 @@
   "option": "a",
   "type": "hanukkah",
   "format": "single",
-  "addressee": "mom",
-  "title": "מודעה: נר שמיני הערב, הברכה שלה כבר מוכנה?",
-  "angle_he": "אמא שהגיעה לנר האחרון בלי ברכה: ברכת חנוכה עם הפנים של הילדה, במתנה",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: נר שמיני: כל האורות דולקים!",
+  "angle_he": "ברכה: הסטורי של 11 / 12 (f1) כפוסט אחד",
   "topic_id": "",
   "book": 86,
   "comment_word": "מתנה",
   "emoji": "🕎",
   "slides": [
     {
-      "layout": "cta",
-      "bg": "mor-toddler-on-armchair-pointing-at-closed-book-3",
-      "headline": "הערב הנר השמיני.\n**הברכה שלה כבר מוכנה?**",
-      "no": "עוד ברכה\nברגע האחרון",
-      "yes": "ברכה עם\nהפנים שלה",
-      "body": "במתנה מלומיבוק לחנוכה.\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-      "badge": "מתנה\nחינמית"
+      "layout": "story",
+      "bg": "st-story-hanukkah-kids-all-lights",
+      "pos": "50% 50%",
+      "label": "נר שמיני",
+      "headline": "כל **האורות**\nדולקים!",
+      "badge": "🎁 מתנה חינמית",
+      "body": "ברכה אחרונה לחג\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#F5C26B"
     }
   ],
-  "caption": "הערב הנר השמיני. הברכה שלה כבר מוכנה?\nבמקום עוד ברכה ברגע האחרון,\nברכה עם הפנים שלה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצה ברכת חנוכה שלה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "cta": "רוצה ברכת חנוכה שלה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "fb_text": "הערב הנר השמיני. הברכה שלה כבר מוכנה?\n\nבמקום עוד ברכה ברגע האחרון, ברכה עם הפנים שלה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "caption": "נר שמיני: כל האורות דולקים!\nברכה אחרונה לחג.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "נר שמיני: כל האורות דולקים!\n\nברכה אחרונה לחג.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -49,7 +50,7 @@
     }
   ],
   "pictures": {},
-  "_note": "No real greeting card or colouring booklet has been made yet: the pictures here are real children with their books and the store's Hanukkah covers, as stand-ins. Replace the card or booklet pictures with a real gift made on the page before posting.",
+  "_note": "Made from the Hanukkah story hanukkah-2026-12-11 f1 (media/projects/2026-11-19-story-series/series.json), one topic a day (greeting), 21 Nov 2026. Earlier versions in versions/hn-2026-12-11-a/.",
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261211",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261211"

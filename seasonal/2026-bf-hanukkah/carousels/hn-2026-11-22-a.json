@@ -3,27 +3,7 @@
   "date": "2026-11-22",
   "option": "a",
   "type": "hanukkah",
-  "addressee": "mom",
-  "title": "מודעה: חופש חנוכה מתקרב, מה יהיה בבקרים?",
-  "angle_he": "אמא שמתכננת את חופש חנוכה מראש: חוברת צביעה של חמישה דפים שהילדה בתוכה, להדפסה בבית, במתנה",
   "topic_id": "",
-  "book": 86,
-  "comment_word": "מתנה",
-  "emoji": "🕎",
-  "slides": [
-    {
-      "layout": "cta",
-      "bg": "two-girls-on-turf-holding-their-books-up-smiling",
-      "headline": "חופש חנוכה מתקרב.\n**מה יהיה בבקרים?**",
-      "no": "עוד בוקר\nמול המסך",
-      "yes": "דפי צביעה\nשהיא בתוכם",
-      "body": "במתנה מלומיבוק לחנוכה.\nחמישה דפים להדפסה בבית.\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-      "badge": "מתנה\nחינמית"
-    }
-  ],
-  "caption": "חופש חנוכה מתקרב. מה יהיה בבקרים?\nחוברת צביעה של חמישה דפים, שהיא הגיבורה שלהם.\nמדפיסים בבית, בלי לחכות למשלוח.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצה חוברת צביעה שהיא בתוכה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "cta": "רוצה חוברת צביעה שהיא בתוכה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "fb_text": "חופש חנוכה מתקרב. מה יהיה בבקרים?\n\nחוברת צביעה של חמישה דפים שהיא הגיבורה שלהם, להדפסה בבית.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -48,10 +28,31 @@
     }
   ],
   "pictures": {},
-  "_note": "No real greeting card or colouring booklet has been made yet: the pictures here are real children with their books and the store's Hanukkah covers, as stand-ins. Replace the card or booklet pictures with a real gift made on the page before posting.",
+  "title": "סטורי לפוסט: לחופשת חנוכה: חוברת צביעה בכיכוב הילדים!",
+  "caption": "לחופשת חנוכה: חוברת צביעה בכיכוב הילדים!\nחמישה דפים להדפסה בבית.\nחוברת צביעה של חמישה דפים, שהילדים הגיבורים שלה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "לחופשת חנוכה: חוברת צביעה בכיכוב הילדים!\n\nחמישה דפים להדפסה בבית.\nחוברת צביעה של חמישה דפים, שהילדים הגיבורים שלה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "comment_word": "מתנה",
+  "angle_he": "חוברת צביעה: הסטורי של 22 / 11 (f1) כפוסט אחד",
+  "format": "single",
+  "addressee": "parents",
+  "emoji": "🕎",
+  "_note": "Made from the Hanukkah story hanukkah-2026-11-22 f1 (media/projects/2026-11-19-story-series/series.json), one topic a day (booklet), 21 Nov 2026. Earlier versions in versions/hn-2026-11-22-a/.",
+  "book": 86,
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261122",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261122"
   },
-  "format": "single"
+  "slides": [
+    {
+      "layout": "story",
+      "label": "לחופשת חנוכה",
+      "headline": "חוברת צביעה\nבכיכוב **הילדים!**",
+      "body": "חמישה דפים להדפסה בבית\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "badge": "🎁 מתנה חינמית",
+      "pos": "50% 5%",
+      "bg": "st-story-hanukkah-kids-hero-coloring",
+      "accent": "#7FE3C4"
+    }
+  ]
 }

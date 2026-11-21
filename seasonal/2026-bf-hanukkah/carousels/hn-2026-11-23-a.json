@@ -4,27 +4,28 @@
   "option": "a",
   "type": "hanukkah",
   "format": "single",
-  "addressee": "grandma",
-  "title": "מודעה: סבתא, מה הנכד יראה כשיפתח את הוואטסאפ?",
-  "angle_he": "סבתא ששולחת ברכת חנוכה בוואטסאפ: במקום ברכה מהאינטרנט, ברכה עם הפנים של הנכד, במתנה",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: יורד גשם בחוץ? דפי צביעה עם הפנים שלהם!",
+  "angle_he": "חוברת צביעה: הסטורי של 23 / 11 (f1) כפוסט אחד",
   "topic_id": "",
   "book": 86,
   "comment_word": "מתנה",
   "emoji": "🕎",
   "slides": [
     {
-      "layout": "cta",
-      "bg": "curly-boy-glasses-on-floor-holding-book-smiling",
-      "headline": "סבתא, מה הנכד יראה\n**כשיפתח את הוואטסאפ?**",
-      "no": "ברכה\nמהאינטרנט",
-      "yes": "ברכה עם\nהפנים שלו",
-      "body": "במתנה מלומיבוק לחנוכה.\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-      "badge": "מתנה\nחינמית"
+      "layout": "story",
+      "bg": "st-story-hanukkah-kids-rainy-coloring",
+      "pos": "50% 50%",
+      "label": "יורד גשם בחוץ?",
+      "headline": "דפי צביעה\n**עם הפנים שלהם!**",
+      "badge": "🎁 מתנה חינמית",
+      "body": "מדפיסים בבית\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#9CCBFF"
     }
   ],
-  "caption": "סבתא, מה הנכד יראה כשיפתח את הוואטסאפ?\nבמקום ברכה מהאינטרנט,\nברכת חנוכה עם הפנים שלו.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצה ברכת חנוכה עם הנכד, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "cta": "רוצה ברכת חנוכה עם הנכד, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "fb_text": "סבתא, מה הנכד יראה כשיפתח את הוואטסאפ?\n\nבמקום ברכה מהאינטרנט, ברכת חנוכה עם הפנים שלו.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "caption": "יורד גשם בחוץ? דפי צביעה עם הפנים שלהם!\nמדפיסים בבית.\nחוברת צביעה של חמישה דפים, שהילדים הגיבורים שלה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "יורד גשם בחוץ? דפי צביעה עם הפנים שלהם!\n\nמדפיסים בבית.\nחוברת צביעה של חמישה דפים, שהילדים הגיבורים שלה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -49,7 +50,7 @@
     }
   ],
   "pictures": {},
-  "_note": "No real greeting card or colouring booklet has been made yet: the pictures here are real children with their books and the store's Hanukkah covers, as stand-ins. Replace the card or booklet pictures with a real gift made on the page before posting.",
+  "_note": "Made from the Hanukkah story hanukkah-2026-11-23 f1 (media/projects/2026-11-19-story-series/series.json), one topic a day (booklet), 21 Nov 2026. Earlier versions in versions/hn-2026-11-23-a/.",
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261123",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261123"

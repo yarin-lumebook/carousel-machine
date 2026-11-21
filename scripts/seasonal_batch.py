@@ -205,6 +205,27 @@ em{{font-style:normal}}
 .t-bf .l-offer.s7 .pat{{background:repeating-linear-gradient(-45deg,rgba(0,0,0,.045) 0 3px,transparent 3px 30px)}}
 .offer .realbook.m-real-flat img,.offer .realbook.m-real-stack img{{max-width:600px}}
 .offer .realbook.m-real-open img,.offer .realbook.m-real-standing img,.offer .realbook.m-real-standing-2 img{{max-width:620px}}
+/* a Hanukkah story frame as a 4:5 post (21 Nov 2026): the story's picture, its pink pill and headline, the gift example in the middle */
+.slide.l-story{{padding:56px 64px 122px;background:#2B0E6E;color:#fff}}
+.l-story .pat,.l-story .glow{{display:none}}
+.l-story .sbg{{position:absolute;inset:0;z-index:0;margin:0;padding:0;height:auto;max-width:none;aspect-ratio:auto;background:none;box-shadow:none;border-radius:0;transform:none}}
+.l-story .sbg img{{width:100%;height:100%;object-fit:cover;display:block;border-radius:0}}
+.l-story .sscrim{{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(14,4,48,.82) 0%,rgba(14,4,48,.45) 24%,rgba(14,4,48,0) 42%,rgba(14,4,48,0) 56%,rgba(14,4,48,.6) 76%,rgba(14,4,48,.92) 100%)}}
+.l-story .stop{{z-index:2}}
+.l-story .pill{{display:inline-block;font:700 calc(var(--k)*46px)/1.1 "Heebo LB";background:var(--ac);color:#2B1A5C;padding:.34em .8em .38em;border-radius:999px;margin-bottom:calc(var(--k)*20px)}}
+.l-story .h{{font:900 calc(var(--k)*104px)/1.08 "Heebo LB";color:#fff;text-shadow:0 4px 24px rgba(10,2,40,.65),0 2px 4px rgba(10,2,40,.5)}}
+.slide.l-story em{{color:var(--ac);text-shadow:0 4px 24px rgba(10,2,40,.65),0 2px 4px rgba(10,2,40,.5)}}
+.l-story .smid{{flex:1 1 0;min-height:0;width:100%;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;margin:calc(var(--k)*20px) 0}}
+.l-story .sinset{{margin:0;height:100%;display:flex;align-items:center;justify-content:center}}
+.l-story .sinset img{{display:block;max-height:100%;max-width:600px;width:auto;height:auto;border-radius:24px;background:#fff;transform:rotate(-2deg);
+  box-shadow:0 0 0 8px #fff,0 26px 70px rgba(10,2,40,.6),0 4px 14px rgba(10,2,40,.4)}}
+.l-story .foot{{z-index:2;margin-top:0}}
+.l-story .b{{margin:0;font:700 calc(var(--k)*44px)/1.38 "Heebo LB";color:#fff;text-shadow:0 3px 16px rgba(10,2,40,.75)}}
+.l-story .word{{background:var(--ac);color:#2B1A5C}}
+.l-story .badge{{display:table;margin:0 auto calc(var(--k)*18px);padding:.3em .9em .34em;border-radius:999px;background:var(--ac);color:#1E0B4F;
+  font:900 calc(var(--k)*46px)/1.1 "Heebo LB";white-space:nowrap;box-shadow:0 10px 28px rgba(10,2,40,.5)}}
+.l-story .badge br{{display:none}}
+
 /* black friday: black and white */
 .t-bf .slide{{--fg:#FFFFFF;--em-bg:#FFFFFF;--em-fg:#0B0B0B;--em-c:#FFFFFF;--pill-bg:#FFFFFF;--pill-fg:#0B0B0B;--chip-bg:#FFFFFF;--chip-fg:#0B0B0B;
   --disc-bg:#FFFFFF;--disc-fg:#0B0B0B;--frame-bg:#FFFFFF;--bw:14px;--fr:10px;--frame-shadow:0 34px 70px rgba(0,0,0,.65);--arrow-bg:#FFFFFF;--arrow-fg:#0B0B0B;
@@ -300,6 +321,31 @@ def frame(car, key, s, k, base, cls=""):
     return f'<figure class="frame{shape} {cls}" data-k="{html.escape(str(k))}"><img src="{src}" alt="" style="object-position:{p}"></figure>'
 
 
+# the Hanukkah stories' pictures, for the posts made from them (Yarin, 21 Nov 2026: "reporpose these stories for the posts"): the story
+# backgrounds (art/, made in ChatGPT, 3D) and the gift examples (examples/: the store's greeting cards and the real colouring booklet's
+# pages), as pictures named st-<file> next to the test batch's assets.json, so the editor's picker shows them
+STORY_DIR = lib.ROOT / "media/projects/2026-11-19-story-series"
+_tb_assets = tb.assets
+
+
+def _story_assets():
+    out = {}
+    for sub, kind in (("art", "story-art"), ("examples", "gift-example")):
+        for f in sorted((STORY_DIR / sub).glob("*.png")) if (STORY_DIR / sub).exists() else []:
+            what = f.stem.replace("story-hanukkah-", "").replace("story-", "").replace("-", " ")
+            out["st-" + f.stem] = {"file": str(f.relative_to(lib.ROOT)), "what_he": ("דוגמה למתנה: " if kind == "gift-example" else "סטורי: ") + what,
+                                   "kind": kind, "position": "50% 40%"}
+    return out
+
+
+def _assets_with_story():
+    a = dict(_tb_assets())
+    a.update(_story_assets())
+    return a
+
+
+tb.assets = _assets_with_story
+
 STYLES = ("s1", "s2", "s3", "s4", "s5", "s6", "s7")   # the offer post's seven looks (20 Nov 2026), set per post in "style"
 REAL_BOOK = lib.ROOT / "research/israeli-product-reels/src/scripts/series-2026-11/real_book.py"
 REAL_BOOKS = lib.ROOT / "media/projects/2026-11-11-reel-broll-pool/drawn"
@@ -360,6 +406,28 @@ def slide_html(car, s, n, total, base, key):
     if s.get("body") and not single:
         txt.append(f'<p class="b" data-f="body">{body_html(car, s)}</p>')
     text = '<div class="txt">' + "".join(txt) + '</div>'
+    if single and lay == "story":
+        # a Hanukkah story frame laid out as a 4:5 post: the whole picture, a pill label, the big headline, an optional gift example,
+        # the comment line, the badge
+        ac = s.get("accent") if re.match(r"^#[0-9A-Fa-f]{6}$", str(s.get("accent") or "")) else "#FF9BD2"
+        a = tb.assets().get(s.get("bg") or "")
+        bgh = ""
+        if a:
+            pos = s.get("pos") or a.get("position", "50% 40%")
+            z = max(50, min(300, int(s.get("zoom") or 100))) / 100
+            bgh = (f'<figure class="frame sbg" data-k="{html.escape(s["bg"])}"><img src="{tb._src(lib.ROOT / a["file"], base)}" alt="" '
+                   f'style="object-position:{pos};transform:scale({z});transform-origin:{pos}"></figure>')
+        ins = ""
+        ia = tb.assets().get(s.get("inset") or "")
+        if ia:
+            ins = f'<figure class="sinset" data-k="{html.escape(s["inset"])}"><img src="{tb._src(lib.ROOT / ia["file"], base)}" alt=""></figure>'
+        badge = f'<div class="badge" data-f="badge"><span>{tb.rich(s["badge"])}</span></div>' if s.get("badge") else ""
+        lab = f'<div class="pill" data-f="label">{tb.rich(s["label"])}</div>' if s.get("label") else ""
+        parts = [f'<section class="slide l-story ad" data-min="{420 if ins else 240}" data-n="{n}" style="--ac:{ac}">{bgh}<div class="sscrim"></div>',
+                 f'<div class="txt stop">{lab}<h1 class="h" data-f="headline">{tb.rich(s.get("headline", ""))}</h1></div>',
+                 f'<div class="vs smid">{ins}</div>', f'<div class="foot">{badge}<p class="b" data-f="body">{body_html(car, s)}</p></div>']
+        parts.append("</section>")
+        return "".join(parts)
     if single and lay == "offer":
         book = (real_book(car, key, s, s["cover"], base) if s.get("cover") else '<figure class="frame todo"><span>בחירת ספר</span></figure>')
         def tag(f):
@@ -484,6 +552,14 @@ def lint_car(car, key):
                                       or i.message == "the last slide is the CTA")]
         if len(car.get("slides") or []) != 1 or not all(s.get(f) for f in ("headline", "cover", "yes", "p1", "p2", "body")):
             out.append(tb._issue("ERROR", key, "an offer post is one slide with headline, cover (one book), yes (the line about the book), p1, p2 and body"))
+    elif s.get("layout") == "story":
+        out = [i for i in out if not (("layout 'story'" in i.message) or ("every slide has a picture filling the background" in i.message)
+                                      or i.message == "the last slide is the CTA")]
+        if len(car.get("slides") or []) != 1 or not all(s.get(f) for f in ("headline", "bg", "body")):
+            out.append(tb._issue("ERROR", key, "a story post is one slide with bg (the picture), headline and body"))
+        for f in ("bg", "inset"):
+            if s.get(f) and s[f] not in known:
+                out.append(tb._issue("ERROR", f"{key}/slide-1", f"no picture named {s[f]!r}"))
     elif len(car.get("slides") or []) != 1 or s.get("layout") != "cta" or not (s.get("no") and s.get("yes") and s.get("bg")):
         out.append(tb._issue("ERROR", key, "a one-picture post is one cta slide with no, yes, bg, headline and body"))
     return out

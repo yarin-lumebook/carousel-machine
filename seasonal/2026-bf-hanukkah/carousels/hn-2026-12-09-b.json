@@ -3,27 +3,30 @@
   "date": "2026-12-09",
   "option": "b",
   "type": "hanukkah",
-  "addressee": "mom",
-  "title": "מודעה: חמש מילים בברכה, מה כותבים?",
-  "angle_he": "אמא שרוצה לכתוב בברכה משפט משלה: עד חמש מילים, שלוש דוגמאות, או להשאיר הפתעה",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: איך נראית הברכה? ברכה לחנוכה עם הפנים של הילדים!",
+  "angle_he": "ברכה: הסטורי של 09 / 12 (f2) כפוסט אחד",
   "topic_id": "",
   "book": 86,
   "comment_word": "מתנה",
   "emoji": "🕎",
   "slides": [
     {
-      "layout": "cta",
-      "bg": "cover-b86-my-hanukkah-girl",
-      "headline": "חמש מילים\n**בברכת החנוכה שלה**",
-      "no": "חג שמח\nכמו לכולם",
-      "yes": "משפט משלך\nבברכה שלה",
-      "body": "במתנה מלומיבוק לחנוכה.\nאו להשאיר לנו הפתעה.\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-      "badge": "מתנה\nחינמית"
+      "layout": "story",
+      "bg": "st-story-hanukkah-night-balcony",
+      "pos": "50% 30%",
+      "label": "איך נראית הברכה?",
+      "headline": "ברכה לחנוכה\n**עם הפנים של הילדים!**",
+      "badge": "🎁 מתנה חינמית",
+      "body": "לגן, למשפחה ולחברים, בוואטסאפ\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#C9B2FF",
+      "zoom": 125,
+      "inset": "st-card-storybook-screen"
     }
   ],
-  "caption": "חמש מילים בברכת החנוכה שלה. מה כותבים?\nמשפט אחד, עד חמש מילים.\nאפשר לכתוב אחד בעצמך, או להשאיר לנו הפתעה.\nרעיון: חג אורים שמח, אוהבת אותך.\nרעיון: שמונה נרות, ואת הכי מיוחדת.\nרעיון: לסבתא, עם אהבה, מהנכדה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצה ברכת חנוכה שכתבת בה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "cta": "רוצה ברכת חנוכה שכתבת בה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "fb_text": "חמש מילים בברכת החנוכה שלה. מה כותבים?\n\nמשפט אחד, עד חמש מילים.\nאפשר לכתוב אחד בעצמך, או להשאיר לנו הפתעה.\nחג אורים שמח, אוהבת אותך.\nשמונה נרות, ואת הכי מיוחדת.\nלסבתא, עם אהבה, מהנכדה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "caption": "איך נראית הברכה? ברכה לחנוכה עם הפנים של הילדים!\nלגן, למשפחה ולחברים, בוואטסאפ.\nלשמור ולשלוח לכל המשפחה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "איך נראית הברכה? ברכה לחנוכה עם הפנים של הילדים!\n\nלגן, למשפחה ולחברים, בוואטסאפ.\nלשמור ולשלוח לכל המשפחה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -48,7 +51,7 @@
     }
   ],
   "pictures": {},
-  "_note": "No real greeting card or colouring booklet has been made yet: the pictures here are real children with their books and the store's Hanukkah covers, as stand-ins. Replace the card or booklet pictures with a real gift made on the page before posting.",
+  "_note": "Made from the Hanukkah story hanukkah-2026-12-09 f2 (media/projects/2026-11-19-story-series/series.json), one topic a day (greeting), 21 Nov 2026. Earlier versions in versions/hn-2026-12-09-b/.",
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261209",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261209"

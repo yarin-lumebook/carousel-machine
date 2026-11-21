@@ -4,27 +4,28 @@
   "option": "a",
   "type": "hanukkah",
   "format": "single",
-  "addressee": "mom",
-  "title": "מודעה: מתנה לחנוכה שלא צריכה שליח",
-  "angle_he": "אחרי יום ההזמנה האחרון: מתנה שלא מחכה לשליח, דפי צביעה שהיא בתוכם",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: נר שלישי: לביבות וצביעה!",
+  "angle_he": "חוברת צביעה: הסטורי של 06 / 12 (f1) כפוסט אחד",
   "topic_id": "",
   "book": 86,
   "comment_word": "מתנה",
   "emoji": "🕎",
   "slides": [
     {
-      "layout": "cta",
-      "bg": "two-girls-at-wood-table-reading-open-book",
-      "headline": "פספסת את ההזמנה?\n**יש מתנה בלי שליח**",
-      "no": "עוד מתנה\nשמחכה לשליח",
-      "yes": "דפי צביעה\nשהיא בתוכם",
-      "body": "חמישה דפים להדפסה בבית,\nבמתנה מלומיבוק.\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-      "badge": "מתנה\nחינמית"
+      "layout": "story",
+      "bg": "st-story-hanukkah-kids-latkes-coloring",
+      "pos": "50% 50%",
+      "label": "נר שלישי",
+      "headline": "לביבות\n**וצביעה!**",
+      "badge": "🎁 מתנה חינמית",
+      "body": "חוברת צביעה אישית להדפסה\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#7FE3C4"
     }
   ],
-  "caption": "פספסת את ההזמנה לחנוכה?\nיש מתנה שלא מחכה לשליח:\nחוברת צביעה עם הפנים שלה, חמישה דפים להדפסה בבית.\nאו ברכה לשלוח בוואטסאפ.\nבמתנה מלומיבוק, בלי כרטיס אשראי.\nרוצה את דפי הצביעה שלה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "cta": "רוצה את דפי הצביעה שלה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "fb_text": "פספסת את ההזמנה לחנוכה? יש מתנה שלא מחכה לשליח.\n\nחוברת צביעה עם הפנים שלה, חמישה דפים להדפסה בבית.\nאו ברכה לשלוח בוואטסאפ.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "caption": "נר שלישי: לביבות וצביעה!\nחוברת צביעה אישית להדפסה.\nחוברת צביעה של חמישה דפים, שהילדים הגיבורים שלה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "נר שלישי: לביבות וצביעה!\n\nחוברת צביעה אישית להדפסה.\nחוברת צביעה של חמישה דפים, שהילדים הגיבורים שלה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -49,7 +50,7 @@
     }
   ],
   "pictures": {},
-  "_note": "No real greeting card or colouring booklet has been made yet: the pictures here are real children with their books and the store's Hanukkah covers, as stand-ins. Replace the card or booklet pictures with a real gift made on the page before posting.",
+  "_note": "Made from the Hanukkah story hanukkah-2026-12-06 f1 (media/projects/2026-11-19-story-series/series.json), one topic a day (booklet), 21 Nov 2026. Earlier versions in versions/hn-2026-12-06-a/.",
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261206",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261206"

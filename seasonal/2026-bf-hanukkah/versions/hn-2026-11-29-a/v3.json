@@ -1,0 +1,58 @@
+{
+  "id": "hn-2026-11-29-a",
+  "date": "2026-11-29",
+  "option": "a",
+  "type": "hanukkah",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: המשפחה רחוקה? ברכה שמגיעה תוך שנייה!",
+  "angle_he": "הסטורי של 29 / 11 (f1) כפוסט אחד: המשפחה רחוקה? ברכה שמגיעה תוך שנייה.",
+  "topic_id": "",
+  "book": 86,
+  "comment_word": "מתנה",
+  "emoji": "🕎",
+  "slides": [
+    {
+      "layout": "story",
+      "bg": "st-story-hanukkah-kids-far-grandparents",
+      "pos": "50% 50%",
+      "label": "המשפחה רחוקה?",
+      "headline": "ברכה שמגיעה\n**תוך שנייה**!",
+      "badge": "🎁 מתנה חינמית",
+      "body": "שולחים בוואטסאפ\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#7FE3C4"
+    }
+  ],
+  "caption": "המשפחה רחוקה? ברכה שמגיעה תוך שנייה!\nשולחים בוואטסאפ.\nברכת חנוכה או חוברת צביעה, שהילדים בתוכן.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את המתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את המתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "המשפחה רחוקה? ברכה שמגיעה תוך שנייה!\n\nשולחים בוואטסאפ.\nברכת חנוכה או חוברת צביעה, שהילדים בתוכן.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "sources": [
+    {
+      "title": "מתנות אישיות לחנוכה בחינם",
+      "publisher": "lumebook.com/IL/he/holiday-cards (read 19 Nov 2026)",
+      "url": "https://lumebook.com/IL/he/holiday-cards",
+      "accessed": "2026-11-19",
+      "supports": "one gift: a personal greeting card to keep and share on WhatsApp, or a colouring booklet of five pages to print at home; one clear face photo, no other people; first name, birth month and year so the picture fits the age, no birth day; a second child can be added; a sentence of up to five words, or leave the surprise to the store; no payment and no credit card, one gift for Hanukkah; whoever uploads the photo confirms the right to use it"
+    },
+    {
+      "title": "Key dates",
+      "publisher": "shared/facts.json key_dates (Yarin, 04 Nov 2026)",
+      "url": "shared/facts.json",
+      "accessed": "2026-11-20",
+      "supports": "first candle on the evening of Friday 04 / 12 / 2026, last day Saturday 12 / 12 / 2026 (Sunday 29 / 11 is five days before the first candle)"
+    },
+    {
+      "title": "Hanukkah 2026 research page",
+      "publisher": "research/hanukkah-black-friday-2026/hanukkah.md",
+      "url": "research/hanukkah-black-friday-2026/hanukkah.md",
+      "accessed": "2026-11-20",
+      "supports": "every Hanukkah piece leads to the free gift page; open: how long the gift takes, until when the page is open"
+    }
+  ],
+  "pictures": {},
+  "_note": "Made from the Hanukkah story hanukkah-2026-11-29 f1 (media/projects/2026-11-19-story-series/series.json), 21 Nov 2026. The previous version is in versions/hn-2026-11-29-a/v2.json.",
+  "links": {
+    "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261129",
+    "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261129"
+  },
+  "format": "single"
+}

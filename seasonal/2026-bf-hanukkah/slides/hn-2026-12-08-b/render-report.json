@@ -3,10 +3,10 @@
   "slides": [
     {
       "n": 1,
-      "k": 1,
+      "k": 0.91,
       "fits": true,
       "dir": "rtl",
-      "pics": 634
+      "pics": 541
     }
   ]
 }

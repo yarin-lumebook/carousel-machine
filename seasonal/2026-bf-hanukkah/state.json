@@ -10,7 +10,9 @@
   "se-bf-2026-11-24": "bf-2026-11-24-a",
   "se-bf-2026-11-25": "bf-2026-11-25-a",
   "se-bf-2026-11-26": "bf-2026-11-26-a",
-  "se-bf-2026-11-27": "bf-2026-11-27-b"
+  "se-bf-2026-11-27": "bf-2026-11-27-b",
+  "se-hn-2026-11-21": "hn-2026-11-21-a",
+  "se-hn-2026-11-22": "hn-2026-11-22-a"
  },
  "approved": {
   "bf-2026-11-21-a": "ddfc7c1b537fbf07",
@@ -19,9 +21,13 @@
   "bf-2026-11-24-a": "052265351353b0c7",
   "bf-2026-11-25-a": "01652915b6c7ad4e",
   "bf-2026-11-26-a": "3809a927a11e73c8",
-  "bf-2026-11-27-b": "21a1b2672c02cc87"
+  "bf-2026-11-27-b": "21a1b2672c02cc87",
+  "hn-2026-11-21-a": "b94626227aaefeaa",
+  "hn-2026-11-22-a": "b75cfa12a131da2a"
  },
- "rendered": {},
+ "rendered": {
+  "hn-2026-11-22-a": "34ac26d9467aae75"
+ },
  "moves": {
   "se-hn-2026-11-21": {
    "date": "2026-11-21",
@@ -122,6 +128,30 @@
    "media": "https://uploads.postiz.com/CoPL3nDlAL.png",
    "status": "schedule",
    "sent_at": "2026-11-20T21:36:33+02:00"
+  },
+  "hn-2026-11-21-a": {
+   "ids": [
+    "cmwqfgodp0zjkry072s5jeprs",
+    "cmwqfgoe80zjlry07e7wa4h6h"
+   ],
+   "date": "2026-11-21T18:30:00+02:00",
+   "media": [
+    "https://uploads.postiz.com/zZ4QTLeOom.png"
+   ],
+   "status": "schedule",
+   "sent_at": "2026-11-21T15:12:17+02:00"
+  },
+  "hn-2026-11-22-a": {
+   "ids": [
+    "cmwqvtpfp02y6rv080ara8cor",
+    "cmwqvtpfz02y7rv08rf5ll7nl"
+   ],
+   "date": "2026-11-22T18:30:00+02:00",
+   "media": [
+    "https://uploads.postiz.com/5wet0vrzAZ.png"
+   ],
+   "status": "schedule",
+   "sent_at": "2026-11-21T22:50:19+02:00"
   }
  }
 }

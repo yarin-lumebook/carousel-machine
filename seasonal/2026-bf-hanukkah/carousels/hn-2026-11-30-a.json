@@ -3,27 +3,28 @@
   "date": "2026-11-30",
   "option": "a",
   "type": "hanukkah",
-  "addressee": "mom",
-  "title": "מודעה: איזו תמונה מתאימה לברכה?",
-  "angle_he": "אמא שמתחילה לבחור תמונה לברכה: מה העמוד מבקש, רק היא בתמונה, שם, חודש ושנת לידה, ורשות להשתמש בתמונה",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: במקום עוד סטיקר: ברכה עם הפנים שלהם!",
+  "angle_he": "ברכה: הסטורי של 30 / 11 (f1) כפוסט אחד",
   "topic_id": "",
   "book": 86,
   "comment_word": "מתנה",
   "emoji": "🕎",
   "slides": [
     {
-      "layout": "cta",
-      "bg": "mor-toddler-on-armchair-flipping-book-alone-2",
-      "headline": "איזו תמונה\n**מתאימה לברכת החנוכה?**",
-      "no": "תמונה\nקבוצתית",
-      "yes": "רק היא,\nפנים ברורות",
-      "body": "במתנה מלומיבוק לחנוכה.\nארבעה ימים לנר הראשון.\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-      "badge": "מתנה\nחינמית"
+      "layout": "story",
+      "bg": "st-story-hanukkah-kids-chat-card",
+      "pos": "50% 50%",
+      "label": "במקום עוד סטיקר",
+      "headline": "ברכה עם\n**הפנים שלהם!**",
+      "badge": "🎁 מתנה חינמית",
+      "body": "מתנה מאיתנו לחנוכה\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#9CCBFF"
     }
   ],
-  "caption": "איזו תמונה מתאימה לברכת החנוכה? ארבעה ימים לנר הראשון.\nתמונה אחת, שרואים בה את הפנים שלה.\nרק היא בתמונה, בלי אנשים נוספים.\nמעלה תמונה שמותר לך להשתמש בה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצה להתחיל ברכה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "cta": "רוצה להתחיל ברכה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "fb_text": "איזו תמונה מתאימה לברכת החנוכה? ארבעה ימים לנר הראשון.\n\nתמונה אחת שרואים בה את הפנים שלה, רק היא, בלי אנשים נוספים.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "caption": "במקום עוד סטיקר: ברכה עם הפנים שלהם!\nמתנה מאיתנו לחנוכה.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "במקום עוד סטיקר: ברכה עם הפנים שלהם!\n\nמתנה מאיתנו לחנוכה.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -48,7 +49,7 @@
     }
   ],
   "pictures": {},
-  "_note": "No real greeting card or colouring booklet has been made yet: the pictures here are real children with their books and the store's Hanukkah covers, as stand-ins. Replace the card or booklet pictures with a real gift made on the page before posting.",
+  "_note": "Made from the Hanukkah story hanukkah-2026-11-30 f1 (media/projects/2026-11-19-story-series/series.json), one topic a day (greeting), 21 Nov 2026. Earlier versions in versions/hn-2026-11-30-a/.",
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261130",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261130"

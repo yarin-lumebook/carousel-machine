@@ -4,27 +4,30 @@
   "option": "b",
   "type": "hanukkah",
   "format": "single",
-  "addressee": "grandma",
-  "title": "מודעה: סבתא, ברכה שהנכד ישמור",
-  "angle_he": "האפשרות הטובה יותר לסבתא: במקום עוד ברכה שנגללת למטה בצ'אט, ברכת חנוכה עם הנכד, מתנה",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: איך נראית הברכה? ברכה לחנוכה עם הפנים של הילדים!",
+  "angle_he": "ברכה: הסטורי של 03 / 12 (f2) כפוסט אחד",
   "topic_id": "",
   "book": 86,
   "comment_word": "מתנה",
   "emoji": "🕎",
   "slides": [
     {
-      "layout": "cta",
-      "bg": "cover-b86-my-hanukkah-boy",
-      "headline": "סבתא, ברכה\n**שהנכד ישמור**",
-      "no": "עוד ברכה\nשנגללת למטה",
-      "yes": "ברכה עם\nהפנים שלו",
-      "body": "במתנה מלומיבוק לחנוכה.\nמבקשת מההורים תמונה אחת שלו.\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-      "badge": "מתנה\nחינמית"
+      "layout": "story",
+      "bg": "st-story-hanukkah-menorah-dusk",
+      "pos": "50% 30%",
+      "label": "איך נראית הברכה?",
+      "headline": "ברכה לחנוכה\n**עם הפנים של הילדים!**",
+      "badge": "🎁 מתנה חינמית",
+      "body": "שולחים בוואטסאפ לכל המשפחה\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#FFE07A",
+      "zoom": 125,
+      "inset": "st-card-storybook-top"
     }
   ],
-  "caption": "סבתא, ברכה שהנכד ישמור.\nבמקום עוד ברכה שנגללת למטה בצ'אט,\nברכה עם הפנים שלו.\nמבקשת מההורים תמונה אחת ברורה שלו.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצה ברכת חנוכה עם הנכד, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "cta": "רוצה ברכת חנוכה עם הנכד, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "fb_text": "סבתא, ברכה שהנכד ישמור.\n\nבמקום עוד ברכה שנגללת למטה בצ'אט, ברכה עם הפנים שלו.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "caption": "איך נראית הברכה? ברכה לחנוכה עם הפנים של הילדים!\nשולחים בוואטסאפ לכל המשפחה.\nלשמור ולשלוח לכל המשפחה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "איך נראית הברכה? ברכה לחנוכה עם הפנים של הילדים!\n\nשולחים בוואטסאפ לכל המשפחה.\nלשמור ולשלוח לכל המשפחה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -49,7 +52,7 @@
     }
   ],
   "pictures": {},
-  "_note": "No real greeting card or colouring booklet has been made yet: the pictures here are real children with their books and the store's Hanukkah covers, as stand-ins. Replace the card or booklet pictures with a real gift made on the page before posting.",
+  "_note": "Made from the Hanukkah story hanukkah-2026-12-03 f2 (media/projects/2026-11-19-story-series/series.json), one topic a day (greeting), 21 Nov 2026. Earlier versions in versions/hn-2026-12-03-b/.",
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261203",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261203"

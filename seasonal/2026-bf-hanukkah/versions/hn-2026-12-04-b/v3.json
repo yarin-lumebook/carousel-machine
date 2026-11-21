@@ -1,0 +1,53 @@
+{
+  "id": "hn-2026-12-04-b",
+  "date": "2026-12-04",
+  "option": "b",
+  "type": "hanukkah",
+  "format": "single",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: מה זו המתנה? ברכת חנוכה עם הפנים של הילדים!",
+  "angle_he": "הסטורי של 04 / 12 (f2) כפוסט אחד: מה זו המתנה? ברכת חנוכה עם הפנים של הילד.",
+  "topic_id": "",
+  "book": 86,
+  "comment_word": "מתנה",
+  "emoji": "🕎",
+  "slides": [
+    {
+      "layout": "story",
+      "bg": "st-story-hanukkah-night-window",
+      "pos": "50% 30%",
+      "label": "מה זו המתנה?",
+      "headline": "ברכת חנוכה\n**עם הפנים של הילדים**!",
+      "badge": "🎁 מתנה חינמית",
+      "body": "שולחים לסבא, לסבתא ולכל המשפחה\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#F5C26B",
+      "zoom": 125,
+      "inset": "st-card-miracle-screen"
+    }
+  ],
+  "caption": "מה זו המתנה? ברכת חנוכה עם הפנים של הילדים!\nשולחים לסבא, לסבתא ולכל המשפחה.\nאו חוברת צביעה של חמישה דפים, שהם הגיבורים שלה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את המתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את המתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "מה זו המתנה? ברכת חנוכה עם הפנים של הילדים!\n\nשולחים לסבא, לסבתא ולכל המשפחה.\nאו חוברת צביעה של חמישה דפים, שהם הגיבורים שלה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "sources": [
+    {
+      "title": "מתנות אישיות לחנוכה בחינם",
+      "publisher": "lumebook.com/IL/he/holiday-cards",
+      "url": "https://lumebook.com/IL/he/holiday-cards",
+      "accessed": "2026-11-19",
+      "supports": "a personal greeting card to share on WhatsApp, or a five-page colouring booklet to print at home; one face photo, first name, birth month and year; no payment and no credit card; 'במתנה' from the store"
+    },
+    {
+      "title": "Hanukkah 2026 research page",
+      "publisher": "research/hanukkah-black-friday-2026/hanukkah.md",
+      "url": "research/hanukkah-black-friday-2026/hanukkah.md",
+      "accessed": "2026-11-19",
+      "supports": "purchase intent 2 and reel hook 2: a greeting for the first candle in the family group instead of another dreidel sticker"
+    }
+  ],
+  "pictures": {},
+  "_note": "Made from the Hanukkah story hanukkah-2026-12-04 f2 (media/projects/2026-11-19-story-series/series.json), 21 Nov 2026. The previous version is in versions/hn-2026-12-04-b/v2.json.",
+  "links": {
+    "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26",
+    "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26"
+  }
+}

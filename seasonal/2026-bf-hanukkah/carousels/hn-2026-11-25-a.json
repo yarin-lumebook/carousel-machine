@@ -4,27 +4,28 @@
   "option": "a",
   "type": "hanukkah",
   "format": "single",
-  "addressee": "grandma",
-  "title": "מודעה: סבתא, מה תשימי בקבוצה של המשפחה?",
-  "angle_he": "סבתא שמברכת בקבוצה המשפחתית: במקום עוד תמונה של סופגנייה, ברכה עם הנכדה, במתנה",
+  "addressee": "parents",
+  "title": "סטורי לפוסט: מהטלפון שלכם: ברכה לחנוכה עם הפנים שלהם!",
+  "angle_he": "ברכה: הסטורי של 25 / 11 (f1) כפוסט אחד",
   "topic_id": "",
   "book": 86,
   "comment_word": "מתנה",
   "emoji": "🕎",
   "slides": [
     {
-      "layout": "cta",
-      "bg": "two-girls-on-turf-holding-their-books-up-smiling",
-      "headline": "סבתא, מה תשימי\n**בקבוצה של המשפחה?**",
-      "no": "עוד תמונה\nשל סופגנייה",
-      "yes": "ברכה עם\nהנכדה בפנים",
-      "body": "במתנה מלומיבוק לחנוכה.\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-      "badge": "מתנה\nחינמית"
+      "layout": "story",
+      "bg": "st-story-hanukkah-kids-one-photo",
+      "pos": "50% 50%",
+      "label": "מהטלפון שלכם",
+      "headline": "ברכה לחנוכה\n**עם הפנים שלהם!**",
+      "badge": "🎁 מתנה חינמית",
+      "body": "תכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "accent": "#C9B2FF"
     }
   ],
-  "caption": "סבתא, מה תשימי השנה בקבוצה של המשפחה?\nבמקום עוד תמונה של סופגנייה,\nברכת חנוכה עם הנכדה בפנים.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצה ברכת חנוכה עם הנכדה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "cta": "רוצה ברכת חנוכה עם הנכדה, במתנה?\nתכתבי \"מתנה\" ואשלח לך את הקישור",
-  "fb_text": "סבתא, מה תשימי השנה בקבוצה של המשפחה?\n\nבמקום עוד תמונה של סופגנייה, ברכת חנוכה עם הנכדה בפנים.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "caption": "מהטלפון שלכם: ברכה לחנוכה עם הפנים שלהם!\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "מהטלפון שלכם: ברכה לחנוכה עם הפנים שלהם!\n\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -49,7 +50,7 @@
     }
   ],
   "pictures": {},
-  "_note": "No real greeting card or colouring booklet has been made yet: the pictures here are real children with their books and the store's Hanukkah covers, as stand-ins. Replace the card or booklet pictures with a real gift made on the page before posting.",
+  "_note": "Made from the Hanukkah story hanukkah-2026-11-25 f1 (media/projects/2026-11-19-story-series/series.json), one topic a day (greeting), 21 Nov 2026. Earlier versions in versions/hn-2026-11-25-a/.",
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261125",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261125"

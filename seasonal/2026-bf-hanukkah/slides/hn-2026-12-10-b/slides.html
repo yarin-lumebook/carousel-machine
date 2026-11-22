@@ -114,12 +114,22 @@ em{font-style:normal}
 .l-story .sinset{margin:0;height:100%;display:flex;align-items:center;justify-content:center}
 .l-story .sinset img{display:block;max-height:100%;max-width:600px;width:auto;height:auto;border-radius:24px;background:#fff;transform:rotate(-2deg);
   box-shadow:0 0 0 8px #fff,0 26px 70px rgba(10,2,40,.6),0 4px 14px rgba(10,2,40,.4)}
+.l-story .sinset.phone img{max-width:none;background:none;border-radius:0;transform:none;box-shadow:none;filter:drop-shadow(0 26px 40px rgba(10,2,40,.6))}
+.l-story .sinset.phone{height:calc(100% + 30px);margin:-15px 0}
 .l-story .foot{z-index:2;margin-top:0}
 .l-story .b{margin:0;font:700 calc(var(--k)*44px)/1.38 "Heebo LB";color:#fff;text-shadow:0 3px 16px rgba(10,2,40,.75)}
 .l-story .word{background:var(--ac);color:#2B1A5C}
 .l-story .badge{display:table;margin:0 auto calc(var(--k)*18px);padding:.3em .9em .34em;border-radius:999px;background:var(--ac);color:#1E0B4F;
   font:900 calc(var(--k)*46px)/1.1 "Heebo LB";white-space:nowrap;box-shadow:0 10px 28px rgba(10,2,40,.5)}
 .l-story .badge br{display:none}
+/* a story post whose picture is the children (no gift example): the text keeps to the wall above them and to their clothes below, never a face
+   (Yarin, 22 Nov 2026: "make sure all kids faces are visible"): a shorter top, smaller pill, headline and body, the dark ramp starts under the chins */
+.slide.l-story.l-kids.ad{padding:60px 64px 122px}
+.l-story.l-kids .pill{font-size:calc(var(--k)*40px);margin-bottom:calc(var(--k)*14px)}
+.l-story.l-kids .h{font-size:calc(var(--k)*90px);line-height:1.06}
+.l-story.l-kids .sscrim{background:linear-gradient(180deg,rgba(14,4,48,.82) 0%,rgba(14,4,48,.5) 22%,rgba(14,4,48,0) 38%,rgba(14,4,48,0) 74%,rgba(14,4,48,.5) 84%,rgba(14,4,48,.9) 100%)}
+.l-story.l-kids .b{font-size:calc(var(--k)*38px);line-height:1.34}
+.l-story.l-kids .badge{font-size:calc(var(--k)*38px);margin-bottom:calc(var(--k)*14px)}
 
 /* black friday: black and white */
 .t-bf .slide{--fg:#FFFFFF;--em-bg:#FFFFFF;--em-fg:#0B0B0B;--em-c:#FFFFFF;--pill-bg:#FFFFFF;--pill-fg:#0B0B0B;--chip-bg:#FFFFFF;--chip-fg:#0B0B0B;
@@ -163,7 +173,7 @@ em{font-style:normal}
 .t-hanukkah em{color:var(--em-c);text-shadow:0 0 .35em rgba(255,186,73,.8),0 4px 22px rgba(0,0,0,.4)}
 .t-hanukkah .l-cover .frame,.t-hanukkah .l-cover .frame img{border-radius:999px 999px 34px 34px}
 .t-hanukkah .frame:not(.todo){--rot:0deg}
-</style></head><body dir="rtl" class="t-hanukkah"><section class="slide l-story ad" data-min="420" data-n="1" style="--ac:#FFE07A"><figure class="frame sbg" data-k="st-story-hanukkah-night-gift-pile"><img src="../../../../../../media/projects/2026-11-19-story-series/art/story-hanukkah-night-gift-pile.png" alt="" style="object-position:50% 30%;transform:scale(1.25);transform-origin:50% 30%"></figure><div class="sscrim"></div><div class="txt stop"><div class="pill" data-f="label">איך נראית הברכה?</div><h1 class="h" data-f="headline">ברכה לחנוכה<br><em>עם הפנים של הילדים!</em></h1></div><div class="vs smid"><figure class="sinset" data-k="st-card-hero-screen"><img src="../../../../../../media/projects/2026-11-19-story-series/examples/card-hero-screen.png" alt=""></figure></div><div class="foot"><div class="badge" data-f="badge"><span>🎁 מתנה חינמית</span></div><p class="b" data-f="body">שולחים בוואטסאפ לכל המשפחה<br>תכתבו <span class="nw"><b class="word">״מתנה״</b></span> ואשלח לכם את הקישור</p></div></section><pre id="report"></pre><script>
+</style></head><body dir="rtl" class="t-hanukkah"><section class="slide l-story ad" data-min="420" data-n="1" style="--ac:#FFE07A"><figure class="frame sbg" data-k="st-story-hanukkah-night-gift-pile"><img src="../../../../../../media/projects/2026-11-19-story-series/art/story-hanukkah-night-gift-pile.png" alt="" style="object-position:50% 30%;transform:scale(1.25);transform-origin:50% 30%"></figure><div class="sscrim"></div><div class="txt stop"><div class="pill" data-f="label">איך נראית הברכה?</div><h1 class="h" data-f="headline">ברכה לחנוכה<br><em>עם הפנים של הילדים!</em></h1></div><div class="vs smid"><figure class="sinset phone" data-k="st-phone-greetings"><img src="../../../../../../media/projects/2026-11-22-phone-greetings/phone-greetings.png" alt=""></figure></div><div class="foot"><div class="badge" data-f="badge"><span>🎁 מתנה חינמית</span></div><p class="b" data-f="body">שולחים בוואטסאפ לכל המשפחה<br>תכתבו <span class="nw"><b class="word">״מתנה״</b></span> ואשלח לכם את הקישור</p></div></section><pre id="report"></pre><script>
 (function(){
   const q = new URLSearchParams(location.search), one = q.get('s') || (window.LB_S ? String(window.LB_S) : null);
   const slides = [...document.querySelectorAll('.slide')];

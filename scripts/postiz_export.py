@@ -33,6 +33,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 from pathlib import Path
 
@@ -151,6 +152,28 @@ def _cli(*args, timeout=120):
     return json.loads(out[start:])
 
 
+def _repeats(body):
+    """Posts already in Postiz that this posts:create body would repeat: same channel, same minute, same text, not failed. Asked of
+    Postiz itself before the create (22 Nov 2026, after five story slots were made twice by sends seconds apart); mirrors
+    tools/content_calendar.py pz_repeats. If Postiz cannot be asked, nothing is sent."""
+    try:
+        when = dt.datetime.fromisoformat(str(body.get("date")).replace("Z", "+00:00"))
+    except ValueError:
+        return []
+    when = (when if when.tzinfo else when.astimezone()).astimezone(dt.timezone.utc)
+    fmt = "%Y-%m-%dT%H:%M:%SZ"
+    try:
+        listed = _cli("posts:list", "--startDate", (when - dt.timedelta(hours=1)).strftime(fmt), "--endDate", (when + dt.timedelta(hours=1)).strftime(fmt))
+    except RuntimeError:
+        raise ValueError("לא הצלחתי לבדוק בפוסטיז אם הפוסט כבר קיים, אז הוא לא נשלח. לנסות שוב עוד רגע")
+    norm = lambda t: " ".join(str(t or "").split())  # noqa: E731
+    wanted = {(p.get("integration") or {}).get("id"): norm((p.get("value") or [{}])[0].get("content")) for p in body.get("posts") or []}
+    minute = when.strftime("%Y-%m-%dT%H:%M")
+    return [x["id"] for x in (listed.get("posts") or [])
+            if x.get("state") != "ERROR" and str(x.get("publishDate", ""))[:16] == minute
+            and wanted.get((x.get("integration") or {}).get("id")) == norm(x.get("content"))]
+
+
 def _upload(path, tries=4):
     """postiz upload, again after a pause when Postiz answers 502 (26 Oct 2026: two runs in a row failed that way)."""
     for n in range(tries):
@@ -202,7 +225,32 @@ def stamp(paths):
     return h.hexdigest()[:16]
 
 
-def send(run_dir, when=None, draft=False, dry_run=False):
+_inflight = set()
+_inflight_lock = threading.Lock()
+
+
+def send(run_dir, when=None, draft=False, dry_run=False, again=False, replacing=()):
+    """One send per carousel (Yarin, 22 Nov 2026: "dont let me send to postiz twice to prevent duplicates"): a second click while the
+    first is still uploading is refused, and so is a send for a carousel that already has a post in Postiz (postiz.json "result"),
+    unless again=True, which only replace() sets (it deletes the old post right after, so `replacing` lists its ids and the Postiz
+    repeat check ignores them). Raises ValueError with the reason."""
+    run_dir = Path(run_dir).resolve()
+    if dry_run:
+        return _send(run_dir, when, draft, dry_run)
+    if not again and (run_dir / "postiz.json").exists() and (lib.read_json(run_dir / "postiz.json") or {}).get("result"):
+        raise ValueError("הקרוסלה הזאת כבר בפוסטיז. שליחה נוספת תיצור פוסט כפול, לכן היא חסומה. להחלפה: postiz_export.py --replace, באישור שלך")
+    with _inflight_lock:
+        if str(run_dir) in _inflight:
+            raise ValueError("השליחה לפוסטיז כבר מתבצעת, לא ללחוץ שוב")
+        _inflight.add(str(run_dir))
+    try:
+        return _send(run_dir, when, draft, dry_run, replacing)
+    finally:
+        with _inflight_lock:
+            _inflight.discard(str(run_dir))
+
+
+def _send(run_dir, when=None, draft=False, dry_run=False, replacing=()):
     run_dir = Path(run_dir).resolve()
     slides = slides_of(run_dir)
     if not slides or not (run_dir / "final" / "caption.txt").exists():
@@ -220,6 +268,9 @@ def send(run_dir, when=None, draft=False, dry_run=False):
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
         json.dump(body, f, ensure_ascii=False)
     try:
+        same = [i for i in _repeats(body) if i not in replacing]
+        if same:
+            raise ValueError("פוסט זהה כבר נמצא בפוסטיז (אותו ערוץ, אותה דקה ואותו טקסט), אז לא נשלח עוד אחד. אם זה מכוון, לשנות דקה")
         created = _cli("posts:create", "--json", f.name)
     finally:
         os.unlink(f.name)
@@ -243,7 +294,7 @@ def replace(run_dir, at=None):
     when = dt.datetime.fromisoformat(old["date"])
     if at:
         when = when.replace(hour=int(at[:2]), minute=int(at[3:5]), second=0, microsecond=0)
-    record = send(run_dir, when=when.isoformat(), draft=old.get("status") == "draft")
+    record = send(run_dir, when=when.isoformat(), draft=old.get("status") == "draft", again=True, replacing=old_ids)
     deleted = []
     for pid in old_ids:
         exe = shutil.which("postiz", path=_env()["PATH"])

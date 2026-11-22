@@ -3,30 +3,7 @@
   "date": "2026-11-28",
   "option": "b",
   "type": "hanukkah",
-  "addressee": "parents",
-  "title": "סטורי לפוסט: איך נראית החוברת? חוברת צביעה שהילדים הגיבורים שלה!",
-  "angle_he": "חוברת צביעה: הסטורי של 28 / 11 (f2) כפוסט אחד",
   "topic_id": "",
-  "book": 86,
-  "comment_word": "מתנה",
-  "emoji": "🕎",
-  "slides": [
-    {
-      "layout": "story",
-      "bg": "st-story-hanukkah-home-printer",
-      "pos": "50% 30%",
-      "label": "איך נראית החוברת?",
-      "headline": "חוברת צביעה\n**שהילדים הגיבורים שלה!**",
-      "badge": "🎁 מתנה חינמית",
-      "body": "חמישה דפים להדפסה בבית\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
-      "accent": "#FF9BD2",
-      "zoom": 125,
-      "inset": "st-coloring-page-3"
-    }
-  ],
-  "caption": "איך נראית החוברת? חוברת צביעה שהילדים הגיבורים שלה!\nחמישה דפים להדפסה בבית.\nמדפיסים בבית וצובעים יחד.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
-  "cta": "רוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
-  "fb_text": "איך נראית החוברת? חוברת צביעה שהילדים הגיבורים שלה!\n\nחמישה דפים להדפסה בבית.\nמדפיסים בבית וצובעים יחד.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -51,10 +28,33 @@
     }
   ],
   "pictures": {},
+  "title": "סטורי לפוסט: איך נראית החוברת? חוברת צביעה שהילדים הגיבורים שלה!",
+  "caption": "איך נראית החוברת? חוברת צביעה שהילדים הגיבורים שלה!\nחמישה דפים להדפסה בבית.\nמדפיסים בבית וצובעים יחד.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את החוברת במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "איך נראית החוברת? חוברת צביעה שהילדים הגיבורים שלה!\n\nחמישה דפים להדפסה בבית.\nמדפיסים בבית וצובעים יחד.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "comment_word": "מתנה",
+  "angle_he": "חוברת צביעה: הסטורי של 28 / 11 (f2) כפוסט אחד",
+  "format": "single",
+  "addressee": "parents",
+  "emoji": "🕎",
   "_note": "Made from the Hanukkah story hanukkah-2026-11-28 f2 (media/projects/2026-11-19-story-series/series.json), one topic a day (booklet), 21 Nov 2026. Earlier versions in versions/hn-2026-11-28-b/.",
+  "book": 86,
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261128",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261128"
   },
-  "format": "single"
+  "slides": [
+    {
+      "layout": "story",
+      "label": "איך נראית החוברת?",
+      "headline": "חוברת צביעה\n**שהילדים שלכם הם הגיבורים שלה!**",
+      "body": "חמישה דפים להדפסה בבית\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "badge": "🎁 מתנה חינמית",
+      "pos": "50% 30%",
+      "bg": "st-story-hanukkah-home-printer",
+      "inset": "st-coloring-page-3",
+      "zoom": 125,
+      "accent": "#FF9BD2"
+    }
+  ]
 }

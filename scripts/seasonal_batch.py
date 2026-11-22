@@ -219,12 +219,22 @@ em{{font-style:normal}}
 .l-story .sinset{{margin:0;height:100%;display:flex;align-items:center;justify-content:center}}
 .l-story .sinset img{{display:block;max-height:100%;max-width:600px;width:auto;height:auto;border-radius:24px;background:#fff;transform:rotate(-2deg);
   box-shadow:0 0 0 8px #fff,0 26px 70px rgba(10,2,40,.6),0 4px 14px rgba(10,2,40,.4)}}
+.l-story .sinset.phone img{{max-width:none;background:none;border-radius:0;transform:none;box-shadow:none;filter:drop-shadow(0 26px 40px rgba(10,2,40,.6))}}
+.l-story .sinset.phone{{height:calc(100% + 30px);margin:-15px 0}}
 .l-story .foot{{z-index:2;margin-top:0}}
 .l-story .b{{margin:0;font:700 calc(var(--k)*44px)/1.38 "Heebo LB";color:#fff;text-shadow:0 3px 16px rgba(10,2,40,.75)}}
 .l-story .word{{background:var(--ac);color:#2B1A5C}}
 .l-story .badge{{display:table;margin:0 auto calc(var(--k)*18px);padding:.3em .9em .34em;border-radius:999px;background:var(--ac);color:#1E0B4F;
   font:900 calc(var(--k)*46px)/1.1 "Heebo LB";white-space:nowrap;box-shadow:0 10px 28px rgba(10,2,40,.5)}}
 .l-story .badge br{{display:none}}
+/* a story post whose picture is the children (no gift example): the text keeps to the wall above them and to their clothes below, never a face
+   (Yarin, 22 Nov 2026: "make sure all kids faces are visible"): a shorter top, smaller pill, headline and body, the dark ramp starts under the chins */
+.slide.l-story.l-kids.ad{{padding:60px 64px 122px}}
+.l-story.l-kids .pill{{font-size:calc(var(--k)*40px);margin-bottom:calc(var(--k)*14px)}}
+.l-story.l-kids .h{{font-size:calc(var(--k)*90px);line-height:1.06}}
+.l-story.l-kids .sscrim{{background:linear-gradient(180deg,rgba(14,4,48,.82) 0%,rgba(14,4,48,.5) 22%,rgba(14,4,48,0) 38%,rgba(14,4,48,0) 74%,rgba(14,4,48,.5) 84%,rgba(14,4,48,.9) 100%)}}
+.l-story.l-kids .b{{font-size:calc(var(--k)*38px);line-height:1.34}}
+.l-story.l-kids .badge{{font-size:calc(var(--k)*38px);margin-bottom:calc(var(--k)*14px)}}
 
 /* black friday: black and white */
 .t-bf .slide{{--fg:#FFFFFF;--em-bg:#FFFFFF;--em-fg:#0B0B0B;--em-c:#FFFFFF;--pill-bg:#FFFFFF;--pill-fg:#0B0B0B;--chip-bg:#FFFFFF;--chip-fg:#0B0B0B;
@@ -335,6 +345,10 @@ def _story_assets():
             what = f.stem.replace("story-hanukkah-", "").replace("story-", "").replace("-", " ")
             out["st-" + f.stem] = {"file": str(f.relative_to(lib.ROOT)), "what_he": ("דוגמה למתנה: " if kind == "gift-example" else "סטורי: ") + what,
                                    "kind": kind, "position": "50% 40%"}
+    # the iPhone holiday greeting (Yarin, 22 Nov 2026): the 21 Nov phone render with a gallery of greetings on its screen
+    ph = lib.ROOT / "media/projects/2026-11-22-phone-greetings/phone-greetings.png"
+    if ph.exists():
+        out["st-phone-greetings"] = {"file": str(ph.relative_to(lib.ROOT)), "what_he": "דוגמה למתנה: אייפון עם ברכות חנוכה", "kind": "gift-example", "position": "50% 50%"}
     return out
 
 
@@ -420,10 +434,10 @@ def slide_html(car, s, n, total, base, key):
         ins = ""
         ia = tb.assets().get(s.get("inset") or "")
         if ia:
-            ins = f'<figure class="sinset" data-k="{html.escape(s["inset"])}"><img src="{tb._src(lib.ROOT / ia["file"], base)}" alt=""></figure>'
+            ins = f'<figure class="sinset{" phone" if "phone" in str(s["inset"]) else ""}" data-k="{html.escape(s["inset"])}"><img src="{tb._src(lib.ROOT / ia["file"], base)}" alt=""></figure>'
         badge = f'<div class="badge" data-f="badge"><span>{tb.rich(s["badge"])}</span></div>' if s.get("badge") else ""
         lab = f'<div class="pill" data-f="label">{tb.rich(s["label"])}</div>' if s.get("label") else ""
-        parts = [f'<section class="slide l-story ad" data-min="{420 if ins else 240}" data-n="{n}" style="--ac:{ac}">{bgh}<div class="sscrim"></div>',
+        parts = [f'<section class="slide l-story{"" if ins else " l-kids"} ad" data-min="{420 if ins else 240}" data-n="{n}" style="--ac:{ac}">{bgh}<div class="sscrim"></div>',
                  f'<div class="txt stop">{lab}<h1 class="h" data-f="headline">{tb.rich(s.get("headline", ""))}</h1></div>',
                  f'<div class="vs smid">{ins}</div>', f'<div class="foot">{badge}<p class="b" data-f="body">{body_html(car, s)}</p></div>']
         parts.append("</section>")

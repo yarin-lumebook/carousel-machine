@@ -21,7 +21,7 @@
       "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
     },
     {
-      "postId": "cmwcag6gl0dq2r007mpaaifmd",
+      "postId": "cmwuvw2rv0727o307nd4hj3ma",
       "integration": "cmvozzo1daqn2p71c77n17ksr"
     }
   ],
@@ -93,5 +93,14 @@
         "answer": "✅ Post cmvwcvbg805tvpk1cbp2b3fij deleted successfully!"
       }
     ]
-  }
+  },
+  "fb_relinked": [
+    {
+      "old": "cmwcag6gl0dq2r007mpaaifmd",
+      "new": "cmwuvw2rv0727o307nd4hj3ma",
+      "at": "2026-11-24T18:03:28+02:00",
+      "why": "Facebook link tagged (Yarin, 24 Nov 2026: 'Yes, replace them'; shared/tracking/README.md)",
+      "link": "https://lumebook.com/IL/he?utm_source=facebook&utm_medium=social&utm_campaign=car-pacifier-weaning&utm_content=post-20261130-kid-1"
+    }
+  ]
 }

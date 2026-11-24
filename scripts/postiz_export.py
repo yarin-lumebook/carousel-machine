@@ -42,6 +42,8 @@ sys.path.insert(0, str(HERE))
 import carousel_lib as lib  # noqa: E402
 import compose_slides  # noqa: E402  (story copy: is_story, plain_text)
 import drive_export  # noqa: E402  (final_slides: this carousel's own slide count)
+sys.path.append(str(lib.ROOT / "tools"))
+import links  # noqa: E402  (tools/links.py: the one link scheme, tags filled in at sending)
 
 CLI_DIRS = (Path.home() / ".local" / "bin", Path("/usr/local/bin"), Path("/opt/homebrew/bin"))
 
@@ -191,10 +193,18 @@ def payload(run_dir, paths, when=None, draft=False, now=None):
     run_dir = Path(run_dir)
     cfg = config()
     text = texts(run_dir)
+    when = when or default_date(run_dir, now)
+    # facebook.txt ends with the plain facebook_link; the carousel's campaign, the day and the option are added here, and a
+    # link that still cannot be counted stops the send (shared/tracking/README.md, 24 Nov 2026)
+    campaign, option = campaign_of(run_dir)
+    text["fb_text"], checks = links.tag_text(text["fb_text"], campaign, when, place="post", source="facebook", option=option)
+    why = links.refuse_reason(checks + links.check_text(text["caption"]))
+    if why:
+        raise ValueError(why)
     image = lambda p, i: {"id": f"s{i + 1:02d}", "path": p}  # noqa: E731
     return {
         "type": "draft" if draft else "schedule",
-        "date": (when or default_date(run_dir, now)).isoformat(),
+        "date": when.isoformat(),
         "shortLink": False,
         "tags": [],
         "posts": [
@@ -206,6 +216,17 @@ def payload(run_dir, paths, when=None, draft=False, now=None):
              "settings": {"__type": "facebook", "post_type": "post"}},
         ],
     }
+
+
+def campaign_of(run_dir):
+    """(utm_campaign, option) of a run: car-<topic> for a kid carousel, test-<type> for the test batch (shared/tracking)."""
+    a = lib.read_json(Path(run_dir) / "approved.json") or {}
+    opt = a.get("option") or {}
+    if a.get("test_batch"):
+        return "test-" + str(a.get("type") or "carousel"), None
+    t = a.get("topic")
+    topic = opt.get("topic_id") or (t.get("id") if isinstance(t, dict) else t)
+    return ("car-" + str(topic)) if topic else ("car-" + str(a.get("date", ""))), a.get("option_id") or opt.get("id")
 
 
 def preview(run_dir):

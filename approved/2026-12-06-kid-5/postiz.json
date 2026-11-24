@@ -22,7 +22,7 @@
       "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
     },
     {
-      "postId": "cmvwcvwm305x1qp1c2tuoae4l",
+      "postId": "cmwuvw408072co307k132yxv5",
       "integration": "cmvozzo1daqn2p71c77n17ksr"
     }
   ],
@@ -51,5 +51,14 @@
         "answer": "✅ Post cmvuzfom301ikpa1csl1nd0dz deleted successfully!"
       }
     ]
-  }
+  },
+  "fb_relinked": [
+    {
+      "old": "cmvwcvwm305x1qp1c2tuoae4l",
+      "new": "cmwuvw408072co307k132yxv5",
+      "at": "2026-11-24T18:03:28+02:00",
+      "why": "Facebook link tagged (Yarin, 24 Nov 2026: 'Yes, replace them'; shared/tracking/README.md)",
+      "link": "https://lumebook.com/IL/he?utm_source=facebook&utm_medium=social&utm_campaign=car-birthday-expectations&utm_content=post-20261206-kid-5"
+    }
+  ]
 }

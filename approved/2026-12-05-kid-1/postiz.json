@@ -21,7 +21,7 @@
       "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
     },
     {
-      "postId": "cmwcag29v0dt8l507ykvp9owm",
+      "postId": "cmwuvw08x07tspj07seegsqi7",
       "integration": "cmvozzo1daqn2p71c77n17ksr"
     }
   ],
@@ -93,5 +93,14 @@
         "answer": "✅ Post cmvwcub8q05tlpk1cpa1i37ja deleted successfully!"
       }
     ]
-  }
+  },
+  "fb_relinked": [
+    {
+      "old": "cmwcag29v0dt8l507ykvp9owm",
+      "new": "cmwuvw08x07tspj07seegsqi7",
+      "at": "2026-11-24T18:03:28+02:00",
+      "why": "Facebook link tagged (Yarin, 24 Nov 2026: 'Yes, replace them'; shared/tracking/README.md)",
+      "link": "https://lumebook.com/IL/he?utm_source=facebook&utm_medium=social&utm_campaign=car-losing-games&utm_content=post-20261125-kid-1"
+    }
+  ]
 }

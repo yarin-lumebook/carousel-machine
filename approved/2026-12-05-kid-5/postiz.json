@@ -22,7 +22,7 @@
       "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
     },
     {
-      "postId": "cmwcag4cp0dpxr007nmlylkqv",
+      "postId": "cmwuvw1gg0724o307gl4pge5j",
       "integration": "cmvozzo1daqn2p71c77n17ksr"
     }
   ],
@@ -94,5 +94,14 @@
         "answer": "✅ Post cmvwcuv9z05wnqp1cu2j33rft deleted successfully!"
       }
     ]
-  }
+  },
+  "fb_relinked": [
+    {
+      "old": "cmwcag4cp0dpxr007nmlylkqv",
+      "new": "cmwuvw1gg0724o307gl4pge5j",
+      "at": "2026-11-24T18:03:28+02:00",
+      "why": "Facebook link tagged (Yarin, 24 Nov 2026: 'Yes, replace them'; shared/tracking/README.md)",
+      "link": "https://lumebook.com/IL/he?utm_source=facebook&utm_medium=social&utm_campaign=car-same-story&utm_content=post-20261127-kid-5"
+    }
+  ]
 }

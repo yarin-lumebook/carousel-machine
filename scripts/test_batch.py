@@ -885,7 +885,7 @@ def produce(key, update, sh):
     caption = ltr_dates(car["caption"].strip())
     option["caption"] = caption
     lib.write_json(run / "approved.json", {**read(run / "approved.json"), "option": option})
-    (final / "caption.txt").write_text(lib.with_disclaimer(caption) + "\n", encoding="utf-8")
+    (final / "caption.txt").write_text(lib.strip_disclaimer(caption) + "\n", encoding="utf-8")   # no caption disclaimer since 26 Nov 2026
     emoji = car.get("emoji") or ""
     lines = caption.split("\n")
     if emoji:

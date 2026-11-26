@@ -988,7 +988,7 @@ def contact_sheet(out_dir, count):
 def write_texts(frozen, out_dir):
     v = frozen["option"]
     story = is_story(frozen)
-    (out_dir / "caption.txt").write_text(lib.with_disclaimer(v["caption"].strip()) + "\n", encoding="utf-8")   # the disclaimer since 31 Oct 2026
+    (out_dir / "caption.txt").write_text(lib.strip_disclaimer(v["caption"].strip()) + "\n", encoding="utf-8")   # no caption disclaimer since 26 Nov 2026
     src = [f"# Sources · {v['id']} · {frozen['date']}", ""]
     for s in v["sources"]:
         src += [f"- [{s['title']}]({s['url']}) · {s['publisher']} · read {s['accessed']}", f"  - supports: {s['supports']}", f"  - quote: \"{s['quote']}\""]

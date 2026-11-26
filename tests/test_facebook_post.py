@@ -1,6 +1,7 @@
 """The Facebook post, the disclaimers and the 3D booklet (Yarin, 31 Oct 2026): Facebook gets its own converting text that
-ends with the site link over slide 1 with its text; every slide from slide 2 carries the medical disclaimer and every
-written caption ends with the short one; the booklet under the book link CTA is drawn in 3D."""
+ends with the site link over slide 1 with its text; every slide from slide 2 carries the medical disclaimer; the booklet
+under the book link CTA is drawn in 3D. The short caption disclaimer was dropped on 26 Nov 2026 (Yarin: "remove the
+disclaimer ... from all future posts"): no written caption ends with it, and an old one in a run's files is taken off."""
 import shutil
 import sys
 import tempfile
@@ -35,9 +36,9 @@ class FacebookPostRules(unittest.TestCase):
     def test_link_is_the_utm_site_link(self):
         self.assertEqual(LINK, "https://lumebook.com/IL/he?utm_source=facebook&utm_medium=social")
 
-    def test_good_post_passes_with_or_without_the_disclaimer(self):
+    def test_good_post_passes_with_or_without_the_old_disclaimer(self):
         self.assertEqual(errors(GOOD), [])
-        self.assertEqual(errors(lib.with_disclaimer(GOOD)), [])
+        self.assertEqual(errors(GOOD + "\n\n" + lib.CAPTION_DISCLAIMER), [])
 
     def test_link_must_close_the_post_alone(self):
         self.assertTrue(any("last line is the link" in e for e in errors(GOOD.rsplit("\n", 1)[0])))
@@ -62,11 +63,11 @@ class FacebookPostRules(unittest.TestCase):
 
 
 class Disclaimers(unittest.TestCase):
-    def test_caption_disclaimer_once(self):
-        once = lib.with_disclaimer("שורה")
-        self.assertEqual(once, "שורה\n\n" + lib.CAPTION_DISCLAIMER)
-        self.assertEqual(lib.with_disclaimer(once), once)
-        self.assertEqual(lib.strip_disclaimer(once), "שורה")
+    def test_old_caption_disclaimer_is_taken_off(self):
+        self.assertFalse(hasattr(lib, "with_disclaimer"))   # nothing adds it any more (26 Nov 2026)
+        self.assertEqual(lib.strip_disclaimer("שורה\n\n" + lib.CAPTION_DISCLAIMER), "שורה")
+        self.assertEqual(lib.strip_disclaimer("שורה\n\n" + lib.CAPTION_DISCLAIMER + "\n\nקישור"), "שורה\n\nקישור")
+        self.assertEqual(lib.strip_disclaimer("שורה"), "שורה")
 
     def test_disclaimers_keep_the_punctuation_rule(self):
         for text in (lib.SLIDE_DISCLAIMER, lib.CAPTION_DISCLAIMER):
@@ -87,22 +88,23 @@ class PostizTexts(unittest.TestCase):
         option = {"id": "kid-1", "cta": "תשמרי את הפוסט", "caption": "אמא, שורה ראשונה.\nתשמרי את הפוסט",
                   "slides": [{"number": 1, "headline": "שער", "body": ""}, {"number": 2, "headline": "שקופית", "body": "גוף"}]}
         lib.write_json(self.run / "approved.json", {"date": "2026-11-30", "option": option})
-        (self.run / "final" / "caption.txt").write_text(lib.with_disclaimer(option["caption"]) + "\n", encoding="utf-8")
+        # a caption.txt written before 26 Nov 2026, still ending with the old disclaimer
+        (self.run / "final" / "caption.txt").write_text(option["caption"] + "\n\n" + lib.CAPTION_DISCLAIMER + "\n", encoding="utf-8")
 
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
-    def test_both_texts_end_with_the_disclaimer_once(self):
+    def test_neither_text_carries_the_disclaimer(self):
         out = postiz_export.texts(self.run)
         for key in ("caption", "fb_text"):
-            self.assertTrue(out[key].endswith(lib.CAPTION_DISCLAIMER), key)
-            self.assertEqual(out[key].count(lib.CAPTION_DISCLAIMER), 1, key)
+            self.assertNotIn(lib.CAPTION_DISCLAIMER, out[key], key)
+            self.assertNotIn("ייעוץ רפואי", out[key], key)
 
     def test_own_facebook_text_over_slide_1(self):
         txt = lib.fb_post_path(self.run)
         txt.parent.mkdir()
         txt.write_text(GOOD + "\n", encoding="utf-8")
-        self.assertEqual(postiz_export.texts(self.run)["fb_text"], lib.with_disclaimer(GOOD))
+        self.assertEqual(postiz_export.texts(self.run)["fb_text"], GOOD)
         body = postiz_export.payload(self.run, ["s1.png", "s2.png"])
         fb = next(p for p in body["posts"] if p["integration"]["id"] == postiz_export.config()["facebook"])
         self.assertEqual(fb["value"][0]["image"], [{"id": "s01", "path": "s1.png"}])   # slide 1 with its text

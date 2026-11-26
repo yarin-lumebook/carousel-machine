@@ -3,8 +3,8 @@
 Instagram gets all the slides with caption.txt. Facebook gets slide 1 with its own text since 31 Oct 2026 (Yarin:
 "engaging and converting facebook posts ... also the cta should just refer people to the link"; slide 1 keeps its text,
 "add the text back to the facebook images"): RUN_DIR/facebook/facebook.txt. A run without facebook.txt keeps the old
-post: slide 1 with the text of slides 2 to the last written out. Both texts end with the caption disclaimer
-(carousel_lib.CAPTION_DISCLAIMER). Both go in one Postiz post, scheduled for the date and time Yarin picks in Carousel Machine, or
+post: slide 1 with the text of slides 2 to the last written out. Neither ends with the caption disclaimer any more
+(26 Nov 2026; an old one in a run's files is taken off). Both go in one Postiz post, scheduled for the date and time Yarin picks in Carousel Machine, or
 saved as a draft (then it waits in Postiz until she schedules it there). Without a time it is the carousel's own day at
 default_hour (shared/facts.json postiz).
 
@@ -69,7 +69,7 @@ def _plain(frozen):
 def texts(run_dir):
     """The Instagram caption and the Facebook text from the current caption and slides, punctuated and with the hook
     and save emojis as in postiz-text.json (hand written) or the option's post_text (the pipeline's, since 26 Oct 2026).
-    The Facebook text is facebook/facebook.txt when the run has one. Both end with the caption disclaimer."""
+    The Facebook text is facebook/facebook.txt when the run has one. No caption disclaimer since 26 Nov 2026: an old one is taken off."""
     run_dir = Path(run_dir)
     option = _plain(lib.read_json(run_dir / "approved.json"))
     own = run_dir / "final" / "postiz-text.json"
@@ -79,7 +79,7 @@ def texts(run_dir):
     fb = lib.fb_post_path(run_dir)
     if fb.exists():
         out["fb_text"] = fb.read_text(encoding="utf-8").strip()
-    return {k: lib.with_disclaimer(v) for k, v in out.items()}
+    return {k: lib.strip_disclaimer(v) for k, v in out.items()}
 
 
 def fb_text(run_dir):
@@ -289,6 +289,9 @@ def _send(run_dir, when=None, draft=False, dry_run=False, replacing=()):
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
         json.dump(body, f, ensure_ascii=False)
     try:
+        why = links.body_refuse_reason(body)   # the same last check as tools/content_calendar.py pz_cli (26 Nov 2026)
+        if why:
+            raise ValueError(why)
         same = [i for i in _repeats(body) if i not in replacing]
         if same:
             raise ValueError("פוסט זהה כבר נמצא בפוסטיז (אותו ערוץ, אותה דקה ואותו טקסט), אז לא נשלח עוד אחד. אם זה מכוון, לשנות דקה")

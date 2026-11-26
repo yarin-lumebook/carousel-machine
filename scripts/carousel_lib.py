@@ -1486,9 +1486,10 @@ def post_text_issues(path, version):
 
 # ---------------------------------------------------------------------------
 # Disclaimers (Yarin, 31 Oct 2026): a small block at the foot of every slide from slide 2 ("i want the disclaimer only
-# from the second slide"; slide 1 is the thumbnail), and a line after the written caption of
-# the Instagram post and the Facebook post. Both are fixed wording, added at export (compose_slides, caption.txt,
-# postiz_export), never written into a pack.
+# from the second slide"; slide 1 is the thumbnail), drawn at export (compose_slides), never written into a pack.
+# The line after the written caption of the Instagram and Facebook posts was dropped on 26 Nov 2026 (Yarin: "remove the
+# disclaimer *לא מהווה ייעוץ רפואי... from all future posts"): captions go out without it. CAPTION_DISCLAIMER stays only
+# so strip_disclaimer can take it off texts written before then (old caption.txt, postiz-text.json, facebook.txt).
 # ---------------------------------------------------------------------------
 
 SLIDE_DISCLAIMER = ("אין במוצג או באמור כדי להוות תחליף לייעוץ רפואי או המלצה לפעולה. בכל ספק יש לפנות לגורם רפואי "
@@ -1497,17 +1498,12 @@ CAPTION_DISCLAIMER = "*לא מהווה ייעוץ רפואי/תחליף לייע
 
 
 def strip_disclaimer(text):
-    """The text without its trailing caption disclaimer."""
+    """The text without the retired caption disclaimer (26 Nov 2026), wherever it was put: the last line or anywhere."""
     t = str(text or "").rstrip()
-    if t.endswith(CAPTION_DISCLAIMER):
-        t = t[:-len(CAPTION_DISCLAIMER)].rstrip()
+    if CAPTION_DISCLAIMER in t:
+        t = "\n".join(line for line in t.split("\n") if line.strip() != CAPTION_DISCLAIMER)
+        t = re.sub(r"\n{3,}", "\n\n", t).rstrip()
     return t
-
-
-def with_disclaimer(text):
-    """The written text with the caption disclaimer after a blank line, once."""
-    body = strip_disclaimer(text)
-    return f"{body}\n\n{CAPTION_DISCLAIMER}" if body else CAPTION_DISCLAIMER
 
 
 # ---------------------------------------------------------------------------

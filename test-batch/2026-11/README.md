@@ -67,13 +67,13 @@ Times (retimed 11 Nov 2026, Yarin: 4 posting hours a day from the follower activ
 - `how`, `gift` and `reveal` may say לומיבוק. Product facts only from `shared/facts.json`, the live site, or `docs/lumebook-product-brief.md` (read 01 / 10 / 2026, re-check before quoting). No invented reviews or quotes.
 - Comment word: one short Hebrew word, never ספר (MeBook uses it).
 - Facebook: its own text, ends with a line like `להכנת הספר 👇`; the export adds the site link with the UTM.
-- Every written caption gets the short disclaimer at export (31 Oct 2026 rule).
+- No disclaimer in the written caption since 26 Nov 2026 (Yarin: "remove the disclaimer ... from all future posts"; from 31 Oct it was added at export).
 
 ## Design rules of 11 Nov 2026 (Yarin, all test carousels; in the renderer since the evening of 11 Nov; recreated under them so far, one per type: 2026-11-11-a say, 2026-11-12-a how, 2026-11-13-a gift, 2026-11-14-a age, 2026-11-15-a reveal, all real pictures, $0 except the 14-a pictures already approved; the other 35 still use the old look)
 
 1. No separate tag chip (like "מה קורה בגיל") on the cover: its words go into the headline.
 2. The hook is the big text: on `age` that is "5 דברים ..." (the number and the claim), larger than the rest of the headline, not just the giant age.
-3. No disclaimer drawn on any slide. It lives in the post caption only (IG and FB).
+3. No disclaimer drawn on any slide. Since 26 Nov 2026 none in the post caption either.
 4. The arrow icon sits in the middle of the slide foot, not at the left corner.
 5. Last slide (CTA): much bigger text, and the book is an OPEN LumeBook book, not a closed flat cover: the real dedication page on the right (the one-book-in-the-world line, the child's round photo, the logo), an illustration page on the left (`spread_art`, `spread_photo`; the page can be a picture made for this carousel so it fits the topic), tilted on a cover board with page edges and a shadow (11 Nov 2026).
 

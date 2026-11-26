@@ -1,5 +1,5 @@
 {
-  "sent_at": "2026-10-31T14:07:04+02:00",
+  "sent_at": "2026-11-26T20:57:43+02:00",
   "date": "2026-12-06T06:00:00+02:00",
   "status": "draft",
   "slides": 10,
@@ -18,11 +18,11 @@
   "media_stamp": "a26aa6ea0730835a",
   "result": [
     {
-      "postId": "cmvwcvwjr05x0qp1cx0yqt2p8",
+      "postId": "cmwxx04v007p4l107z7ylg8d8",
       "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
     },
     {
-      "postId": "cmwuvw408072co307k132yxv5",
+      "postId": "cmwxx04vd07p5l107mqncwvd9",
       "integration": "cmvozzo1daqn2p71c77n17ksr"
     }
   ],
@@ -31,26 +31,54 @@
     "status": "draft",
     "result": [
       {
-        "postId": "cmvuzfois01ijpa1cn0p7vt42",
+        "postId": "cmvwcvwjr05x0qp1cx0yqt2p8",
         "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
       },
       {
-        "postId": "cmvuzfom301ikpa1csl1nd0dz",
+        "postId": "cmwuvw408072co307k132yxv5",
         "integration": "cmvozzo1daqn2p71c77n17ksr"
       }
     ],
     "deleted": [
       {
-        "postId": "cmvuzfois01ijpa1cn0p7vt42",
+        "postId": "cmvwcvwjr05x0qp1cx0yqt2p8",
         "ok": true,
-        "answer": "✅ Post cmvuzfois01ijpa1cn0p7vt42 deleted successfully!"
+        "answer": "✅ Post cmvwcvwjr05x0qp1cx0yqt2p8 deleted successfully!"
       },
       {
-        "postId": "cmvuzfom301ikpa1csl1nd0dz",
+        "postId": "cmwuvw408072co307k132yxv5",
         "ok": true,
-        "answer": "✅ Post cmvuzfom301ikpa1csl1nd0dz deleted successfully!"
+        "answer": "✅ Post cmwuvw408072co307k132yxv5 deleted successfully!"
       }
-    ]
+    ],
+    "at": "2026-11-26T20:57:43+02:00",
+    "why": "caption disclaimer removed (Yarin, 26 Nov 2026: \"remove the disclaimer ... from all future posts\", then \"Yes, replace all 14\")",
+    "earlier": {
+      "date": "2026-12-06T06:00:00+02:00",
+      "status": "draft",
+      "result": [
+        {
+          "postId": "cmvuzfois01ijpa1cn0p7vt42",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmvuzfom301ikpa1csl1nd0dz",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ],
+      "deleted": [
+        {
+          "postId": "cmvuzfois01ijpa1cn0p7vt42",
+          "ok": true,
+          "answer": "✅ Post cmvuzfois01ijpa1cn0p7vt42 deleted successfully!"
+        },
+        {
+          "postId": "cmvuzfom301ikpa1csl1nd0dz",
+          "ok": true,
+          "answer": "✅ Post cmvuzfom301ikpa1csl1nd0dz deleted successfully!"
+        }
+      ]
+    }
   },
   "fb_relinked": [
     {

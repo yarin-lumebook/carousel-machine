@@ -1,0 +1,65 @@
+{
+  "id": "hn-2026-12-04-a",
+  "date": "2026-12-04",
+  "option": "a",
+  "type": "hanukkah",
+  "topic_id": "",
+  "sources": [
+    {
+      "title": "מתנות אישיות לחנוכה בחינם",
+      "publisher": "lumebook.com/IL/he/holiday-cards (read 19 Nov 2026)",
+      "url": "https://lumebook.com/IL/he/holiday-cards",
+      "accessed": "2026-11-19",
+      "supports": "one gift: a personal greeting card to keep and share on WhatsApp, or a five-page colouring booklet to print at home; one clear face photo, first name, birth month and year (so the art fits the age); a second child can be added and a sentence of up to five words; no payment and no credit card; the page's example pictures show the card on grandparents' phones"
+    },
+    {
+      "title": "Hanukkah 2026 research page",
+      "publisher": "research/hanukkah-black-friday-2026/hanukkah.md",
+      "url": "research/hanukkah-black-friday-2026/hanukkah.md",
+      "accessed": "2026-11-20",
+      "supports": "every Hanukkah piece leads to the free gift page; after 05 / 12 only the gift; open: how long the gift takes, until when the page is open, how a two-child card looks"
+    },
+    {
+      "title": "Key dates",
+      "publisher": "shared/facts.json key_dates (Yarin, 04 Nov 2026)",
+      "url": "shared/facts.json",
+      "accessed": "2026-11-20",
+      "supports": "last order day for Hanukkah 05 / 12 / 2026; Hanukkah starts the evening of 04 / 12 and ends 12 / 12; Black Friday 27 / 11"
+    },
+    {
+      "title": "Store facts: preview, photo, book, dedication, delivery",
+      "publisher": "shared/facts.json store_facts (lumebook.com/IL/he and /books/86, read 11 Nov 2026)",
+      "url": "shared/facts.json",
+      "accessed": "2026-11-20",
+      "supports": "the preview is free and she pays only after seeing and loving it; a clear lit face photo, and another photo can always be tried; the child on the cover and in 10 story pictures; a printed dedication or space to write one by hand; a printed book reaches Israel within 7 business days; book 86 'החנוכה שלי': eight evenings, a candle and another candle"
+    }
+  ],
+  "pictures": {},
+  "title": "סטורי לפוסט: הערב נר ראשון, חג שמח!",
+  "caption": "הערב נר ראשון, חג שמח!\nשולחים ברכה עם הפנים שלהם.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "הערב נר ראשון, חג שמח!\n\nשולחים ברכה עם הפנים שלהם.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "comment_word": "מתנה",
+  "angle_he": "ברכה: הסטורי של 04 / 12 (f1) כפוסט אחד",
+  "format": "single",
+  "addressee": "parents",
+  "emoji": "🕎",
+  "_note": "Made from the Hanukkah story hanukkah-2026-12-04 f1 (media/projects/2026-11-19-story-series/series.json), one topic a day (greeting), 21 Nov 2026. Earlier versions in versions/hn-2026-12-04-a/.",
+  "book": 86,
+  "links": {
+    "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261204",
+    "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261204"
+  },
+  "slides": [
+    {
+      "layout": "story",
+      "label": "הער",
+      "headline": "נר **ראשון**\nחג שמח!",
+      "body": "שולחים ברכה עם הפנים שלהם\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "badge": "🎁 מתנה חינמית",
+      "pos": "50% 50%",
+      "bg": "st-story-hanukkah-kids-first-candle",
+      "accent": "#F5C26B"
+    }
+  ]
+}

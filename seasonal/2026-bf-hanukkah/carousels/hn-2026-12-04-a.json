@@ -3,28 +3,7 @@
   "date": "2026-12-04",
   "option": "a",
   "type": "hanukkah",
-  "addressee": "parents",
-  "title": "סטורי לפוסט: הערב נר ראשון, חג שמח!",
-  "angle_he": "ברכה: הסטורי של 04 / 12 (f1) כפוסט אחד",
   "topic_id": "",
-  "book": 86,
-  "comment_word": "מתנה",
-  "emoji": "🕎",
-  "slides": [
-    {
-      "layout": "story",
-      "bg": "st-story-hanukkah-kids-first-candle",
-      "pos": "50% 50%",
-      "label": "הערב",
-      "headline": "נר **ראשון**\nחג שמח!",
-      "badge": "🎁 מתנה חינמית",
-      "body": "שולחים ברכה עם הפנים שלהם\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
-      "accent": "#F5C26B"
-    }
-  ],
-  "caption": "הערב נר ראשון, חג שמח!\nשולחים ברכה עם הפנים שלהם.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
-  "cta": "רוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
-  "fb_text": "הערב נר ראשון, חג שמח!\n\nשולחים ברכה עם הפנים שלהם.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
   "sources": [
     {
       "title": "מתנות אישיות לחנוכה בחינם",
@@ -56,10 +35,30 @@
     }
   ],
   "pictures": {},
+  "title": "סטורי לפוסט: הערב נר ראשון, חג שמח!",
+  "caption": "הערב נר ראשון, חג שמח!\nשולחים ברכה עם הפנים שלהם.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\nבמתנה מלומיבוק לחנוכה, בלי כרטיס אשראי.\nרוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "cta": "רוצים את הברכה במתנה?\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+  "fb_text": "הערב נר ראשון, חג שמח!\n\nשולחים ברכה עם הפנים שלהם.\nברכת חנוכה עם הפנים של הילדים, לשלוח לכל המשפחה.\n\nבמתנה מלומיבוק, בלי כרטיס אשראי.\n\nלמתנת החנוכה 👇",
+  "comment_word": "מתנה",
+  "angle_he": "ברכה: הסטורי של 04 / 12 (f1) כפוסט אחד",
+  "format": "single",
+  "addressee": "parents",
+  "emoji": "🕎",
   "_note": "Made from the Hanukkah story hanukkah-2026-12-04 f1 (media/projects/2026-11-19-story-series/series.json), one topic a day (greeting), 21 Nov 2026. Earlier versions in versions/hn-2026-12-04-a/.",
+  "book": 86,
   "links": {
     "dm": "https://lumebook.com/IL/he/holiday-cards?utm_source=instagram&utm_medium=social&utm_campaign=hanukkah26&utm_content=dm-20261204",
     "facebook": "https://lumebook.com/IL/he/holiday-cards?utm_source=facebook&utm_medium=social&utm_campaign=hanukkah26&utm_content=post-20261204"
   },
-  "format": "single"
+  "slides": [
+    {
+      "layout": "story",
+      "headline": "חג שמח!",
+      "body": "שולחים ברכה עם הפנים שלהם\nתכתבו \"מתנה\" ואשלח לכם את הקישור",
+      "badge": "🎁 מתנה חינמית",
+      "pos": "50% 50%",
+      "bg": "st-story-hanukkah-kids-first-candle",
+      "accent": "#F5C26B"
+    }
+  ]
 }

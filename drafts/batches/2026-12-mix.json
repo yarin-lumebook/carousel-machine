@@ -1,0 +1,318 @@
+{
+  "id": "2026-12-mix",
+  "kind": "monthly",
+  "format": "one_topic_mix",
+  "created_at": "2026-12-01T00:00:00+02:00",
+  "made_on": "2026-12-01",
+  "rules": "December 2026 (Yarin, 30 Nov 2026): 3 times a week (Sun, Tue, Thu evening), one new thing in the child's life a day, 6 versions (kid-1 to kid-3 child voice, expert-1 to expert-3 informative, since 1 Dec 2026), fear as the cover's pull (1 Dec 2026), save CTA only, brand on the save slide. story-format.md section 9.",
+  "slots": [
+    {
+      "n": 1,
+      "date": "2026-12-01",
+      "kind": "mix",
+      "topic_id": "first-hanukkah",
+      "topic_he": "החנוכה הראשון שהם באמת מבינים",
+      "topics": [
+        {
+          "topic_id": "first-hanukkah",
+          "topic_he": "החנוכה הראשון שהם באמת מבינים",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 2,
+      "date": "2026-12-03",
+      "kind": "mix",
+      "topic_id": "hanukkah-break-home",
+      "topic_he": "שבוע חופש בבית בלי גן",
+      "topics": [
+        {
+          "topic_id": "hanukkah-break-home",
+          "topic_he": "שבוע חופש בבית בלי גן",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 3,
+      "date": "2026-12-06",
+      "kind": "mix",
+      "topic_id": "first-gan-party",
+      "topic_he": "המסיבה הראשונה בגן מול כל ההורים",
+      "topics": [
+        {
+          "topic_id": "first-gan-party",
+          "topic_he": "המסיבה הראשונה בגן מול כל ההורים",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 4,
+      "date": "2026-12-08",
+      "kind": "mix",
+      "topic_id": "big-kid-bed",
+      "topic_he": "עוברים ממיטת תינוק למיטה של גדולים",
+      "topics": [
+        {
+          "topic_id": "big-kid-bed",
+          "topic_he": "עוברים ממיטת תינוק למיטה של גדולים",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 5,
+      "date": "2026-12-10",
+      "kind": "mix",
+      "topic_id": "first-thunderstorm",
+      "topic_he": "הסערה הראשונה שהם שומעים באמת",
+      "topics": [
+        {
+          "topic_id": "first-thunderstorm",
+          "topic_he": "הסערה הראשונה שהם שומעים באמת",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 6,
+      "date": "2026-12-13",
+      "kind": "mix",
+      "topic_id": "back-after-break",
+      "topic_he": "חוזרים לגן אחרי החופש",
+      "topics": [
+        {
+          "topic_id": "back-after-break",
+          "topic_he": "חוזרים לגן אחרי החופש",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 7,
+      "date": "2026-12-15",
+      "kind": "mix",
+      "topic_id": "first-haircut",
+      "topic_he": "התספורת הראשונה",
+      "topics": [
+        {
+          "topic_id": "first-haircut",
+          "topic_he": "התספורת הראשונה",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 8,
+      "date": "2026-12-17",
+      "kind": "mix",
+      "topic_id": "new-babysitter",
+      "topic_he": "ערב ראשון עם בייביסיטר",
+      "topics": [
+        {
+          "topic_id": "new-babysitter",
+          "topic_he": "ערב ראשון עם בייביסיטר",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 9,
+      "date": "2026-12-20",
+      "kind": "mix",
+      "topic_id": "moving-home",
+      "topic_he": "עוברים דירה",
+      "topics": [
+        {
+          "topic_id": "moving-home",
+          "topic_he": "עוברים דירה",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 10,
+      "date": "2026-12-22",
+      "kind": "mix",
+      "topic_id": "first-night-grandparents",
+      "topic_he": "הלילה הראשון אצל סבא וסבתא",
+      "topics": [
+        {
+          "topic_id": "first-night-grandparents",
+          "topic_he": "הלילה הראשון אצל סבא וסבתא",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 11,
+      "date": "2026-12-24",
+      "kind": "mix",
+      "topic_id": "new-sibling-first-meeting",
+      "topic_he": "הפגישה הראשונה עם התינוק",
+      "topics": [
+        {
+          "topic_id": "new-sibling-first-meeting",
+          "topic_he": "הפגישה הראשונה עם התינוק",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 12,
+      "date": "2026-12-27",
+      "kind": "mix",
+      "topic_id": "first-loose-tooth",
+      "topic_he": "השן הראשונה שמתנדנדת",
+      "topics": [
+        {
+          "topic_id": "first-loose-tooth",
+          "topic_he": "השן הראשונה שמתנדנדת",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 13,
+      "date": "2026-12-29",
+      "kind": "mix",
+      "topic_id": "first-playdate-away",
+      "topic_he": "ביקור ראשון לבד אצל חבר מהגן",
+      "topics": [
+        {
+          "topic_id": "first-playdate-away",
+          "topic_he": "ביקור ראשון לבד אצל חבר מהגן",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    },
+    {
+      "n": 14,
+      "date": "2026-12-31",
+      "kind": "mix",
+      "topic_id": "first-dry-nights",
+      "topic_he": "הלילות הראשונים בלי טיטול",
+      "topics": [
+        {
+          "topic_id": "first-dry-nights",
+          "topic_he": "הלילות הראשונים בלי טיטול",
+          "options": [
+            "kid-1",
+            "kid-2",
+            "kid-3",
+            "expert-1",
+            "expert-2",
+            "expert-3"
+          ]
+        }
+      ],
+      "reco": []
+    }
+  ]
+}

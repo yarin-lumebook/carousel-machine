@@ -1,0 +1,2072 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-03",
+  "generated_at": "2026-12-01T20:30:00+02:00",
+  "format": "one_topic_mix",
+  "copy_style": "story",
+  "cta_style": "save_for_later",
+  "voice_style": "to_parents",
+  "cast": "mom_child",
+  "topic": {
+    "id": "hanukkah-break-home",
+    "title_he": "שבוע חופש בבית בלי גן",
+    "reason": "יום חמישי 03/12/2026, שלושה ימים לפני החופש: לפי חוזר מנכ\"ל משרד החינוך (לוח החופשות תשפ\"ז, נקרא היום) גני הילדים ובתי הספר בחופשת חנוכה מיום ראשון 06/12/2026 עד שבת 12/12/2026, והלימודים חוזרים ב13/12/2026. זו הזדמנות ה RTM ״חופשת חנוכה בגנים ובבתי הספר״. כל אופציה מלמדת סדר יום פשוט, תנועה ומסך לפי ארגון הבריאות העולמי, שינה קרוב לשעה הרגילה, ובישול ביחד במרחק בטוח מהמחבת (שירותי כבאות)."
+  },
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין בעמוד הסקירה (44 דוגמאות). נכתב כמו שורות ה after: משפטים קצרים, משפט להגיד בכרטיס, ובכל שקופית דבר אחד לעשות."
+  },
+  "product_facts": [
+    {
+      "id": "site-star",
+      "fact": "The child's name is in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-preview",
+      "fact": "Creating the book and the preview are free; parents pay only if they love it",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-photo",
+      "fact": "Parents upload a photo of the child and add the name",
+      "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "hook_slate": {
+    "kid": [
+      {
+        "id": "k1",
+        "formula": "moment-time",
+        "family": "moment",
+        "hook": "15:00, אין גן\nואני מבקש עוד מסך\nולא זז מהספה\nומה עוזר לי בחופש, שעה אחרי שעה",
+        "slide2": "בבוקר הראשון בלי גן\nמיום ראשון אין גן, שבוע שלם של חנוכה.\nאני אוהב חופש, אבל בבוקר\nאני פשוט לא יודע מה יהיה היום.\n## מה יעזור לי:\nשתספרי לי כבר בארוחת הבוקר\nמה התוכנית, ומה אחרי מה.",
+        "slide2_move": "zoom_in",
+        "mechanism": "recognition",
+        "awareness_stage": "problem_aware",
+        "gap": "At 15:00 on a day at home he asks for one more screen and does not move from the sofa: what gets him out of it, hour by hour?",
+        "payoff_slide": 5,
+        "answer": "Slide 5 names the screen loop and gives up to an hour a day, sometimes with the parents; slides 2 to 4 show the morning plan, the running and the meal that keep the day from sliding there.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-5"
+      },
+      {
+        "id": "k2",
+        "formula": "child-letter",
+        "family": "child_pov",
+        "hook": "אמא, שבוע בלי גן\nובערב אני\nמתפוצצת על שטויות\nכתבתי לך 3 בקשות לחופש חנוכה",
+        "slide2": "אמא שלי,\nמיום ראשון אין גן, שבוע שלם של חנוכה.\nאני שמחה, באמת.\nאבל בגן אני יודעת מה בא אחרי מה,\nובבית אני פשוט לא יודעת מה עכשיו.\nאז כתבתי לך 3 בקשות.",
+        "slide2_move": "scene_restart",
+        "mechanism": "perspective_shift",
+        "awareness_stage": "solution_aware",
+        "gap": "After a whole day at home without gan she explodes over nothing by the evening: what does she ask her mother for so the week holds?",
+        "payoff_slide": 4,
+        "answer": "Slide 3 asks for a plan every morning, slide 4 names the evening explosion and asks to go out and run every day, even in the cold; slides 5 to 8 add short screens, a quiet day after a busy one and the usual bedtime.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-2"
+      },
+      {
+        "id": "k3",
+        "formula": "child-not-because",
+        "family": "child_pov",
+        "hook": "אני לא נתלה עלייך\nכדי להציק לך\nאני אבוד בלי הגן\nומה עוזר לי בשבוע של חופש חנוכה",
+        "slide2": "שבוע בלי גן,\nרק את ואני\nאני רואה איך את מסתכלת עליי\nכשאני נתלה עלייך כל חמש דקות.\nאת עייפה, ואני מבין.\nאבל אני לא מציק בשביל להציק.\nבלי הגן, אני פשוט לא יודע מה עושים.",
+        "slide2_move": "other_side",
+        "mechanism": "reframe",
+        "awareness_stage": "problem_aware",
+        "gap": "If he is not clinging to annoy her but because he is lost without the gan's order, what gives him that order back during the week at home?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 answers with a small plan for every day, said in the morning; each later answer adds one anchor (an hour of screen, going out every day, bed near the gan bedtime, one thing he chooses).",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-3"
+      },
+      {
+        "id": "k4",
+        "formula": "child-question",
+        "family": "child_quote",
+        "hook": "״מה עושים היום?״\nאני שואל את זה כל בוקר בחופש\nומה יעזור לי",
+        "slide2": "שבוע בלי גן נשמע לי כמו המון זמן.\nבגן אני יודע מה בא אחרי מה, ובבית לא.",
+        "slide2_move": "name_trigger",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "problem_aware",
+        "gap": "Why does he ask what we are doing every morning, and what answers it?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 would give a drawn plan for the day told at breakfast.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 1,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 1,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Not used: the plan is already the first ask in kid-1 and kid-2."
+      }
+    ],
+    "expert": [
+      {
+        "id": "e1",
+        "formula": "story-unresolved",
+        "family": "story",
+        "hook": "היום השני בלי גן\nבת 4 עוד ערה\nשעתיים אחרי הרגיל\n3 שינויים קטנים לחופש חנוכה",
+        "slide2": "בחופש של סוכות,\nבלי שום תוכנית\nילדה בת 4 התחילה את הבוקר הראשון\nמול הטלוויזיה, ״רק עד שנתארגן״.\nבצהריים היא עוד הייתה בפיג׳מה,\nוהמסך עוד דלק.",
+        "slide2_move": "scene_restart",
+        "mechanism": "narrative_tension",
+        "awareness_stage": "solution_aware",
+        "gap": "On day two of the break a 4-year-old is still awake two hours past bedtime and the evenings fall apart: which small changes turned the week around?",
+        "payoff_slide": 4,
+        "answer": "Slide 4: the parents sat down with one page, a fixed order for every day told to her ahead; slides 5 to 7 give mornings outside, screens up to an hour and bed near the gan bedtime.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-1"
+      },
+      {
+        "id": "e2",
+        "formula": "numbered-small-things",
+        "family": "gentle_outcome",
+        "hook": "שבוע בלי גן\nובן 4 כבר\nמטפס על הקירות\n4 דברים קטנים לחופש חנוכה",
+        "slide2": "מיום ראשון,\nשבוע שלם בלי גן\nולא צריך למלא לו כל שעה בפעילות.\nמה שעוזר לו, וגם לך, פשוט יותר:\n4 דברים קטנים שחוזרים כל יום,\nעד שהגן חוזר.",
+        "slide2_move": "promise",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "A week at home without the gan's order and a 4-year-old is climbing the walls: which four small anchors hold the week together?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 6 give the four anchors: a plan in the morning, plenty of movement, screens up to an hour, bed on time.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-2"
+      },
+      {
+        "id": "e3",
+        "formula": "practical-question",
+        "family": "practical_question",
+        "hook": "הלביבות במחבת\nובת 3 גוררת\nכיסא לכיריים?\nהדקה במטבח, ומה עושים בכל שנייה",
+        "slide2": "חופש חנוכה,\nומטגנים לביבות\nבת 3 בבית כל השבוע, והיא רוצה לעזור.\nהשמן מתחמם, והריח ממלא את הבית.\nמכבי האש באנגליה ממליצים\nעל אזור בטוח של בערך מטר\nסביב המחבת, כשמטגנים ליד ילדים.",
+        "slide2_move": "first_answer",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "solution_aware",
+        "gap": "Latkes are frying and a 3-year-old drags a chair to the stove: what do you do in that minute, second by second, and how is the kitchen set so she helps from a safe spot?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 gives the first move (the pan handle turned inward), slide 4 the chair back at the table with the sentence to say, slide 6 a task in a bowl far from the oil, slide 7 the set-up for next time and slide 8 the burn first aid.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-3"
+      },
+      {
+        "id": "e4",
+        "formula": "reversal",
+        "family": "reframe",
+        "hook": "לוח פעילויות מלא\nבדרך כלל רק\nמעייף את כולם",
+        "slide2": "יום ראשון של חופש, ותכננו גן חיות, סדנה ומשחקייה.\nבערב, שני אנשים בוכים בסלון.",
+        "slide2_move": "contrast",
+        "mechanism": "reframe",
+        "awareness_stage": "problem_aware",
+        "gap": "If a full schedule backfires, what does a 4-year-old need instead?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 would give a fixed simple order and a quiet day after a busy one.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 1,
+          "swipe_promise": 2,
+          "usefulness": 1,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Not used: claims a general result we cannot source, and the cover gives no value."
+      }
+    ]
+  },
+  "directions": [
+    {
+      "id": "kid",
+      "label_he": "הילד מספר לאמא",
+      "versions": [
+        {
+          "id": "kid-2",
+          "title": "אמא, שבוע בלי גן, ובערב אני מתפוצצת על שטויות: 3 בקשות",
+          "angle": "ילדה בת 4 כותבת לאמא לפני שבוע החופש: תוכנית קטנה בכל בוקר, לצאת החוצה גם כשקר, מסך קצר ולפעמים ביחד, לביבות ביחד במרחק, יום שקט אחרי יום עמוס ושינה בשעה של הגן.",
+          "target_parent": "אמא לילדה בת 3 עד 5 שחוששת משבוע שלם בבית בלי גן.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-letter",
+            "gap": "After a whole day at home without gan she explodes over nothing by the evening: what does she ask her mother for so the week holds?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k2",
+            "mechanism": "perspective_shift",
+            "slide2_move": "scene_restart"
+          },
+          "structure": "letter",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with wavy light brown hair to her shoulders held by a red headband, fair olive skin, big green eyes and a few freckles; about 102 cm tall.",
+            "parent": "Her mother, early thirties, olive skin, dark wavy hair in a clip, brown eyes, a soft tired smile.",
+            "wardrobe": "Girl: pink fleece hoodie and denim overalls. Mother: oatmeal knit cardigan over a black t-shirt."
+          },
+          "image": {
+            "beat": "a big plan with big eyes: a whole week with mom",
+            "action": "The girl faces the viewer and looks straight into the camera with wide sparkling eyes, raised eyebrows and a huge hopeful grin, holding a folded paper heart up beside her face with both hands; behind her, soft and small, her mother sips coffee on the sofa.",
+            "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft morning light from the balcony door, the wall above calm and bright.",
+            "wardrobe_objects": "A folded paper heart; crayons on the rug in the soft background.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 42,
+              "surface": "plain pale living room wall"
+            }
+          },
+          "slides": [
+            {
+              "role": "hook",
+              "headline": "אמא, שבוע בלי גן\nובערב אני\nמתפוצצת על שטויות",
+              "body": "כתבתי לך 3 בקשות לחופש חנוכה",
+              "number": 1
+            },
+            {
+              "role": "beat",
+              "headline": "אמא שלי,",
+              "body": "מיום ראשון אין גן, שבוע שלם של חנוכה.\nאני שמחה, באמת.\nאבל בגן אני יודעת מה בא אחרי מה,\nובבית אני פשוט לא יודעת מה עכשיו.\nאז כתבתי לך **3 בקשות**.",
+              "scene": {
+                "action": "The girl lies on her tummy on the rug drawing with crayons on a big sheet of paper, her mother on the sofa behind her.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 2
+            },
+            {
+              "role": "beat",
+              "headline": "",
+              "body": "## בקשה ראשונה:\nכל בוקר, תספרי לי מה התוכנית.\nלא משהו גדול, פשוט מה אחרי מה:\nארוחת בוקר, גינה, צהריים ומנוחה.\nאפשר לצייר את זה על דף,\nואני אסמן מה כבר עשינו.",
+              "scene": {
+                "action": "Mother and daughter kneel by the fridge sticking up a simple drawn plan of little pictures, the girl ticking one with a crayon.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 3
+            },
+            {
+              "role": "beat",
+              "headline": "",
+              "body": "## בקשה שנייה:\nתוציאי אותי החוצה, גם כשקר.\nאני צריכה לרוץ, לקפוץ ולטפס.\nכי כשאני יושבת כל היום בבית,\nבערב אני מתפוצצת על שטויות.",
+              "scene": {
+                "action": "The girl in a warm coat climbs the playground ladder, her mother below cheering her on.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 4
+            },
+            {
+              "role": "beat",
+              "headline": "",
+              "body": "## בקשה שלישית:\nכשאני מבקשת מסך,\nתגידי לי מראש שזה רק קצת.\nולפעמים, תשבי לראות איתי\nותשאלי אותי מה קרה בפרק.\nואז זה לא רק מסך, זה **ביחד**.",
+              "scene": {
+                "action": "Mother and daughter sit close on the sofa watching a tablet together, the girl explaining something with big hand gestures.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 5
+            },
+            {
+              "role": "beat",
+              "headline": "",
+              "body": "ויש לי עוד רעיון.\nאולי נכין לביבות ביחד?\nאני אערבב בקערה ליד השולחן,\nואת תטגני, רחוק ממני.\nואז אני אגיש לכולם\nואגיד ״אני הכנתי!״",
+              "scene": {
+                "action": "The girl stirs a big bowl of batter at the far end of the kitchen table while her mother fries at the stove across the room.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 6
+            },
+            {
+              "role": "beat",
+              "headline": "",
+              "body": "ואם היה לנו יום עמוס עם אורחים,\nתני לי למחרת יום רגוע בבית.\nבלי לרוץ לשום מקום,\nרק פיג׳מה, קוביות ואת.",
+              "scene": {
+                "action": "The girl in pyjamas builds a block tower on the rug while her mother sits beside her, a quiet slow morning.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 7
+            },
+            {
+              "role": "beat",
+              "headline": "",
+              "body": "ובלילה, תשכיבי אותי בשעה של הגן,\nעם אותו סיפור, ואת לידי.\nככה אני יודעת שגם בחופש\nהכול בסדר אצלנו.\n**אוהבת, הבת שלך**",
+              "scene": {
+                "action": "The mother reads a picture book to the girl tucked in bed, a small night lamp glowing.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 8
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא בחופש בבית",
+              "scene": {
+                "action": "The girl sleeps hugging a soft bunny, her drawing of the week taped on the wall by her bed, the room calm.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "cta": "תשמרי את הפוסט לפעם הבאה שהיא בחופש בבית",
+          "caption": "אמא, שבוע בלי גן, ובערב אני מתפוצצת על כל שטות.\nכל בוקר תספרי לי מה התוכנית, ותוציאי אותי לרוץ בחוץ.\nכשאני מבקשת מסך, תגידי לי שזה רק קצת, ולפעמים תשבי איתי.\nובלילה, אותה שעה כמו בגן, ואותו סיפור.\nתשמרי את הפוסט לפעם הבאה שהיא בחופש בבית",
+          "sources": [
+            {
+              "title": "מהלך שנת הלימודים תשפ\"ז, לוח החופשות והחגים",
+              "publisher": "משרד החינוך, חוזר מנכ\"ל",
+              "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362",
+              "accessed": "2026-12-01",
+              "quote": "לוח החופשות והחגים בשנת הלימודים תשפ\"ז בגני ילדים, בבתי ספר יסודיים ... חנוכה ... מיום ראשון, כ\"ו בכסלו עד יום שבת, ב' בטבת תשפ\"ז, 6 - 12 בדצמבר 2026. ... הלימודים יתחדשו ביום ראשון, ג' בטבת תשפ\"ז, 13 בדצמבר 2026.",
+              "supports": "Gan and school are closed for Hanukkah from Sunday 6 December to Saturday 12 December 2026, a week without gan.",
+              "id": "src-moe"
+            },
+            {
+              "title": "24 Ways to Make the Holidays Kid-Friendly",
+              "publisher": "Child Mind Institute",
+              "url": "https://childmind.org/article/how-to-make-holidays-kid-friendly/",
+              "accessed": "2026-12-01",
+              "quote": "Don't wait until the first day of break to tell your child that school will be closed for the next two weeks. ... You want to be sure they understand and are prepared for any plan you might have made. ... Think about how you can add a sense of structure to the break, ... Stick with school bedtimes as much as possible. ... If one day is very active with lots of company or visiting, make sure the next day is restful and quiet",
+              "supports": "Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.",
+              "id": "src-cmi"
+            },
+            {
+              "title": "7 ways to prevent holiday stress, for your children",
+              "publisher": "Harvard Health Publishing (Claire McCarthy, MD, pediatrician)",
+              "url": "https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809",
+              "accessed": "2026-12-01",
+              "quote": "Kids do best when routines are predictable — and healthy. This is particularly true for sleep. ... try to stay within an hour of usual times, except for special occasions ... Up front, let kids know what they can and can’t expect. ... you can sit together, look at the calendar ... Keep kids active. ... exercise is a known stress-buster. ... Build some family holiday rituals, if you don’t have them already.",
+              "supports": "Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.",
+              "id": "src-hvd"
+            },
+            {
+              "title": "To grow up healthy, children need to sit less and play more",
+              "publisher": "World Health Organization (guidelines for children under 5, 24 Apr 2019)",
+              "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+              "accessed": "2026-12-01",
+              "quote": "Children 3-4 years of age should: Spend at least 180 minutes in a variety of types of physical activities at any intensity, of which at least 60 minutes is moderate- to vigorous intensity physical activity, spread throughout the day; more is better. ... Sedentary screen time should be no more than 1 hour; less is better. When sedentary, engaging in reading and storytelling with a caregiver is encouraged. ... Quality sedentary time spent in interactive non-screen-based activities with a caregiver, such as reading, storytelling, singing and puzzles, is very important for child development.",
+              "supports": "For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.",
+              "id": "src-who"
+            },
+            {
+              "title": "7 Tips to Manage Your Child’s Routine During the Holiday Season",
+              "publisher": "Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician)",
+              "url": "https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/",
+              "accessed": "2026-12-01",
+              "quote": "Routines help children know what to expect as they go through these changes. ... parents should stick to their child’s sleeping and eating patterns as much as possible. ... When you do allow them to watch, be with them and discuss the lessons taught in the special. ... It is up to parents during holiday breaks to find a substitute for the physical activity that is part of a child’s normal daycare or school curriculum. ... try to make some of those family activities and have your child help decide those activities.",
+              "supports": "Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.",
+              "id": "src-sch"
+            },
+            {
+              "title": "12 Tips to Keep Families Joyful this Season",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics",
+              "url": "https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx",
+              "accessed": "2026-12-01",
+              "quote": "maintaining household routines will help ward off tantrums and maintain holiday cheer. ... Cooking and preparing meals with your children can be a great way to bond over a family recipe and offer a sense of accomplishment to budding chefs. ... keep hot foods and liquids away from the counter's edge.",
+              "supports": "Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.",
+              "id": "src-aap12"
+            },
+            {
+              "title": "Hanukkah safety advice",
+              "publisher": "London Fire Brigade",
+              "url": "https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/",
+              "accessed": "2026-12-01",
+              "quote": "Place your menorah on a stable surface where it won’t topple over. ... Your matches or lighters need to be kept well away from children. ... When your menorah is lit it shouldn’t be left unattended. ... Once a candle is lit - don’t move it. ... If placing your menorah on a windowsill, make sure you keep the curtains or blinds well out of the way. ... Blow out candles before going to bed. ... Also make sure that any children stay at least 3 feet away from the hob and can’t reach the handles of any pans.",
+              "supports": "Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.",
+              "id": "src-lfb"
+            },
+            {
+              "title": "Comfort & Joy: Tips to Reduce Family Stress & Support Kids’ Mental Health",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics",
+              "url": "https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Comfort-and-Joy-Family-Tips-for-Enjoying-the-Winter-Holidays.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Make time for exercise, healthy meals and plenty of sleep (including naps, especially for little ones). Small anchors—like reading the same bedtime story ... Toddlers may experience ... meltdowns as missed naps and sugary snacks push them toward overstimulation. ... Consider talking with your kids about the deeper meaning of the season.",
+              "supports": "Sleep and naps over the holiday, the same bedtime story as an anchor, missed naps can bring meltdowns, telling the child what the holiday means.",
+              "id": "src-aapjoy"
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "מיום ראשון אין גן, שבוע שלם של חנוכה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-moe"
+              ],
+              "supports": "Ministry of Education: Hanukkah break for gan and schools from Sunday 6 to Saturday 12 December 2026."
+            },
+            {
+              "slide": 3,
+              "wording_he": "כל בוקר מספרים מה התוכנית, ומציירים אותה על דף",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi",
+                "src-hvd"
+              ],
+              "supports": "Child Mind Institute: add a sense of structure to the break; Harvard Health: let kids know what to expect, look at the calendar together."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לצאת החוצה ולרוץ, גם כשקר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who",
+                "src-hvd",
+                "src-sch"
+              ],
+              "supports": "WHO: at least 180 minutes of physical activity a day for ages 3 to 4; Harvard Health: keep kids active; Seattle Children's: find a substitute for gan's physical activity. Exploding over small things in the evening is this girl's imagined voice."
+            },
+            {
+              "slide": 5,
+              "wording_he": "מסך רק קצת, ולפעמים לראות ביחד ולשאול מה קרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who",
+                "src-sch"
+              ],
+              "supports": "WHO: screen time no more than 1 hour; Seattle Children's: be with them and discuss what they watch."
+            },
+            {
+              "slide": 6,
+              "wording_he": "להכין לביבות ביחד, אני בקערה ואת רחוק ממני",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap12",
+                "src-lfb"
+              ],
+              "supports": "AAP: cooking with children gives a sense of accomplishment; London Fire Brigade: children at least 3 feet from the hob."
+            },
+            {
+              "slide": 7,
+              "wording_he": "אחרי יום עמוס עם אורחים, יום רגוע בבית",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi"
+              ],
+              "supports": "Child Mind Institute: if one day is very active with company, make the next day restful and quiet."
+            },
+            {
+              "slide": 8,
+              "wording_he": "בלילה, השעה של הגן ואותו סיפור",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi",
+                "src-aapjoy"
+              ],
+              "supports": "Child Mind Institute: stick with school bedtimes; AAP: the same bedtime story as an anchor."
+            },
+            {
+              "slide": 9,
+              "wording_he": "שמירה לערב הבא, וסיפור עם מבוגר שקרוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who"
+              ],
+              "supports": "WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview",
+                "site-photo"
+              ],
+              "supports": "Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי כותבת ולמי (הילדה לאמא), על מה (שבוע בלי גן בחופש חנוכה) ומה הפחד (בערב היא מתפוצצת על שטויות). כל בקשה במכתב היא משהו לעשות כבר ביום ראשון.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "אמא, שבוע בלי גן, ובערב אני מתפוצצת על כל שטות. 🕎\nכל בוקר תספרי לי מה התוכנית, ותוציאי אותי לרוץ בחוץ.\nכשאני מבקשת מסך, תגידי לי שזה רק קצת, ולפעמים תשבי איתי.\nובלילה, אותה שעה כמו בגן, ואותו סיפור.\nתשמרי את הפוסט לפעם הבאה שהיא בחופש בבית 🔖",
+            "fb_text": "אמא שלי, 🕎\nמיום ראשון אין גן, שבוע שלם של חנוכה.\nאני שמחה, באמת.\nאבל בגן אני יודעת מה בא אחרי מה,\nובבית אני פשוט לא יודעת מה עכשיו.\nאז כתבתי לך 3 בקשות.\n\nבקשה ראשונה:\nכל בוקר, תספרי לי מה התוכנית.\nלא משהו גדול, פשוט מה אחרי מה:\nארוחת בוקר, גינה, צהריים ומנוחה.\nאפשר לצייר את זה על דף,\nואני אסמן מה כבר עשינו.\n\nבקשה שנייה:\nתוציאי אותי החוצה, גם כשקר.\nאני צריכה לרוץ, לקפוץ ולטפס.\nכי כשאני יושבת כל היום בבית,\nבערב אני מתפוצצת על שטויות.\n\nבקשה שלישית:\nכשאני מבקשת מסך,\nתגידי לי מראש שזה רק קצת.\nולפעמים, תשבי לראות איתי\nותשאלי אותי מה קרה בפרק.\nואז זה לא רק מסך, זה ביחד.\n\nויש לי עוד רעיון.\nאולי נכין לביבות ביחד?\nאני אערבב בקערה ליד השולחן,\nואת תטגני, רחוק ממני.\nואז אני אגיש לכולם\nואגיד ״אני הכנתי!״\n\nואם היה לנו יום עמוס עם אורחים,\nתני לי למחרת יום רגוע בבית.\nבלי לרוץ לשום מקום,\nרק פיג׳מה, קוביות ואת.\n\nובלילה, תשכיבי אותי בשעה של הגן,\nעם אותו סיפור, ואת לידי.\nככה אני יודעת שגם בחופש\nהכול בסדר אצלנו.\nאוהבת, הבת שלך\n\nתשמרי את הפוסט\nלפעם הבאה שהיא בחופש בבית 🔖"
+          }
+        },
+        {
+          "id": "kid-3",
+          "title": "אני לא נתלה עלייך כדי להציק לך, אני אבוד בלי הגן",
+          "angle": "ילד בן 4 עונה לאמא על מה שהיא חושבת בשבוע החופש: הוא צריך תוכנית, מסך עד שעה, לצאת לרוץ, שינה בזמן, ולא שתמלא לו כל רגע.",
+          "target_parent": "אמא לילד בן 3 עד 5 שנתלה עליה כל חמש דקות כשאין גן.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-not-because",
+            "gap": "If he is not clinging to annoy her but because he is lost without the gan's order, what gives him that order back during the week at home?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k3",
+            "mechanism": "reframe",
+            "slide2_move": "other_side"
+          },
+          "structure": "thoughts_answers",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall.",
+            "parent": "His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her.",
+            "wardrobe": "Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt."
+          },
+          "image": {
+            "beat": "pleading puppy eyes, he just wants her",
+            "action": "The boy faces the viewer and looks straight into the camera with huge pleading puppy eyes, raised eyebrows and a dramatic pout, chin resting on his folded arms; behind him, soft and small, his mother sits on the sofa with a laptop.",
+            "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft midday light from the balcony door, the wall above him calm.",
+            "wardrobe_objects": "Toys scattered on the rug in the soft background.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 42,
+              "surface": "plain pale living room wall"
+            }
+          },
+          "slides": [
+            {
+              "role": "hook",
+              "headline": "אני לא נתלה עלייך\nכדי להציק לך,\nאני אבוד בלי הגן",
+              "body": "ומה עוזר לי בשבוע של חופש חנוכה",
+              "number": 1
+            },
+            {
+              "role": "beat",
+              "headline": "שבוע בלי גן,\nרק את ואני",
+              "body": "אני רואה איך את מסתכלת עליי\nכשאני נתלה עלייך כל חמש דקות.\nאת עייפה, ואני מבין.\nאבל אני לא מציק בשביל להציק.\nבלי הגן, אני פשוט לא יודע מה עושים.",
+              "scene": {
+                "action": "The boy tugs at his mother's sleeve while she sits on the sofa with a laptop, giving him a tired but kind look.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 2
+            },
+            {
+              "role": "beat",
+              "headline": "״הוא ישתעמם בלי הגן״",
+              "body": "החופש לא משעמם לי.\nמה שקשה לי זה יום בלי סדר.\n## מה יעזור לי:\nשתגידי לי כבר בבוקר מה התוכנית,\nואז אני יודע מה מחכה לי.",
+              "scene": {
+                "action": "Mother and son sit at the breakfast table drawing a simple picture plan of the day together.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 3
+            },
+            {
+              "role": "beat",
+              "headline": "״קצת מסך לא יזיק לו״",
+              "body": "קצת זה באמת בסדר.\nאבל אחרי הרבה מסך, קשה לי לקום.\n## מה יעזור לי:\n> ״עד שעה של מסך, ואז יוצאים החוצה״\nואז באמת יוצאים.",
+              "scene": {
+                "action": "The boy hands the tablet back to his mother and grabs his coat by the door, both smiling.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 4
+            },
+            {
+              "role": "beat",
+              "headline": "״הוא צריך להירגע בבית״",
+              "body": "אני דווקא נרגע אחרי שרצתי בחוץ.\n## מה יעזור לי:\nלצאת החוצה כל יום, גם לקצת זמן,\nולרוץ, לקפוץ ולטפס כמה שיותר.",
+              "scene": {
+                "action": "The boy races his mother across the playground, both laughing, leaves flying.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 5
+            },
+            {
+              "role": "beat",
+              "headline": "״זה חופש, שיישן מאוחר״",
+              "body": "אני נרדם מאוחר, אבל קם מוקדם כרגיל.\nואז כל היום אני עייף ועצבני.\n## מה יעזור לי:\nללכת לישון קרוב לשעה של הגן,\nלא יותר משעה אחרי.",
+              "scene": {
+                "action": "The boy yawns in bed under his duvet while his mother turns off the big light and leaves a small night lamp on.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 6
+            },
+            {
+              "role": "beat",
+              "label": "ואחרונה:",
+              "headline": "״אני צריכה למלא לו\nכל רגע ביום״",
+              "body": "לא צריך, אני גם אוהב לשחק לבד.\nרק תהיי קרובה, במטבח או על הספה,\nותני לי לבחור דבר אחד\nשנעשה ביחד היום.",
+              "scene": {
+                "action": "The boy plays alone with toy cars on the rug while his mother cooks nearby in the open kitchen, glancing at him with a smile.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 7
+            },
+            {
+              "role": "turn",
+              "headline": "אמא, אני לא מחפש\nעוד משחק",
+              "body": "אני מחפש לדעת מה עכשיו, ושאת קרובה.\nכשיש לי את שני הדברים האלה,\nאני כבר פחות נתלה עלייך,\nויותר **משחק לידך**.",
+              "scene": {
+                "action": "The boy builds a train track on the rug next to his mother, who sits on the floor with him, both relaxed.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 8
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא בחופש בבית",
+              "scene": {
+                "action": "The boy sleeps peacefully, a toy train on his bedside, his mother closing the door softly.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "cta": "תשמרי את הפוסט לפעם הבאה שהוא בחופש בבית",
+          "caption": "אמא, אני לא נתלה עלייך כדי להציק. בלי הגן אני פשוט אבוד.\nאני לא יודע מה עושים היום.\nתגידי לי בבוקר מה התוכנית, ותוציאי אותי לרוץ כל יום.\nעד שעה של מסך, ובלילה מיטה קרוב לשעה של הגן.\nתשמרי את הפוסט לפעם הבאה שהוא בחופש בבית",
+          "sources": [
+            {
+              "title": "24 Ways to Make the Holidays Kid-Friendly",
+              "publisher": "Child Mind Institute",
+              "url": "https://childmind.org/article/how-to-make-holidays-kid-friendly/",
+              "accessed": "2026-12-01",
+              "quote": "Don't wait until the first day of break to tell your child that school will be closed for the next two weeks. ... You want to be sure they understand and are prepared for any plan you might have made. ... Think about how you can add a sense of structure to the break, ... Stick with school bedtimes as much as possible. ... If one day is very active with lots of company or visiting, make sure the next day is restful and quiet",
+              "supports": "Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.",
+              "id": "src-cmi"
+            },
+            {
+              "title": "7 Tips to Manage Your Child’s Routine During the Holiday Season",
+              "publisher": "Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician)",
+              "url": "https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/",
+              "accessed": "2026-12-01",
+              "quote": "Routines help children know what to expect as they go through these changes. ... parents should stick to their child’s sleeping and eating patterns as much as possible. ... When you do allow them to watch, be with them and discuss the lessons taught in the special. ... It is up to parents during holiday breaks to find a substitute for the physical activity that is part of a child’s normal daycare or school curriculum. ... try to make some of those family activities and have your child help decide those activities.",
+              "supports": "Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.",
+              "id": "src-sch"
+            },
+            {
+              "title": "To grow up healthy, children need to sit less and play more",
+              "publisher": "World Health Organization (guidelines for children under 5, 24 Apr 2019)",
+              "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+              "accessed": "2026-12-01",
+              "quote": "Children 3-4 years of age should: Spend at least 180 minutes in a variety of types of physical activities at any intensity, of which at least 60 minutes is moderate- to vigorous intensity physical activity, spread throughout the day; more is better. ... Sedentary screen time should be no more than 1 hour; less is better. When sedentary, engaging in reading and storytelling with a caregiver is encouraged. ... Quality sedentary time spent in interactive non-screen-based activities with a caregiver, such as reading, storytelling, singing and puzzles, is very important for child development.",
+              "supports": "For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.",
+              "id": "src-who"
+            },
+            {
+              "title": "7 ways to prevent holiday stress, for your children",
+              "publisher": "Harvard Health Publishing (Claire McCarthy, MD, pediatrician)",
+              "url": "https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809",
+              "accessed": "2026-12-01",
+              "quote": "Kids do best when routines are predictable — and healthy. This is particularly true for sleep. ... try to stay within an hour of usual times, except for special occasions ... Up front, let kids know what they can and can’t expect. ... you can sit together, look at the calendar ... Keep kids active. ... exercise is a known stress-buster. ... Build some family holiday rituals, if you don’t have them already.",
+              "supports": "Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.",
+              "id": "src-hvd"
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "בבוקר אומרים לו מה התוכנית של היום",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi",
+                "src-sch"
+              ],
+              "supports": "Child Mind Institute: add a sense of structure to the break; Seattle Children's: routines help children know what to expect."
+            },
+            {
+              "slide": 4,
+              "wording_he": "עד שעה של מסך, ואז יוצאים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who"
+              ],
+              "supports": "WHO, ages 3 to 4: sedentary screen time no more than 1 hour, less is better."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לצאת החוצה כל יום ולרוץ, נרגע אחרי שרץ",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who",
+                "src-hvd"
+              ],
+              "supports": "WHO: at least 180 minutes of physical activity a day for ages 3 to 4; Harvard Health: keep kids active, exercise is a known stress-buster."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לישון קרוב לשעה של הגן, לא יותר משעה אחרי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi",
+                "src-hvd"
+              ],
+              "supports": "Child Mind Institute: stick with school bedtimes as much as possible; Harvard Health: within an hour of usual times."
+            },
+            {
+              "slide": 7,
+              "wording_he": "תני לי לבחור דבר אחד שנעשה ביחד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-sch"
+              ],
+              "supports": "Seattle Children's: make some activities family activities and have your child help decide them. Playing alone near mom is this boy's imagined voice."
+            },
+            {
+              "slide": 9,
+              "wording_he": "שמירה לערב הבא, וסיפור עם מבוגר שקרוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who"
+              ],
+              "supports": "WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview",
+                "site-photo"
+              ],
+              "supports": "Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי מדבר ולמי (הילד לאמא, ״עלייך״) ועל מה (שבוע בלי גן), והופכת את ה״נתלה עליי כל היום״ לבקשה לסדר. כל תשובה נותנת לאמא דבר אחד לשבוע הקרוב.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "אמא, אני לא נתלה עלייך כדי להציק. בלי הגן אני פשוט אבוד. 🕎\nאני לא יודע מה עושים היום.\nתגידי לי בבוקר מה התוכנית, ותוציאי אותי לרוץ כל יום.\nעד שעה של מסך, ובלילה מיטה קרוב לשעה של הגן.\nתשמרי את הפוסט לפעם הבאה שהוא בחופש בבית 🔖",
+            "fb_text": "שבוע בלי גן,\nרק את ואני 🕎\nאני רואה איך את מסתכלת עליי\nכשאני נתלה עלייך כל חמש דקות.\nאת עייפה, ואני מבין.\nאבל אני לא מציק בשביל להציק.\nבלי הגן, אני פשוט לא יודע מה עושים.\n\n״הוא ישתעמם בלי הגן״\nהחופש לא משעמם לי.\nמה שקשה לי זה יום בלי סדר.\nמה יעזור לי:\nשתגידי לי כבר בבוקר מה התוכנית,\nואז אני יודע מה מחכה לי.\n\n״קצת מסך לא יזיק לו״\nקצת זה באמת בסדר.\nאבל אחרי הרבה מסך, קשה לי לקום.\nמה יעזור לי:\n״עד שעה של מסך, ואז יוצאים החוצה״\nואז באמת יוצאים.\n\n״הוא צריך להירגע בבית״\nאני דווקא נרגע אחרי שרצתי בחוץ.\nמה יעזור לי:\nלצאת החוצה כל יום, גם לקצת זמן,\nולרוץ, לקפוץ ולטפס כמה שיותר.\n\n״זה חופש, שיישן מאוחר״\nאני נרדם מאוחר, אבל קם מוקדם כרגיל.\nואז כל היום אני עייף ועצבני.\nמה יעזור לי:\nללכת לישון קרוב לשעה של הגן,\nלא יותר משעה אחרי.\n\n״אני צריכה למלא לו\nכל רגע ביום״\nלא צריך, אני גם אוהב לשחק לבד.\nרק תהיי קרובה, במטבח או על הספה,\nותני לי לבחור דבר אחד\nשנעשה ביחד היום.\n\nאמא, אני לא מחפש\nעוד משחק\nאני מחפש לדעת מה עכשיו, ושאת קרובה.\nכשיש לי את שני הדברים האלה,\nאני כבר פחות נתלה עלייך,\nויותר משחק לידך.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא בחופש בבית 🔖"
+          }
+        },
+        {
+          "id": "kid-5",
+          "title": "15:00, אין גן, ואני מבקש עוד מסך ולא זז מהספה",
+          "angle": "יום אחד של חופש חנוכה בבית מהעיניים של ילד בן 4, לפי השעון: תוכנית בבוקר, הרבה תנועה בחוץ, ארוחה בשעה של הגן, מסך עד שעה, לביבות במרחק מטר ושינה בזמן.",
+          "target_parent": "הורים לילד בן 3 עד 5 שנשאר שבוע בבית בלי גן בחופש חנוכה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "moment",
+          "hook": {
+            "formula": "moment-time",
+            "gap": "At 15:00 on a day at home he asks for one more screen and does not move from the sofa: what gets him out of it, hour by hour?",
+            "payoff_slide": 5,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k1",
+            "mechanism": "recognition",
+            "slide2_move": "zoom_in"
+          },
+          "structure": "one_day",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with messy dark brown curls, light olive skin, big hazel eyes and a round face; about 104 cm tall.",
+            "parent": "His mother, mid thirties, olive skin, long dark hair loose, kind brown eyes.",
+            "wardrobe": "Boy: dinosaur print pyjamas in the morning, then an orange sweatshirt and blue joggers. Mother: oversized beige sweater."
+          },
+          "image": {
+            "beat": "bursting with morning energy, his mother is still half asleep",
+            "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and a giant toothy grin, still in pyjamas and hugging a football; behind him, soft and small, his sleepy mother shuffles into the living room.",
+            "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft early morning light from the balcony door, the wall above him pale and calm.",
+            "wardrobe_objects": "A small football in his arms; toys on the rug in the soft background.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 42,
+              "surface": "plain pale living room wall"
+            }
+          },
+          "slides": [
+            {
+              "role": "hook",
+              "headline": "15:00, אין גן\nואני מבקש עוד מסך\nולא זז מהספה",
+              "body": "ומה עוזר לי בחופש, שעה אחרי שעה",
+              "number": 1
+            },
+            {
+              "role": "beat",
+              "label": "07:00, בבוקר",
+              "headline": "בבוקר הראשון בלי גן",
+              "body": "מיום ראשון אין גן, שבוע שלם של חנוכה.\nאני אוהב חופש, אבל בבוקר\nאני פשוט לא יודע מה יהיה היום.\n## מה יעזור לי:\nשתספרי לי כבר בארוחת הבוקר\nמה התוכנית, ומה אחרי מה.",
+              "scene": {
+                "action": "The boy sits at the breakfast table in his pyjamas while his mother points along a simple drawn plan of pictures on a sheet of paper.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 2
+            },
+            {
+              "role": "beat",
+              "label": "09:30, בגינה",
+              "headline": "קודם יוצאים לגינה",
+              "body": "בבית אני מטפס על הספה.\nבגינה אני רץ עד שאני מתנשף.\n## מה יעזור לי:\nלזוז הרבה, לאורך כל היום,\nוגם לרוץ ולקפוץ, שעה לפחות.\nואז גם לי יותר קל לשבת אחר כך.",
+              "scene": {
+                "action": "The boy runs across the playground with his arms out like a plane, his mother jogging after him.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 3
+            },
+            {
+              "role": "beat",
+              "label": "12:30, בצהריים",
+              "headline": "צהריים באותה שעה כמו בגן",
+              "body": "בגן אוכלים באותה שעה כל יום,\nוהבטן שלי פשוט רגילה לזה.\n> ״עכשיו אוכלים, ואחר כך נחים קצת״\nואחרי האוכל, משהו שקט על השטיח.",
+              "scene": {
+                "action": "The boy eats lunch at the kitchen table with his mother, then lies on the rug with a picture book.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 4
+            },
+            {
+              "role": "beat",
+              "label": "15:00, בסלון",
+              "headline": "אני מבקש עוד מסך,\nועוד מסך",
+              "body": "## מה את רואה:\nאני מבקש את הטאבלט שוב ושוב.\n## מה קורה לי בפנים:\nמשעמם לי, ואני לא יודע מה לעשות.\n## מה יעזור לי:\nעד שעה של מסך ביום, ולפעמים איתך.",
+              "scene": {
+                "action": "The boy sits on the sofa next to his mother, both watching a tablet together, the mother pointing and the boy laughing.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 5
+            },
+            {
+              "role": "beat",
+              "label": "17:30, במטבח",
+              "headline": "מטגנים לביבות,\nואני ליד השולחן",
+              "body": "את ליד המחבת, ואני בערך מטר ממנה.\nככה אני לא מגיע לשמן החם,\nועדיין עוזר באמת:\nאני מפזר סוכר על הלביבות,\nומרגיש שגם אני הכנתי.",
+              "scene": {
+                "action": "The mother fries latkes at the stove while the boy, at the far end of the table, sprinkles sugar on a plate of them, proud.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 6
+            },
+            {
+              "role": "beat",
+              "label": "19:30, במיטה",
+              "headline": "גם בחופש, לישון\nבשעה של הגן",
+              "body": "אחרי יום של חופש אני גמור,\nאבל כשחוגגים עד מאוחר,\nקשה לי להירדם.\n## מה יעזור לי:\nלהיכנס למיטה קרוב לשעה של הגן,\nעם אותו סיפור כמו בכל לילה.",
+              "scene": {
+                "action": "The boy lies in bed under a blue duvet while his mother reads him a picture book by a small night lamp.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 7
+            },
+            {
+              "role": "turn",
+              "headline": "אמא, בחופש אני לא צריך\nעוד ועוד מסך",
+              "body": "אני צריך לדעת מה בא אחרי מה.\nכשהיום שלי מסודר כמו בגן,\nהמסך פחות מושך אותי,\nוהחופש מרגיש לי **כמו חג**.",
+              "scene": {
+                "action": "The boy and his mother sit on the rug building a tower of blocks together in warm evening light, the boy laughing.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 8
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא בחופש בבית",
+              "scene": {
+                "action": "The boy sleeps deeply hugging his football, his mother peeking in from the doorway with a smile, soft hall light.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "cta": "תשמרי את הפוסט לפעם הבאה שהוא בחופש בבית",
+          "caption": "אמא, בלי גן אני נתקע מול המסך ולא זז מהספה.\nתספרי לי בארוחת הבוקר מה התוכנית של היום.\nתני לי לרוץ הרבה, ומסך רק עד שעה, לפעמים איתך.\nותכניסי אותי למיטה קרוב לשעה של הגן.\nתשמרי את הפוסט לפעם הבאה שהוא בחופש בבית",
+          "sources": [
+            {
+              "title": "מהלך שנת הלימודים תשפ\"ז, לוח החופשות והחגים",
+              "publisher": "משרד החינוך, חוזר מנכ\"ל",
+              "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362",
+              "accessed": "2026-12-01",
+              "quote": "לוח החופשות והחגים בשנת הלימודים תשפ\"ז בגני ילדים, בבתי ספר יסודיים ... חנוכה ... מיום ראשון, כ\"ו בכסלו עד יום שבת, ב' בטבת תשפ\"ז, 6 - 12 בדצמבר 2026. ... הלימודים יתחדשו ביום ראשון, ג' בטבת תשפ\"ז, 13 בדצמבר 2026.",
+              "supports": "Gan and school are closed for Hanukkah from Sunday 6 December to Saturday 12 December 2026, a week without gan.",
+              "id": "src-moe"
+            },
+            {
+              "title": "24 Ways to Make the Holidays Kid-Friendly",
+              "publisher": "Child Mind Institute",
+              "url": "https://childmind.org/article/how-to-make-holidays-kid-friendly/",
+              "accessed": "2026-12-01",
+              "quote": "Don't wait until the first day of break to tell your child that school will be closed for the next two weeks. ... You want to be sure they understand and are prepared for any plan you might have made. ... Think about how you can add a sense of structure to the break, ... Stick with school bedtimes as much as possible. ... If one day is very active with lots of company or visiting, make sure the next day is restful and quiet",
+              "supports": "Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.",
+              "id": "src-cmi"
+            },
+            {
+              "title": "To grow up healthy, children need to sit less and play more",
+              "publisher": "World Health Organization (guidelines for children under 5, 24 Apr 2019)",
+              "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+              "accessed": "2026-12-01",
+              "quote": "Children 3-4 years of age should: Spend at least 180 minutes in a variety of types of physical activities at any intensity, of which at least 60 minutes is moderate- to vigorous intensity physical activity, spread throughout the day; more is better. ... Sedentary screen time should be no more than 1 hour; less is better. When sedentary, engaging in reading and storytelling with a caregiver is encouraged. ... Quality sedentary time spent in interactive non-screen-based activities with a caregiver, such as reading, storytelling, singing and puzzles, is very important for child development.",
+              "supports": "For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.",
+              "id": "src-who"
+            },
+            {
+              "title": "7 Tips to Manage Your Child’s Routine During the Holiday Season",
+              "publisher": "Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician)",
+              "url": "https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/",
+              "accessed": "2026-12-01",
+              "quote": "Routines help children know what to expect as they go through these changes. ... parents should stick to their child’s sleeping and eating patterns as much as possible. ... When you do allow them to watch, be with them and discuss the lessons taught in the special. ... It is up to parents during holiday breaks to find a substitute for the physical activity that is part of a child’s normal daycare or school curriculum. ... try to make some of those family activities and have your child help decide those activities.",
+              "supports": "Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.",
+              "id": "src-sch"
+            },
+            {
+              "title": "7 ways to prevent holiday stress, for your children",
+              "publisher": "Harvard Health Publishing (Claire McCarthy, MD, pediatrician)",
+              "url": "https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809",
+              "accessed": "2026-12-01",
+              "quote": "Kids do best when routines are predictable — and healthy. This is particularly true for sleep. ... try to stay within an hour of usual times, except for special occasions ... Up front, let kids know what they can and can’t expect. ... you can sit together, look at the calendar ... Keep kids active. ... exercise is a known stress-buster. ... Build some family holiday rituals, if you don’t have them already.",
+              "supports": "Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.",
+              "id": "src-hvd"
+            },
+            {
+              "title": "Hanukkah safety advice",
+              "publisher": "London Fire Brigade",
+              "url": "https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/",
+              "accessed": "2026-12-01",
+              "quote": "Place your menorah on a stable surface where it won’t topple over. ... Your matches or lighters need to be kept well away from children. ... When your menorah is lit it shouldn’t be left unattended. ... Once a candle is lit - don’t move it. ... If placing your menorah on a windowsill, make sure you keep the curtains or blinds well out of the way. ... Blow out candles before going to bed. ... Also make sure that any children stay at least 3 feet away from the hob and can’t reach the handles of any pans.",
+              "supports": "Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.",
+              "id": "src-lfb"
+            },
+            {
+              "title": "12 Tips to Keep Families Joyful this Season",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics",
+              "url": "https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx",
+              "accessed": "2026-12-01",
+              "quote": "maintaining household routines will help ward off tantrums and maintain holiday cheer. ... Cooking and preparing meals with your children can be a great way to bond over a family recipe and offer a sense of accomplishment to budding chefs. ... keep hot foods and liquids away from the counter's edge.",
+              "supports": "Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.",
+              "id": "src-aap12"
+            },
+            {
+              "title": "Comfort & Joy: Tips to Reduce Family Stress & Support Kids’ Mental Health",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics",
+              "url": "https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Comfort-and-Joy-Family-Tips-for-Enjoying-the-Winter-Holidays.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Make time for exercise, healthy meals and plenty of sleep (including naps, especially for little ones). Small anchors—like reading the same bedtime story ... Toddlers may experience ... meltdowns as missed naps and sugary snacks push them toward overstimulation. ... Consider talking with your kids about the deeper meaning of the season.",
+              "supports": "Sleep and naps over the holiday, the same bedtime story as an anchor, missed naps can bring meltdowns, telling the child what the holiday means.",
+              "id": "src-aapjoy"
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "מיום ראשון אין גן, שבוע שלם של חנוכה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-moe"
+              ],
+              "supports": "Ministry of Education: gan and schools are on Hanukkah break from Sunday 6 to Saturday 12 December 2026."
+            },
+            {
+              "slide": 2,
+              "wording_he": "לספר בארוחת הבוקר מה התוכנית ומה אחרי מה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi",
+                "src-sch"
+              ],
+              "supports": "Child Mind Institute: add a sense of structure to the break, be sure they understand the plan; Seattle Children's: routines help children know what to expect."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לזוז הרבה לאורך כל היום, וגם שעה של ריצה וקפיצות",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who",
+                "src-sch"
+              ],
+              "supports": "WHO, ages 3 to 4: at least 180 minutes of activity spread through the day, at least 60 of them moderate to vigorous; Seattle Children's: replace the physical activity of daycare in the break."
+            },
+            {
+              "slide": 4,
+              "wording_he": "צהריים באותה שעה כמו בגן, ואחר כך נחים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-sch",
+                "src-aapjoy"
+              ],
+              "supports": "Seattle Children's: stick to the child's sleeping and eating patterns as much as possible; AAP: sleep including naps for little ones."
+            },
+            {
+              "slide": 5,
+              "wording_he": "עד שעה של מסך ביום, ולפעמים ביחד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who",
+                "src-sch"
+              ],
+              "supports": "WHO, ages 3 to 4: sedentary screen time no more than 1 hour; Seattle Children's: when they watch, be with them and talk about it."
+            },
+            {
+              "slide": 6,
+              "wording_he": "בערך מטר מהמחבת, ומפזר סוכר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-lfb",
+                "src-aap12"
+              ],
+              "supports": "London Fire Brigade: children at least 3 feet (about a metre) from the hob; AAP: cooking together gives a sense of accomplishment."
+            },
+            {
+              "slide": 7,
+              "wording_he": "למיטה קרוב לשעה של הגן, עם אותו סיפור",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi",
+                "src-hvd",
+                "src-aapjoy"
+              ],
+              "supports": "Child Mind Institute: stick with school bedtimes as much as possible; Harvard Health: within an hour of usual times; AAP: the same bedtime story as an anchor."
+            },
+            {
+              "slide": 9,
+              "wording_he": "שמירה לערב הבא, וסיפור עם מבוגר שקרוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who"
+              ],
+              "supports": "WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview",
+                "site-photo"
+              ],
+              "supports": "Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת באיזה רגע (15:00, יום בלי גן), מי מדבר (הילד, ״אני מבקש״) ומה הפחד (הוא נתקע מול המסך). כל שעה ביום נותנת לאמא דבר אחד לעשות, בלי רשימת סיכום בסוף.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "אמא, בלי גן אני נתקע מול המסך ולא זז מהספה. 🕎\nתספרי לי בארוחת הבוקר מה התוכנית של היום.\nתני לי לרוץ הרבה, ומסך רק עד שעה, לפעמים איתך.\nותכניסי אותי למיטה קרוב לשעה של הגן.\nתשמרי את הפוסט לפעם הבאה שהוא בחופש בבית 🔖",
+            "fb_text": "בבוקר הראשון בלי גן 🕎\nמיום ראשון אין גן, שבוע שלם של חנוכה.\nאני אוהב חופש, אבל בבוקר\nאני פשוט לא יודע מה יהיה היום.\nמה יעזור לי:\nשתספרי לי כבר בארוחת הבוקר\nמה התוכנית, ומה אחרי מה.\n\nקודם יוצאים לגינה\nבבית אני מטפס על הספה.\nבגינה אני רץ עד שאני מתנשף.\nמה יעזור לי:\nלזוז הרבה, לאורך כל היום,\nוגם לרוץ ולקפוץ, שעה לפחות.\nואז גם לי יותר קל לשבת אחר כך.\n\nצהריים באותה שעה כמו בגן\nבגן אוכלים באותה שעה כל יום,\nוהבטן שלי פשוט רגילה לזה.\n״עכשיו אוכלים, ואחר כך נחים קצת״\nואחרי האוכל, משהו שקט על השטיח.\n\nאני מבקש עוד מסך,\nועוד מסך\nמה את רואה:\nאני מבקש את הטאבלט שוב ושוב.\nמה קורה לי בפנים:\nמשעמם לי, ואני לא יודע מה לעשות.\nמה יעזור לי:\nעד שעה של מסך ביום, ולפעמים איתך.\n\nמטגנים לביבות,\nואני ליד השולחן\nאת ליד המחבת, ואני בערך מטר ממנה.\nככה אני לא מגיע לשמן החם,\nועדיין עוזר באמת:\nאני מפזר סוכר על הלביבות,\nומרגיש שגם אני הכנתי.\n\nגם בחופש, לישון\nבשעה של הגן\nאחרי יום של חופש אני גמור,\nאבל כשחוגגים עד מאוחר,\nקשה לי להירדם.\nמה יעזור לי:\nלהיכנס למיטה קרוב לשעה של הגן,\nעם אותו סיפור כמו בכל לילה.\n\nאמא, בחופש אני לא צריך\nעוד ועוד מסך\nאני צריך לדעת מה בא אחרי מה.\nכשהיום שלי מסודר כמו בגן,\nהמסך פחות מושך אותי,\nוהחופש מרגיש לי כמו חג.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא בחופש בבית 🔖"
+          }
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "label_he": "גישה מקצועית מבוססת מקורות",
+      "versions": [
+        {
+          "id": "expert-1",
+          "title": "היום השני בלי גן, ובת 4 עוד ערה שעתיים אחרי הרגיל",
+          "angle": "סיפור לפני ואחרי של ילדה בת 4: בחופש הקודם בלי תוכנית, מסך מהבוקר ופירוק בערב. ואז דף אחד עם סדר קבוע, ומאז בוקר בחוץ, מסך עד שעה ושינה בזמן. מה מחזיר אחורה, ומה עושים אחריו.",
+          "target_parent": "הורים לילדה בת 3 עד 5 שזוכרים את החופש הקודם ולא רוצים לחזור עליו.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "story",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "hook": {
+            "formula": "story-unresolved",
+            "gap": "On day two of the break a 4-year-old is still awake two hours past bedtime and the evenings fall apart: which small changes turned the week around?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e1",
+            "mechanism": "narrative_tension",
+            "slide2_move": "scene_restart"
+          },
+          "structure": "before_after",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with thick black curly hair in a big puff, dark brown skin, bright dark eyes and a wide smile; about 104 cm tall.",
+            "parent": "Her mother, mid thirties, dark brown skin, long braids tied up, warm eyes; a little frazzled at first, calm later.",
+            "wardrobe": "Girl: yellow raincoat outdoors, a turquoise sweatshirt indoors. Mother: olive green overshirt."
+          },
+          "image": {
+            "beat": "wild energy, the living room is her jungle gym",
+            "action": "The girl faces the viewer and looks straight into the camera with wild wide eyes, raised eyebrows and an open-mouthed shout of glee, hanging upside down from the sofa arm with her curls flying; behind her, soft and small, her mother watches with raised eyebrows.",
+            "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall.",
+            "camera": "Child eye level, close shot of her upside down face and shoulders, the face large in the lower half of the frame.",
+            "lighting": "Soft daylight from the balcony door, the wall above calm and pale.",
+            "wardrobe_objects": "Cushions on the floor and scattered toys in the soft background.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 42,
+              "surface": "plain pale living room wall"
+            }
+          },
+          "slides": [
+            {
+              "role": "hook",
+              "headline": "היום השני בלי גן\nבת 4 עוד ערה\nשעתיים אחרי הרגיל",
+              "body": "3 שינויים קטנים לחופש חנוכה",
+              "number": 1
+            },
+            {
+              "role": "beat",
+              "label": "פעם",
+              "headline": "בחופש של סוכות,\nבלי שום תוכנית",
+              "body": "ילדה בת 4 התחילה את הבוקר הראשון\nמול הטלוויזיה, ״רק עד שנתארגן״.\nבצהריים היא עוד הייתה בפיג׳מה,\nוהמסך עוד דלק.",
+              "scene": {
+                "action": "The girl sits in pyjamas on the sofa in front of a glowing television at midday, cereal bowl beside her, the room messy.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 2
+            },
+            {
+              "role": "beat",
+              "label": "פעם",
+              "headline": "בערב היא כבר\nבכתה על כל דבר",
+              "body": "בכי על הכוס הלא נכונה,\nצעקות על הנעליים,\nוהיא נרדמה שעתיים אחרי הרגיל.\nובבוקר שלמחרת, הכול מההתחלה.",
+              "scene": {
+                "action": "The girl cries on the floor holding a cup while her tired mother kneels beside her, toys everywhere around them.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 3
+            },
+            {
+              "role": "beat",
+              "label": "ואז",
+              "headline": "אמא שלה ישבה עם דף אחד",
+              "body": "לא לוח זמנים של צבא,\nפשוט סדר קבוע לכל יום:\nבוקר בחוץ, צהריים בבית, ערב רגוע.\nאת הדף היא תלתה איפה שהילדה רואה,\nוסיפרה לה מראש מה יהיה.",
+              "scene": {
+                "action": "The mother sits at the kitchen table drawing a simple picture plan on a sheet of paper, the girl on her lap pointing at it.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 4
+            },
+            {
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "כל בוקר מתחיל בחוץ",
+              "body": "גינה, אופניים, ריצה עד הפינה.\nארגון הבריאות העולמי ממליץ\nשילדים בני 3 עד 4 יזוזו לפחות 3 שעות,\nמפוזרות על כל היום,\nולפחות שעה מתוכן בתנועה נמרצת.",
+              "scene": {
+                "action": "The girl in a yellow raincoat pedals a balance bike along the playground path, her mother walking behind her.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 5
+            },
+            {
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "מסך עד שעה ביום,\nולפעמים ביחד",
+              "body": "היא צופה, ואמא שלה יושבת לידה\nושואלת מה קרה בפרק.\nוכשהפרק נגמר:\n> ״עוד פרק אחד, ואז יוצאים החוצה״",
+              "scene": {
+                "action": "The girl and her mother sit together on the sofa watching a tablet, the mother asking her something and the girl answering eagerly.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 6
+            },
+            {
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "לישון קרוב\nלשעה של הגן",
+              "body": "גם בחופש, לא יותר משעה אחרי הרגיל.\nובמיטה, אותו סיפור כמו בכל ערב.\nולאט לאט הבקרים נהיו רגועים יותר,\nוהערבים קצרים יותר.",
+              "scene": {
+                "action": "The mother reads a picture book to the girl in bed, both smiling sleepily, a night lamp glowing.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 7
+            },
+            {
+              "role": "beat",
+              "label": "מה מחזיר את פעם",
+              "headline": "אחרי יום עמוס,\nהכול חוזר אחורה",
+              "body": "אורחים, מסיבה, הדלקה אצל סבתא.\nיום כזה כיף,\nאבל אחריו היא שוב עייפה ועצבנית.\n## מה עוזר:\nשהיום שאחריו יהיה שקט ורגוע בבית.",
+              "scene": {
+                "action": "The girl lies on the rug in pyjamas doing a calm puzzle with her mother on a slow quiet morning.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 8
+            },
+            {
+              "role": "turn",
+              "headline": "ומיום ראשון,\nשוב שבוע בלי גן",
+              "body": "ההבדל אצלם לא היה עוד צעצוע.\nהוא היה דף אחד, תלוי על המקרר.\nאולי השבוע, זה הדף **שלך**.",
+              "scene": {
+                "action": "A simple drawn picture plan hangs on the fridge while the girl, coat on, waits happily by the front door with her mother.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 9
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא בחופש בבית",
+              "scene": {
+                "action": "The girl sleeps peacefully, curls on the pillow, her mother smiling quietly, relieved, in the doorway.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "cta": "תשמרי את הפוסט לפעם הבאה שהיא בחופש בבית",
+          "caption": "בחופש של סוכות, כבר ביום השני, בת 4 נרדמה שעתיים אחרי הרגיל.\nמה שעזר היה דף אחד, עם סדר קבוע לכל יום.\nבוקר בחוץ ותנועה, מסך עד שעה, ושינה קרוב לשעה הרגילה.\nואחרי יום עמוס, יום שקט בבית.\nתשמרי את הפוסט לפעם הבאה שהיא בחופש בבית",
+          "sources": [
+            {
+              "title": "מהלך שנת הלימודים תשפ\"ז, לוח החופשות והחגים",
+              "publisher": "משרד החינוך, חוזר מנכ\"ל",
+              "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362",
+              "accessed": "2026-12-01",
+              "quote": "לוח החופשות והחגים בשנת הלימודים תשפ\"ז בגני ילדים, בבתי ספר יסודיים ... חנוכה ... מיום ראשון, כ\"ו בכסלו עד יום שבת, ב' בטבת תשפ\"ז, 6 - 12 בדצמבר 2026. ... הלימודים יתחדשו ביום ראשון, ג' בטבת תשפ\"ז, 13 בדצמבר 2026.",
+              "supports": "Gan and school are closed for Hanukkah from Sunday 6 December to Saturday 12 December 2026, a week without gan.",
+              "id": "src-moe"
+            },
+            {
+              "title": "24 Ways to Make the Holidays Kid-Friendly",
+              "publisher": "Child Mind Institute",
+              "url": "https://childmind.org/article/how-to-make-holidays-kid-friendly/",
+              "accessed": "2026-12-01",
+              "quote": "Don't wait until the first day of break to tell your child that school will be closed for the next two weeks. ... You want to be sure they understand and are prepared for any plan you might have made. ... Think about how you can add a sense of structure to the break, ... Stick with school bedtimes as much as possible. ... If one day is very active with lots of company or visiting, make sure the next day is restful and quiet",
+              "supports": "Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.",
+              "id": "src-cmi"
+            },
+            {
+              "title": "7 ways to prevent holiday stress, for your children",
+              "publisher": "Harvard Health Publishing (Claire McCarthy, MD, pediatrician)",
+              "url": "https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809",
+              "accessed": "2026-12-01",
+              "quote": "Kids do best when routines are predictable — and healthy. This is particularly true for sleep. ... try to stay within an hour of usual times, except for special occasions ... Up front, let kids know what they can and can’t expect. ... you can sit together, look at the calendar ... Keep kids active. ... exercise is a known stress-buster. ... Build some family holiday rituals, if you don’t have them already.",
+              "supports": "Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.",
+              "id": "src-hvd"
+            },
+            {
+              "title": "To grow up healthy, children need to sit less and play more",
+              "publisher": "World Health Organization (guidelines for children under 5, 24 Apr 2019)",
+              "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+              "accessed": "2026-12-01",
+              "quote": "Children 3-4 years of age should: Spend at least 180 minutes in a variety of types of physical activities at any intensity, of which at least 60 minutes is moderate- to vigorous intensity physical activity, spread throughout the day; more is better. ... Sedentary screen time should be no more than 1 hour; less is better. When sedentary, engaging in reading and storytelling with a caregiver is encouraged. ... Quality sedentary time spent in interactive non-screen-based activities with a caregiver, such as reading, storytelling, singing and puzzles, is very important for child development.",
+              "supports": "For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.",
+              "id": "src-who"
+            },
+            {
+              "title": "7 Tips to Manage Your Child’s Routine During the Holiday Season",
+              "publisher": "Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician)",
+              "url": "https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/",
+              "accessed": "2026-12-01",
+              "quote": "Routines help children know what to expect as they go through these changes. ... parents should stick to their child’s sleeping and eating patterns as much as possible. ... When you do allow them to watch, be with them and discuss the lessons taught in the special. ... It is up to parents during holiday breaks to find a substitute for the physical activity that is part of a child’s normal daycare or school curriculum. ... try to make some of those family activities and have your child help decide those activities.",
+              "supports": "Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.",
+              "id": "src-sch"
+            },
+            {
+              "title": "Comfort & Joy: Tips to Reduce Family Stress & Support Kids’ Mental Health",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics",
+              "url": "https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Comfort-and-Joy-Family-Tips-for-Enjoying-the-Winter-Holidays.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Make time for exercise, healthy meals and plenty of sleep (including naps, especially for little ones). Small anchors—like reading the same bedtime story ... Toddlers may experience ... meltdowns as missed naps and sugary snacks push them toward overstimulation. ... Consider talking with your kids about the deeper meaning of the season.",
+              "supports": "Sleep and naps over the holiday, the same bedtime story as an anchor, missed naps can bring meltdowns, telling the child what the holiday means.",
+              "id": "src-aapjoy"
+            }
+          ],
+          "claims": [
+            {
+              "slide": 4,
+              "wording_he": "סדר קבוע לכל יום, וסיפרה לה מראש מה יהיה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi",
+                "src-hvd"
+              ],
+              "supports": "Child Mind Institute: add a sense of structure to the break and be sure the child understands the plan; Harvard Health: let kids know up front what to expect."
+            },
+            {
+              "slide": 5,
+              "wording_he": "בני 3 עד 4: לפחות 3 שעות תנועה מפוזרות על היום, ולפחות שעה נמרצת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who"
+              ],
+              "supports": "WHO, ages 3 to 4: at least 180 minutes of physical activity, at least 60 minutes moderate to vigorous, spread throughout the day."
+            },
+            {
+              "slide": 6,
+              "wording_he": "מסך עד שעה, ולפעמים צופים ביחד ושואלים מה קרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who",
+                "src-sch"
+              ],
+              "supports": "WHO: screen time no more than 1 hour; Seattle Children's: be with them and discuss what they watch."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לא יותר משעה אחרי הרגיל, ואותו סיפור",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-hvd",
+                "src-cmi",
+                "src-aapjoy"
+              ],
+              "supports": "Harvard Health: within an hour of usual times; Child Mind Institute: stick with school bedtimes; AAP: the same bedtime story as an anchor. Calmer mornings are this family's imagined story."
+            },
+            {
+              "slide": 8,
+              "wording_he": "אחרי יום עמוס, היום שאחריו שקט ורגוע",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi"
+              ],
+              "supports": "Child Mind Institute: if one day is very active with lots of company, make sure the next day is restful and quiet."
+            },
+            {
+              "slide": 9,
+              "wording_he": "ומיום ראשון, שוב שבוע בלי גן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-moe"
+              ],
+              "supports": "Ministry of Education: Hanukkah break for gan from Sunday 6 to Saturday 12 December 2026."
+            },
+            {
+              "slide": 10,
+              "wording_he": "שמירה לערב הבא, וסיפור עם מבוגר שקרוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who"
+              ],
+              "supports": "WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts."
+            },
+            {
+              "slide": 10,
+              "wording_he": "השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview",
+                "site-photo"
+              ],
+              "supports": "Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת באיזה רגע (היום השני בלי גן), על מי (בת 4) ומה הפחד (היא ערה שעתיים אחרי הרגיל). הסיפור מראה מה השתנה, וכל שינוי בשקופית משלו.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "בחופש של סוכות, כבר ביום השני, בת 4 נרדמה שעתיים אחרי הרגיל. 🕎\nמה שעזר היה דף אחד, עם סדר קבוע לכל יום.\nבוקר בחוץ ותנועה, מסך עד שעה, ושינה קרוב לשעה הרגילה.\nואחרי יום עמוס, יום שקט בבית.\nתשמרי את הפוסט לפעם הבאה שהיא בחופש בבית 🔖",
+            "fb_text": "בחופש של סוכות,\nבלי שום תוכנית 🕎\nילדה בת 4 התחילה את הבוקר הראשון\nמול הטלוויזיה, ״רק עד שנתארגן״.\nבצהריים היא עוד הייתה בפיג׳מה,\nוהמסך עוד דלק.\n\nבערב היא כבר\nבכתה על כל דבר\nבכי על הכוס הלא נכונה,\nצעקות על הנעליים,\nוהיא נרדמה שעתיים אחרי הרגיל.\nובבוקר שלמחרת, הכול מההתחלה.\n\nאמא שלה ישבה עם דף אחד\nלא לוח זמנים של צבא,\nפשוט סדר קבוע לכל יום:\nבוקר בחוץ, צהריים בבית, ערב רגוע.\nאת הדף היא תלתה איפה שהילדה רואה,\nוסיפרה לה מראש מה יהיה.\n\nכל בוקר מתחיל בחוץ\nגינה, אופניים, ריצה עד הפינה.\nארגון הבריאות העולמי ממליץ\nשילדים בני 3 עד 4 יזוזו לפחות 3 שעות,\nמפוזרות על כל היום,\nולפחות שעה מתוכן בתנועה נמרצת.\n\nמסך עד שעה ביום,\nולפעמים ביחד\nהיא צופה, ואמא שלה יושבת לידה\nושואלת מה קרה בפרק.\nוכשהפרק נגמר:\n״עוד פרק אחד, ואז יוצאים החוצה״\n\nלישון קרוב\nלשעה של הגן\nגם בחופש, לא יותר משעה אחרי הרגיל.\nובמיטה, אותו סיפור כמו בכל ערב.\nולאט לאט הבקרים נהיו רגועים יותר,\nוהערבים קצרים יותר.\n\nאחרי יום עמוס,\nהכול חוזר אחורה\nאורחים, מסיבה, הדלקה אצל סבתא.\nיום כזה כיף,\nאבל אחריו היא שוב עייפה ועצבנית.\nמה עוזר:\nשהיום שאחריו יהיה שקט ורגוע בבית.\n\nומיום ראשון,\nשוב שבוע בלי גן\nההבדל אצלם לא היה עוד צעצוע.\nהוא היה דף אחד, תלוי על המקרר.\nאולי השבוע, זה הדף שלך.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא בחופש בבית 🔖"
+          }
+        },
+        {
+          "id": "expert-2",
+          "title": "שבוע בלי גן, ובן 4 כבר מטפס על הקירות: 4 דברים קטנים לחופש חנוכה",
+          "angle": "ארבעה עוגנים לכל יום של חופש חנוכה, בלי למלא כל שעה: תוכנית בבוקר, 3 שעות תנועה מפוזרות, מסך עד שעה, שינה בזמן ויום שקט אחרי יום עמוס. ובונוס: לביבות ביחד, במרחק מטר.",
+          "target_parent": "אמא לילד בן 3 עד 5 שמתכוננת לשבוע בבית בלי גן ולא רוצה לתכנן כל רגע.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "gentle_outcome",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "hook": {
+            "formula": "numbered-small-things",
+            "gap": "A week at home without the gan's order and a 4-year-old is climbing the walls: which four small anchors hold the week together?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e2",
+            "mechanism": "practical_utility",
+            "slide2_move": "promise"
+          },
+          "structure": "short_list",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short wavy black hair, warm tan skin, long eyelashes over dark eyes and a cheeky smile; about 105 cm tall.",
+            "parent": "His mother, early forties, tan skin, shoulder length dark hair with a few grey strands, reading glasses on her head, a calm smile.",
+            "wardrobe": "Boy: green dinosaur sweatshirt and grey shorts over leggings. Mother: soft blue denim shirt."
+          },
+          "image": {
+            "beat": "a whole week of possibilities, he can't decide where to start",
+            "action": "The boy faces the viewer and looks straight into the camera with wide eyes, raised eyebrows and a huge excited grin, arms flung wide open; behind him, soft and small, his mother sticks a simple drawn plan on the fridge.",
+            "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Bright morning light from the balcony door, the wall above calm and pale.",
+            "wardrobe_objects": "A ball and a few toys on the rug in the soft background.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 42,
+              "surface": "plain pale kitchen wall"
+            }
+          },
+          "slides": [
+            {
+              "role": "hook",
+              "headline": "שבוע בלי גן\nובן 4 כבר\nמטפס על הקירות",
+              "body": "4 דברים קטנים לחופש חנוכה",
+              "number": 1
+            },
+            {
+              "role": "beat",
+              "headline": "מיום ראשון,\nשבוע שלם בלי גן",
+              "body": "ולא צריך למלא לו כל שעה בפעילות.\nמה שעוזר לו, וגם לך, פשוט יותר:\n4 דברים קטנים שחוזרים כל יום,\nעד שהגן חוזר.",
+              "scene": {
+                "action": "The mother sits on the sofa with a cup of tea, the boy leaning on her knees and looking up at her expectantly.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 2
+            },
+            {
+              "role": "beat",
+              "label": "1: תוכנית בבוקר",
+              "headline": "בבוקר הוא שואל:\nמה עושים היום?",
+              "body": "תגידי לו כבר בארוחת הבוקר.\nשלושה דברים, באותו סדר כל יום:\nיוצאים החוצה, משחקים בבית, ורגע שקט.\nאפשר לצייר את זה על דף ולתלות במקרר.",
+              "scene": {
+                "action": "At the breakfast table the mother draws three simple pictures on a sheet of paper while the boy points at each one excitedly.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 3
+            },
+            {
+              "role": "beat",
+              "label": "2: הרבה תנועה",
+              "headline": "לפחות 3 שעות תנועה,\nלאורך כל היום",
+              "body": "בבוקר בגינה, בצהריים ריקודים בסלון,\nואחר הצהריים מחבואים במסדרון.\nולפחות שעה מתוכן, משהו שמתנשפים ממנו:\nריצה, קפיצות, תופסת.",
+              "scene": {
+                "action": "The boy dances wildly in the living room with his arms in the air while his mother claps along, cushions on the floor.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 4
+            },
+            {
+              "role": "beat",
+              "label": "3: מסך, עד שעה",
+              "headline": "מסך עד שעה ביום,\nולפעמים את לידו",
+              "body": "ארגון הבריאות העולמי ממליץ\nעל לא יותר משעה של מסך ביום בגיל הזה.\nוכשהפרק נגמר, עוברים למשהו אחר:\n> ״נגמר הפרק, ועכשיו מחבואים״",
+              "scene": {
+                "action": "The mother gently takes the tablet as the boy jumps off the sofa grinning, ready to run and hide.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 5
+            },
+            {
+              "role": "beat",
+              "label": "4: שינה בזמן",
+              "headline": "גם בחופש, הולכים לישון\nבשעה הרגילה",
+              "body": "גם כשאין גן מחר, הוא נכנס למיטה\nקרוב לשעה הרגילה, עד שעה אחרי.\nואחרי יום עמוס עם אורחים,\nהיום שאחריו שקט ורגוע בבית.",
+              "scene": {
+                "action": "The boy climbs into bed hugging a plush dinosaur while his mother dims the light to a small night lamp.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 6
+            },
+            {
+              "role": "beat",
+              "headline": "ואם מטגנים לביבות\nבשבוע הזה?",
+              "body": "הוא מערבב בקערה ליד השולחן,\nואת מטגנת, בערך מטר ממנו.\nהידיות של המחבת פונות פנימה.\nככה הוא עוזר באמת,\nונשאר רחוק מהשמן החם.",
+              "scene": {
+                "action": "The boy stirs a bowl of batter at the far end of the kitchen table while his mother fries latkes at the stove, both smiling.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 7
+            },
+            {
+              "role": "turn",
+              "headline": "את לא צריכה\nלהיות מדריכת קייטנה",
+              "body": "מספיק שהוא יודע מה בא אחרי מה,\nושיש לו איפה לפרוק אנרגיה.\nובין לבין, הוא יכול לשחק לבד,\nוגם לך מגיע **לשבת רגע**.",
+              "scene": {
+                "action": "The mother sits with her feet up and a cup of tea while the boy plays happily with blocks on the rug beside her.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              },
+              "number": 8
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא בחופש בבית",
+              "scene": {
+                "action": "The boy sleeps hugging his plush dinosaur, the room dim and calm, his mother's silhouette in the doorway.",
+                "setting": "The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "cta": "תשמרי את הפוסט לפעם הבאה שהוא בחופש בבית",
+          "caption": "שבוע בלי גן, ובן 4 כבר מטפס על הקירות.\nבבוקר תגידי לו מה התוכנית: בחוץ, בבית, ורגע שקט.\nלפחות 3 שעות תנועה ביום, ומסך עד שעה.\nובלילה, מיטה קרוב לשעה הרגילה.\nתשמרי את הפוסט לפעם הבאה שהוא בחופש בבית",
+          "sources": [
+            {
+              "title": "מהלך שנת הלימודים תשפ\"ז, לוח החופשות והחגים",
+              "publisher": "משרד החינוך, חוזר מנכ\"ל",
+              "url": "https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362",
+              "accessed": "2026-12-01",
+              "quote": "לוח החופשות והחגים בשנת הלימודים תשפ\"ז בגני ילדים, בבתי ספר יסודיים ... חנוכה ... מיום ראשון, כ\"ו בכסלו עד יום שבת, ב' בטבת תשפ\"ז, 6 - 12 בדצמבר 2026. ... הלימודים יתחדשו ביום ראשון, ג' בטבת תשפ\"ז, 13 בדצמבר 2026.",
+              "supports": "Gan and school are closed for Hanukkah from Sunday 6 December to Saturday 12 December 2026, a week without gan.",
+              "id": "src-moe"
+            },
+            {
+              "title": "24 Ways to Make the Holidays Kid-Friendly",
+              "publisher": "Child Mind Institute",
+              "url": "https://childmind.org/article/how-to-make-holidays-kid-friendly/",
+              "accessed": "2026-12-01",
+              "quote": "Don't wait until the first day of break to tell your child that school will be closed for the next two weeks. ... You want to be sure they understand and are prepared for any plan you might have made. ... Think about how you can add a sense of structure to the break, ... Stick with school bedtimes as much as possible. ... If one day is very active with lots of company or visiting, make sure the next day is restful and quiet",
+              "supports": "Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.",
+              "id": "src-cmi"
+            },
+            {
+              "title": "7 ways to prevent holiday stress, for your children",
+              "publisher": "Harvard Health Publishing (Claire McCarthy, MD, pediatrician)",
+              "url": "https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809",
+              "accessed": "2026-12-01",
+              "quote": "Kids do best when routines are predictable — and healthy. This is particularly true for sleep. ... try to stay within an hour of usual times, except for special occasions ... Up front, let kids know what they can and can’t expect. ... you can sit together, look at the calendar ... Keep kids active. ... exercise is a known stress-buster. ... Build some family holiday rituals, if you don’t have them already.",
+              "supports": "Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.",
+              "id": "src-hvd"
+            },
+            {
+              "title": "To grow up healthy, children need to sit less and play more",
+              "publisher": "World Health Organization (guidelines for children under 5, 24 Apr 2019)",
+              "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+              "accessed": "2026-12-01",
+              "quote": "Children 3-4 years of age should: Spend at least 180 minutes in a variety of types of physical activities at any intensity, of which at least 60 minutes is moderate- to vigorous intensity physical activity, spread throughout the day; more is better. ... Sedentary screen time should be no more than 1 hour; less is better. When sedentary, engaging in reading and storytelling with a caregiver is encouraged. ... Quality sedentary time spent in interactive non-screen-based activities with a caregiver, such as reading, storytelling, singing and puzzles, is very important for child development.",
+              "supports": "For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.",
+              "id": "src-who"
+            },
+            {
+              "title": "7 Tips to Manage Your Child’s Routine During the Holiday Season",
+              "publisher": "Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician)",
+              "url": "https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/",
+              "accessed": "2026-12-01",
+              "quote": "Routines help children know what to expect as they go through these changes. ... parents should stick to their child’s sleeping and eating patterns as much as possible. ... When you do allow them to watch, be with them and discuss the lessons taught in the special. ... It is up to parents during holiday breaks to find a substitute for the physical activity that is part of a child’s normal daycare or school curriculum. ... try to make some of those family activities and have your child help decide those activities.",
+              "supports": "Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.",
+              "id": "src-sch"
+            },
+            {
+              "title": "Hanukkah safety advice",
+              "publisher": "London Fire Brigade",
+              "url": "https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/",
+              "accessed": "2026-12-01",
+              "quote": "Place your menorah on a stable surface where it won’t topple over. ... Your matches or lighters need to be kept well away from children. ... When your menorah is lit it shouldn’t be left unattended. ... Once a candle is lit - don’t move it. ... If placing your menorah on a windowsill, make sure you keep the curtains or blinds well out of the way. ... Blow out candles before going to bed. ... Also make sure that any children stay at least 3 feet away from the hob and can’t reach the handles of any pans.",
+              "supports": "Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.",
+              "id": "src-lfb"
+            },
+            {
+              "title": "12 Tips to Keep Families Joyful this Season",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics",
+              "url": "https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx",
+              "accessed": "2026-12-01",
+              "quote": "maintaining household routines will help ward off tantrums and maintain holiday cheer. ... Cooking and preparing meals with your children can be a great way to bond over a family recipe and offer a sense of accomplishment to budding chefs. ... keep hot foods and liquids away from the counter's edge.",
+              "supports": "Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.",
+              "id": "src-aap12"
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "מיום ראשון, שבוע שלם בלי גן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-moe"
+              ],
+              "supports": "Ministry of Education: Hanukkah break for gan from Sunday 6 to Saturday 12 December 2026."
+            },
+            {
+              "slide": 3,
+              "wording_he": "בבוקר אומרים לו מה עושים היום, באותו סדר כל יום",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cmi",
+                "src-hvd",
+                "src-sch"
+              ],
+              "supports": "Child Mind Institute: add a sense of structure to the break; Harvard Health: let kids know what to expect; Seattle Children's: routines help children know what to expect."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לפחות 3 שעות תנועה לאורך היום, ולפחות שעה נמרצת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who"
+              ],
+              "supports": "WHO, ages 3 to 4: at least 180 minutes of physical activity spread through the day, at least 60 of them moderate to vigorous."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לא יותר משעה של מסך ביום, ולפעמים ביחד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who",
+                "src-sch"
+              ],
+              "supports": "WHO, ages 3 to 4: sedentary screen time no more than 1 hour; Seattle Children's: be with them when they watch."
+            },
+            {
+              "slide": 6,
+              "wording_he": "קרוב לשעה הרגילה, ואחרי יום עמוס יום שקט",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-hvd",
+                "src-cmi"
+              ],
+              "supports": "Harvard Health: within an hour of usual times; Child Mind Institute: school bedtimes, and a restful quiet day after a very active one."
+            },
+            {
+              "slide": 7,
+              "wording_he": "מערבב בקערה, בערך מטר מהמחבת, הידיות פנימה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-lfb",
+                "src-aap12"
+              ],
+              "supports": "London Fire Brigade: children at least 3 feet from the hob and away from pan handles; AAP: cooking together gives a sense of accomplishment."
+            },
+            {
+              "slide": 9,
+              "wording_he": "שמירה לערב הבא, וסיפור עם מבוגר שקרוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who"
+              ],
+              "supports": "WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview",
+                "site-photo"
+              ],
+              "supports": "Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת על מה (שבוע בלי גן בחופש חנוכה), על מי (בן 4) ומה הפחד (הוא מטפס על הקירות). ארבעה דברים קטנים, כל אחד בשקופית משלו, ובלי רשימת סיכום בסוף.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "שבוע בלי גן, ובן 4 כבר מטפס על הקירות. 🕎\nבבוקר תגידי לו מה התוכנית: בחוץ, בבית, ורגע שקט.\nלפחות 3 שעות תנועה ביום, ומסך עד שעה.\nובלילה, מיטה קרוב לשעה הרגילה.\nתשמרי את הפוסט לפעם הבאה שהוא בחופש בבית 🔖",
+            "fb_text": "מיום ראשון,\nשבוע שלם בלי גן 🕎\nולא צריך למלא לו כל שעה בפעילות.\nמה שעוזר לו, וגם לך, פשוט יותר:\n4 דברים קטנים שחוזרים כל יום,\nעד שהגן חוזר.\n\nבבוקר הוא שואל:\nמה עושים היום?\nתגידי לו כבר בארוחת הבוקר.\nשלושה דברים, באותו סדר כל יום:\nיוצאים החוצה, משחקים בבית, ורגע שקט.\nאפשר לצייר את זה על דף ולתלות במקרר.\n\nלפחות 3 שעות תנועה,\nלאורך כל היום\nבבוקר בגינה, בצהריים ריקודים בסלון,\nואחר הצהריים מחבואים במסדרון.\nולפחות שעה מתוכן, משהו שמתנשפים ממנו:\nריצה, קפיצות, תופסת.\n\nמסך עד שעה ביום,\nולפעמים את לידו\nארגון הבריאות העולמי ממליץ\nעל לא יותר משעה של מסך ביום בגיל הזה.\nוכשהפרק נגמר, עוברים למשהו אחר:\n״נגמר הפרק, ועכשיו מחבואים״\n\nגם בחופש, הולכים לישון\nבשעה הרגילה\nגם כשאין גן מחר, הוא נכנס למיטה\nקרוב לשעה הרגילה, עד שעה אחרי.\nואחרי יום עמוס עם אורחים,\nהיום שאחריו שקט ורגוע בבית.\n\nואם מטגנים לביבות\nבשבוע הזה?\nהוא מערבב בקערה ליד השולחן,\nואת מטגנת, בערך מטר ממנו.\nהידיות של המחבת פונות פנימה.\nככה הוא עוזר באמת,\nונשאר רחוק מהשמן החם.\n\nאת לא צריכה\nלהיות מדריכת קייטנה\nמספיק שהוא יודע מה בא אחרי מה,\nושיש לו איפה לפרוק אנרגיה.\nובין לבין, הוא יכול לשחק לבד,\nוגם לך מגיע לשבת רגע.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא בחופש בבית 🔖"
+          }
+        },
+        {
+          "id": "expert-3",
+          "title": "הלביבות במחבת, ובת 3 גוררת כיסא לכיריים?",
+          "angle": "דקה אחת במטבח בחופש, שנייה אחרי שנייה: הידית פנימה, הכיסא חוזר לשולחן עם משפט אחד, ותפקיד בקערה רחוק מהשמן. אחר כך איך מסדרים את המטבח לפעם הבאה, ומה עושים בכוויה קטנה, לפי שירותי כבאות והאקדמיה האמריקאית לרפואת ילדים.",
+          "target_parent": "אמהות לילדה בת 3 שבחופש חנוכה בבית רוצה להיות ליד המחבת כשמטגנים.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "practical_question",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "hook": {
+            "formula": "practical-question",
+            "gap": "Latkes are frying and a 3-year-old drags a chair to the stove: what do you do in that minute, second by second, and how is the kitchen set so she helps from a safe spot?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e3",
+            "mechanism": "honest_curiosity",
+            "slide2_move": "first_answer"
+          },
+          "structure": "one_minute",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 3-year-old Israeli girl with light brown curly hair in two small puffs, warm beige skin, hazel eyes and a round face; about 95 cm tall.",
+            "parent": "Her mother, early thirties, light brown skin, straight black hair to the shoulders, a calm warm smile.",
+            "wardrobe": "Girl: lilac sweatshirt with a small star and grey leggings, pink socks. Mother: oatmeal knit sweater and jeans with a green apron."
+          },
+          "image": {
+            "beat": "caught mid-mission, dragging a chair toward the stove",
+            "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and an open-mouthed gasp, both hands still on the back of a wooden chair; behind her, soft and small, her mother stands at the stove with a pan of latkes.",
+            "setting": "The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft grey winter daylight from the window mixed with warm kitchen light, the wall above softly lit.",
+            "wardrobe_objects": "A wooden chair in her hands; a frying pan on the stove in the soft background.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 42,
+              "surface": "plain pale cream kitchen wall"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "הלביבות במחבת\nובת 3 גוררת\nכיסא לכיריים?",
+              "body": "הדקה במטבח, ומה עושים בכל שנייה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "הדקה מתחילה",
+              "headline": "חופש חנוכה,\nומטגנים לביבות",
+              "body": "בת 3 בבית כל השבוע, והיא רוצה לעזור.\nהשמן מתחמם, והריח ממלא את הבית.\nמכבי האש באנגליה ממליצים\nעל אזור בטוח של בערך מטר\nסביב המחבת, כשמטגנים ליד ילדים.",
+              "scene": {
+                "action": "The mother pours oil into the pan at the stove while the little girl watches from the doorway, eyes shining.",
+                "setting": "The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "עשר שניות",
+              "headline": "היא גוררת כיסא\nאל הכיריים",
+              "body": "את שומעת חריקה על הרצפה.\nבלי לצעוק ובלי לקפוץ,\nקודם את מסובבת את הידית של המחבת\nפנימה, שלא תבלוט מהכיריים.",
+              "scene": {
+                "action": "The girl drags a wooden chair across the floor toward the stove; the mother calmly turns the pan handle inward.",
+                "setting": "The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "עשרים שניות",
+              "headline": "את מחזירה את הכיסא\nלשולחן",
+              "body": "בשקט, בלי מלחמה,\nלמקום שלה, בערך מטר מהמחבת.\nואומרת לה:\n> ״הכיסא שלך פה, ליד השולחן״",
+              "scene": {
+                "action": "The mother carries the chair back to the table and pats the seat, smiling at the girl.",
+                "setting": "The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "שלושים שניות",
+              "headline": "היא לא מנסה להציק,\nהיא רוצה לעזור",
+              "body": "## מה את רואה:\nהיא מושכת לך בחולצה ומבקשת לראות.\n## מה קורה לה בפנים:\nהיא רוצה להיות חלק, כמו הגדולים.",
+              "scene": {
+                "action": "At the table the girl tugs her mother's sleeve and points eagerly toward the stove.",
+                "setting": "The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "ארבעים שניות",
+              "headline": "את נותנת לה\nתפקיד משלה",
+              "body": "קערה עם בלילה, וכף גדולה,\nוהיא מערבבת ליד השולחן.\nככה הידיים שלה עסוקות,\nוהיא מרגישה **גאווה גדולה**.\nוהצלחת עם הלביבות החמות?\nנשארת בעומק השיש, רחוק מהקצה.",
+              "scene": {
+                "action": "The girl stirs batter in a big bowl at the table with both hands, proud; a plate of hot latkes sits at the back of the counter.",
+                "setting": "The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "בפעם הבאה",
+              "headline": "בפעם הבאה, מכינים\nאת המטבח מראש",
+              "body": "## מה יעזור לה:\nהכיסא שלה כבר ליד השולחן, מטר מהמחבת.\nהקערה והכף כבר מחכות לה על השולחן,\nוהידיות כבר פונות פנימה,\nעוד לפני שמדליקים את האש.",
+              "scene": {
+                "action": "Mother and daughter set up the kitchen together: the girl's chair at the table, a small bowl and spoon waiting for her, the stove still off.",
+                "setting": "The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "ואם בכל זאת היא נכוותה?",
+              "body": "## מה עושים:\nמים קרירים שזורמים על המקום,\nלפחות 10 דקות.\nבלי קרח ובלי חמאה.\nואחר כך מכסים בפלסטר נקי ויבש.",
+              "scene": {
+                "action": "The mother holds the girl's hand under gently running cool tap water, calm and close, the girl watching the water.",
+                "setting": "The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא בחופש בבית",
+              "scene": {
+                "action": "Mother and daughter eat latkes side by side at the table, the stove off, soft winter light.",
+                "setting": "The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "cta": "תשמרי את הפוסט לפעם הבאה שהיא בחופש בבית",
+          "caption": "בת 3 גוררת כיסא אל הכיריים, ובמחבת יש שמן חם.\nקודם מסובבים את הידית פנימה, ומחזירים את הכיסא לשולחן.\nמטר מהמחבת כל עוד יש שמן על האש, ותפקיד משלה בקערה.\nובכוויה קטנה: מים קרירים שזורמים, לפחות 10 דקות.\nתשמרי את הפוסט לפעם הבאה שהיא בחופש בבית",
+          "sources": [
+            {
+              "title": "Hanukkah Safety Tips",
+              "publisher": "Lancashire Fire and Rescue Service",
+              "url": "https://lancsfirerescue.org.uk/safety/celebrations/hanukkah-safety-tips",
+              "accessed": "2026-12-01",
+              "quote": "Consider creating a 3-foot “safety zone” when frying latkes to protect children. ... Ensure your pan handles do not stick out from the hob or over a naked flame.",
+              "supports": "A safety zone of about a metre around frying latkes to protect children; pan handles that do not stick out from the hob.",
+              "id": "src-lancs"
+            },
+            {
+              "title": "Hanukkah safety advice",
+              "publisher": "London Fire Brigade",
+              "url": "https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/",
+              "accessed": "2026-12-01",
+              "quote": "Place your menorah on a stable surface where it won’t topple over. ... Your matches or lighters need to be kept well away from children. ... When your menorah is lit it shouldn’t be left unattended. ... Once a candle is lit - don’t move it. ... If placing your menorah on a windowsill, make sure you keep the curtains or blinds well out of the way. ... Blow out candles before going to bed. ... Also make sure that any children stay at least 3 feet away from the hob and can’t reach the handles of any pans.",
+              "supports": "Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.",
+              "id": "src-lfb"
+            },
+            {
+              "title": "12 Tips to Keep Families Joyful this Season",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics",
+              "url": "https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx",
+              "accessed": "2026-12-01",
+              "quote": "maintaining household routines will help ward off tantrums and maintain holiday cheer. ... Cooking and preparing meals with your children can be a great way to bond over a family recipe and offer a sense of accomplishment to budding chefs. ... keep hot foods and liquids away from the counter's edge.",
+              "supports": "Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.",
+              "id": "src-aap12"
+            },
+            {
+              "title": "Hanukkah Safety Tips",
+              "publisher": "FDNY Smart (New York City Fire Department)",
+              "url": "https://fdnysmart.org/hanukkah",
+              "accessed": "2026-12-01",
+              "quote": "If you or someone else gets burned, cool the area immediately with cool, running water for at least 10 minutes. Do not use home remedies, such as ice or butter. After cooling the burn, cover it with a clean, dry, nonstick bandage",
+              "supports": "A burn is cooled under cool running water for at least 10 minutes, no ice or butter, then covered with a clean dry bandage.",
+              "id": "src-fdny"
+            },
+            {
+              "title": "To grow up healthy, children need to sit less and play more",
+              "publisher": "World Health Organization (guidelines for children under 5, 24 Apr 2019)",
+              "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+              "accessed": "2026-12-01",
+              "quote": "Children 3-4 years of age should: Spend at least 180 minutes in a variety of types of physical activities at any intensity, of which at least 60 minutes is moderate- to vigorous intensity physical activity, spread throughout the day; more is better. ... Sedentary screen time should be no more than 1 hour; less is better. When sedentary, engaging in reading and storytelling with a caregiver is encouraged. ... Quality sedentary time spent in interactive non-screen-based activities with a caregiver, such as reading, storytelling, singing and puzzles, is very important for child development.",
+              "supports": "For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.",
+              "id": "src-who"
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "אזור בטוח של בערך מטר סביב המחבת כשמטגנים ליד ילדים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-lancs"
+              ],
+              "supports": "Lancashire Fire and Rescue Service: consider creating a 3-foot safety zone when frying latkes to protect children."
+            },
+            {
+              "slide": 3,
+              "wording_he": "מסובבים את הידית של המחבת פנימה, שלא תבלוט מהכיריים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-lancs",
+                "src-lfb"
+              ],
+              "supports": "Lancashire FRS: pan handles do not stick out from the hob; London Fire Brigade: children can't reach the handles of any pans."
+            },
+            {
+              "slide": 4,
+              "wording_he": "הכיסא חוזר לשולחן, בערך מטר מהמחבת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-lfb",
+                "src-lancs"
+              ],
+              "supports": "London Fire Brigade: children stay at least 3 feet away from the hob; Lancashire FRS: a safety zone when frying."
+            },
+            {
+              "slide": 6,
+              "wording_he": "מערבבת ליד השולחן, גאווה, והצלחת החמה בעומק השיש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap12"
+              ],
+              "supports": "AAP: cooking with children offers a sense of accomplishment; keep hot foods and liquids away from the counter's edge."
+            },
+            {
+              "slide": 7,
+              "wording_he": "מכינים מראש: הכיסא ליד השולחן מטר מהמחבת, תפקיד משלה, ידיות פנימה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-lfb",
+                "src-lancs",
+                "src-aap12"
+              ],
+              "supports": "London Fire Brigade: 3 feet from the hob and handles out of reach; Lancashire FRS: handles not sticking out, a safety zone; AAP: cooking together."
+            },
+            {
+              "slide": 8,
+              "wording_he": "מים קרירים שזורמים לפחות 10 דקות, בלי קרח וחמאה, פלסטר נקי ויבש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-fdny"
+              ],
+              "supports": "FDNY: cool running water for at least 10 minutes, no ice or butter, then a clean dry nonstick bandage."
+            },
+            {
+              "slide": 9,
+              "wording_he": "שמירה לערב הבא, וסיפור עם מבוגר שקרוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-who"
+              ],
+              "supports": "WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview",
+                "site-photo"
+              ],
+              "supports": "Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name."
+            }
+          ],
+          "conversion_rationale": "הכריכה נשארה: היא כבר אומרת בשלוש שורות על מה מדובר (טיגון לביבות), על מי (בת 3) ומה הפחד (כיסא ליד הכיריים). בפנים, שנייה אחרי שנייה מה עושים, ומה מכינים מראש לפעם הבאה.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "בת 3 גוררת כיסא אל הכיריים, ובמחבת יש שמן חם. 🕎\nקודם מסובבים את הידית פנימה, ומחזירים את הכיסא לשולחן.\nמטר מהמחבת כל עוד יש שמן על האש, ותפקיד משלה בקערה.\nובכוויה קטנה: מים קרירים שזורמים, לפחות 10 דקות.\nתשמרי את הפוסט לפעם הבאה שהיא בחופש בבית 🔖",
+            "fb_text": "חופש חנוכה,\nומטגנים לביבות 🕎\nבת 3 בבית כל השבוע, והיא רוצה לעזור.\nהשמן מתחמם, והריח ממלא את הבית.\nמכבי האש באנגליה ממליצים\nעל אזור בטוח של בערך מטר\nסביב המחבת, כשמטגנים ליד ילדים.\n\nהיא גוררת כיסא\nאל הכיריים\nאת שומעת חריקה על הרצפה.\nבלי לצעוק ובלי לקפוץ,\nקודם את מסובבת את הידית של המחבת\nפנימה, שלא תבלוט מהכיריים.\n\nאת מחזירה את הכיסא\nלשולחן\nבשקט, בלי מלחמה,\nלמקום שלה, בערך מטר מהמחבת.\nואומרת לה:\n״הכיסא שלך פה, ליד השולחן״\n\nהיא לא מנסה להציק,\nהיא רוצה לעזור\nמה את רואה:\nהיא מושכת לך בחולצה ומבקשת לראות.\nמה קורה לה בפנים:\nהיא רוצה להיות חלק, כמו הגדולים.\n\nאת נותנת לה\nתפקיד משלה\nקערה עם בלילה, וכף גדולה,\nוהיא מערבבת ליד השולחן.\nככה הידיים שלה עסוקות,\nוהיא מרגישה גאווה גדולה.\nוהצלחת עם הלביבות החמות?\nנשארת בעומק השיש, רחוק מהקצה.\n\nבפעם הבאה, מכינים\nאת המטבח מראש\nמה יעזור לה:\nהכיסא שלה כבר ליד השולחן, מטר מהמחבת.\nהקערה והכף כבר מחכות לה על השולחן,\nוהידיות כבר פונות פנימה,\nעוד לפני שמדליקים את האש.\n\nואם בכל זאת היא נכוותה?\nמה עושים:\nמים קרירים שזורמים על המקום,\nלפחות 10 דקות.\nבלי קרח ובלי חמאה.\nואחר כך מכסים בפלסטר נקי ויבש.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא בחופש בבית 🔖"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "order": [
+    "slide-01",
+    "slide-02",
+    "slide-03",
+    "slide-04",
+    "slide-05",
+    "slide-06",
+    "slide-07",
+    "slide-08",
+    "slide-09"
+  ],
+  "story": true,
+  "reference_job": "slide-01",
+  "backend": "openai",
+  "max_replacements_per_job": 2,
+  "jobs": {
+    "slide-01": {
+      "mode": "generate",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Characters, identical on every slide: A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall. His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her. Wardrobe: Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt.\n\nScene: The boy faces the viewer and looks straight into the camera with huge pleading puppy eyes, raised eyebrows and a dramatic pout, chin resting on his folded arms; behind him, soft and small, his mother sits on the sofa with a laptop. Setting: The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall.\n\nCover image, composed like an animated film poster: the child is the subject and FACES THE VIEWER, head and shoulders or waist up, the face large in the frame, eyes looking straight into the camera. One big, exaggerated, instantly readable expression that fits the emotional beat (for example huge wide eyes with raised eyebrows, a dramatic pout with puffed cheeks, an open-mouthed gasp, a jaw-dropped stare, a giant grin). The whole face is visible: never from behind, never in profile, never hidden by hair, hands or objects. A parent may appear only small or soft in the background. This cover framing overrides any wider framing asked for elsewhere in this prompt.\n\nEmotional beat: pleading puppy eyes, he just wants her\n\nCamera: Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame. Lighting: Soft midday light from the balcony door, the wall above him calm.\n\nWardrobe and objects in this scene: Toys scattered on the rug in the soft background.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, staged stock-photo poses and any uncanny or distorted hands or faces. The exaggeration is in the expression, the way an animated film exaggerates, never in broken anatomy.\n\nComposition: vertical 4:5. Reserve the top 42% of the frame as clean, quiet negative space (plain pale living room wall) for editable Hebrew typography, and keep every face, hand and important object out of that zone. That zone is light and warm (cream, soft beige or a pale sky), never dark, blue, grey or saturated, so dark type reads at high contrast; in an evening or night scene a warm lamp lights that wall.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge."
+      },
+      "refs": [],
+      "purpose": "slide 1 · cover · pleading puppy eyes, he just wants her",
+      "text_zone": {
+        "edge": "top",
+        "percent": 42,
+        "surface": "plain pale living room wall"
+      },
+      "estimated_cost_usd": 0.0165
+    },
+    "slide-02": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall. His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her. Wardrobe: Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt.\n\nScene: The boy tugs at his mother's sleeve while she sits on the sofa with a laptop, giving him a tired but kind look. Setting: The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 2 · beat · The boy tugs at his mother's sleeve while she sits on the sofa with a laptop, giving him a",
+      "estimated_cost_usd": 0.0274
+    },
+    "slide-03": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall. His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her. Wardrobe: Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt.\n\nScene: Mother and son sit at the breakfast table drawing a simple picture plan of the day together. Setting: The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 3 · beat · Mother and son sit at the breakfast table drawing a simple picture plan of the day togethe",
+      "estimated_cost_usd": 0.0274
+    },
+    "slide-04": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall. His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her. Wardrobe: Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt.\n\nScene: The boy hands the tablet back to his mother and grabs his coat by the door, both smiling. Setting: The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 4 · beat · The boy hands the tablet back to his mother and grabs his coat by the door, both smiling.",
+      "estimated_cost_usd": 0.0274
+    },
+    "slide-05": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall. His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her. Wardrobe: Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt.\n\nScene: The boy races his mother across the playground, both laughing, leaves flying. Setting: The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 5 · beat · The boy races his mother across the playground, both laughing, leaves flying.",
+      "estimated_cost_usd": 0.0274
+    },
+    "slide-06": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall. His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her. Wardrobe: Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt.\n\nScene: The boy yawns in bed under his duvet while his mother turns off the big light and leaves a small night lamp on. Setting: The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 6 · beat · The boy yawns in bed under his duvet while his mother turns off the big light and leaves a",
+      "estimated_cost_usd": 0.0274
+    },
+    "slide-07": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall. His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her. Wardrobe: Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt.\n\nScene: The boy plays alone with toy cars on the rug while his mother cooks nearby in the open kitchen, glancing at him with a smile. Setting: The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 7 · beat · The boy plays alone with toy cars on the rug while his mother cooks nearby in the open kit",
+      "estimated_cost_usd": 0.0275
+    },
+    "slide-08": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall. His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her. Wardrobe: Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt.\n\nScene: The boy builds a train track on the rug next to his mother, who sits on the floor with him, both relaxed. Setting: The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 8 · turn · The boy builds a train track on the rug next to his mother, who sits on the floor with him",
+      "estimated_cost_usd": 0.0274
+    },
+    "slide-09": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli boy with straight sandy hair in a bowl cut, fair skin, round brown eyes and a small chin dimple; about 103 cm tall. His mother, late thirties, light olive skin, short dark pixie cut, brown eyes, a laptop often open beside her. Wardrobe: Boy: striped navy and white long-sleeved top and red trousers. Mother: grey cotton sweatshirt.\n\nScene: The boy sleeps peacefully, a toy train on his bedside, his mother closing the door softly. Setting: The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 9 · story_cta · The boy sleeps peacefully, a toy train on his bedside, his mother closing the door softly.",
+      "estimated_cost_usd": 0.0274
+    }
+  }
+}

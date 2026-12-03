@@ -1,1069 +1,1072 @@
-# קרוסלות לבוקר 2026-12-03 · מוותר מהר כשמשהו קשה · קשה לו להגיד סליחה
+# קרוסלות לבוקר 2026-12-03 · שבוע חופש בבית בלי גן
 
 <div dir="rtl" lang="he" style="direction:rtl;text-align:right">
 
-**למה הנושא הזה:** הנושא נקבע בתוכנית השבועית (חריץ 4 מתוך 7) ולא היה בשימוש בשבוע הזה. אפשר לכתוב עליו מעשית: קראתי היום עמודים של ZERO TO THREE ושל מכון מיינד לילדים עם צעדים ברורים לילד שנתקע, ובקטלוג יש ספר על התמדה לגילאי 4 עד 8 (בדקתי באתר היום), רק לשימוש פנימי. לא נאמרת עובדה עונתית או תאריך בלוח השנה. / הנושא נקבע בתוכנית השבועית (חריץ 4 מתוך 7) ולא היה בשימוש בשבוע הזה. אפשר לכתוב עליו מעשית: קראתי היום שני עמודים של האקדמיה האמריקאית לרפואת ילדים על סליחה אחרי הבנה ולא בפקודה, ובקטלוג יש ספר על אמפתיה וטוב לב לגילאי 4 עד 8 (בדקתי באתר היום), רק לשימוש פנימי. לא נאמרת עובדה עונתית או תאריך בלוח השנה.
+**למה הנושא הזה:** יום חמישי 03/12/2026, שלושה ימים לפני החופש: לפי חוזר מנכ"ל משרד החינוך (לוח החופשות תשפ"ז, נקרא היום) גני הילדים ובתי הספר בחופשת חנוכה מיום ראשון 06/12/2026 עד שבת 12/12/2026, והלימודים חוזרים ב13/12/2026. זו הזדמנות ה RTM ״חופשת חנוכה בגנים ובבתי הספר״. כל אופציה מלמדת סדר יום פשוט, תנועה ומסך לפי ארגון הבריאות העולמי, שינה קרוב לשעה הרגילה, ובישול ביחד במרחק בטוח מהמחבת (שירותי כבאות).
 
-**סטטוס קול:** קול מכויל. נכתב בקול המכויל של ירין, לפי 40 תיקונים מעמוד הסקירה.
+**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין בעמוד הסקירה (44 דוגמאות). נכתב כמו שורות ה after: משפטים קצרים, משפט להגיד בכרטיס, ובכל שקופית דבר אחד לעשות.
 
 בוחרים אפשרות ואומרים לקלוד למשל `produce kid-2`. אין יצירת תמונות בתשלום לפני בחירה ואישור.
 
-## הילד מספר להורים
+## הילד מספר לאמא
 
-### kid-1 · אמא ואבא, 5 דברים שיעזרו לי לא לוותר
+### kid-2 · אמא, שבוע בלי גן, ובערב אני מתפוצצת על שטויות: 3 בקשות
 
-- **על מי:** אלון (בן), לשני ההורים
-- **זווית:** אלון, בן 5, רוצה לזרוק הכל כשהמגדל נופל שוב. הוא מבקש מההורים חמישה דברים: להגיד שהם רואים שקשה, לחלק לחלק קטן, הפסקה של חיבוק וספר ואז לחזור, לשאול מה עוד אפשר לנסות בלי לבנות במקומו, ומילה על המאמץ ולא רק על התוצאה. בסוף: לדבר אחרי שנרגע על מה ננסה מחר.
-- **למי:** הורים לילד בן 4 עד 7 שזורק משימה ברגע הראשון שקשה לו.
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 4 כותבת לאמא לפני שבוע החופש: תוכנית קטנה בכל בוקר, לצאת החוצה גם כשקר, מסך קצר ולפעמים ביחד, לביבות ביחד במרחק, יום שקט אחרי יום עמוס ושינה בשעה של הגן.
+- **למי:** אמא לילדה בת 3 עד 5 שחוששת משבוע שלם בבית בלי גן.
 - **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-numbered-ask
-- **מילת קוד:** ויתור
-- **למה זה עשוי להמיר:** רשימה קצרה של חמישה דברים, כל אחד בצורה אחרת, לרגע שהמגדל נופל. הכריכה שומרת על הבקשה הישירה מאמא ואבא.
+- **פתיח:** child-letter
+- **נושא:** שבוע חופש בבית בלי גן (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי כותבת ולמי (הילדה לאמא), על מה (שבוע בלי גן בחופש חנוכה) ומה הפחד (בערב היא מתפוצצת על שטויות). כל בקשה במכתב היא משהו לעשות כבר ביום ראשון.
 
-- **מבנה:** רשימה קצרה · 9 שקופיות
+- **מבנה:** מכתב · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא ואבא**  
-**5 דברים שיעזרו לי**  
-**לא לוותר**  
-כשקשה לי, ואני רוצה לזרוק הכל  
+**אמא, שבוע בלי גן**  
+**ובערב אני**  
+**מתפוצצת על שטויות**  
+כתבתי לך 3 בקשות לחופש חנוכה  
 
 #### שקופית 2 · סיפור
 
-**המגדל נפל, שוב**  
-בניתי אותו גבוה, כמעט עד השולחן.  
-ואז קובייה אחת זזה, והכל נפל.  
-אני בועט בקוביות וצועק ״אני לא יכול!״  
-אבל בפנים אני **רוצה** להצליח.  
+**אמא שלי,**  
+מיום ראשון אין גן, שבוע שלם של חנוכה.  
+אני שמחה, באמת.  
+אבל בגן אני יודעת מה בא אחרי מה,  
+ובבית אני פשוט לא יודעת מה עכשיו.  
+אז כתבתי לך **3 בקשות**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy kicks at a pile of fallen wooden blocks on the rug with an angry, teary face, while his parents look up from the sofa. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl lies on her tummy on the rug drawing with crayons on a big sheet of paper, her mother on the sofa behind her. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 3 · סיפור · 1: לראות שקשה לי
+#### שקופית 3 · סיפור
 
-**קודם, תגידו שאתם רואים**  
-כשאומרים לי ״זה קל, נו״,  
-אני רק כועס יותר.  
-כשאתם אומרים ״אני רואה שזה קשה לך״,  
-משהו בי נרגע, ואני מוכן **לשמוע**.  
+*בקשה ראשונה:*  
+כל בוקר, תספרי לי מה התוכנית.  
+לא משהו גדול, פשוט מה אחרי מה:  
+ארוחת בוקר, גינה, צהריים ומנוחה.  
+אפשר לצייר את זה על דף,  
+ואני אסמן מה כבר עשינו.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* His mother sits down on the rug next to the boy and puts a gentle hand on his back, looking at the fallen blocks with him. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* Mother and daughter kneel by the fridge sticking up a simple drawn plan of little pictures, the girl ticking one with a crayon. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 4 · סיפור · 2: חלק קטן
+#### שקופית 4 · סיפור
 
-**רק את השורה הראשונה**  
-לא כל המגדל.  
-רק שלוש קוביות.  
-ואז עוד שלוש.  
-פתאום זה **אפשרי**.  
+*בקשה שנייה:*  
+תוציאי אותי החוצה, גם כשקר.  
+אני צריכה לרוץ, לקפוץ ולטפס.  
+כי כשאני יושבת כל היום בבית,  
+בערב אני מתפוצצת על שטויות.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy carefully stacks just three wooden blocks on the rug, his tongue out in concentration, his father kneeling beside him. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl in a warm coat climbs the playground ladder, her mother below cheering her on. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור · 3: הפסקה של חיבוק
+#### שקופית 5 · סיפור
 
-**מה עושים כשאני מתפוצץ?**  
-אני כבר זורק, צועק, בוכה.  
-*מה יעזור לי:*  
-הפסקה קטנה. חיבוק על הספה, ספר אחד,  
-ואחר כך חוזרים לקוביות **עם כוח חדש**.  
+*בקשה שלישית:*  
+כשאני מבקשת מסך,  
+תגידי לי מראש שזה רק קצת.  
+ולפעמים, תשבי לראות איתי  
+ותשאלי אותי מה קרה בפרק.  
+ואז זה לא רק מסך, זה **ביחד**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy snuggles between his parents on the sofa looking at a picture book together, the blocks waiting on the rug. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* Mother and daughter sit close on the sofa watching a tablet together, the girl explaining something with big hand gestures. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור · 4: לאמן, לא לבנות
+#### שקופית 6 · סיפור
 
-**אל תבנו במקומי**  
-כשאתם בונים לי, זה כבר לא שלי.  
-*מה יעזור לי לשמוע:*  
-▪ ״מה עוד אפשר לנסות, אלון?״  
-ואולי להראות לי דרך **אחת**,  
-ולתת לי להמשיך לבד.  
+ויש לי עוד רעיון.  
+אולי נכין לביבות ביחד?  
+אני אערבב בקערה ליד השולחן,  
+ואת תטגני, רחוק ממני.  
+ואז אני אגיש לכולם  
+ואגיד ״אני הכנתי!״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* His father points at a wide flat block as the base while the boy places it himself, his father's hands resting on his knees. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl stirs a big bowl of batter at the far end of the kitchen table while her mother fries at the stove across the room. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 7 · סיפור · 5: מילה על הניסיון
+#### שקופית 7 · סיפור
 
-**״ניסית שוב ושוב״**  
-*מה אתם רואים:*  
-מגדל עקום, שעוד לא גמור.  
-*מה קורה לי בפנים:*  
-אני מחכה לשמוע שראיתם **שניסיתי**.  
-לא רק ״איזה יפה יצא״.  
+ואם היה לנו יום עמוס עם אורחים,  
+תני לי למחרת יום רגוע בבית.  
+בלי לרוץ לשום מקום,  
+רק פיג׳מה, קוביות ואת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy stands proudly next to a crooked half-built block tower while both parents give him a warm thumbs up. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl in pyjamas builds a block tower on the rug while her mother sits beside her, a quiet slow morning. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · פנייה להורים
+#### שקופית 8 · סיפור
 
-**אני לא מוותר, קשה לי**  
-ואחרי שנרגעתי, תשאלו אותי  
-מה היה הכי קשה, ומה ננסה מחר.  
-ככה אני חוזר לקוביות,  
-ולא **בורח** מהן.  
+ובלילה, תשכיבי אותי בשעה של הגן,  
+עם אותו סיפור, ואת לידי.  
+ככה אני יודעת שגם בחופש  
+הכול בסדר אצלנו.  
+**אוהבת, הבת שלך**  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* In pyjamas, the boy talks with his mother on his bed in the evening, both looking at the block tower on the floor. The boy's small Israeli bedroom in the evening: a low bed, a block tower on the floor, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother reads a picture book to the girl tucked in bed, a small night lamp glowing. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם הרצון לוותר**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "ויתור"  
-ואשלח לכם קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא בחופש בבית  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy and his parents admire a tall finished block tower together on the rug, the boy beaming. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sleeps hugging a soft bunny, her drawing of the week taped on the wall by her bed, the room calm. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** אמא ואבא 5 דברים שיעזרו לי לא לוותר ← המגדל נפל, שוב ← קודם, תגידו שאתם רואים ← רק את השורה הראשונה ← מה עושים כשאני מתפוצץ? ← אל תבנו במקומי ← ״ניסית שוב ושוב״ ← אני לא מוותר, קשה לי ← אפשר גם לעזור להם עם הרצון לוותר בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** אמא, שבוע בלי גן ובערב אני מתפוצצת על שטויות ← אמא שלי, ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, כשהמגדל נופל שוב, אני רוצה לזרוק הכל.  
-תגידו שאתם רואים שקשה לי, ותחלקו לי לחלק קטן.  
-תנו לי הפסקה של חיבוק, ואל תבנו במקומי.  
-ותגידו לי שראיתם שניסיתי, לא רק מה יצא.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הרצון לוותר בעזרת ספר מותאם אישית.  
-תכתבו "ויתור" ואשלח לכם קישור להכנת הספר  
+אמא, שבוע בלי גן, ובערב אני מתפוצצת על כל שטות.  
+כל בוקר תספרי לי מה התוכנית, ותוציאי אותי לרוץ בחוץ.  
+כשאני מבקשת מסך, תגידי לי שזה רק קצת, ולפעמים תשבי איתי.  
+ובלילה, אותה שעה כמו בגן, ואותו סיפור.  
+תשמרי את הפוסט לפעם הבאה שהיא בחופש בבית  
 
-**CTA:** אפשר גם לעזור להם עם הרצון לוותר בעזרת ספר מותאם אישית.
-תכתבו "ויתור" ואשלח לכם קישור להכנת הספר
+**CTA:** תשמרי את הפוסט לפעם הבאה שהיא בחופש בבית
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Parenting Strategies for a Child Who is Easily Frustrated](https://zerotothree.org/resource/parenting-strategies-for-a-child-who-is-easily-frustrated) · ZERO TO THREE (page dated 22 Feb 2010): Acknowledge how hard it is, coach instead of doing it for the child, suggest or show a strategy, break the challenge into parts, offer a break with a hug and return with new energy.
-- [How to Help Kids Learn to Fail](https://childmind.org/article/how-to-help-kids-learn-to-fail/) · Child Mind Institute (last reviewed or updated 6 May 2025): Name the frustration first, give time to feel it, and when the child is ready talk about what to do differently next time.
-- [How to Support Young Kids Who Are Struggling in School](https://childmind.org/article/how-to-support-young-children-who-are-struggling-in-school/) · Child Mind Institute (last reviewed or updated 7 Nov 2025, Rae Jacobson): Short bursts of difficult work build resilience, and praising effort rather than results makes trying feel safer. The page is about school; applied here to any hard task at home.
-- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 24 Apr 2025): Reading together about feelings helps children recognise their own and understand others'. Used only as support for reading stories about a hard moment; no promise of a result.
+- [מהלך שנת הלימודים תשפ"ז, לוח החופשות והחגים](https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362) · משרד החינוך, חוזר מנכ"ל: Gan and school are closed for Hanukkah from Sunday 6 December to Saturday 12 December 2026, a week without gan.
+- [24 Ways to Make the Holidays Kid-Friendly](https://childmind.org/article/how-to-make-holidays-kid-friendly/) · Child Mind Institute: Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.
+- [7 ways to prevent holiday stress, for your children](https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809) · Harvard Health Publishing (Claire McCarthy, MD, pediatrician): Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+- [7 Tips to Manage Your Child’s Routine During the Holiday Season](https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/) · Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician): Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.
+- [12 Tips to Keep Families Joyful this Season](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx) · HealthyChildren.org, American Academy of Pediatrics: Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [Comfort & Joy: Tips to Reduce Family Stress & Support Kids’ Mental Health](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Comfort-and-Joy-Family-Tips-for-Enjoying-the-Winter-Holidays.aspx) · HealthyChildren.org, American Academy of Pediatrics: Sleep and naps over the holiday, the same bedtime story as an anchor, missed naps can bring meltdowns, telling the child what the holiday means.
 
 **טענות**
 
-- שקופית 1 · 5 דברים שיעזרו לי לא לוותר · sourced_fact · ZERO TO THREE: strategies for a child who is easily frustrated; Child Mind Institute: managing frustration without blowing up or giving up is an essential skill. The five things are the slides below.
-- שקופית 3 · אני רואה שזה קשה לך · sourced_fact · ZERO TO THREE: when your child falls apart, let her know you appreciate how hard it can be; Child Mind Institute: let them know you see how frustrated they are.
-- שקופית 4 · רק שלוש קוביות, ואז עוד שלוש · sourced_fact · ZERO TO THREE: break the challenge into manageable parts; Child Mind Institute: small bursts of difficult work.
-- שקופית 5 · הפסקה, חיבוק וספר, וחוזרים עם כוח חדש · sourced_fact · ZERO TO THREE: offer time away from the frustrating task for a hug or a cozy snuggle with a book, then return to the challenge with new energy.
-- שקופית 6 · ״מה עוד אפשר לנסות?״ ודרך אחת, בלי לבנות במקומי · sourced_fact · ZERO TO THREE: become her coach, help your child think through solutions without doing the work for her; suggest or demonstrate strategies.
-- שקופית 7 · ראיתי שניסית, לא רק איזה יפה · sourced_fact · Child Mind Institute: praising your child's efforts instead of focusing on results helps them feel more comfortable trying things.
-- שקופית 8 · אחרי שנרגעתי, מה היה קשה ומה ננסה מחר · sourced_fact · Child Mind Institute: when your kid is ready, talk about what went wrong and what they could do next time.
-- שקופית 9 · לקרוא יחד על רגשות עוזר לזהות אותם · sourced_fact · AAP: reading books together about common feelings can help children recognize their own emotions and develop empathy. Applied to a hard moment; no promise of a result.
-- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 2 · מיום ראשון אין גן, שבוע שלם של חנוכה · sourced_fact · Ministry of Education: Hanukkah break for gan and schools from Sunday 6 to Saturday 12 December 2026.
+- שקופית 3 · כל בוקר מספרים מה התוכנית, ומציירים אותה על דף · sourced_fact · Child Mind Institute: add a sense of structure to the break; Harvard Health: let kids know what to expect, look at the calendar together.
+- שקופית 4 · לצאת החוצה ולרוץ, גם כשקר · sourced_fact · WHO: at least 180 minutes of physical activity a day for ages 3 to 4; Harvard Health: keep kids active; Seattle Children's: find a substitute for gan's physical activity. Exploding over small things in the evening is this girl's imagined voice.
+- שקופית 5 · מסך רק קצת, ולפעמים לראות ביחד ולשאול מה קרה · sourced_fact · WHO: screen time no more than 1 hour; Seattle Children's: be with them and discuss what they watch.
+- שקופית 6 · להכין לביבות ביחד, אני בקערה ואת רחוק ממני · sourced_fact · AAP: cooking with children gives a sense of accomplishment; London Fire Brigade: children at least 3 feet from the hob.
+- שקופית 7 · אחרי יום עמוס עם אורחים, יום רגוע בבית · sourced_fact · Child Mind Institute: if one day is very active with company, make the next day restful and quiet.
+- שקופית 8 · בלילה, השעה של הגן ואותו סיפור · sourced_fact · Child Mind Institute: stick with school bedtimes; AAP: the same bedtime story as an anchor.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
 
 </details>
 
-### kid-2 · 17:40, אני זורקת את הפאזל
+### kid-3 · אני לא נתלה עלייך כדי להציק לך, אני אבוד בלי הגן
 
-- **על מי:** טליה (בת), לאמא
-- **זווית:** טליה, בת 5, מאטה לאמא את הדקה של 17:40: חלק אחד לא נכנס, ״אני לא יכולה!״, החלקים עפים, ואז אמא מתיישבת לידה בלי לסדר ובלי לכעוס, אומרת ״זה מרגיז״, נותנת חיבוק ושואלת מה עוד אפשר לנסות. בערב: להתחיל מהפינות, ולדבר אחרי שנרגעה על מה ננסה אחרת.
-- **למי:** אמהות לילדה בת 4 עד 6 שזורקת פאזל או משחק ברגע שהחלק לא נכנס.
+- **על מי:** (בן), לאמא
+- **זווית:** ילד בן 4 עונה לאמא על מה שהיא חושבת בשבוע החופש: הוא צריך תוכנית, מסך עד שעה, לצאת לרוץ, שינה בזמן, ולא שתמלא לו כל רגע.
+- **למי:** אמא לילד בן 3 עד 5 שנתלה עליה כל חמש דקות כשאין גן.
 - **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** moment-time
-- **נושא:** מוותר מהר כשמשהו קשה (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** דקה אחת מואטת מראה לאמא מה קורה בתוך הילדה רגע לפני שהפאזל עף, ומה מחזיר אותה. הכריכה שומרת על השעה והפאזל.
+- **פתיח:** child-not-because
+- **נושא:** שבוע חופש בבית בלי גן (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדבר ולמי (הילד לאמא, ״עלייך״) ועל מה (שבוע בלי גן), והופכת את ה״נתלה עליי כל היום״ לבקשה לסדר. כל תשובה נותנת לאמא דבר אחד לשבוע הקרוב.
 
-- **מבנה:** דקה אחת · 10 שקופיות
+- **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**17:40**  
-**אני זורקת**  
-**את הפאזל**  
-דקה אחת מול הפאזל, מבפנים  
+**אני לא נתלה עלייך**  
+**כדי להציק לך,**  
+**אני אבוד בלי הגן**  
+ומה עוזר לי בשבוע של חופש חנוכה  
 
-#### שקופית 2 · סיפור · קודם
+#### שקופית 2 · סיפור
 
-**פאזל של חמישים חלקים**  
-קיבלתי אותו מסבתא, עם חד קרן.  
-ישבתי על השטיח הרבה זמן,  
-וכבר יש לי את הקרן ואת **הזנב**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl kneels on the rug over a half-finished jigsaw puzzle of a unicorn, proudly pressing a piece into place. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · הדקה מתחילה
-
-**חלק אחד לא נכנס**  
-אני מסובבת אותו, לוחצת, מסובבת שוב.  
-הוא לא נכנס.  
-הפנים שלי מתחממות,  
-והידיים **לוחצות** חזק מדי.  
+**שבוע בלי גן,**  
+**רק את ואני**  
+אני רואה איך את מסתכלת עליי  
+כשאני נתלה עלייך כל חמש דקות.  
+את עייפה, ואני מבין.  
+אבל אני לא מציק בשביל להציק.  
+בלי הגן, אני פשוט לא יודע מה עושים.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl presses a puzzle piece hard with both thumbs, her face red and scrunched, her braids swinging. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy tugs at his mother's sleeve while she sits on the sofa with a laptop, giving him a tired but kind look. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 4 · סיפור · עשר שניות
+#### שקופית 3 · סיפור
 
-**״אני לא יכולה!״**  
-אני צועקת את זה לכל הבית.  
-*מה את רואה:*  
-ילדה שמוותרת.  
-*מה קורה לי בפנים:*  
-אני רוצה כל כך להצליח, שזה **כואב**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl shouts with her fists clenched and her head thrown back, the puzzle in front of her. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · עשרים שניות
-
-**אני זורקת את הפאזל**  
-החלקים עפים על השטיח.  
-אני בוכה, ואת באה מהמטבח.  
-אני מחכה שתגידי ״לא זורקים!״  
-או שתסדרי **במקומי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* Puzzle pieces fly across the rug as the girl sweeps them away in tears, her mother appearing in the kitchen doorway. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · שלושים שניות
-
-**ואת מתיישבת לידי**  
-את לא מסדרת ולא כועסת.  
-את רק אומרת:  
-▪ ״טליה, החלק לא נכנס, וזה מרגיז.״  
-ואני מרגישה שמישהו **מבין**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* Her mother sits down on the rug beside the girl among the scattered pieces, calm, one arm around her. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ארבעים שניות
-
-**חיבוק, ואז שוב**  
-אני נשענת עלייך רגע, בלי פאזל.  
-ואחר כך את שואלת:  
-״מה עוד אפשר לנסות?״  
-ואני **מסובבת** את החלק לצד השני.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl leans against her mother for a hug, then turns a puzzle piece around in her fingers, curious again. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · חמישים שניות
-
-**הוא נכנס!**  
-אני צועקת שוב, אבל הפעם משמחה.  
-ואת לא אומרת ״איזה פאזל יפה״.  
-את אומרת ״ניסית שוב ושוב.״  
-ואני **גאה** בעצמי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl throws her arms up in joy as the piece clicks into place, her mother smiling and clapping softly beside her. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · סיפור · בערב
-
-**מה יעזור לי מחר**  
+**״הוא ישתעמם בלי הגן״**  
+החופש לא משעמם לי.  
+מה שקשה לי זה יום בלי סדר.  
 *מה יעזור לי:*  
-להתחיל רק מהפינות, חלק קטן כל פעם.  
-ואחרי שנרגעתי, לדבר על מה היה קשה,  
-ומה ננסה **אחרת** בפעם הבאה.  
+שתגידי לי כבר בבוקר מה התוכנית,  
+ואז אני יודע מה מחכה לי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* In pyjamas, the girl and her mother sit on the sofa sorting the corner pieces of the puzzle into a small bowl, relaxed. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* Mother and son sit at the breakfast table drawing a simple picture plan of the day together. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור
+
+**״קצת מסך לא יזיק לו״**  
+קצת זה באמת בסדר.  
+אבל אחרי הרבה מסך, קשה לי לקום.  
+*מה יעזור לי:*  
+▪ ״עד שעה של מסך, ואז יוצאים החוצה״  
+ואז באמת יוצאים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy hands the tablet back to his mother and grabs his coat by the door, both smiling. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור
+
+**״הוא צריך להירגע בבית״**  
+אני דווקא נרגע אחרי שרצתי בחוץ.  
+*מה יעזור לי:*  
+לצאת החוצה כל יום, גם לקצת זמן,  
+ולרוץ, לקפוץ ולטפס כמה שיותר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy races his mother across the playground, both laughing, leaves flying. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור
+
+**״זה חופש, שיישן מאוחר״**  
+אני נרדם מאוחר, אבל קם מוקדם כרגיל.  
+ואז כל היום אני עייף ועצבני.  
+*מה יעזור לי:*  
+ללכת לישון קרוב לשעה של הגן,  
+לא יותר משעה אחרי.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy yawns in bed under his duvet while his mother turns off the big light and leaves a small night lamp on. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+**״אני צריכה למלא לו**  
+**כל רגע ביום״**  
+לא צריך, אני גם אוהב לשחק לבד.  
+רק תהיי קרובה, במטבח או על הספה,  
+ותני לי לבחור דבר אחד  
+שנעשה ביחד היום.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy plays alone with toy cars on the rug while his mother cooks nearby in the open kitchen, glancing at him with a smile. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**אמא, אני לא מחפש**  
+**עוד משחק**  
+אני מחפש לדעת מה עכשיו, ושאת קרובה.  
+כשיש לי את שני הדברים האלה,  
+אני כבר פחות נתלה עלייך,  
+ויותר **משחק לידך**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy builds a train track on the rug next to his mother, who sits on the floor with him, both relaxed. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא בחופש בבית  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps peacefully, a toy train on his bedside, his mother closing the door softly. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אני לא נתלה עלייך כדי להציק לך, אני אבוד בלי הגן ← שבוע בלי גן, רק את ואני ← ״הוא ישתעמם בלי הגן״ ← ״קצת מסך לא יזיק לו״ ← ״הוא צריך להירגע בבית״ ← ״זה חופש, שיישן מאוחר״ ← ״אני צריכה למלא לו כל רגע ביום״ ← אמא, אני לא מחפש עוד משחק ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, אני לא נתלה עלייך כדי להציק. בלי הגן אני פשוט אבוד.  
+אני לא יודע מה עושים היום.  
+תגידי לי בבוקר מה התוכנית, ותוציאי אותי לרוץ כל יום.  
+עד שעה של מסך, ובלילה מיטה קרוב לשעה של הגן.  
+תשמרי את הפוסט לפעם הבאה שהוא בחופש בבית  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שהוא בחופש בבית
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [24 Ways to Make the Holidays Kid-Friendly](https://childmind.org/article/how-to-make-holidays-kid-friendly/) · Child Mind Institute: Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.
+- [7 Tips to Manage Your Child’s Routine During the Holiday Season](https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/) · Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician): Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+- [7 ways to prevent holiday stress, for your children](https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809) · Harvard Health Publishing (Claire McCarthy, MD, pediatrician): Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.
+
+**טענות**
+
+- שקופית 3 · בבוקר אומרים לו מה התוכנית של היום · sourced_fact · Child Mind Institute: add a sense of structure to the break; Seattle Children's: routines help children know what to expect.
+- שקופית 4 · עד שעה של מסך, ואז יוצאים · sourced_fact · WHO, ages 3 to 4: sedentary screen time no more than 1 hour, less is better.
+- שקופית 5 · לצאת החוצה כל יום ולרוץ, נרגע אחרי שרץ · sourced_fact · WHO: at least 180 minutes of physical activity a day for ages 3 to 4; Harvard Health: keep kids active, exercise is a known stress-buster.
+- שקופית 6 · לישון קרוב לשעה של הגן, לא יותר משעה אחרי · sourced_fact · Child Mind Institute: stick with school bedtimes as much as possible; Harvard Health: within an hour of usual times.
+- שקופית 7 · תני לי לבחור דבר אחד שנעשה ביחד · sourced_fact · Seattle Children's: make some activities family activities and have your child help decide them. Playing alone near mom is this boy's imagined voice.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
+
+</details>
+
+### kid-5 · 15:00, אין גן, ואני מבקש עוד מסך ולא זז מהספה
+
+- **על מי:** (בן), לאמא
+- **זווית:** יום אחד של חופש חנוכה בבית מהעיניים של ילד בן 4, לפי השעון: תוכנית בבוקר, הרבה תנועה בחוץ, ארוחה בשעה של הגן, מסך עד שעה, לביבות במרחק מטר ושינה בזמן.
+- **למי:** הורים לילד בן 3 עד 5 שנשאר שבוע בבית בלי גן בחופש חנוכה.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** moment-time
+- **נושא:** שבוע חופש בבית בלי גן (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת באיזה רגע (15:00, יום בלי גן), מי מדבר (הילד, ״אני מבקש״) ומה הפחד (הוא נתקע מול המסך). כל שעה ביום נותנת לאמא דבר אחד לעשות, בלי רשימת סיכום בסוף.
+
+- **מבנה:** יום אחד · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**15:00, אין גן**  
+**ואני מבקש עוד מסך**  
+**ולא זז מהספה**  
+ומה עוזר לי בחופש, שעה אחרי שעה  
+
+#### שקופית 2 · סיפור · 07:00, בבוקר
+
+**בבוקר הראשון בלי גן**  
+מיום ראשון אין גן, שבוע שלם של חנוכה.  
+אני אוהב חופש, אבל בבוקר  
+אני פשוט לא יודע מה יהיה היום.  
+*מה יעזור לי:*  
+שתספרי לי כבר בארוחת הבוקר  
+מה התוכנית, ומה אחרי מה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sits at the breakfast table in his pyjamas while his mother points along a simple drawn plan of pictures on a sheet of paper. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 09:30, בגינה
+
+**קודם יוצאים לגינה**  
+בבית אני מטפס על הספה.  
+בגינה אני רץ עד שאני מתנשף.  
+*מה יעזור לי:*  
+לזוז הרבה, לאורך כל היום,  
+וגם לרוץ ולקפוץ, שעה לפחות.  
+ואז גם לי יותר קל לשבת אחר כך.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy runs across the playground with his arms out like a plane, his mother jogging after him. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 12:30, בצהריים
+
+**צהריים באותה שעה כמו בגן**  
+בגן אוכלים באותה שעה כל יום,  
+והבטן שלי פשוט רגילה לזה.  
+▪ ״עכשיו אוכלים, ואחר כך נחים קצת״  
+ואחרי האוכל, משהו שקט על השטיח.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy eats lunch at the kitchen table with his mother, then lies on the rug with a picture book. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 15:00, בסלון
+
+**אני מבקש עוד מסך,**  
+**ועוד מסך**  
+*מה את רואה:*  
+אני מבקש את הטאבלט שוב ושוב.  
+*מה קורה לי בפנים:*  
+משעמם לי, ואני לא יודע מה לעשות.  
+*מה יעזור לי:*  
+עד שעה של מסך ביום, ולפעמים איתך.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sits on the sofa next to his mother, both watching a tablet together, the mother pointing and the boy laughing. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 17:30, במטבח
+
+**מטגנים לביבות,**  
+**ואני ליד השולחן**  
+את ליד המחבת, ואני בערך מטר ממנה.  
+ככה אני לא מגיע לשמן החם,  
+ועדיין עוזר באמת:  
+אני מפזר סוכר על הלביבות,  
+ומרגיש שגם אני הכנתי.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother fries latkes at the stove while the boy, at the far end of the table, sprinkles sugar on a plate of them, proud. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 19:30, במיטה
+
+**גם בחופש, לישון**  
+**בשעה של הגן**  
+אחרי יום של חופש אני גמור,  
+אבל כשחוגגים עד מאוחר,  
+קשה לי להירדם.  
+*מה יעזור לי:*  
+להיכנס למיטה קרוב לשעה של הגן,  
+עם אותו סיפור כמו בכל לילה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy lies in bed under a blue duvet while his mother reads him a picture book by a small night lamp. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**אמא, בחופש אני לא צריך**  
+**עוד ועוד מסך**  
+אני צריך לדעת מה בא אחרי מה.  
+כשהיום שלי מסודר כמו בגן,  
+המסך פחות מושך אותי,  
+והחופש מרגיש לי **כמו חג**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother sit on the rug building a tower of blocks together in warm evening light, the boy laughing. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא בחופש בבית  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps deeply hugging his football, his mother peeking in from the doorway with a smile, soft hall light. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** 15:00, אין גן ואני מבקש עוד מסך ולא זז מהספה ← בבוקר הראשון בלי גן ← קודם יוצאים לגינה ← צהריים באותה שעה כמו בגן ← אני מבקש עוד מסך, ועוד מסך ← מטגנים לביבות, ואני ליד השולחן ← גם בחופש, לישון בשעה של הגן ← אמא, בחופש אני לא צריך עוד ועוד מסך ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, בלי גן אני נתקע מול המסך ולא זז מהספה.  
+תספרי לי בארוחת הבוקר מה התוכנית של היום.  
+תני לי לרוץ הרבה, ומסך רק עד שעה, לפעמים איתך.  
+ותכניסי אותי למיטה קרוב לשעה של הגן.  
+תשמרי את הפוסט לפעם הבאה שהוא בחופש בבית  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שהוא בחופש בבית
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [מהלך שנת הלימודים תשפ"ז, לוח החופשות והחגים](https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362) · משרד החינוך, חוזר מנכ"ל: Gan and school are closed for Hanukkah from Sunday 6 December to Saturday 12 December 2026, a week without gan.
+- [24 Ways to Make the Holidays Kid-Friendly](https://childmind.org/article/how-to-make-holidays-kid-friendly/) · Child Mind Institute: Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+- [7 Tips to Manage Your Child’s Routine During the Holiday Season](https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/) · Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician): Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.
+- [7 ways to prevent holiday stress, for your children](https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809) · Harvard Health Publishing (Claire McCarthy, MD, pediatrician): Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [12 Tips to Keep Families Joyful this Season](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx) · HealthyChildren.org, American Academy of Pediatrics: Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.
+- [Comfort & Joy: Tips to Reduce Family Stress & Support Kids’ Mental Health](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Comfort-and-Joy-Family-Tips-for-Enjoying-the-Winter-Holidays.aspx) · HealthyChildren.org, American Academy of Pediatrics: Sleep and naps over the holiday, the same bedtime story as an anchor, missed naps can bring meltdowns, telling the child what the holiday means.
+
+**טענות**
+
+- שקופית 2 · מיום ראשון אין גן, שבוע שלם של חנוכה · sourced_fact · Ministry of Education: gan and schools are on Hanukkah break from Sunday 6 to Saturday 12 December 2026.
+- שקופית 2 · לספר בארוחת הבוקר מה התוכנית ומה אחרי מה · sourced_fact · Child Mind Institute: add a sense of structure to the break, be sure they understand the plan; Seattle Children's: routines help children know what to expect.
+- שקופית 3 · לזוז הרבה לאורך כל היום, וגם שעה של ריצה וקפיצות · sourced_fact · WHO, ages 3 to 4: at least 180 minutes of activity spread through the day, at least 60 of them moderate to vigorous; Seattle Children's: replace the physical activity of daycare in the break.
+- שקופית 4 · צהריים באותה שעה כמו בגן, ואחר כך נחים · sourced_fact · Seattle Children's: stick to the child's sleeping and eating patterns as much as possible; AAP: sleep including naps for little ones.
+- שקופית 5 · עד שעה של מסך ביום, ולפעמים ביחד · sourced_fact · WHO, ages 3 to 4: sedentary screen time no more than 1 hour; Seattle Children's: when they watch, be with them and talk about it.
+- שקופית 6 · בערך מטר מהמחבת, ומפזר סוכר · sourced_fact · London Fire Brigade: children at least 3 feet (about a metre) from the hob; AAP: cooking together gives a sense of accomplishment.
+- שקופית 7 · למיטה קרוב לשעה של הגן, עם אותו סיפור · sourced_fact · Child Mind Institute: stick with school bedtimes as much as possible; Harvard Health: within an hour of usual times; AAP: the same bedtime story as an anchor.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
+
+</details>
+
+## גישה מקצועית מבוססת מקורות
+
+### expert-1 · היום השני בלי גן, ובת 4 עוד ערה שעתיים אחרי הרגיל
+
+- **על מי:** (בת), לאמא
+- **זווית:** סיפור לפני ואחרי של ילדה בת 4: בחופש הקודם בלי תוכנית, מסך מהבוקר ופירוק בערב. ואז דף אחד עם סדר קבוע, ומאז בוקר בחוץ, מסך עד שעה ושינה בזמן. מה מחזיר אחורה, ומה עושים אחריו.
+- **למי:** הורים לילדה בת 3 עד 5 שזוכרים את החופש הקודם ולא רוצים לחזור עליו.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** story-unresolved
+- **נושא:** שבוע חופש בבית בלי גן (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת באיזה רגע (היום השני בלי גן), על מי (בת 4) ומה הפחד (היא ערה שעתיים אחרי הרגיל). הסיפור מראה מה השתנה, וכל שינוי בשקופית משלו.
+
+- **מבנה:** פעם ועכשיו · 10 שקופיות
+
+#### שקופית 1 · שער
+
+**היום השני בלי גן**  
+**בת 4 עוד ערה**  
+**שעתיים אחרי הרגיל**  
+3 שינויים קטנים לחופש חנוכה  
+
+#### שקופית 2 · סיפור · פעם
+
+**בחופש של סוכות,**  
+**בלי שום תוכנית**  
+ילדה בת 4 התחילה את הבוקר הראשון  
+מול הטלוויזיה, ״רק עד שנתארגן״.  
+בצהריים היא עוד הייתה בפיג׳מה,  
+והמסך עוד דלק.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits in pyjamas on the sofa in front of a glowing television at midday, cereal bowl beside her, the room messy. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · פעם
+
+**בערב היא כבר**  
+**בכתה על כל דבר**  
+בכי על הכוס הלא נכונה,  
+צעקות על הנעליים,  
+והיא נרדמה שעתיים אחרי הרגיל.  
+ובבוקר שלמחרת, הכול מההתחלה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl cries on the floor holding a cup while her tired mother kneels beside her, toys everywhere around them. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · ואז
+
+**אמא שלה ישבה עם דף אחד**  
+לא לוח זמנים של צבא,  
+פשוט סדר קבוע לכל יום:  
+בוקר בחוץ, צהריים בבית, ערב רגוע.  
+את הדף היא תלתה איפה שהילדה רואה,  
+וסיפרה לה מראש מה יהיה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother sits at the kitchen table drawing a simple picture plan on a sheet of paper, the girl on her lap pointing at it. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · ומאז
+
+**כל בוקר מתחיל בחוץ**  
+גינה, אופניים, ריצה עד הפינה.  
+ארגון הבריאות העולמי ממליץ  
+שילדים בני 3 עד 4 יזוזו לפחות 3 שעות,  
+מפוזרות על כל היום,  
+ולפחות שעה מתוכן בתנועה נמרצת.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl in a yellow raincoat pedals a balance bike along the playground path, her mother walking behind her. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ומאז
+
+**מסך עד שעה ביום,**  
+**ולפעמים ביחד**  
+היא צופה, ואמא שלה יושבת לידה  
+ושואלת מה קרה בפרק.  
+וכשהפרק נגמר:  
+▪ ״עוד פרק אחד, ואז יוצאים החוצה״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother sit together on the sofa watching a tablet, the mother asking her something and the girl answering eagerly. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · ומאז
+
+**לישון קרוב**  
+**לשעה של הגן**  
+גם בחופש, לא יותר משעה אחרי הרגיל.  
+ובמיטה, אותו סיפור כמו בכל ערב.  
+ולאט לאט הבקרים נהיו רגועים יותר,  
+והערבים קצרים יותר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother reads a picture book to the girl in bed, both smiling sleepily, a night lamp glowing. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · מה מחזיר את פעם
+
+**אחרי יום עמוס,**  
+**הכול חוזר אחורה**  
+אורחים, מסיבה, הדלקה אצל סבתא.  
+יום כזה כיף,  
+אבל אחריו היא שוב עייפה ועצבנית.  
+*מה עוזר:*  
+שהיום שאחריו יהיה שקט ורגוע בבית.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl lies on the rug in pyjamas doing a calm puzzle with her mother on a slow quiet morning. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · פנייה להורים
+
+**ומיום ראשון,**  
+**שוב שבוע בלי גן**  
+ההבדל אצלם לא היה עוד צעצוע.  
+הוא היה דף אחד, תלוי על המקרר.  
+אולי השבוע, זה הדף **שלך**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* A simple drawn picture plan hangs on the fridge while the girl, coat on, waits happily by the front door with her mother. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 10 · שמירה
 
 **תשמרי את הפוסט**  
-לפעם הבאה שהיא רוצה לוותר  
+לפעם הבאה שהיא בחופש בבית  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother look down together at the finished unicorn puzzle on the rug, the girl glowing with pride. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sleeps peacefully, curls on the pillow, her mother smiling quietly, relieved, in the doorway. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** 17:40 אני זורקת את הפאזל ← פאזל של חמישים חלקים ← חלק אחד לא נכנס ← ״אני לא יכולה!״ ← אני זורקת את הפאזל ← ואת מתיישבת לידי ← חיבוק, ואז שוב ← הוא נכנס! ← מה יעזור לי מחר ← תשמרי את הפוסט
+**הכותרות בלבד:** היום השני בלי גן בת 4 עוד ערה שעתיים אחרי הרגיל ← בחופש של סוכות, בלי שום תוכנית ← בערב היא כבר בכתה על כל דבר ← אמא שלה ישבה עם דף אחד ← כל בוקר מתחיל בחוץ ← מסך עד שעה ביום, ולפעמים ביחד ← לישון קרוב לשעה של הגן ← אחרי יום עמוס, הכול חוזר אחורה ← ומיום ראשון, שוב שבוע בלי גן ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, בדיוק כשהחלק לא נכנס, אני רוצה לזרוק הכל.  
-תשבי לידי, ותגידי שאת רואה שזה מרגיז.  
-תני לי חיבוק, ואז תשאלי מה עוד אפשר לנסות.  
-ותגידי לי שראית שניסיתי, לא רק שיצא יפה.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-תשמרי את הפוסט לפעם הבאה שהיא רוצה לוותר  
+בחופש של סוכות, כבר ביום השני, בת 4 נרדמה שעתיים אחרי הרגיל.  
+מה שעזר היה דף אחד, עם סדר קבוע לכל יום.  
+בוקר בחוץ ותנועה, מסך עד שעה, ושינה קרוב לשעה הרגילה.  
+ואחרי יום עמוס, יום שקט בבית.  
+תשמרי את הפוסט לפעם הבאה שהיא בחופש בבית  
 
-**CTA:** תשמרי את הפוסט לפעם הבאה שהיא רוצה לוותר
+**CTA:** תשמרי את הפוסט לפעם הבאה שהיא בחופש בבית
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Parenting Strategies for a Child Who is Easily Frustrated](https://zerotothree.org/resource/parenting-strategies-for-a-child-who-is-easily-frustrated) · ZERO TO THREE (page dated 22 Feb 2010): Acknowledge how hard it is, coach instead of doing it for the child, suggest or show a strategy, break the challenge into parts, offer a break with a hug and return with new energy.
-- [How to Help Kids Learn to Fail](https://childmind.org/article/how-to-help-kids-learn-to-fail/) · Child Mind Institute (last reviewed or updated 6 May 2025): Name the frustration first, give time to feel it, and when the child is ready talk about what to do differently next time.
-- [How to Support Young Kids Who Are Struggling in School](https://childmind.org/article/how-to-support-young-children-who-are-struggling-in-school/) · Child Mind Institute (last reviewed or updated 7 Nov 2025, Rae Jacobson): Short bursts of difficult work build resilience, and praising effort rather than results makes trying feel safer. The page is about school; applied here to any hard task at home.
-- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 24 Apr 2025): Reading together about feelings helps children recognise their own and understand others'. Used only as support for reading stories about a hard moment; no promise of a result.
+- [מהלך שנת הלימודים תשפ"ז, לוח החופשות והחגים](https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362) · משרד החינוך, חוזר מנכ"ל: Gan and school are closed for Hanukkah from Sunday 6 December to Saturday 12 December 2026, a week without gan.
+- [24 Ways to Make the Holidays Kid-Friendly](https://childmind.org/article/how-to-make-holidays-kid-friendly/) · Child Mind Institute: Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.
+- [7 ways to prevent holiday stress, for your children](https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809) · Harvard Health Publishing (Claire McCarthy, MD, pediatrician): Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+- [7 Tips to Manage Your Child’s Routine During the Holiday Season](https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/) · Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician): Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.
+- [Comfort & Joy: Tips to Reduce Family Stress & Support Kids’ Mental Health](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Comfort-and-Joy-Family-Tips-for-Enjoying-the-Winter-Holidays.aspx) · HealthyChildren.org, American Academy of Pediatrics: Sleep and naps over the holiday, the same bedtime story as an anchor, missed naps can bring meltdowns, telling the child what the holiday means.
 
 **טענות**
 
-- שקופית 1 · 17:40, אני זורקת את הפאזל · sourced_fact · ZERO TO THREE: a child who is easily frustrated may fall apart; Child Mind Institute: managing frustration without blowing up or giving up is an essential skill. The time and the puzzle are this child's story.
-- שקופית 4 · אני רוצה כל כך להצליח, שזה כואב · sourced_fact · Child Mind Institute: kids need the time to feel their frustration and disappointment. Said as this child's inside, not about every child.
-- שקופית 6 · ״החלק לא נכנס, וזה מרגיז״, בלי לסדר במקומי · sourced_fact · ZERO TO THREE: let her know you appreciate how hard it can be, help without doing the work for her; Child Mind Institute: let them know you see how frustrated they are.
-- שקופית 7 · חיבוק, ואז ״מה עוד אפשר לנסות?״ · sourced_fact · ZERO TO THREE: offer time away for a hug, then return with new energy; become her coach and help her think through solutions.
-- שקופית 8 · ״ניסית שוב ושוב״ ולא ״איזה יפה״ · sourced_fact · Child Mind Institute: praising efforts instead of results helps kids feel more comfortable trying.
-- שקופית 9 · רק מהפינות, ואחרי שנרגעתי לדבר על מה ננסה אחרת · sourced_fact · ZERO TO THREE: break the challenge into manageable parts; Child Mind Institute: when your kid is ready, talk about what went wrong and how they might do things differently next time.
-- שקופית 10 · לקרוא יחד על רגשות עוזר לזהות אותם · sourced_fact · AAP: reading books together about common feelings can help children recognize their own emotions and develop empathy. Applied to a hard moment; no promise of a result.
-- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 4 · סדר קבוע לכל יום, וסיפרה לה מראש מה יהיה · sourced_fact · Child Mind Institute: add a sense of structure to the break and be sure the child understands the plan; Harvard Health: let kids know up front what to expect.
+- שקופית 5 · בני 3 עד 4: לפחות 3 שעות תנועה מפוזרות על היום, ולפחות שעה נמרצת · sourced_fact · WHO, ages 3 to 4: at least 180 minutes of physical activity, at least 60 minutes moderate to vigorous, spread throughout the day.
+- שקופית 6 · מסך עד שעה, ולפעמים צופים ביחד ושואלים מה קרה · sourced_fact · WHO: screen time no more than 1 hour; Seattle Children's: be with them and discuss what they watch.
+- שקופית 7 · לא יותר משעה אחרי הרגיל, ואותו סיפור · sourced_fact · Harvard Health: within an hour of usual times; Child Mind Institute: stick with school bedtimes; AAP: the same bedtime story as an anchor. Calmer mornings are this family's imagined story.
+- שקופית 8 · אחרי יום עמוס, היום שאחריו שקט ורגוע · sourced_fact · Child Mind Institute: if one day is very active with lots of company, make sure the next day is restful and quiet.
+- שקופית 9 · ומיום ראשון, שוב שבוע בלי גן · sourced_fact · Ministry of Education: Hanukkah break for gan from Sunday 6 to Saturday 12 December 2026.
+- שקופית 10 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 10 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
 
 </details>
 
-### kid-3 · אמא, אל תעשי במקומי כשקשה לי
+### expert-2 · שבוע בלי גן, ובן 4 כבר מטפס על הקירות: 4 דברים קטנים לחופש חנוכה
 
-- **על מי:** תומר (בן), לאמא
-- **זווית:** תומר, בן 5, כותב לאמא מכתב על השרוכים: הוא רוצה ללמוד לבד. מה עוזר: להגיד שזה נראה מתסכל, לשאול מה תקוע או להראות פעם אחת לאט על הנעל שלה, לחלק ללולאה אחת קודם, חיבוק קטן כשהוא נשבר, להגיד שראתה שניסה, ולדבר בערב על מה ננסה מחר.
-- **למי:** אמהות לילד בן 4 עד 7 שמיד מרים ידיים או מבקש שיעשו במקומו.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** child-dont
-- **נושא:** מוותר מהר כשמשהו קשה (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** מכתב מהילד הופך את ה״אני אעשה לך״ של הבוקר לבקשה ללמוד לבד, וכל שקופית היא צעד אחד. הכריכה שומרת על ה״אל תעשי במקומי״.
+- **על מי:** (בן), לאמא
+- **זווית:** ארבעה עוגנים לכל יום של חופש חנוכה, בלי למלא כל שעה: תוכנית בבוקר, 3 שעות תנועה מפוזרות, מסך עד שעה, שינה בזמן ויום שקט אחרי יום עמוס. ובונוס: לביבות ביחד, במרחק מטר.
+- **למי:** אמא לילד בן 3 עד 5 שמתכוננת לשבוע בבית בלי גן ולא רוצה לתכנן כל רגע.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** numbered-small-things
+- **נושא:** שבוע חופש בבית בלי גן (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה (שבוע בלי גן בחופש חנוכה), על מי (בן 4) ומה הפחד (הוא מטפס על הקירות). ארבעה דברים קטנים, כל אחד בשקופית משלו, ובלי רשימת סיכום בסוף.
 
-- **מבנה:** מכתב · 9 שקופיות
+- **מבנה:** רשימה קצרה · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא, אל תעשי**  
-**במקומי**  
-**כשקשה לי**  
-מכתב על הנעליים שלי  
+**שבוע בלי גן**  
+**ובן 4 כבר**  
+**מטפס על הקירות**  
+4 דברים קטנים לחופש חנוכה  
 
 #### שקופית 2 · סיפור
 
-**אמא שלי,**  
-כל בוקר אני מתיישב עם הנעליים,  
-ואת כבר מתכופפת וקושרת לי.  
-מהר, יפה, בלי בעיות.  
-אבל אז הן **שלך**, לא שלי.  
-ואני רוצה ללמוד לבד.  
+**מיום ראשון,**  
+**שבוע שלם בלי גן**  
+ולא צריך למלא לו כל שעה בפעילות.  
+מה שעוזר לו, וגם לך, פשוט יותר:  
+4 דברים קטנים שחוזרים כל יום,  
+עד שהגן חוזר.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits on the shoe bench while his mother quickly ties his sneaker laces for him; he watches with a small frown. The family's sunny Israeli apartment entrance hall: a wooden shoe bench, a woven mat, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother sits on the sofa with a cup of tea, the boy leaning on her knees and looking up at her expectantly. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 3 · סיפור
+#### שקופית 3 · סיפור · 1: תוכנית בבוקר
 
-כשהשרוך מתבלבל לי,  
-אני רוצה לזרוק את הנעל.  
-לפני שאת עוזרת, תגידי לי  
-״תומר, זה נראה **מתסכל**.״  
-ככה אני יודע שאת איתי.  
+**בבוקר הוא שואל:**  
+**מה עושים היום?**  
+תגידי לו כבר בארוחת הבוקר.  
+שלושה דברים, באותו סדר כל יום:  
+יוצאים החוצה, משחקים בבית, ורגע שקט.  
+אפשר לצייר את זה על דף ולתלות במקרר.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy holds up a tangled shoelace with a frustrated face, his mother kneeling in front of him with a kind look. The family's sunny Israeli apartment entrance hall: a wooden shoe bench, a woven mat, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* At the breakfast table the mother draws three simple pictures on a sheet of paper while the boy points at each one excitedly. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 4 · סיפור
+#### שקופית 4 · סיפור · 2: הרבה תנועה
 
-ואל תקשרי במקומי.  
-תשאלי אותי ״איזה חלק תקוע?״  
-או תראי לי פעם אחת, לאט,  
-על הנעל **שלך**.  
-ואז תני לי לנסות על שלי.  
+**לפחות 3 שעות תנועה,**  
+**לאורך כל היום**  
+בבוקר בגינה, בצהריים ריקודים בסלון,  
+ואחר הצהריים מחבואים במסדרון.  
+ולפחות שעה מתוכן, משהו שמתנשפים ממנו:  
+ריצה, קפיצות, תופסת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother slowly ties her own shoe on the bench while the boy watches closely beside her, his own untied sneaker on his lap. The family's sunny Israeli apartment entrance hall: a wooden shoe bench, a woven mat, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy dances wildly in the living room with his arms in the air while his mother claps along, cushions on the floor. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור
+#### שקופית 5 · סיפור · 3: מסך, עד שעה
 
-ותחלקי לי את זה לחלקים.  
-קודם רק לולאה אחת.  
-מחר, לולאה ועוד אחת.  
-כשזה **קטן**, אני לא מוותר.  
+**מסך עד שעה ביום,**  
+**ולפעמים את לידו**  
+ארגון הבריאות העולמי ממליץ  
+על לא יותר משעה של מסך ביום בגיל הזה.  
+וכשהפרק נגמר, עוברים למשהו אחר:  
+▪ ״נגמר הפרק, ועכשיו מחבואים״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy proudly holds up a single loop of shoelace between his fingers, his mother smiling beside him. The family's sunny Israeli apartment entrance hall: a wooden shoe bench, a woven mat, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother gently takes the tablet as the boy jumps off the sofa grinning, ready to run and hide. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור
+#### שקופית 6 · סיפור · 4: שינה בזמן
 
-ואם אני כבר בוכה,  
-אל תגידי ״נו, זה קל״.  
-תני לי חיבוק קטן בצד,  
-ואני אחזור לנעל  
-עם **כוח** חדש.  
+**גם בחופש, הולכים לישון**  
+**בשעה הרגילה**  
+גם כשאין גן מחר, הוא נכנס למיטה  
+קרוב לשעה הרגילה, עד שעה אחרי.  
+ואחרי יום עמוס עם אורחים,  
+היום שאחריו שקט ורגוע בבית.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother hugs the teary boy on the shoe bench, the sneaker resting on the mat beside them. The family's sunny Israeli apartment entrance hall: a wooden shoe bench, a woven mat, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy climbs into bed hugging a plush dinosaur while his mother dims the light to a small night lamp. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-וכשהצלחתי, גם אם עקום,  
-תגידי ״ראיתי שניסית שוב ושוב״.  
-אני רוצה שתראי כמה ניסיתי,  
-לא רק כמה **יפה** יצא.  
+**ואם מטגנים לביבות**  
+**בשבוע הזה?**  
+הוא מערבב בקערה ליד השולחן,  
+ואת מטגנת, בערך מטר ממנו.  
+הידיות של המחבת פונות פנימה.  
+ככה הוא עוזר באמת,  
+ונשאר רחוק מהשמן החם.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy shows off a crooked but finished bow on his sneaker, beaming, while his mother gives him a high five. The family's sunny Israeli apartment entrance hall: a wooden shoe bench, a woven mat, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור
-
-ואם היום לא הצלחתי בכלל,  
-נדבר על זה בערב, כשאני רגוע.  
-מה היה קשה, ומה ננסה מחר.  
-אני יכול, אמא. רק תני לי.  
-
-**אוהב, תומר**  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In pyjamas, the boy sits on his bed with his mother in the evening, a sneaker in his lap, both talking calmly. The boy's small Israeli bedroom in the evening: a low bed, a soft lamp, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**תשמרי את הפוסט**  
-לפעם הבאה שהוא רוצה לוותר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy runs out of the front door in his own tied sneakers, his mother laughing behind him. The family's sunny Israeli apartment entrance hall: a wooden shoe bench, a woven mat, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא, אל תעשי במקומי כשקשה לי ← אמא שלי, ← תשמרי את הפוסט
-
-**כיתוב לפוסט**
-
-אמא, כשקשה לי עם השרוכים, אל תקשרי במקומי.  
-תגידי שזה נראה מתסכל, ותראי לי פעם אחת לאט.  
-תחלקי לי לחלקים קטנים, ותני לי חיבוק כשאני נשבר.  
-ותגידי לי שראית שניסיתי, גם אם יצא עקום.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-תשמרי את הפוסט לפעם הבאה שהוא רוצה לוותר  
-
-**CTA:** תשמרי את הפוסט לפעם הבאה שהוא רוצה לוותר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Parenting Strategies for a Child Who is Easily Frustrated](https://zerotothree.org/resource/parenting-strategies-for-a-child-who-is-easily-frustrated) · ZERO TO THREE (page dated 22 Feb 2010): Acknowledge how hard it is, coach instead of doing it for the child, suggest or show a strategy, break the challenge into parts, offer a break with a hug and return with new energy.
-- [How to Help Kids Learn to Fail](https://childmind.org/article/how-to-help-kids-learn-to-fail/) · Child Mind Institute (last reviewed or updated 6 May 2025): Name the frustration first, give time to feel it, and when the child is ready talk about what to do differently next time.
-- [How to Support Young Kids Who Are Struggling in School](https://childmind.org/article/how-to-support-young-children-who-are-struggling-in-school/) · Child Mind Institute (last reviewed or updated 7 Nov 2025, Rae Jacobson): Short bursts of difficult work build resilience, and praising effort rather than results makes trying feel safer. The page is about school; applied here to any hard task at home.
-- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 24 Apr 2025): Reading together about feelings helps children recognise their own and understand others'. Used only as support for reading stories about a hard moment; no promise of a result.
-
-**טענות**
-
-- שקופית 1 · אל תעשי במקומי כשקשה לי · sourced_fact · ZERO TO THREE: help your child think through solutions without doing the work for her.
-- שקופית 3 · ״זה נראה מתסכל״ · sourced_fact · ZERO TO THREE: let her know you appreciate how hard it can be; Child Mind Institute: let them know you see how frustrated they are.
-- שקופית 4 · ״איזה חלק תקוע?״ או להראות פעם אחת לאט · sourced_fact · ZERO TO THREE: become her coach, help think through solutions without doing the work for her; suggest or demonstrate strategies.
-- שקופית 5 · קודם רק לולאה אחת · sourced_fact · ZERO TO THREE: break the challenge into manageable parts; Child Mind Institute: small bursts of difficult work.
-- שקופית 6 · חיבוק קטן, ואז חוזרים עם כוח חדש · sourced_fact · ZERO TO THREE: offer time away from the frustrating task for a hug, then return to the challenge with new energy.
-- שקופית 7 · ״ראיתי שניסית שוב ושוב״ · sourced_fact · Child Mind Institute: praising your child's efforts instead of focusing on results.
-- שקופית 8 · נדבר בערב, מה היה קשה ומה ננסה מחר · sourced_fact · Child Mind Institute: when your kid is ready, talk about what went wrong and what they could do next time.
-- שקופית 9 · לקרוא יחד על רגשות עוזר לזהות אותם · sourced_fact · AAP: reading books together about common feelings can help children recognize their own emotions and develop empathy. Applied to a hard moment; no promise of a result.
-- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-4 · ״תגידי סליחה!״ אני לא מצליחה
-
-- **על מי:** שקד (בת), לשני ההורים
-- **זווית:** שקד, בת 4, יודעת מה ההורים חושבים כשהיא לא אומרת סליחה: ״היא חצופה״, ״לא אכפת לה״, ״שתגיד סליחה וזהו״, ״היא לא יודעת להתנצל״, ״אמרה סליחה, אבל על מה?״, ״מתי היא תגיד לבד?״. היא עונה: רגע להירגע, לראות את הצד שלו, לבקש רק אחרי שהבינה, לשמוע אותם מתנצלים עד הסוף, להגיד על מה, וזמן.
-- **למי:** הורים לילדה בת 3 עד 6 שמבקשים ממנה סליחה והיא שותקת או מסתובבת.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** sentence-we-all-say
-- **מילת קוד:** סליחה
-- **למה זה עשוי להמיר:** ההורים מכירים את המחשבות האלה מהגינה, והילדה עונה על כל אחת עם צעד אחד שהופך סליחה לאמיתית. הכריכה שומרת על המשפט שכולנו אומרים.
-
-- **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**״תגידי סליחה!״**  
-**אני לא מצליחה**  
-ומה אני רוצה לענות לכם  
-
-#### שקופית 2 · סיפור
-
-**אני רואה איך**  
-**אתם מסתכלים עליי**  
-דחפתי ילד מהמגלשה, והוא בכה.  
-אתם אמרתם ״תגידי סליחה!״,  
-**ואני שתקתי.**  
-אני יודעת מה עבר לכם בראש.  
-אז הנה התשובה שלי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* At the playground slide, the girl stands with her lips pressed shut and her red ball clutched to her chest, while a younger boy cries on the sand and her parents look at her. A small Israeli neighbourhood playground in the afternoon: a slide, a sandpit, trees, a plain pale wall at the back. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · אתם חושבים:
-
-**״היא חצופה״**  
-אני לא חצופה. אני נתקעת.  
-המילה נעלמת לי כשכולם מסתכלים.  
-*אני עונה:*  
-קודם תנו לי רגע להירגע,  
-ותגידו ״אני רואה שקשה **לך**״.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on a bench with her face hidden in her knees while her mother sits beside her quietly, one hand on her back. A small Israeli neighbourhood playground in the afternoon: a slide, a sandpit, trees, a plain pale wall at the back. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · אתם חושבים:
-
-**״לא אכפת לה ממנו״**  
-אכפת לי. אבל אני עוד לא רואה  
-מה הוא **הרגיש**.  
-*מה יעזור לי:*  
-▪ ״שקד, תסתכלי עליו. איך זה בשבילו?״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* Her father crouches beside the girl and gently points toward the crying boy; the girl looks at him with dawning understanding. A small Israeli neighbourhood playground in the afternoon: a slide, a sandpit, trees, a plain pale wall at the back. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · אתם חושבים:
-
-**״שתגיד סליחה וזהו״**  
-סליחה בלי להבין זה רק מילה.  
-*אני עונה:*  
-קודם שאבין מה עשיתי,  
-ורק אחר כך תבקשו.  
-ככה הסליחה שלי **אמיתית**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and her mother sit on the edge of the sandpit, the girl thinking hard with her finger on her chin. A small Israeli neighbourhood playground in the afternoon: a slide, a sandpit, trees, a plain pale wall at the back. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · אתם חושבים:
-
-**״היא לא יודעת להתנצל״**  
-נכון, אני עוד לומדת איך.  
-*מה יעזור לי:*  
-לשמוע אתכם מתנצלים, עד הסוף:  
-״סליחה שצעקתי, כעסתי על הבלגן.״  
-ככה אני **שומעת** איך זה נשמע.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* At home, her mother kneels in front of the girl in a messy living room and apologises gently, while the girl listens closely. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · אתם חושבים:
-
-**״אמרה סליחה, אבל על מה?״**  
-״סליחה״ לבד זה קצר מדי.  
-*אני עונה:*  
-תעזרו לי להגיד על מה:  
-״סליחה שדחפתי אותך מהמגלשה.״  
-ואז הוא יודע **שהבנתי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl stands in front of the younger boy at the foot of the slide and offers him her red ball, both small and shy. A small Israeli neighbourhood playground in the afternoon: a slide, a sandpit, trees, a plain pale wall at the back. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · ואחרונה:
-
-**״מתי היא תגיד לבד?״**  
-אני לא מבינה מיד, וזה בסדר.  
-לפעמים לוקח לי זמן,  
-ולפעמים אני חוזרת אליו אחר כך,  
-ואומרת סליחה **לבד**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and the younger boy go down the slide together laughing, her parents smiling from a nearby bench. A small Israeli neighbourhood playground in the afternoon: a slide, a sandpit, trees, a plain pale wall at the back. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם המילה סליחה**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "סליחה"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl walks home from the playground between her parents, holding both their hands, the red ball under her arm. A quiet Israeli street in the late afternoon, trees and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** ״תגידי סליחה!״ אני לא מצליחה ← אני רואה איך אתם מסתכלים עליי ← ״היא חצופה״ ← ״לא אכפת לה ממנו״ ← ״שתגיד סליחה וזהו״ ← ״היא לא יודעת להתנצל״ ← ״אמרה סליחה, אבל על מה?״ ← ״מתי היא תגיד לבד?״ ← אפשר גם לעזור להם עם המילה סליחה בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, כשאתם אומרים ״תגידי סליחה!״, המילה נתקעת לי.  
-תנו לי רגע להירגע, ותעזרו לי לראות איך זה בשבילו.  
-תבקשו סליחה רק אחרי שהבנתי, ותתנצלו גם אתם עד הסוף.  
-ותעזרו לי להגיד על מה אני מתנצלת.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם המילה סליחה בעזרת ספר מותאם אישית.  
-תכתבו "סליחה" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם המילה סליחה בעזרת ספר מותאם אישית.
-תכתבו "סליחה" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Social Development in Preschoolers: Learning How to Share & Cooperate](https://www.healthychildren.org/English/ages-stages/preschool/Pages/Social-Development-in-Preschoolers.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 5 Dec 2024): Help the child see the other child's side, ask for an apology only once they understand, explain why they apologize, give it time, and accept their feelings.
-- [Communication Skills Start at Home](https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Components-of-Good-Communication.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 16 Mar 2023): Teach the child to name what happened, model a full apology that says what you are sorry for, and talk about the behavior, not the child.
-- [How to Help Kids Learn to Fail](https://childmind.org/article/how-to-help-kids-learn-to-fail/) · Child Mind Institute (last reviewed or updated 6 May 2025): Name the frustration first, give time to feel it, and when the child is ready talk about what to do differently next time.
-- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 24 Apr 2025): Reading together about feelings helps children recognise their own and understand others'. Used only as support for reading stories about a hard moment; no promise of a result.
-
-**טענות**
-
-- שקופית 1 · ״תגידי סליחה!״ ואני לא מצליחה · sourced_fact · AAP (HealthyChildren): once they understand what they have done wrong, but not before, ask them to apologize; they may not understand right away. Said as this child's voice.
-- שקופית 3 · רגע להירגע, ״אני רואה שקשה לך״ · sourced_fact · AAP: let them know you understand and accept their feelings.
-- שקופית 4 · ״תסתכלי עליו. איך זה בשבילו?״ · sourced_fact · AAP: help your child see the situation from the other child's point of view.
-- שקופית 5 · קודם שאבין, ורק אחר כך תבקשו · sourced_fact · AAP: once they understand what they have done wrong, but not before, ask them to apologize; simply saying I'm sorry may not help; they need to know why.
-- שקופית 6 · לשמוע אתכם מתנצלים עד הסוף · sourced_fact · AAP (HealthyChildren): model full apologies, for example I am sorry I yelled at you, Mommy felt frustrated with the mess.
-- שקופית 7 · להגיד על מה: ״סליחה שדחפתי אותך״ · sourced_fact · AAP: teach children to acknowledge the issue, not only to say I'm sorry; model full apologies (I am sorry for...); they need to know why they are apologizing.
-- שקופית 8 · לפעמים לוקח לי זמן · sourced_fact · AAP: they may not understand right away, but give it time.
-- שקופית 9 · לקרוא יחד על רגשות עוזר לזהות אותם · sourced_fact · AAP: reading books together about common feelings can help children recognize their own emotions and develop empathy. Applied to a hard moment; no promise of a result.
-- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-5 · כשמכריחים אני שותק, כשמבינים אני מתנצל
-
-- **על מי:** אופק (בן), לאמא
-- **זווית:** אופק, בן 5, מספר לאמא איך היה כשאמרו לו ״תגיד סליחה! עכשיו!״ (שתק, או אמר סתם), מה השתנה כשהיא התיישבה לידו ותיארה מה הוא עשה, ומה קורה מאז: מסתכל על החבר, צריך עוד רגע, שומע אותה מתנצלת, ואומר על מה. מה מחזיר את השתיקה: צעקה מול כולם.
-- **למי:** אמהות לילד בן 4 עד 7 ששותק או מסרב כשמבקשים ממנו סליחה בכוח.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** two-faces
-- **נושא:** קשה לו להגיד סליחה (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** פעם, ואז, ומאז: אמא רואה את ההבדל בין סליחה בכוח לסליחה שיוצאת לבד, וכל שקופית של ״ומאז״ נותנת צעד אחד. הכריכה שומרת על שני הפנים של אותו ילד.
-
-- **מבנה:** פעם ועכשיו · 11 שקופיות
-
-#### שקופית 1 · שער
-
-**כשמכריחים אני שותק**  
-**כשמבינים אני מתנצל**  
-פעם שתקתי, ומה קורה לי עכשיו  
-
-#### שקופית 2 · סיפור · פעם
-
-**פעם, ״תגיד סליחה!״**  
-לקחתי לחבר את הכדור, והוא בכה.  
-את אמרת ״אופק, תגיד סליחה! עכשיו!״  
-כולם הסתכלו עליי.  
-ואני שתקתי, **חזק** יותר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands with his arms crossed and lips pressed tight, holding a ball behind his back, while a friend cries and his mother points at him. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · פעם
-
-**ובפעם אחרת, אמרתי סתם**  
-״סליחה.״ מהר, בלי להסתכל.  
-ואז לקחתי שוב את הכדור.  
-המילה יצאה,  
-אבל אני לא הבנתי **על מה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy mumbles while looking away, then grabs the ball again from his friend, who frowns. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · ואז
-
-**ואז את התיישבת לידי**  
-בלי לצעוק, בלי ״עכשיו!״.  
-את אמרת בשקט:  
-״לקחת לו את הכדור, והוא בוכה.״  
-דיברת על מה **שעשיתי**,  
-לא על איזה ילד אני.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* His mother sits down on the rug beside the boy, speaking softly, her hand open toward the crying friend. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · ומאז
-
-**אני מסתכל עליו**  
-*מה יעזור לי:*  
-▪ ״איך זה היה בשבילו, אופק?״  
-ואז אני רואה את הפנים שלו,  
-ומבין שזה **כאב** לו.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy looks closely at his friend's sad face, his own expression softening, the ball loose in his hands. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · ומאז
-
-**אני צריך עוד רגע**  
-לפעמים אני לא מבין מיד.  
-אני כועס, אני רוצה את הכדור.  
-*מה יעזור לי:*  
-לחכות קצת, ולא לבקש סליחה **מיד**.  
-כשאני מבין, אני מבקש בעצמי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits by himself on a cushion in the corner hugging his knees, his mother waiting patiently a little way off. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ומאז
-
-**אני שומע אותך מתנצלת**  
-*מה את רואה:*  
-ילד שמקשיב כשאת אומרת סליחה.  
-*מה קורה לי בפנים:*  
-אני לומד איך זה **נשמע**:  
-״סליחה שצעקתי, כעסתי על הבלגן.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In a messy playroom, his mother kneels and apologises to the boy, who listens with wide, serious eyes. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · ומאז
-
-**ועכשיו אני אומר על מה**  
-▪ ״סליחה שלקחתי לך את הכדור.״  
-והחבר מחייך, ומושיט לי יד.  
-ככה הסליחה שלי **אמיתית**,  
-לא רק מילה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy hands the ball back to his friend with a shy smile, and the friend smiles back. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · סיפור · מה שמחזיר אותי לשתוק
-
-**צעקה, ״עכשיו!״**  
-**וכולם מסתכלים**  
-כשמכריחים אותי מול כולם,  
-אני נסגר, והמילה נעלמת.  
-בשקט, לידך, עם רגע להבין,  
-היא יוצאת לי **לבד**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy whispers into his mother's ear as she sits close beside him on the rug, the other children busy playing in the background. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · פנייה להורים
-
-**אני לא עקשן, אמא**  
-אני רק צריך להבין לפני שאני אומר.  
-תתארי מה קרה, תראי לי את הצד שלו,  
-ותני לי רגע.  
-ואז הסליחה יוצאת **ממני**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his mother hug on the playroom rug, the ball resting beside them. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 11 · שמירה
-
-**תשמרי את הפוסט**  
-לפעם הבאה שקשה לו להגיד סליחה  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his friend play catch together in the playroom, laughing, his mother smiling from the doorway. The family's tidy Israeli playroom: a low wooden toy shelf, a soft rug, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** כשמכריחים אני שותק כשמבינים אני מתנצל ← פעם, ״תגיד סליחה!״ ← ובפעם אחרת, אמרתי סתם ← ואז את התיישבת לידי ← אני מסתכל עליו ← אני צריך עוד רגע ← אני שומע אותך מתנצלת ← ועכשיו אני אומר על מה ← צעקה, ״עכשיו!״ וכולם מסתכלים ← אני לא עקשן, אמא ← תשמרי את הפוסט
-
-**כיתוב לפוסט**
-
-אמא, כשמכריחים אותי להגיד סליחה, אני רק שותק.  
-תגידי לי בשקט מה עשיתי, ולא מה אני.  
-תשאלי איך זה היה בשבילו, ותני לי רגע להבין.  
-ותתנצלי גם את, עד הסוף, כדי שאלמד איך זה נשמע.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-תשמרי את הפוסט לפעם הבאה שקשה לו להגיד סליחה  
-
-**CTA:** תשמרי את הפוסט לפעם הבאה שקשה לו להגיד סליחה
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Social Development in Preschoolers: Learning How to Share & Cooperate](https://www.healthychildren.org/English/ages-stages/preschool/Pages/Social-Development-in-Preschoolers.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 5 Dec 2024): Help the child see the other child's side, ask for an apology only once they understand, explain why they apologize, give it time, and accept their feelings.
-- [Communication Skills Start at Home](https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Components-of-Good-Communication.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 16 Mar 2023): Teach the child to name what happened, model a full apology that says what you are sorry for, and talk about the behavior, not the child.
-- [How to Help Kids Learn to Fail](https://childmind.org/article/how-to-help-kids-learn-to-fail/) · Child Mind Institute (last reviewed or updated 6 May 2025): Name the frustration first, give time to feel it, and when the child is ready talk about what to do differently next time.
-- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 24 Apr 2025): Reading together about feelings helps children recognise their own and understand others'. Used only as support for reading stories about a hard moment; no promise of a result.
-
-**טענות**
-
-- שקופית 1 · כשמכריחים אני שותק, כשמבינים אני מתנצל · sourced_fact · AAP (HealthyChildren): once they understand what they have done wrong, but not before, ask them to apologize; simply saying I'm sorry may not help. Said as this child's two sides.
-- שקופית 3 · אמרתי סתם, ולא הבנתי על מה · sourced_fact · AAP: simply saying I'm sorry may not help your child correct their behavior; they also need to know why they are apologizing.
-- שקופית 4 · לדבר על מה שעשיתי, לא על איזה ילד אני · sourced_fact · AAP (HealthyChildren): focus on the behavior, not the child.
-- שקופית 5 · ״איך זה היה בשבילו?״ · sourced_fact · AAP: help your child see the situation from the other child's point of view.
-- שקופית 6 · לחכות שאבין, ולא לבקש סליחה מיד · sourced_fact · AAP: once they understand, but not before, ask them to apologize; they may not understand right away, but give it time.
-- שקופית 7 · לשמוע אותך מתנצלת עד הסוף · sourced_fact · AAP: model full apologies, for example I am sorry I yelled at you, Mommy felt frustrated with the mess.
-- שקופית 8 · להגיד על מה: ״סליחה שלקחתי לך את הכדור״ · sourced_fact · AAP: teach children to acknowledge the issue; model full apologies (I am sorry for...).
-- שקופית 9 · בשקט, עם רגע להבין, הסליחה יוצאת לבד · sourced_fact · AAP: ask for the apology once the child understands, not before. The forced moment is this child's story.
-- שקופית 11 · לקרוא יחד על רגשות עוזר לזהות אותם · sourced_fact · AAP: reading books together about common feelings can help children recognize their own emotions and develop empathy. Applied to a hard moment; no promise of a result.
-- שקופית 11 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-6 · בגיל ארבע אני עוד לומדת סליחה
-
-- **על מי:** הילה (בת), לאמא
-- **זווית:** הילה, בת 4, מראה לאמא יום אחד שלה מהגן עד המיטה: חוטפת בובה בגן ושותקת, מספרת לאמא, חושבת על הצד של החברה, שומעת את אמא מתנצלת על צעקה, שואלת למה אומרים סליחה, ומתאמנת על הסליחה של מחר. מה עוזר: לקבל שקשה לה, לחשוב איתה על הצד השני, לבקש רק אחרי שהבינה, להתנצל עד הסוף לידה, להסביר למה, וזמן.
-- **למי:** אמהות לילדה בת 3 עד 5 שעדיין לא מבינה למה מבקשים ממנה סליחה.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** milestone-week
-- **נושא:** קשה לו להגיד סליחה (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** יום אחד לפי השעון מראה לאמא כמה הזדמנויות קטנות לסליחה יש ביום אחד, וכל אחת נותנת צעד. הכריכה שומרת על ״אני עוד לומדת״.
-
-- **מבנה:** יום אחד · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**בגיל ארבע אני**  
-**עוד לומדת סליחה**  
-יום אחד שלי, וכמה סליחות בו  
-
-#### שקופית 2 · סיפור · 08:00, בגן
-
-**חטפתי את הבובה**  
-חברה החזיקה אותה, ואני רציתי.  
-אז פשוט לקחתי. היא בכתה.  
-הגננת אמרה ״הילה, תגידי סליחה״,  
-ואני הסתכלתי על **הרצפה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In a kindergarten room the girl holds a rag doll behind her back and stares at the floor, while another girl cries and the teacher crouches nearby. An Israeli kindergarten room in the morning: low wooden shelves, small chairs, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 13:30, בבית
-
-**אני מספרת לך**  
-אני מספרת לך על הבובה, בשקט.  
-*מה יעזור לי:*  
-שתגידי ״קשה לך, אני רואה״,  
-לפני שאת שואלת **למה**.  
-ככה אני ממשיכה לספר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on her mother's lap on the sofa, whispering, her plush bunny pressed to her cheek; her mother listens calmly. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 15:00, בסלון
-
-**״מה היא הרגישה?״**  
-את שואלת, ואני חושבת על הפנים שלה.  
-היא בכתה. היא רצתה את הבובה.  
-*מה יעזור לי:*  
-לחשוב איתך על הצד **שלה**,  
-עוד לפני שמבקשים סליחה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and her mother sit on the rug with two dolls, acting out the morning; the girl makes one doll cry and looks thoughtful. The family's cosy Israeli living room: a woven rug, a low wooden shelf, a beige sofa, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 17:40, במטבח
-
-**את צועקת עליי**  
-שפכתי מיץ על הרצפה, ואת צעקת.  
-אחרי רגע, את מתכופפת אליי:  
-▪ ״סליחה שצעקתי. כעסתי על הבלגן.״  
-ואני שומעת איך זה **נשמע**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother kneels by a puddle of spilled juice on the kitchen floor and apologises to the girl, who listens with wide eyes holding a cloth. The family's Israeli kitchen: cream tiles, a wooden table, a window with soft light, a plain warm cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 18:30, באמבטיה
-
-**״למה אומרים סליחה?״**  
-אני שואלת, ואת עונה פשוט:  
-״כדי לתקן משהו שעשינו למישהו.״  
-*מה יעזור לי:*  
-לשמוע **למה**, ולא רק ״תגידי״.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits in a bubble bath with her chin on the edge of the tub, asking a serious question, her mother kneeling beside the tub. The family's small Israeli bathroom in the evening: white tiles, a bathtub with bubbles, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 19:30, במיטה
-
-**אני מתאמנת על מחר**  
-מחר בגן אני אגש אליה.  
-״סליחה שחטפתי לך את הבובה.״  
-אני אומרת את זה בשקט לארנב שלי,  
-**להתאמן**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In pyjamas, the girl sits in bed whispering to her plush bunny, practising, her mother smiling at the doorway. The girl's cosy Israeli bedroom: a low wooden bed, a small shelf, a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy stirs a bowl of batter at the far end of the kitchen table while his mother fries latkes at the stove, both smiling. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · פנייה להורים
 
-**אני לומדת, לאט**  
-בגיל ארבע, סליחה זה דבר חדש.  
-תני לי רגע, תראי לי את הצד שלה,  
-תגידי לי למה,  
-ותתנצלי גם את.  
-ככה אני **לומדת** איך.  
+**את לא צריכה**  
+**להיות מדריכת קייטנה**  
+מספיק שהוא יודע מה בא אחרי מה,  
+ושיש לו איפה לפרוק אנרגיה.  
+ובין לבין, הוא יכול לשחק לבד,  
+וגם לך מגיע **לשבת רגע**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl hugs her mother on the bed in the soft evening light, the plush bunny between them. The girl's cosy Israeli bedroom: a low wooden bed, a small shelf, a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother sits with her feet up and a cup of tea while the boy plays happily with blocks on the rug beside her. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
 **תשמרי את הפוסט**  
-לפעם הבאה שקשה לה להגיד סליחה  
+לפעם הבאה שהוא בחופש בבית  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The next morning at kindergarten, the girl hands the rag doll to the other girl and they hold hands, smiling. An Israeli kindergarten room in the morning: low wooden shelves, small chairs, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sleeps hugging his plush dinosaur, the room dim and calm, his mother's silhouette in the doorway. The bright Israeli apartment during the Hanukkah break: a living room with a low grey sofa, a soft rug with toys, a small kitchen with a stove at the back, a balcony door, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** בגיל ארבע אני עוד לומדת סליחה ← חטפתי את הבובה ← אני מספרת לך ← ״מה היא הרגישה?״ ← את צועקת עליי ← ״למה אומרים סליחה?״ ← אני מתאמנת על מחר ← אני לומדת, לאט ← תשמרי את הפוסט
+**הכותרות בלבד:** שבוע בלי גן ובן 4 כבר מטפס על הקירות ← מיום ראשון, שבוע שלם בלי גן ← בבוקר הוא שואל: מה עושים היום? ← לפחות 3 שעות תנועה, לאורך כל היום ← מסך עד שעה ביום, ולפעמים את לידו ← גם בחופש, הולכים לישון בשעה הרגילה ← ואם מטגנים לביבות בשבוע הזה? ← את לא צריכה להיות מדריכת קייטנה ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, בגיל ארבע אני עוד לומדת להגיד סליחה.  
-תגידי לי שאת רואה שקשה לי, ותחשבי איתי על הצד שלה.  
-תסבירי לי למה אומרים סליחה, ותתנצלי גם את עד הסוף.  
-ותני לי זמן, אני לומדת לאט.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-תשמרי את הפוסט לפעם הבאה שקשה לה להגיד סליחה  
+שבוע בלי גן, ובן 4 כבר מטפס על הקירות.  
+בבוקר תגידי לו מה התוכנית: בחוץ, בבית, ורגע שקט.  
+לפחות 3 שעות תנועה ביום, ומסך עד שעה.  
+ובלילה, מיטה קרוב לשעה הרגילה.  
+תשמרי את הפוסט לפעם הבאה שהוא בחופש בבית  
 
-**CTA:** תשמרי את הפוסט לפעם הבאה שקשה לה להגיד סליחה
+**CTA:** תשמרי את הפוסט לפעם הבאה שהוא בחופש בבית
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Social Development in Preschoolers: Learning How to Share & Cooperate](https://www.healthychildren.org/English/ages-stages/preschool/Pages/Social-Development-in-Preschoolers.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 5 Dec 2024): Help the child see the other child's side, ask for an apology only once they understand, explain why they apologize, give it time, and accept their feelings.
-- [Communication Skills Start at Home](https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Components-of-Good-Communication.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 16 Mar 2023): Teach the child to name what happened, model a full apology that says what you are sorry for, and talk about the behavior, not the child.
-- [How to Help Kids Learn to Fail](https://childmind.org/article/how-to-help-kids-learn-to-fail/) · Child Mind Institute (last reviewed or updated 6 May 2025): Name the frustration first, give time to feel it, and when the child is ready talk about what to do differently next time.
-- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 24 Apr 2025): Reading together about feelings helps children recognise their own and understand others'. Used only as support for reading stories about a hard moment; no promise of a result.
+- [מהלך שנת הלימודים תשפ"ז, לוח החופשות והחגים](https://apps.education.gov.il/mankal/Hodaa.aspx?siduri=362) · משרד החינוך, חוזר מנכ"ל: Gan and school are closed for Hanukkah from Sunday 6 December to Saturday 12 December 2026, a week without gan.
+- [24 Ways to Make the Holidays Kid-Friendly](https://childmind.org/article/how-to-make-holidays-kid-friendly/) · Child Mind Institute: Telling the child about the break in advance, a plan the child understands, structure for the days of the break, school bedtimes, a quiet day after a busy one.
+- [7 ways to prevent holiday stress, for your children](https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809) · Harvard Health Publishing (Claire McCarthy, MD, pediatrician): Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+- [7 Tips to Manage Your Child’s Routine During the Holiday Season](https://www.seattlechildrens.org/healthy-tides/7-tips-to-manage-your-childs-routine-during-the-holiday-season/) · Seattle Children’s Hospital (Dr. Mollie Greves Grow, pediatrician): Keeping sleep and meal times over the break, watching together and talking about it, replacing the movement of gan with activity at home or outside, letting the child help choose activities.
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [12 Tips to Keep Families Joyful this Season](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx) · HealthyChildren.org, American Academy of Pediatrics: Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.
 
 **טענות**
 
-- שקופית 1 · בגיל ארבע אני עוד לומדת סליחה · sourced_fact · AAP (HealthyChildren): they may not understand right away, but give it time; ask for the apology once they understand. Said as this child's voice, no claim about every 4-year-old.
-- שקופית 3 · ״קשה לך, אני רואה״ · sourced_fact · AAP: let them know you understand and accept their feelings.
-- שקופית 4 · לחשוב איתך על הצד שלה, לפני שמבקשים סליחה · sourced_fact · AAP: help your child see the situation from the other child's point of view; once they understand, but not before, ask them to apologize.
-- שקופית 5 · ״סליחה שצעקתי. כעסתי על הבלגן.״ · sourced_fact · AAP (HealthyChildren): model full apologies, for example I am sorry I yelled at you, Mommy felt frustrated with the mess.
-- שקופית 6 · לשמוע למה אומרים סליחה · sourced_fact · AAP: simply saying I'm sorry may not help, they also need to know why they are apologizing.
-- שקופית 7 · ״סליחה שחטפתי לך את הבובה״ · sourced_fact · AAP: teach children to acknowledge the issue, full apologies (I am sorry for...).
-- שקופית 8 · רגע, הצד שלה, למה, ואת מתנצלת גם · sourced_fact · AAP: give it time; see the other child's point of view; know why; model full apologies.
-- שקופית 9 · לקרוא יחד על רגשות עוזר לזהות אותם · sourced_fact · AAP: reading books together about common feelings can help children recognize their own emotions and develop empathy. Applied to a hard moment; no promise of a result.
-- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 2 · מיום ראשון, שבוע שלם בלי גן · sourced_fact · Ministry of Education: Hanukkah break for gan from Sunday 6 to Saturday 12 December 2026.
+- שקופית 3 · בבוקר אומרים לו מה עושים היום, באותו סדר כל יום · sourced_fact · Child Mind Institute: add a sense of structure to the break; Harvard Health: let kids know what to expect; Seattle Children's: routines help children know what to expect.
+- שקופית 4 · לפחות 3 שעות תנועה לאורך היום, ולפחות שעה נמרצת · sourced_fact · WHO, ages 3 to 4: at least 180 minutes of physical activity spread through the day, at least 60 of them moderate to vigorous.
+- שקופית 5 · לא יותר משעה של מסך ביום, ולפעמים ביחד · sourced_fact · WHO, ages 3 to 4: sedentary screen time no more than 1 hour; Seattle Children's: be with them when they watch.
+- שקופית 6 · קרוב לשעה הרגילה, ואחרי יום עמוס יום שקט · sourced_fact · Harvard Health: within an hour of usual times; Child Mind Institute: school bedtimes, and a restful quiet day after a very active one.
+- שקופית 7 · מערבב בקערה, בערך מטר מהמחבת, הידיות פנימה · sourced_fact · London Fire Brigade: children at least 3 feet from the hob and away from pan handles; AAP: cooking together gives a sense of accomplishment.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
+
+</details>
+
+### expert-3 · הלביבות במחבת, ובת 3 גוררת כיסא לכיריים?
+
+- **על מי:** (בת), לאמא
+- **זווית:** דקה אחת במטבח בחופש, שנייה אחרי שנייה: הידית פנימה, הכיסא חוזר לשולחן עם משפט אחד, ותפקיד בקערה רחוק מהשמן. אחר כך איך מסדרים את המטבח לפעם הבאה, ומה עושים בכוויה קטנה, לפי שירותי כבאות והאקדמיה האמריקאית לרפואת ילדים.
+- **למי:** אמהות לילדה בת 3 שבחופש חנוכה בבית רוצה להיות ליד המחבת כשמטגנים.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** practical-question
+- **נושא:** שבוע חופש בבית בלי גן (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה נשארה: היא כבר אומרת בשלוש שורות על מה מדובר (טיגון לביבות), על מי (בת 3) ומה הפחד (כיסא ליד הכיריים). בפנים, שנייה אחרי שנייה מה עושים, ומה מכינים מראש לפעם הבאה.
+
+- **מבנה:** דקה אחת · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**הלביבות במחבת**  
+**ובת 3 גוררת**  
+**כיסא לכיריים?**  
+הדקה במטבח, ומה עושים בכל שנייה  
+
+#### שקופית 2 · סיפור · הדקה מתחילה
+
+**חופש חנוכה,**  
+**ומטגנים לביבות**  
+בת 3 בבית כל השבוע, והיא רוצה לעזור.  
+השמן מתחמם, והריח ממלא את הבית.  
+מכבי האש באנגליה ממליצים  
+על אזור בטוח של בערך מטר  
+סביב המחבת, כשמטגנים ליד ילדים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother pours oil into the pan at the stove while the little girl watches from the doorway, eyes shining. The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · עשר שניות
+
+**היא גוררת כיסא**  
+**אל הכיריים**  
+את שומעת חריקה על הרצפה.  
+בלי לצעוק ובלי לקפוץ,  
+קודם את מסובבת את הידית של המחבת  
+פנימה, שלא תבלוט מהכיריים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl drags a wooden chair across the floor toward the stove; the mother calmly turns the pan handle inward. The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · עשרים שניות
+
+**את מחזירה את הכיסא**  
+**לשולחן**  
+בשקט, בלי מלחמה,  
+למקום שלה, בערך מטר מהמחבת.  
+ואומרת לה:  
+▪ ״הכיסא שלך פה, ליד השולחן״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother carries the chair back to the table and pats the seat, smiling at the girl. The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · שלושים שניות
+
+**היא לא מנסה להציק,**  
+**היא רוצה לעזור**  
+*מה את רואה:*  
+היא מושכת לך בחולצה ומבקשת לראות.  
+*מה קורה לה בפנים:*  
+היא רוצה להיות חלק, כמו הגדולים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the table the girl tugs her mother's sleeve and points eagerly toward the stove. The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ארבעים שניות
+
+**את נותנת לה**  
+**תפקיד משלה**  
+קערה עם בלילה, וכף גדולה,  
+והיא מערבבת ליד השולחן.  
+ככה הידיים שלה עסוקות,  
+והיא מרגישה **גאווה גדולה**.  
+והצלחת עם הלביבות החמות?  
+נשארת בעומק השיש, רחוק מהקצה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl stirs batter in a big bowl at the table with both hands, proud; a plate of hot latkes sits at the back of the counter. The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · בפעם הבאה
+
+**בפעם הבאה, מכינים**  
+**את המטבח מראש**  
+*מה יעזור לה:*  
+הכיסא שלה כבר ליד השולחן, מטר מהמחבת.  
+הקערה והכף כבר מחכות לה על השולחן,  
+והידיות כבר פונות פנימה,  
+עוד לפני שמדליקים את האש.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Mother and daughter set up the kitchen together: the girl's chair at the table, a small bowl and spoon waiting for her, the stove still off. The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**ואם בכל זאת היא נכוותה?**  
+*מה עושים:*  
+מים קרירים שזורמים על המקום,  
+לפחות 10 דקות.  
+בלי קרח ובלי חמאה.  
+ואחר כך מכסים בפלסטר נקי ויבש.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother holds the girl's hand under gently running cool tap water, calm and close, the girl watching the water. The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא בחופש בבית  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Mother and daughter eat latkes side by side at the table, the stove off, soft winter light. The small bright Israeli kitchen on a winter weekday at noon: a stove with a frying pan of latkes at the back, a wooden table with a mixing bowl, a light wooden chair, a window with grey winter light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** הלביבות במחבת ובת 3 גוררת כיסא לכיריים? ← חופש חנוכה, ומטגנים לביבות ← היא גוררת כיסא אל הכיריים ← את מחזירה את הכיסא לשולחן ← היא לא מנסה להציק, היא רוצה לעזור ← את נותנת לה תפקיד משלה ← בפעם הבאה, מכינים את המטבח מראש ← ואם בכל זאת היא נכוותה? ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+בת 3 גוררת כיסא אל הכיריים, ובמחבת יש שמן חם.  
+קודם מסובבים את הידית פנימה, ומחזירים את הכיסא לשולחן.  
+מטר מהמחבת כל עוד יש שמן על האש, ותפקיד משלה בקערה.  
+ובכוויה קטנה: מים קרירים שזורמים, לפחות 10 דקות.  
+תשמרי את הפוסט לפעם הבאה שהיא בחופש בבית  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שהיא בחופש בבית
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Hanukkah Safety Tips](https://lancsfirerescue.org.uk/safety/celebrations/hanukkah-safety-tips) · Lancashire Fire and Rescue Service: A safety zone of about a metre around frying latkes to protect children; pan handles that do not stick out from the hob.
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [12 Tips to Keep Families Joyful this Season](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx) · HealthyChildren.org, American Academy of Pediatrics: Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.
+- [Hanukkah Safety Tips](https://fdnysmart.org/hanukkah) · FDNY Smart (New York City Fire Department): A burn is cooled under cool running water for at least 10 minutes, no ice or butter, then covered with a clean dry bandage.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+
+**טענות**
+
+- שקופית 2 · אזור בטוח של בערך מטר סביב המחבת כשמטגנים ליד ילדים · sourced_fact · Lancashire Fire and Rescue Service: consider creating a 3-foot safety zone when frying latkes to protect children.
+- שקופית 3 · מסובבים את הידית של המחבת פנימה, שלא תבלוט מהכיריים · sourced_fact · Lancashire FRS: pan handles do not stick out from the hob; London Fire Brigade: children can't reach the handles of any pans.
+- שקופית 4 · הכיסא חוזר לשולחן, בערך מטר מהמחבת · sourced_fact · London Fire Brigade: children stay at least 3 feet away from the hob; Lancashire FRS: a safety zone when frying.
+- שקופית 6 · מערבבת ליד השולחן, גאווה, והצלחת החמה בעומק השיש · sourced_fact · AAP: cooking with children offers a sense of accomplishment; keep hot foods and liquids away from the counter's edge.
+- שקופית 7 · מכינים מראש: הכיסא ליד השולחן מטר מהמחבת, תפקיד משלה, ידיות פנימה · sourced_fact · London Fire Brigade: 3 feet from the hob and handles out of reach; Lancashire FRS: handles not sticking out, a safety zone; AAP: cooking together.
+- שקופית 8 · מים קרירים שזורמים לפחות 10 דקות, בלי קרח וחמאה, פלסטר נקי ויבש · sourced_fact · FDNY: cool running water for at least 10 minutes, no ice or butter, then a clean dry nonstick bandage.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
 
 </details>
 
 ## עובדות מוצר שנבדקו
 
-- Seeing a preview is free and the parent pays only after loving it · [רואים תצוגה מקדימה בחינם. אהבתם? משלמים ומקבלים את הספר המלא.](https://lumebook.com/IL/he) · 2026-10-29
-- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-10-29
-- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-10-29
-- Catalogue book 23 (ages 4 to 8) is a story about perseverance, practice and getting up after a fall (internal only, never named on slides) · [שגם אחרי נפילה יש לקום ולהמשיך לנסות](https://lumebook.com/IL/he/books/23) · 2026-10-29
-- Catalogue book 13 (ages 4 to 8) is a story about empathy, generosity and everyday kindness (internal only, never named on slides) · [גבורה אמיתית מגיעה מתוך אמפתיה, נדיבות וטוב לב](https://lumebook.com/IL/he/books/13) · 2026-10-29
+- The child's name is in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-12-01
+- Creating the book and the preview are free; parents pay only if they love it · [רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-12-01
+- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-12-01
 
 </div>

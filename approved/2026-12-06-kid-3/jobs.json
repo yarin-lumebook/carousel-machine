@@ -1,0 +1,157 @@
+{
+  "order": [
+    "slide-01",
+    "slide-02",
+    "slide-03",
+    "slide-04",
+    "slide-05",
+    "slide-06",
+    "slide-07",
+    "slide-08",
+    "slide-09"
+  ],
+  "story": true,
+  "reference_job": "slide-01",
+  "backend": "openai",
+  "max_replacements_per_job": 2,
+  "jobs": {
+    "slide-01": {
+      "mode": "generate",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Characters, identical on every slide: A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall. Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes. Wardrobe: Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans.\n\nScene: The girl faces the viewer and looks straight into the camera with huge wide eyes and raised eyebrows, both hands pressed to her cheeks as if she just forgot something; her mother is small and soft in the background by the stage. Setting: An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience.\n\nCover image, composed like an animated film poster: the child is the subject and FACES THE VIEWER, head and shoulders or waist up, the face large in the frame, eyes looking straight into the camera. One big, exaggerated, instantly readable expression that fits the emotional beat (for example huge wide eyes with raised eyebrows, a dramatic pout with puffed cheeks, an open-mouthed gasp, a jaw-dropped stare, a giant grin). The whole face is visible: never from behind, never in profile, never hidden by hair, hands or objects. A parent may appear only small or soft in the background. This cover framing overrides any wider framing asked for elsewhere in this prompt.\n\nEmotional beat: a giant worried question, wide eyes\n\nCamera: Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame. Lighting: Soft warm morning light from tall windows, lighting the plain wall above the stage.\n\nWardrobe and objects in this scene: A paper spinning top hat in blue and white on the girl's head.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, staged stock-photo poses and any uncanny or distorted hands or faces. The exaggeration is in the expression, the way an animated film exaggerates, never in broken anatomy.\n\nComposition: vertical 4:5. Reserve the top 45% of the frame as clean, quiet negative space (plain pale cream wall above the stage) for editable Hebrew typography, and keep every face, hand and important object out of that zone. That zone is light and warm (cream, soft beige or a pale sky), never dark, blue, grey or saturated, so dark type reads at high contrast; in an evening or night scene a warm lamp lights that wall.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge."
+      },
+      "refs": [],
+      "purpose": "slide 1 · cover · a giant worried question, wide eyes",
+      "text_zone": {
+        "edge": "top",
+        "percent": 45,
+        "surface": "plain pale cream wall above the stage"
+      },
+      "estimated_cost_usd": 0.0166
+    },
+    "slide-02": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall. Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes. Wardrobe: Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans.\n\nScene: In the bath the girl asks her mother something with a worried face, bubbles around her, her mother kneeling by the tub. Setting: A small Israeli bathroom in the evening: white tiles, a bath with bubbles, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 2 · beat · In the bath the girl asks her mother something with a worried face, bubbles around her, he",
+      "estimated_cost_usd": 0.0273
+    },
+    "slide-03": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall. Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes. Wardrobe: Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans.\n\nScene: The girl sits at the kitchen table drawing the stage with her mother, who points at where she will sit. Setting: A cosy Israeli kitchen in the evening: a wooden table, a bowl of clementines, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 3 · beat · The girl sits at the kitchen table drawing the stage with her mother, who points at where ",
+      "estimated_cost_usd": 0.0273
+    },
+    "slide-04": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall. Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes. Wardrobe: Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans.\n\nScene: The girl and her mother lie on the rug side by side, both breathing in with big puffed cheeks. Setting: A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 4 · beat · The girl and her mother lie on the rug side by side, both breathing in with big puffed che",
+      "estimated_cost_usd": 0.0273
+    },
+    "slide-05": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall. Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes. Wardrobe: Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans.\n\nScene: The girl whispers into her mother's ear on the sofa, her mother listening with her eyes closed and a soft smile. Setting: A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 5 · beat · The girl whispers into her mother's ear on the sofa, her mother listening with her eyes cl",
+      "estimated_cost_usd": 0.0273
+    },
+    "slide-06": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall. Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes. Wardrobe: Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans.\n\nScene: On the low stage the girl stands in the row of children with her lips barely moving, holding a paper spinning top. Setting: An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 6 · beat · On the low stage the girl stands in the row of children with her lips barely moving, holdi",
+      "estimated_cost_usd": 0.0274
+    },
+    "slide-07": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall. Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes. Wardrobe: Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans.\n\nScene: The mother sits on the girl's bed showing her a photo of herself as a little girl in a school play, the girl leaning in curious. Setting: The girl's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 7 · beat · The mother sits on the girl's bed showing her a photo of herself as a little girl in a sch",
+      "estimated_cost_usd": 0.0273
+    },
+    "slide-08": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall. Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes. Wardrobe: Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans.\n\nScene: From the stage the girl finds her mother in the second row and breaks into a small smile. Setting: An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 8 · turn · From the stage the girl finds her mother in the second row and breaks into a small smile.",
+      "estimated_cost_usd": 0.0274
+    },
+    "slide-09": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall. Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes. Wardrobe: Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans.\n\nScene: The girl and her mother share a doughnut at the kitchen table after the party, laughing, powdered sugar on the girl's nose. Setting: A cosy Israeli kitchen in the afternoon: a wooden table, a plate of doughnuts, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 9 · story_cta · The girl and her mother share a doughnut at the kitchen table after the party, laughing, p",
+      "estimated_cost_usd": 0.0273
+    }
+  }
+}

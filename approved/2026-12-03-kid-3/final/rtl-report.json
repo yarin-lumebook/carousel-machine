@@ -1,0 +1,545 @@
+[
+  {
+    "n": 1,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 90,
+    "bodySize": 45,
+    "splits": 0,
+    "clearance": 5,
+    "height": 445,
+    "maxH": 450,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "אני לא נתלה עלייך",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כדי להציק לך,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אני אבוד בלי הגן",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ומה עוזר לי בשבוע של חופש חנוכה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 346,
+    "height": 554,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "שבוע בלי גן,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "רק את ואני",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אני רואה איך את מסתכלת עליי",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כשאני נתלה עלייך כל חמש דקות.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "את עייפה, ואני מבין.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אבל אני לא מציק בשביל להציק.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "בלי הגן, אני פשוט לא יודע מה עושים.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 426,
+    "height": 474,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "״הוא ישתעמם בלי הגן״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "החופש לא משעמם לי.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה שקשה לי זה יום בלי סדר.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה יעזור לי:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "שתגידי לי כבר בבוקר מה התוכנית,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואז אני יודע מה מחכה לי.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 408,
+    "height": 492,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "״קצת מסך לא יזיק לו״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "קצת זה באמת בסדר.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אבל אחרי הרבה מסך, קשה לי לקום.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה יעזור לי:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "״עד שעה של מסך, ואז יוצאים החוצה״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואז באמת יוצאים.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 492,
+    "height": 408,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "״הוא צריך להירגע בבית״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אני דווקא נרגע אחרי שרצתי בחוץ.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה יעזור לי:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לצאת החוצה כל יום, גם לקצת זמן,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ולרוץ, לקפוץ ולטפס כמה שיותר.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 426,
+    "height": 474,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "״זה חופש, שיישן מאוחר״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אני נרדם מאוחר, אבל קם מוקדם כרגיל.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואז כל היום אני עייף ועצבני.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה יעזור לי:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ללכת לישון קרוב לשעה של הגן,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לא יותר משעה אחרי.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 412,
+    "height": 488,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "״אני צריכה למלא לו",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כל רגע ביום״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לא צריך, אני גם אוהב לשחק לבד.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "רק תהיי קרובה, במטבח או על הספה,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ותני לי לבחור דבר אחד",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "שנעשה ביחד היום.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 410,
+    "height": 490,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "אמא, אני לא מחפש",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "עוד משחק",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אני מחפש לדעת מה עכשיו, ושאת קרובה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כשיש לי את שני הדברים האלה,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אני כבר פחות נתלה עלייך,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ויותר משחק לידך.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 56,
+    "splits": 0,
+    "clearance": 145,
+    "height": 375,
+    "maxH": 520,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "תשמרי את הפוסט",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לפעם הבאה שהוא בחופש בבית",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  }
+]

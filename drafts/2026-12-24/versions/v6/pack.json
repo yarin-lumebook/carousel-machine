@@ -1,0 +1,2024 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-24",
+  "generated_at": "2026-12-01T17:30:00+02:00",
+  "format": "one_topic_mix",
+  "copy_style": "story",
+  "cta_style": "save_for_later",
+  "voice_style": "to_parents",
+  "cast": "mom_child",
+  "topic": {
+    "id": "new-sibling-first-meeting",
+    "title_he": "הפגישה הראשונה עם התינוק",
+    "reason": "חמישי 24 / 12 / 2026 בסדרת דצמבר (דבר חדש בחיים של הילד). אין לו חיבור ללוח השנה ולא צריך: נושאי האח החדש הגיעו להכי הרבה אנשים בקרוסלות של אוקטובר ונובמבר. המקורות נקראו היום: האקדמיה האמריקאית לרפואת ילדים, KidsHealth ו MedlinePlus."
+  },
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין. שלוש אופציות בקול הילד לאמא או להורים, ושתיים מידעיות עם מקור לכל צעד."
+  },
+  "product_facts": [
+    {
+      "id": "site-star",
+      "fact": "The child's name is in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-preview",
+      "fact": "Parents upload a photo and see a free preview before paying",
+      "quote": "2. מעלים תמונה.\n3. רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "hook_slate": {
+    "kid": [
+      {
+        "id": "k1",
+        "formula": "child-letter",
+        "family": "child_pov",
+        "hook": "אמא, מחר אני פוגשת\nאת התינוק החדש\nומפחדת שאהיה בצד\nמכתב: מה עוזר לי ברגע הראשון",
+        "slide2": "אמא שלי,\nמחר אני פוגשת את התינוק.\nכולם אומרים שעכשיו אני אחות גדולה.\nאבל אני עדיין בת 4,\nוהבטן שלי קצת מתהפכת.\nאז כתבתי לך מה יעזור לי.",
+        "slide2_move": "scene_restart",
+        "mechanism": "perspective_shift",
+        "awareness_stage": "problem_aware",
+        "gap": "She is afraid there will be no place left for her once she meets the baby: what does she ask her mother for, so she still feels part of it?",
+        "payoff_slide": 4,
+        "answer": "Slides 3 and 4 give her first asks (few people, just the three of them, a small gift so she is part of it); slides 7 and 8 the love like before and the place next to mom at feeding.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-1"
+      },
+      {
+        "id": "k2",
+        "formula": "child-dont",
+        "family": "child_pov",
+        "hook": "אמא, אל תשימי לי\nאת התינוק בידיים\nעוד לא יודע איך\nמה אני עונה, ואיך כן לגעת בו",
+        "slide2": "אני עומד בדלת,\nוהתינוק בידיים שלך\nאת מחכה שאני ארוץ אליו,\nואני נצמד לקיר.\nאני רואה איך את מסתכלת עליי.\nאז הנה מה שאת חושבת,\nומה אני עונה.",
+        "slide2_move": "other_side",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "unaware",
+        "gap": "He wants to touch the baby but does not know how to hold him yet: how can his mother let him without the baby slipping from his arms?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 answers it: he asks first, they show him how to hold the baby on the sofa, and praise him when he is gentle; the next slides add the rest of the first meeting.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-2"
+      },
+      {
+        "id": "k3",
+        "formula": "two-faces",
+        "family": "reframe",
+        "hook": "חיכיתי 9 חודשים\nלפגוש את אח שלי\nונתקעתי ליד הדלת\nאמא, מה עוזר לי להתקרב אליו",
+        "slide2": "פעם הייתי\nהכי קטנה בבית\nכולם שאלו אותי מה שלומי.\nסבתא הביאה לי במבה,\nואת הקראת לי סיפור כל ערב.\nלא היה לי עם מי להתחלק.",
+        "slide2_move": "name_trigger",
+        "mechanism": "recognition",
+        "awareness_stage": "problem_aware",
+        "gap": "She waited months for the baby, then froze by the door of the room: what helps her come closer to him?",
+        "payoff_slide": 5,
+        "answer": "Slide 4 shows her stuck by the door; slide 5 gives what helps her come closer (mom says when she can touch and shows how), slides 6 to 8 the rest.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-3"
+      },
+      {
+        "id": "k4",
+        "formula": "child-question",
+        "family": "child_quote",
+        "hook": "״מתי הוא חוזר\nלבית החולים?״\nאני שואלת את זה ביום הראשון",
+        "slide2": "התינוק בבית כבר שעה\nואני מחכה שהכול יחזור להיות כמו פעם.",
+        "slide2_move": "name_trigger",
+        "mechanism": "recognition",
+        "awareness_stage": "problem_aware",
+        "gap": "What does the question mean and what do parents answer?",
+        "payoff_slide": 3,
+        "answer": "Would explain the wish for things as before and give what helps; not used because it is about the days after, not the first meeting.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 1,
+          "topic_fit": 1,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Funny but drifts from the first meeting, and the cover gives no value."
+      }
+    ],
+    "expert": [
+      {
+        "id": "e1",
+        "formula": "milestone-week",
+        "family": "milestone",
+        "hook": "הגדול שלך רואה\nתינוק בידיים שלך\nבבית החולים\nמה עושים בדקה הראשונה",
+        "slide2": "הגדול שלך, בן 3,\nנכנס לחדר\nהוא מחזיק חזק ביד של סבתא,\nומחפש אותך בעיניים.\nמה יעזור לו:\nביקור ראשון מוקדם,\nכשאין בחדר הרבה אורחים.",
+        "slide2_move": "name_trigger",
+        "mechanism": "anticipation",
+        "awareness_stage": "solution_aware",
+        "gap": "The older child walks in and sees a baby in his mother's arms: what does mom do in each part of that first minute?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 gives the first answer (he may look for you first: a hug and one sentence); slides 4 to 6 walk the rest of the minute, 7 and 8 what helps after.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-1"
+      },
+      {
+        "id": "e2",
+        "formula": "numbered-small-things",
+        "family": "gentle_outcome",
+        "hook": "הגדולה שלך פוגשת\nאת התינוק מחר\nומה אם היא תקנא?\n4 דברים קטנים להכין לפני הפגישה",
+        "slide2": "היא בת 4, ומחר\nהיא פוגשת את התינוק\nמוכר מאוד שגדולים מקנאים בתינוק,\nולפעמים גם מתפרעים.\nאבל אפשר להכין אותה מראש.\nהנה ארבעה דברים קטנים לעשות לפני.",
+        "slide2_move": "promise",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "She meets the baby tomorrow and jealousy toward a newborn is common: which four things can her mother prepare this week?",
+        "payoff_slide": 3,
+        "answer": "Slide 2 says jealousy is common and preparing helps (KidsHealth); slides 3 to 6 give the four things, each with its source.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-2"
+      },
+      {
+        "id": "e3",
+        "formula": "nobody-tells",
+        "family": "surprising_statement",
+        "hook": "מה שלא מספרים לך\nהגדול יכול לחזור\nלדבר כמו תינוק\nמאז שהתינוק בבית. מה עושים בכל שעה",
+        "slide2": "הגדול, בן 4,\nבקול של תינוק\nהתינוק בבית כבר שבוע,\nופתאום הוא מבקש שירימו גם אותו.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nחזרה קטנה אחורה צפויה אחרי לידה.\nככה הוא בודק שהוא עדיין שלך.",
+        "slide2_move": "name_trigger",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "problem_aware",
+        "gap": "The older child may go back to baby talk once the baby is home: why does it happen, and what does mom do hour by hour?",
+        "payoff_slide": 3,
+        "answer": "Slide 2 names the fact with its source (AAP: a little regression is expected, he checks he is still loved); slide 3 gives the first answer (attention and praise for grown up things), slides 4 to 8 the rest of the day hour by hour.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-3"
+      },
+      {
+        "id": "e4",
+        "formula": "instead-of-say",
+        "family": "sentences_we_say",
+        "hook": "במקום ״תני לו נשיקה״\nנסי ״רוצה לראות\nאת הרגליים שלו?״",
+        "slide2": "נשיקה היא הרבה לבקש מגדולה\nשרק פגשה אותו עכשיו.",
+        "slide2_move": "first_answer",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "Why does the second sentence work better?",
+        "payoff_slide": 3,
+        "answer": "Would explain not forcing and a gentle first step.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 1,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Close to kid-2's cover; kept unused."
+      }
+    ]
+  },
+  "directions": [
+    {
+      "id": "kid",
+      "label_he": "הילד מספר לאמא",
+      "versions": [
+        {
+          "id": "kid-1",
+          "title": "אמא, מחר אני פוגשת את התינוק החדש ומפחדת שאהיה בצד: מכתב",
+          "angle": "הילדה, בת 4, כותבת לאמא מכתב ערב הפגישה הראשונה עם אחיה הקטן: מעט אנשים בחדר, מתנה קטנה ממנו, לגעת רק כשאמא אומרת ואיך, לא להכריח אותה להסתכל, להגיד לה את האמת, וזמן קטן רק שלהן.",
+          "target_parent": "אמא בסוף ההריון או בימים הראשונים אחרי הלידה, עם בת גדולה בגיל 3 עד 5.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-letter",
+            "gap": "She is afraid there will be no place left for her once she meets the baby: what does she ask her mother for, so she still feels part of it?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k1",
+            "mechanism": "perspective_shift",
+            "slide2_move": "scene_restart"
+          },
+          "structure": "letter",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with curly light brown shoulder length hair held by a yellow clip, olive skin, big hazel eyes and a few freckles on her nose; about 102 cm tall.",
+            "parent": "Her mother, mid thirties, olive skin, long dark wavy hair in a loose low bun, a calm tired smile, after the birth of a baby boy.",
+            "wardrobe": "Girl: mustard yellow cotton dress with no print and white socks. Mother: soft grey cardigan over a cream top."
+          },
+          "image": {
+            "beat": "the night before she meets the new baby, holding the letter she made",
+            "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes and raised eyebrows, lips pressed in a nervous excited smile, holding a folded drawing against her chest; her mother is small and soft in the background on the sofa.",
+            "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Warm evening lamp light from the left, evenly lighting the plain wall above her.",
+            "wardrobe_objects": "A folded drawing held in both hands, no marks visible on it.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream wall above the sofa"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, מחר אני פוגשת\nאת התינוק החדש\nומפחדת שאהיה בצד",
+              "body": "מכתב: מה עוזר לי ברגע הראשון"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "אמא שלי,",
+              "body": "מחר אני פוגשת את התינוק.\nכולם אומרים שעכשיו אני אחות גדולה.\nאבל אני עדיין בת 4,\nוהבטן שלי קצת מתהפכת.\nאז כתבתי לך מה יעזור **לי**.",
+              "scene": {
+                "action": "The girl sits at a small table drawing with crayons, her mother sitting beside her and watching with a gentle smile.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "",
+              "body": "כשאני נכנסת אלייך לחדר,\nשלא יהיו שם המון אנשים.\nרק את, אני והתינוק.\nככה אני יכולה להסתכל עליו בשקט,\nבלי שכולם מסתכלים **עליי**.",
+              "scene": {
+                "action": "The girl peeks into the quiet hospital room from the doorway; her mother sits alone on the bed with the baby in the clear bassinet beside her.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "",
+              "body": "ואם התינוק מביא לי מתנה קטנה,\nאפילו בובה קטנה,\nזה ישמח אותי מאוד.\nככה גם **אני** חלק מזה.",
+              "scene": {
+                "action": "The girl holds a small plush giraffe with a big surprised smile, her mother smiling at her from the hospital bed.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "",
+              "body": "אני רוצה לגעת בו, אבל לאט.\nתגידי לי מתי אפשר,\nותראי לי איך מחזיקים אותו.\nואם הייתי עדינה, תגידי לי:\n> ״איזה ידיים עדינות יש לך״",
+              "scene": {
+                "action": "The girl sits on the hospital bed with a pillow on her lap while her mother gently places the swaddled baby in her arms, guiding her hands.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "",
+              "body": "ואם אני לא רוצה להסתכל עליו בכלל,\nזה בסדר, אל תכריחי אותי.\nאני צריכה עוד קצת **זמן**,\nואני אתקרב כשאהיה מוכנה.",
+              "scene": {
+                "action": "The girl stands half behind the bed rail hugging her plush giraffe, glancing at the bassinet from a distance, her mother relaxed and not pushing.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "",
+              "body": "ותגידי לי את האמת:\nהוא יבכה הרבה, והוא יצטרך אותך.\nוגם תגידי לי שאת אוהבת אותי\nבדיוק **כמו קודם**.",
+              "scene": {
+                "action": "The mother hugs the girl tightly on the sofa at home, the baby asleep in the bassinet nearby.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "headline": "",
+              "body": "ובבית, כשאת מאכילה אותו,\nתני לי לשבת צמוד אלייך.\nופעם ביום, רק את ואני.\nגם כמה דקות זה **שלנו**.",
+              "scene": {
+                "action": "The mother feeds the baby on the sofa while the girl snuggles right against her side holding a picture book.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "",
+              "body": "אני אלמד להיות אחות גדולה,\nלאט, בקצב שלי.\nרק תחזיקי לי את היד\nכשאני נכנסת אליו בפעם הראשונה.\n**אוהבת, הבת שלך**",
+              "scene": {
+                "action": "The girl and her mother walk hand in hand toward the door of the hospital room, the girl holding the plush giraffe.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא פוגשת תינוק חדש",
+              "scene": {
+                "action": "The girl sits close to her mother on the sofa, both looking down warmly at the sleeping baby in the bassinet.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, מחר אני פוגשת את התינוק, ומפחדת שלא יישאר לי מקום לידך.\nתדאגי שיהיו מעט אנשים בחדר כשאני נכנסת.\nתגידי לי מתי אפשר לגעת בו, ותראי לי איך.\nואם אני עוד לא רוצה להסתכל עליו, תחכי לי.\nופעם ביום, כמה דקות רק את ואני.\nתשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא פוגשת תינוק חדש",
+          "sources": [
+            {
+              "id": "src-aap",
+              "title": "Preparing Your Older Child for a New Baby: How to Help Siblings Adjust",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be honest. Explain that the baby will be cute but will also cry and take a lot of your time and attention. ... Reassure your child that you will love them just as much after the baby is born, as you do now. ... Expect your child to regress a little. ... This is normal and is your older child's way of making sure they still have your love and attention. Instead of telling them to act their age, let him have the attention they need. Praise them when they act more grown-up. ... make them feel that they are a part of things by having them cuddle next to you when you feed the baby. ... Ask family and friends to spend time with your older child when they come to see the new baby. ... Have someone bring your child to the hospital to meet their new sibling, if your child is not already at the hospital. This will help them feel part of the growing family. ... Tell them they can hold the baby, although they must ask you first. Teach them how to hold the baby. Praise them when they are gentle and loving toward the baby. ... Make an effort to spend some time alone with them each day.",
+              "supports": "Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day."
+            },
+            {
+              "id": "src-kh",
+              "title": "Preparing Your Child for a New Sibling",
+              "publisher": "Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts)",
+              "url": "https://kidshealth.org/en/parents/sibling-prep.html",
+              "accessed": "2026-12-01",
+              "quote": "It's common for them to feel jealousy toward the newborn and to act out. But parents can prepare kids for an addition to the family. ... Consider letting your child visit you in the hospital as soon as possible after the baby is born, ideally when no other visitors are around ... If your child expresses no interest in the baby, don't be alarmed and don't force it. It can take time. ... set aside time each day for older kids to get one parent's undivided attention. ... Also remind relatives and friends that your older child might want to talk about something other than the new baby. ... a big brother or sister may want to entertain the baby during a diaper change, help push the carriage, talk to the baby ... Encourage older kids to talk about their feelings about the new baby.",
+              "supports": "Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings."
+            },
+            {
+              "id": "src-medline",
+              "title": "Preparing children for pregnancy and a new baby",
+              "publisher": "MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine",
+              "url": "https://medlineplus.gov/ency/patientinstructions/000635.htm",
+              "accessed": "2026-12-01",
+              "quote": "Plan for your child to visit you and the new baby in the hospital. Have your child visit when there are not a lot of other visitors. ... For younger children, a small gift (a toy or stuffed animal) from the baby is often helpful to help the child deal with the family adding a new baby. ... Ask visitors to play and talk with the older child as well as visit with the new baby. Let your child open the baby's gifts. When you breastfeed or bottle-feed your baby, read a story, sing, or cuddle with your older child too. Know that your child will have mixed feelings about the new baby.",
+              "supports": "A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "Recommended Reading: Books to Teach Kids About Feelings & Resilience",
+              "publisher": "HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025)",
+              "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Reading books together about common feelings can help children recognize their own emotions. ... Welcoming a new baby into the home can bring lots of new and big feelings. These books provide an opportunity to talk about changes both before and after a new baby joins the home.",
+              "supports": "Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "שלא יהיו המון אנשים כשאני נכנסת אלייך לחדר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh",
+                "src-medline"
+              ],
+              "supports": "KidsHealth: the first visit ideally when no other visitors are around; MedlinePlus: visit when there are not a lot of other visitors."
+            },
+            {
+              "slide": 4,
+              "wording_he": "מתנה קטנה מהתינוק",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-medline"
+              ],
+              "supports": "MedlinePlus: for younger children a small gift from the baby is often helpful."
+            },
+            {
+              "slide": 5,
+              "wording_he": "להגיד מתי אפשר לגעת, להראות איך מחזיקים, ולהגיד שהייתי עדינה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: they can hold the baby but ask first; teach them how to hold the baby; praise them when they are gentle."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לא להכריח, צריך זמן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: if the child shows no interest, don't force it, it can take time."
+            },
+            {
+              "slide": 7,
+              "wording_he": "להגיד את האמת שהוא יבכה, ושאוהבים כמו קודם",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: be honest that the baby will cry and take time; reassure the child you will love them just as much."
+            },
+            {
+              "slide": 8,
+              "wording_he": "לשבת צמוד בזמן ההאכלה, וזמן קטן כל יום רק איתי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-kh"
+              ],
+              "supports": "AAP: cuddle next to you when you feed the baby; time alone each day. KidsHealth: daily undivided time with one parent."
+            },
+            {
+              "slide": 9,
+              "wording_he": "לאט, בקצב שלי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: it can take time. The hand holding is our wording."
+            },
+            {
+              "slide": 10,
+              "wording_he": "ספרים על תינוק חדש עוזרים לדבר על השינוי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי כותבת, למי ועל מה: הבת הגדולה לאמא, ערב הפגישה עם התינוק החדש, והפחד להישאר בצד. כל שקופית במכתב היא בקשה אחת שאמא יכולה לעשות מחר.",
+          "post_text": {
+            "caption": "אמא, מחר אני פוגשת את התינוק, ומפחדת שלא יישאר לי מקום לידך. 💌\nתדאגי שיהיו מעט אנשים בחדר כשאני נכנסת.\nתגידי לי מתי אפשר לגעת בו, ותראי לי איך.\nואם אני עוד לא רוצה להסתכל עליו, תחכי לי.\nופעם ביום, כמה דקות רק את ואני.\nתשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש 🔖",
+            "fb_text": "אמא שלי, 💌\nמחר אני פוגשת את התינוק.\nכולם אומרים שעכשיו אני אחות גדולה.\nאבל אני עדיין בת 4,\nוהבטן שלי קצת מתהפכת.\nאז כתבתי לך מה יעזור לי.\n\nכשאני נכנסת אלייך לחדר,\nשלא יהיו שם המון אנשים.\nרק את, אני והתינוק.\nככה אני יכולה להסתכל עליו בשקט,\nבלי שכולם מסתכלים עליי.\n\nואם התינוק מביא לי מתנה קטנה,\nאפילו בובה קטנה,\nזה ישמח אותי מאוד.\nככה גם אני חלק מזה.\n\nאני רוצה לגעת בו, אבל לאט.\nתגידי לי מתי אפשר,\nותראי לי איך מחזיקים אותו.\nואם הייתי עדינה, תגידי לי:\n״איזה ידיים עדינות יש לך״\n\nואם אני לא רוצה להסתכל עליו בכלל,\nזה בסדר, אל תכריחי אותי.\nאני צריכה עוד קצת זמן,\nואני אתקרב כשאהיה מוכנה.\n\nותגידי לי את האמת:\nהוא יבכה הרבה, והוא יצטרך אותך.\nוגם תגידי לי שאת אוהבת אותי\nבדיוק כמו קודם.\n\nובבית, כשאת מאכילה אותו,\nתני לי לשבת צמוד אלייך.\nופעם ביום, רק את ואני.\nגם כמה דקות זה שלנו.\n\nאני אלמד להיות אחות גדולה,\nלאט, בקצב שלי.\nרק תחזיקי לי את היד\nכשאני נכנסת אליו בפעם הראשונה.\nאוהבת, הבת שלך\n\nתשמרי את הפוסט\nלפעם הבאה שהיא פוגשת תינוק חדש 🔖"
+          },
+          "brand_on_cta": true
+        },
+        {
+          "id": "kid-2",
+          "title": "אמא, אל תשימי לי את התינוק בידיים, אני עוד לא יודע איך",
+          "angle": "הילד, בן 4, עונה למחשבות של אמא ברגע הפגישה הראשונה: הוא לא אוהב אותו, למה הוא נדבק לאמא, איזה כיף לו עם כל האורחים, הוא יפיל אותו, למה הוא מדבר כמו תינוק, הוא כבר אח גדול.",
+          "target_parent": "אמהות לבן 3 עד 5 שפוגש עכשיו את האח או האחות החדשים.",
+          "awareness_stage": "unaware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-dont",
+            "gap": "He wants to touch the baby but does not know how to hold him yet: how can his mother let him without the baby slipping from his arms?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k2",
+            "mechanism": "honest_curiosity",
+            "slide2_move": "other_side"
+          },
+          "structure": "thoughts_answers",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short straight dark hair and a cowlick, light tan skin, big round brown eyes and a gap in his smile; about 104 cm tall.",
+            "parent": "His mother, early thirties, light tan skin, short black bob, holding the newborn.",
+            "wardrobe": "Boy: red striped long sleeve shirt and navy sweatpants. Mother: loose sage green top."
+          },
+          "image": {
+            "beat": "asked to kiss the new baby the moment he walks in",
+            "action": "The boy faces the viewer and looks straight into the camera with a dramatic pout, puffed cheeks and scrunched eyebrows, arms crossed; his mother and the baby are small and soft in the background.",
+            "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall.",
+            "camera": "Child eye level, close waist-up shot, the face large in the frame.",
+            "lighting": "Soft daylight from the window, even light on the plain wall behind him.",
+            "wardrobe_objects": "None besides the clothes.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale wall of the hospital room"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, אל תשימי לי\nאת התינוק בידיים\nעוד לא יודע איך",
+              "body": "איך כן לגעת בו"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "אני עומד בדלת,\nוהתינוק בידיים שלך",
+              "body": "את מחכה שאני ארוץ אליו,\nואני נצמד לקיר.\nאני רואה איך את מסתכלת עליי.\nאז הנה מה שאת חושבת,\nומה אני **עונה**.",
+              "scene": {
+                "action": "The boy stands pressed against the doorframe of the hospital room while his mother looks at him hopefully, holding the baby.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "״הוא יפיל אותו בטעות״",
+              "body": "אני רוצה לגעת, אבל לא יודע איך.\n## מה יעזור לי:\nשאשאל אותך קודם, ושתראי לי\nאיך מחזיקים אותו, על הספה.\nואחר כך, שתגידי לי שהייתי **עדין**.",
+              "scene": {
+                "action": "The boy sits on the sofa with a cushion on his lap and holds the swaddled baby, his mother's hands guiding his arms.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "״הוא לא אוהב את התינוק״",
+              "body": "אני פשוט עוד לא מכיר אותו.\n## מה יעזור לי:\nלא לדחוף אותי אליו.\nתני לי להסתכל מרחוק, כמה שצריך.",
+              "scene": {
+                "action": "The boy watches the baby from a chair across the room, swinging his legs, while his mother smiles and waits.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "״למה הוא נדבק אליי?״",
+              "body": "כי פתאום יש עוד מישהו אצלך.\n## מה יעזור לי:\nחיבוק, ומשפט אחד:\n> ״אני אוהבת אותך בדיוק כמו קודם״",
+              "scene": {
+                "action": "The boy hugs his mother's arm on the hospital bed while the baby sleeps in the clear bassinet beside them.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "״כמה אורחים, איזה כיף לו״",
+              "body": "כולם שואלים רק על התינוק.\n## מה יעזור לי:\nשתבקשי מהם לשחק גם איתי,\nולשאול אותי על הגן שלי.",
+              "scene": {
+                "action": "A grandmother kneels on the living room rug playing with blocks with the boy, while other relatives look at the baby in the bassinet.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "״למה הוא מדבר כמו תינוק?״",
+              "body": "אני בודק שגם אותי עוד אוהבים.\n## מה יעזור לי:\nשלא תכעסי עליי,\nושתשמחי כשאני עושה משהו של **גדולים**.",
+              "scene": {
+                "action": "The boy proudly carries a folded blanket to the bassinet while his mother gives him a high five.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "ואחרונה:",
+              "headline": "״הוא כבר אח גדול״",
+              "body": "אני אח גדול שעדיין צריך אותך.\n## מה יעזור לי:\nכמה דקות כל יום, רק את ואני.\nלשחק, לקרוא, או סתם לדבר.",
+              "scene": {
+                "action": "The boy and his mother build a block tower on the rug together while the baby sleeps in the bassinet in the far background.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "אני אתקרב אליו\nבקצב שלי",
+              "body": "יום אחד אני אצחיק אותו\nכשמחליפים לו חיתול,\nואדבר איתו המון.\nבינתיים, רק תהיי לידי.",
+              "scene": {
+                "action": "The boy makes a funny face at the baby lying on the changing mat while his mother changes the diaper and laughs.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא פוגש תינוק חדש",
+              "scene": {
+                "action": "The boy leans against his mother on the sofa, both looking warmly at the baby asleep in her arms.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, עוד לא החזקתי תינוק, ואני מפחד שהוא ייפול לי.\nתגידי לי לשאול אותך קודם, ותראי לי איך מחזיקים אותו.\nתני לי להסתכל עליו מרחוק, כמה שצריך.\nותני לי כמה דקות כל יום, רק איתך.\nתשמרי את הפוסט לפעם הבאה שהוא פוגש תינוק חדש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא פוגש תינוק חדש",
+          "sources": [
+            {
+              "id": "src-aap",
+              "title": "Preparing Your Older Child for a New Baby: How to Help Siblings Adjust",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be honest. Explain that the baby will be cute but will also cry and take a lot of your time and attention. ... Reassure your child that you will love them just as much after the baby is born, as you do now. ... Expect your child to regress a little. ... This is normal and is your older child's way of making sure they still have your love and attention. Instead of telling them to act their age, let him have the attention they need. Praise them when they act more grown-up. ... make them feel that they are a part of things by having them cuddle next to you when you feed the baby. ... Ask family and friends to spend time with your older child when they come to see the new baby. ... Have someone bring your child to the hospital to meet their new sibling, if your child is not already at the hospital. This will help them feel part of the growing family. ... Tell them they can hold the baby, although they must ask you first. Teach them how to hold the baby. Praise them when they are gentle and loving toward the baby. ... Make an effort to spend some time alone with them each day.",
+              "supports": "Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day."
+            },
+            {
+              "id": "src-kh",
+              "title": "Preparing Your Child for a New Sibling",
+              "publisher": "Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts)",
+              "url": "https://kidshealth.org/en/parents/sibling-prep.html",
+              "accessed": "2026-12-01",
+              "quote": "It's common for them to feel jealousy toward the newborn and to act out. But parents can prepare kids for an addition to the family. ... Consider letting your child visit you in the hospital as soon as possible after the baby is born, ideally when no other visitors are around ... If your child expresses no interest in the baby, don't be alarmed and don't force it. It can take time. ... set aside time each day for older kids to get one parent's undivided attention. ... Also remind relatives and friends that your older child might want to talk about something other than the new baby. ... a big brother or sister may want to entertain the baby during a diaper change, help push the carriage, talk to the baby ... Encourage older kids to talk about their feelings about the new baby.",
+              "supports": "Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings."
+            },
+            {
+              "id": "src-medline",
+              "title": "Preparing children for pregnancy and a new baby",
+              "publisher": "MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine",
+              "url": "https://medlineplus.gov/ency/patientinstructions/000635.htm",
+              "accessed": "2026-12-01",
+              "quote": "Plan for your child to visit you and the new baby in the hospital. Have your child visit when there are not a lot of other visitors. ... For younger children, a small gift (a toy or stuffed animal) from the baby is often helpful to help the child deal with the family adding a new baby. ... Ask visitors to play and talk with the older child as well as visit with the new baby. Let your child open the baby's gifts. When you breastfeed or bottle-feed your baby, read a story, sing, or cuddle with your older child too. Know that your child will have mixed feelings about the new baby.",
+              "supports": "A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "Recommended Reading: Books to Teach Kids About Feelings & Resilience",
+              "publisher": "HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025)",
+              "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Reading books together about common feelings can help children recognize their own emotions. ... Welcoming a new baby into the home can bring lots of new and big feelings. These books provide an opportunity to talk about changes both before and after a new baby joins the home.",
+              "supports": "Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "לשאול קודם, להראות איך מחזיקים, להגיד שהייתי עדין",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: they can hold the baby but must ask first; teach them how; praise them when they are gentle."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לא לדחוף אותי אליו, להסתכל מרחוק",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: if the child shows no interest, don't force it, it can take time."
+            },
+            {
+              "slide": 5,
+              "wording_he": "חיבוק ו״אני אוהבת אותך כמו קודם״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: reassure your child that you will love them just as much after the baby is born."
+            },
+            {
+              "slide": 6,
+              "wording_he": "שתבקשי מהאורחים לשחק גם איתי ולשאול על הגן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-medline",
+                "src-kh"
+              ],
+              "supports": "AAP: ask family and friends to spend time with the older child; MedlinePlus: ask visitors to play and talk with the older child; KidsHealth: he may want to talk about something other than the baby."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לא לכעוס על דיבור של תינוק, לשמוח כשהוא עושה משהו של גדולים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: regression is normal, a way of making sure they still have your love; instead of telling them to act their age, give attention; praise grown up behaviour."
+            },
+            {
+              "slide": 8,
+              "wording_he": "כמה דקות כל יום רק איתי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-kh"
+              ],
+              "supports": "AAP: spend some time alone with them each day; KidsHealth: daily undivided time with one parent."
+            },
+            {
+              "slide": 9,
+              "wording_he": "להצחיק אותו בהחלפת חיתול ולדבר איתו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: a big brother may want to entertain the baby during a diaper change and talk to the baby."
+            },
+            {
+              "slide": 10,
+              "wording_he": "ספרים על תינוק חדש עוזרים לדבר על השינוי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה פותחת ב״אמא״ ואומרת על מה מדובר: הילד מבקש לא לשים לו את התינוק החדש בידיים, כי הוא עוד לא יודע איך. אחריה הוא עונה לכל מחשבה של אמא, וכל תשובה נגמרת בצעד אחד.",
+          "post_text": {
+            "caption": "אמא, עוד לא החזקתי תינוק, ואני מפחד שהוא ייפול לי. 👶\nתגידי לי לשאול אותך קודם, ותראי לי איך מחזיקים אותו.\nתני לי להסתכל עליו מרחוק, כמה שצריך.\nותני לי כמה דקות כל יום, רק איתך.\nתשמרי את הפוסט לפעם הבאה שהוא פוגש תינוק חדש 🔖",
+            "fb_text": "אני עומד בדלת,\nוהתינוק בידיים שלך 👶\nאת מחכה שאני ארוץ אליו,\nואני נצמד לקיר.\nאני רואה איך את מסתכלת עליי.\nאז הנה מה שאת חושבת,\nומה אני עונה.\n\n״הוא יפיל אותו בטעות״\nאני רוצה לגעת, אבל לא יודע איך.\nמה יעזור לי:\nשאשאל אותך קודם, ושתראי לי\nאיך מחזיקים אותו, על הספה.\nואחר כך, שתגידי לי שהייתי עדין.\n\n״הוא לא אוהב את התינוק״\nאני פשוט עוד לא מכיר אותו.\nמה יעזור לי:\nלא לדחוף אותי אליו.\nתני לי להסתכל מרחוק, כמה שצריך.\n\n״למה הוא נדבק אליי?״\nכי פתאום יש עוד מישהו אצלך.\nמה יעזור לי:\nחיבוק, ומשפט אחד:\n״אני אוהבת אותך בדיוק כמו קודם״\n\n״כמה אורחים, איזה כיף לו״\nכולם שואלים רק על התינוק.\nמה יעזור לי:\nשתבקשי מהם לשחק גם איתי,\nולשאול אותי על הגן שלי.\n\n״למה הוא מדבר כמו תינוק?״\nאני בודק שגם אותי עוד אוהבים.\nמה יעזור לי:\nשלא תכעסי עליי,\nושתשמחי כשאני עושה משהו של גדולים.\n\n״הוא כבר אח גדול״\nאני אח גדול שעדיין צריך אותך.\nמה יעזור לי:\nכמה דקות כל יום, רק את ואני.\nלשחק, לקרוא, או סתם לדבר.\n\nאני אתקרב אליו\nבקצב שלי\nיום אחד אני אצחיק אותו\nכשמחליפים לו חיתול,\nואדבר איתו המון.\nבינתיים, רק תהיי לידי.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא פוגש תינוק חדש 🔖"
+          },
+          "brand_on_cta": true
+        },
+        {
+          "id": "kid-3",
+          "title": "חיכיתי 9 חודשים לפגוש את אח שלי, ונתקעתי ליד הדלת",
+          "angle": "הילדה, בת 5, מספרת איך חיכתה לתינוק, איך בחדר המלא אנשים הסתתרה מאחורי אמא, ומה עוזר לה מאז: להראות איך נוגעים, אורחים ששואלים גם עליה, לשבת צמוד בזמן ההאכלה, וזמן קטן רק שלהן.",
+          "target_parent": "אמא לילדה בת 4 עד 6 שהפגישה הראשונה עם התינוק לא הלכה כמו שדמיינו.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "reframe",
+          "hook": {
+            "formula": "two-faces",
+            "gap": "She waited months for the baby, then froze by the door of the room: what helps her come closer to him?",
+            "payoff_slide": 5,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k3",
+            "mechanism": "recognition",
+            "slide2_move": "name_trigger"
+          },
+          "structure": "before_after",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 5-year-old Israeli girl with long straight black hair in one braid, warm brown skin, big dark eyes and long lashes; about 110 cm tall.",
+            "parent": "Her mother, late thirties, warm brown skin, curly black hair tied up, gentle eyes, after the birth of a baby boy.",
+            "wardrobe": "Girl: lilac long sleeve dress with no print and white sneakers. Mother: oversized cream knit sweater and grey trousers."
+          },
+          "image": {
+            "beat": "waited months for the baby and hid when she met him",
+            "action": "The girl faces the viewer and looks straight into the camera with wide eyes and raised eyebrows, peeking out from beside her mother's legs, mouth open in a shy gasp; the mother with the baby is soft in the background.",
+            "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft daylight from the window on the right, the plain wall above evenly lit.",
+            "wardrobe_objects": "A rolled up drawing in her hand, no marks visible on it.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale wall of the hospital room"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "חיכיתי 9 חודשים\nלפגוש את אח שלי",
+              "body": "אמא, מה עוזר לי להתקרב אליו"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "פעם הייתי\nהכי קטנה בבית",
+              "body": "כולם שאלו אותי מה שלומי.\nסבתא הביאה לי במבה,\nואת הקראת לי סיפור כל ערב.\nלא היה לי עם מי **להתחלק**.",
+              "scene": {
+                "action": "The girl sits on her mother's lap on the sofa reading a picture book together, her pregnant mother smiling.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "וחיכיתי לתינוק\nהמון זמן",
+              "body": "ציירתי לו ציור, ובחרתי לו בגד.\nאמרת לי שהוא יבכה הרבה,\nושיהיה לך פחות זמן בשבילי.\nואמרת שתאהבי אותי **כמו קודם**.",
+              "scene": {
+                "action": "The girl lays a tiny baby outfit on her pregnant mother's belly as they sit on the bed together, both laughing.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "ואז",
+              "headline": "ואז נכנסתי לחדר שלך\nבבית החולים",
+              "body": "היו שם סבתא, דודה והמון קולות.\nכולם רכנו על התינוק.\nעמדתי ליד הדלת עם הציור,\nואף אחד לא ראה **אותי**.",
+              "scene": {
+                "action": "Relatives crowd around the mother and the baby in the hospital room, while the girl stands alone by the door holding a rolled up drawing.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "אני רוצה לגעת בתינוק,\nאבל מפחדת",
+              "body": "## מה את רואה:\nילדה שעומדת רחוק מהעריסה.\n## מה קורה לי בפנים:\nאני רוצה לגעת, ולא יודעת איך.\n## מה יעזור לי:\nשתגידי לי מתי אפשר, ותראי לי איך.",
+              "scene": {
+                "action": "The girl stands a step away from the bassinet with her hands behind her back, looking at the baby with curiosity.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "כולם שואלים רק על התינוק",
+              "body": "כל מי שבא, מסתכל רק עליו.\n## מה יעזור לי:\nשתבקשי מהאורחים לשחק גם איתי,\nולשאול אותי על הגן שלי.",
+              "scene": {
+                "action": "An aunt sits on the rug drawing with the girl while the baby sleeps in the bassinet in the background.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "כשאת מאכילה אותו,\nאני מחכה בצד",
+              "body": "אני יושבת רחוק ומסתכלת.\n## מה יעזור לי:\nשתקראי לי לשבת צמוד אלייך,\nואולי גם סיפור בזמן שהוא אוכל.\n> ״בואי, יש פה מקום בשבילך״",
+              "scene": {
+                "action": "The mother feeds the baby on the sofa with one arm around the girl, who snuggles against her side.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "מה שמחזיר לי את פעם",
+              "headline": "כמה דקות כל יום,\nרק שלנו",
+              "body": "בלי טלפון, ובלי התינוק.\nאני בוחרת: פאזל, ציור או סיפור.\nואז אני שוב הכי **שלך**,\nגם אם רק לרגע.",
+              "scene": {
+                "action": "The girl and her mother do a puzzle together at the kitchen table, just the two of them, both smiling.",
+                "setting": "The Israeli kitchen at home: cream tiles, a wooden table, a window with soft light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "אני לא רחוקה ממנו, אמא",
+              "body": "אני רק צריכה עוד קצת זמן.\nתני לי להתקרב בקצב שלי,\nותראי אותי גם כשהוא בחדר.",
+              "scene": {
+                "action": "The girl gently touches the baby's tiny foot in the bassinet while her mother kneels beside her, smiling.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא פוגשת תינוק חדש",
+              "scene": {
+                "action": "The girl leans her head on her mother's shoulder on the sofa while the baby sleeps peacefully nearby.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, חיכיתי לאח שלי חודשים, ובבית החולים לא הצלחתי להתקרב אליו.\nתגידי לי מתי אפשר לגעת בו, ותראי לי איך.\nתבקשי מהאורחים לשחק גם איתי.\nותני לי כמה דקות כל יום, רק איתך.\nתשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא פוגשת תינוק חדש",
+          "sources": [
+            {
+              "id": "src-aap",
+              "title": "Preparing Your Older Child for a New Baby: How to Help Siblings Adjust",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be honest. Explain that the baby will be cute but will also cry and take a lot of your time and attention. ... Reassure your child that you will love them just as much after the baby is born, as you do now. ... Expect your child to regress a little. ... This is normal and is your older child's way of making sure they still have your love and attention. Instead of telling them to act their age, let him have the attention they need. Praise them when they act more grown-up. ... make them feel that they are a part of things by having them cuddle next to you when you feed the baby. ... Ask family and friends to spend time with your older child when they come to see the new baby. ... Have someone bring your child to the hospital to meet their new sibling, if your child is not already at the hospital. This will help them feel part of the growing family. ... Tell them they can hold the baby, although they must ask you first. Teach them how to hold the baby. Praise them when they are gentle and loving toward the baby. ... Make an effort to spend some time alone with them each day.",
+              "supports": "Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day."
+            },
+            {
+              "id": "src-kh",
+              "title": "Preparing Your Child for a New Sibling",
+              "publisher": "Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts)",
+              "url": "https://kidshealth.org/en/parents/sibling-prep.html",
+              "accessed": "2026-12-01",
+              "quote": "It's common for them to feel jealousy toward the newborn and to act out. But parents can prepare kids for an addition to the family. ... Consider letting your child visit you in the hospital as soon as possible after the baby is born, ideally when no other visitors are around ... If your child expresses no interest in the baby, don't be alarmed and don't force it. It can take time. ... set aside time each day for older kids to get one parent's undivided attention. ... Also remind relatives and friends that your older child might want to talk about something other than the new baby. ... a big brother or sister may want to entertain the baby during a diaper change, help push the carriage, talk to the baby ... Encourage older kids to talk about their feelings about the new baby.",
+              "supports": "Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings."
+            },
+            {
+              "id": "src-medline",
+              "title": "Preparing children for pregnancy and a new baby",
+              "publisher": "MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine",
+              "url": "https://medlineplus.gov/ency/patientinstructions/000635.htm",
+              "accessed": "2026-12-01",
+              "quote": "Plan for your child to visit you and the new baby in the hospital. Have your child visit when there are not a lot of other visitors. ... For younger children, a small gift (a toy or stuffed animal) from the baby is often helpful to help the child deal with the family adding a new baby. ... Ask visitors to play and talk with the older child as well as visit with the new baby. Let your child open the baby's gifts. When you breastfeed or bottle-feed your baby, read a story, sing, or cuddle with your older child too. Know that your child will have mixed feelings about the new baby.",
+              "supports": "A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "Recommended Reading: Books to Teach Kids About Feelings & Resilience",
+              "publisher": "HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025)",
+              "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Reading books together about common feelings can help children recognize their own emotions. ... Welcoming a new baby into the home can bring lots of new and big feelings. These books provide an opportunity to talk about changes both before and after a new baby joins the home.",
+              "supports": "Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "הוא יבכה הרבה, יהיה פחות זמן, ותאהבי אותי כמו קודם",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: be honest that the baby will cry and take your time; reassure the child you will love them just as much."
+            },
+            {
+              "slide": 5,
+              "wording_he": "שתגידי לי מתי אפשר לגעת, ותראי לי איך",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: they can hold the baby after asking first; teach them how to hold the baby."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לבקש מהאורחים לשחק גם איתי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-medline",
+                "src-kh"
+              ],
+              "supports": "AAP and MedlinePlus: ask visitors to spend time, play and talk with the older child; KidsHealth: remind relatives she may want to talk about something other than the baby."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לשבת צמוד ולקרוא סיפור בזמן ההאכלה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-medline"
+              ],
+              "supports": "AAP: cuddle next to you when you feed the baby; MedlinePlus: read a story or cuddle with the older child while feeding."
+            },
+            {
+              "slide": 8,
+              "wording_he": "כמה דקות כל יום רק איתי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh",
+                "src-aap"
+              ],
+              "supports": "KidsHealth: time each day with one parent's undivided attention; AAP: time alone each day."
+            },
+            {
+              "slide": 9,
+              "wording_he": "להתקרב בקצב שלי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: don't force interest, it can take time."
+            },
+            {
+              "slide": 10,
+              "wording_he": "ספרים על תינוק חדש עוזרים לדבר על השינוי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת במילים פשוטות מה קרה ולמי: הבת הגדולה חיכתה לפגוש את אח שלה, ונתקעה ליד הדלת. הפנייה לאמא כבר בשורה הקטנה, ובחלק ״ומאז״ יש צעד לכל רגע קשה.",
+          "post_text": {
+            "caption": "אמא, חיכיתי לאח שלי חודשים, ובבית החולים לא הצלחתי להתקרב אליו. 👶\nתגידי לי מתי אפשר לגעת בו, ותראי לי איך.\nתבקשי מהאורחים לשחק גם איתי.\nותני לי כמה דקות כל יום, רק איתך.\nתשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש 🔖",
+            "fb_text": "פעם הייתי\nהכי קטנה בבית 👶\nכולם שאלו אותי מה שלומי.\nסבתא הביאה לי במבה,\nואת הקראת לי סיפור כל ערב.\nלא היה לי עם מי להתחלק.\n\nוחיכיתי לתינוק\nהמון זמן\nציירתי לו ציור, ובחרתי לו בגד.\nאמרת לי שהוא יבכה הרבה,\nושיהיה לך פחות זמן בשבילי.\nואמרת שתאהבי אותי כמו קודם.\n\nואז נכנסתי לחדר שלך\nבבית החולים\nהיו שם סבתא, דודה והמון קולות.\nכולם רכנו על התינוק.\nעמדתי ליד הדלת עם הציור,\nואף אחד לא ראה אותי.\n\nאני רוצה לגעת בתינוק,\nאבל מפחדת\nמה את רואה:\nילדה שעומדת רחוק מהעריסה.\nמה קורה לי בפנים:\nאני רוצה לגעת, ולא יודעת איך.\nמה יעזור לי:\nשתגידי לי מתי אפשר, ותראי לי איך.\n\nכולם שואלים רק על התינוק\nכל מי שבא, מסתכל רק עליו.\nמה יעזור לי:\nשתבקשי מהאורחים לשחק גם איתי,\nולשאול אותי על הגן שלי.\n\nכשאת מאכילה אותו,\nאני מחכה בצד\nאני יושבת רחוק ומסתכלת.\nמה יעזור לי:\nשתקראי לי לשבת צמוד אלייך,\nואולי גם סיפור בזמן שהוא אוכל.\n״בואי, יש פה מקום בשבילך״\n\nכמה דקות כל יום,\nרק שלנו\nבלי טלפון, ובלי התינוק.\nאני בוחרת: פאזל, ציור או סיפור.\nואז אני שוב הכי שלך,\nגם אם רק לרגע.\n\nאני לא רחוקה ממנו, אמא\nאני רק צריכה עוד קצת זמן.\nתני לי להתקרב בקצב שלי,\nותראי אותי גם כשהוא בחדר.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא פוגשת תינוק חדש 🔖"
+          },
+          "brand_on_cta": true
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "label_he": "גישה מקצועית מבוססת מקורות",
+      "versions": [
+        {
+          "id": "expert-1",
+          "title": "הגדול שלך רואה תינוק בידיים שלך בבית החולים: מה עושים בדקה הראשונה",
+          "angle": "הפגישה הראשונה לאט, שנייה אחרי שנייה, דרך ילד בן 3: מעט מבקרים, מתנה קטנה מהתינוק, לא להכריח, לשאול לפני שמחזיקים, ואחר כך זמן רק איתו ושמחה במה שהוא עושה כגדול.",
+          "target_parent": "אמהות לפני לידה או ביום הלידה, עם ילד בן 2 עד 5 שבא לפגוש את התינוק.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "milestone",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "hook": {
+            "formula": "milestone-week",
+            "gap": "The older child walks in and sees a baby in his mother's arms: what does mom do in each part of that first minute?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e1",
+            "mechanism": "anticipation",
+            "slide2_move": "name_trigger"
+          },
+          "structure": "one_minute",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 3-year-old Israeli boy with curly reddish brown hair, fair skin with freckles, big blue grey eyes; about 96 cm tall.",
+            "parent": "His mother, early thirties, fair skin, long straight light brown hair, sitting in the hospital bed with the newborn.",
+            "wardrobe": "Boy: dark green dinosaur free hoodie and beige trousers. Mother: pale blue hospital style nightshirt."
+          },
+          "image": {
+            "beat": "the first second he sees the new baby",
+            "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes and an open-mouthed gasp, both hands on his cheeks; his mother and the baby are small and soft in the background.",
+            "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft morning daylight from the window, the plain wall evenly lit.",
+            "wardrobe_objects": "None besides the clothes.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale wall of the hospital room"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "הגדול שלך רואה\nתינוק בידיים שלך\nבבית החולים",
+              "body": "מה עושים בדקה הראשונה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "הדקה מתחילה",
+              "headline": "הגדול שלך, בן 3,\nנכנס לחדר",
+              "body": "הוא מחזיק חזק ביד של סבתא,\nומחפש אותך בעיניים.\n## מה יעזור לו:\nביקור ראשון מוקדם,\nכשאין בחדר הרבה אורחים.",
+              "scene": {
+                "action": "The boy walks into the quiet hospital room holding his grandmother's hand, looking toward his mother in the bed.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "עשר שניות",
+              "headline": "אולי הוא מחפש\nקודם אותך",
+              "body": "לא את התינוק, אותך.\n## מה יעזור לו:\nחיבוק, ומשפט אחד שאפשר להגיד לו:\n> ״אני אוהבת אותך בדיוק כמו קודם״",
+              "scene": {
+                "action": "The mother opens her arms from the hospital bed and the boy climbs in for a hug, the baby asleep in the clear bassinet nearby.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "עשרים שניות",
+              "headline": "מתנה קטנה ״מהתינוק״",
+              "body": "בובה קטנה, או צעצוע פשוט.\nאצל ילדים צעירים זה הרבה פעמים עוזר.\n## מה יעזור לו:\nלתת לו לפתוח גם\nאת המתנות שהביאו לתינוק.",
+              "scene": {
+                "action": "The boy unwraps a small gift box and pulls out a plush elephant, beaming, sitting on the hospital bed.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "ארבעים שניות",
+              "headline": "נשאר ליד הדלת? זה בסדר",
+              "body": "אל תכריחי אותו להתקרב.\nלפעמים זה פשוט לוקח זמן.\nבלי לבקש ממנו נשיקה,\nובלי ״תראה כמה הוא חמוד״.",
+              "scene": {
+                "action": "The boy stands by the wall hugging the plush elephant, watching the baby from a distance, his mother relaxed and smiling.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "דקה",
+              "headline": "״אמא, אפשר להחזיק אותו?״",
+              "body": "## מה יעזור לו:\nלהגיד לו שמותר, אבל קודם שואלים.\nלשבת איתו ולהראות לו איך מחזיקים.\nוכשהוא עדין, להגיד לו את זה.",
+              "scene": {
+                "action": "The boy sits propped on pillows in the hospital bed holding the swaddled baby, his mother's hands under his arms helping him.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "בערב",
+              "headline": "אחרי שכולם הולכים הביתה",
+              "body": "## מה יעזור לו:\nכמה דקות רק איתו, כל יום.\nסיפור, משחק, או סתם לדבר.\nוכשאת מאכילה את התינוק,\nלקרוא לו לשבת **צמוד** אלייך.",
+              "scene": {
+                "action": "At home the mother feeds the baby on the sofa while the boy snuggles against her side, holding a picture book.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "בימים הבאים",
+              "headline": "אם הוא חוזר\nלדבר כמו תינוק",
+              "body": "זה צפוי, וזה בסדר.\nככה הוא בודק שאת עדיין שלו.\n## מה יעזור לו:\nלא לכעוס, ולשמוח איתו\nכשהוא עושה משהו של **גדולים**.",
+              "scene": {
+                "action": "The boy proudly puts on his own shoes by the front door while his mother claps for him, holding the baby.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "הדקה הראשונה\nהיא רק התחלה",
+              "body": "הוא יתקרב לתינוק בקצב שלו.\nמה שהוא צריך לראות עכשיו\nזה שהמקום שלו אצלך **נשאר**.",
+              "scene": {
+                "action": "The boy gently strokes the baby's head while sitting next to his mother on the sofa, both smiling.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא פוגש תינוק חדש",
+              "scene": {
+                "action": "The mother and the boy rest together on the sofa in warm evening light, the boy holding the plush elephant and leaning on his mother.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "הגדול שלך רואה בפעם הראשונה תינוק בידיים שלך. מה עושים בדקה הזאת?\nביקור ראשון כשאין בחדר הרבה אורחים.\nחיבוק, ומשפט אחד: ״אני אוהבת אותך בדיוק כמו קודם״.\nמתנה קטנה מהתינוק, ובלי לבקש ממנו נשיקה.\nלהחזיק רק אחרי ששואלים, ולהגיד לו כשהוא היה עדין.\nתשמרי את הפוסט לפעם הבאה שהוא פוגש תינוק חדש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא פוגש תינוק חדש",
+          "sources": [
+            {
+              "id": "src-aap",
+              "title": "Preparing Your Older Child for a New Baby: How to Help Siblings Adjust",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be honest. Explain that the baby will be cute but will also cry and take a lot of your time and attention. ... Reassure your child that you will love them just as much after the baby is born, as you do now. ... Expect your child to regress a little. ... This is normal and is your older child's way of making sure they still have your love and attention. Instead of telling them to act their age, let him have the attention they need. Praise them when they act more grown-up. ... make them feel that they are a part of things by having them cuddle next to you when you feed the baby. ... Ask family and friends to spend time with your older child when they come to see the new baby. ... Have someone bring your child to the hospital to meet their new sibling, if your child is not already at the hospital. This will help them feel part of the growing family. ... Tell them they can hold the baby, although they must ask you first. Teach them how to hold the baby. Praise them when they are gentle and loving toward the baby. ... Make an effort to spend some time alone with them each day.",
+              "supports": "Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day."
+            },
+            {
+              "id": "src-kh",
+              "title": "Preparing Your Child for a New Sibling",
+              "publisher": "Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts)",
+              "url": "https://kidshealth.org/en/parents/sibling-prep.html",
+              "accessed": "2026-12-01",
+              "quote": "It's common for them to feel jealousy toward the newborn and to act out. But parents can prepare kids for an addition to the family. ... Consider letting your child visit you in the hospital as soon as possible after the baby is born, ideally when no other visitors are around ... If your child expresses no interest in the baby, don't be alarmed and don't force it. It can take time. ... set aside time each day for older kids to get one parent's undivided attention. ... Also remind relatives and friends that your older child might want to talk about something other than the new baby. ... a big brother or sister may want to entertain the baby during a diaper change, help push the carriage, talk to the baby ... Encourage older kids to talk about their feelings about the new baby.",
+              "supports": "Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings."
+            },
+            {
+              "id": "src-medline",
+              "title": "Preparing children for pregnancy and a new baby",
+              "publisher": "MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine",
+              "url": "https://medlineplus.gov/ency/patientinstructions/000635.htm",
+              "accessed": "2026-12-01",
+              "quote": "Plan for your child to visit you and the new baby in the hospital. Have your child visit when there are not a lot of other visitors. ... For younger children, a small gift (a toy or stuffed animal) from the baby is often helpful to help the child deal with the family adding a new baby. ... Ask visitors to play and talk with the older child as well as visit with the new baby. Let your child open the baby's gifts. When you breastfeed or bottle-feed your baby, read a story, sing, or cuddle with your older child too. Know that your child will have mixed feelings about the new baby.",
+              "supports": "A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "Recommended Reading: Books to Teach Kids About Feelings & Resilience",
+              "publisher": "HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025)",
+              "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Reading books together about common feelings can help children recognize their own emotions. ... Welcoming a new baby into the home can bring lots of new and big feelings. These books provide an opportunity to talk about changes both before and after a new baby joins the home.",
+              "supports": "Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "ביקור ראשון מוקדם כשאין הרבה אורחים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh",
+                "src-medline"
+              ],
+              "supports": "KidsHealth: visit as soon as possible after the birth, ideally when no other visitors are around; MedlinePlus: visit when there are not a lot of other visitors."
+            },
+            {
+              "slide": 3,
+              "wording_he": "״אני אוהבת אותך כמו קודם״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: reassure your child that you will love them just as much after the baby is born. 'Maybe he looks for you first' is said as a possibility about this one child."
+            },
+            {
+              "slide": 4,
+              "wording_he": "מתנה קטנה מהתינוק עוזרת הרבה פעמים אצל ילדים צעירים, ולפתוח את המתנות של התינוק",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-medline"
+              ],
+              "supports": "MedlinePlus: for younger children a small gift from the baby is often helpful; let your child open the baby's gifts."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לא להכריח, זה לוקח זמן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: if your child expresses no interest, don't force it, it can take time."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לשאול קודם, ללמד איך מחזיקים, להגיד כשהוא עדין",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: they can hold the baby but must ask first; teach them how; praise them when they are gentle."
+            },
+            {
+              "slide": 7,
+              "wording_he": "זמן רק איתו כל יום, לשבת צמוד בזמן ההאכלה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-kh"
+              ],
+              "supports": "AAP: time alone each day; cuddle next to you when you feed the baby. KidsHealth: daily undivided time."
+            },
+            {
+              "slide": 8,
+              "wording_he": "דיבור כמו תינוק צפוי, לא לכעוס ולשמוח במה שהוא עושה כגדול",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-kh"
+              ],
+              "supports": "AAP: expect a little regression, it is normal and a way of making sure they still have your love; praise grown up behaviour. KidsHealth: some children revert to baby talk."
+            },
+            {
+              "slide": 9,
+              "wording_he": "בקצב שלו, והמקום שלו אצלך נשאר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: if your child expresses no interest, don't force it, it can take time. AAP: reassure your child that you will love them just as much. The turn slide is no longer a recap."
+            },
+            {
+              "slide": 10,
+              "wording_he": "ספרים על תינוק חדש עוזרים לדבר על השינוי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה פונה לאמא ואומרת את הרגע עצמו: הגדול שלה רואה בבית החולים תינוק בידיים שלה, בפעם הראשונה. אחריה הדקה הזאת שלב אחרי שלב, ובכל שלב פעולה אחת עם מקור.",
+          "post_text": {
+            "caption": "הגדול שלך רואה בפעם הראשונה תינוק בידיים שלך. מה עושים בדקה הזאת? 👶\nביקור ראשון כשאין בחדר הרבה אורחים.\nחיבוק, ומשפט אחד: ״אני אוהבת אותך בדיוק כמו קודם״.\nמתנה קטנה מהתינוק, ובלי לבקש ממנו נשיקה.\nלהחזיק רק אחרי ששואלים, ולהגיד לו כשהוא היה עדין.\nתשמרי את הפוסט לפעם הבאה שהוא פוגש תינוק חדש 🔖",
+            "fb_text": "הגדול שלך, בן 3,\nנכנס לחדר 👶\nהוא מחזיק חזק ביד של סבתא,\nומחפש אותך בעיניים.\nמה יעזור לו:\nביקור ראשון מוקדם,\nכשאין בחדר הרבה אורחים.\n\nאולי הוא מחפש\nקודם אותך\nלא את התינוק, אותך.\nמה יעזור לו:\nחיבוק, ומשפט אחד שאפשר להגיד לו:\n״אני אוהבת אותך בדיוק כמו קודם״\n\nמתנה קטנה ״מהתינוק״\nבובה קטנה, או צעצוע פשוט.\nאצל ילדים צעירים זה הרבה פעמים עוזר.\nמה יעזור לו:\nלתת לו לפתוח גם\nאת המתנות שהביאו לתינוק.\n\nנשאר ליד הדלת? זה בסדר\nאל תכריחי אותו להתקרב.\nלפעמים זה פשוט לוקח זמן.\nבלי לבקש ממנו נשיקה,\nובלי ״תראה כמה הוא חמוד״.\n\n״אמא, אפשר להחזיק אותו?״\nמה יעזור לו:\nלהגיד לו שמותר, אבל קודם שואלים.\nלשבת איתו ולהראות לו איך מחזיקים.\nוכשהוא עדין, להגיד לו את זה.\n\nאחרי שכולם הולכים הביתה\nמה יעזור לו:\nכמה דקות רק איתו, כל יום.\nסיפור, משחק, או סתם לדבר.\nוכשאת מאכילה את התינוק,\nלקרוא לו לשבת צמוד אלייך.\n\nאם הוא חוזר\nלדבר כמו תינוק\nזה צפוי, וזה בסדר.\nככה הוא בודק שאת עדיין שלו.\nמה יעזור לו:\nלא לכעוס, ולשמוח איתו\nכשהוא עושה משהו של גדולים.\n\nהדקה הראשונה\nהיא רק התחלה\nהוא יתקרב לתינוק בקצב שלו.\nמה שהוא צריך לראות עכשיו\nזה שהמקום שלו אצלך נשאר.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא פוגש תינוק חדש 🔖"
+          },
+          "brand_on_cta": true
+        },
+        {
+          "id": "expert-2",
+          "title": "הגדולה שלך פוגשת מחר את התינוק, ומה אם היא תקנא? 4 דברים להכין לפני",
+          "angle": "ארבע הכנות לפני שילדה בת 4 פוגשת את התינוק: לספר את האמת, מתנה קטנה ממנו, לגעת רק אחרי ששואלים, ופגישה בלי קהל. ואחרי: כמה דקות רק שלה וישיבה צמודה בזמן ההאכלה.",
+          "target_parent": "אמא בחודש האחרון להריון עם בת גדולה בגיל 3 עד 6.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "gentle_outcome",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "hook": {
+            "formula": "numbered-small-things",
+            "gap": "She meets the baby tomorrow and jealousy toward a newborn is common: which four things can her mother prepare this week?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e2",
+            "mechanism": "practical_utility",
+            "slide2_move": "promise"
+          },
+          "structure": "short_list",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with short wavy dark blond hair and bangs, light olive skin, big green brown eyes; about 103 cm tall.",
+            "parent": "Her mother, mid thirties, light olive skin, straight dark hair in a ponytail, heavily pregnant at first and then holding a newborn girl.",
+            "wardrobe": "Girl: coral pink sweatshirt with no print and denim overalls. Mother: loose white linen shirt."
+          },
+          "image": {
+            "beat": "the day before meeting her baby sister",
+            "action": "The girl faces the viewer and looks straight into the camera with a giant grin and wide eyes, hugging a small plush bunny meant for the baby; her pregnant mother is small and soft in the background.",
+            "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft afternoon daylight from a window on the right, the plain wall evenly lit.",
+            "wardrobe_objects": "A small plush bunny.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream wall above the sofa"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "הגדולה שלך פוגשת\nאת התינוק מחר\nומה אם היא תקנא?",
+              "body": "4 דברים קטנים להכין לפני הפגישה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "היא בת 4, ומחר\nהיא פוגשת את התינוק",
+              "body": "מוכר מאוד שגדולים מקנאים בתינוק,\nולפעמים גם מתפרעים.\nאבל אפשר להכין אותה מראש.\nהנה ארבעה דברים קטנים לעשות לפני.",
+              "scene": {
+                "action": "The girl sits on the rug next to her pregnant mother, both looking at a small baby hat together.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "1: לספר את האמת",
+              "headline": "תינוק זה לא רק חמוד",
+              "body": "תגידי לה מראש שהוא יבכה הרבה,\nויצטרך ממך הרבה זמן.\nושגם כשהוא בבית,\nתאהבי אותה בדיוק כמו קודם.\nככה היא יודעת למה **לצפות**.",
+              "scene": {
+                "action": "The mother sits on the sofa with the girl on her lap, her hand on her own belly, talking softly while the girl listens.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "2: מתנה קטנה ממנו",
+              "headline": "בובה קטנה ״מהתינוק״",
+              "body": "אצל ילדים צעירים, מתנה קטנה\nמהתינוק הרבה פעמים עוזרת.\nותני לה לפתוח גם\nאת המתנות שהביאו לו.\n> ״תראי, הוא הביא לך משהו״",
+              "scene": {
+                "action": "The girl opens a small wrapped gift on the hospital bed next to her mother and the baby, her face lighting up.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "3: לגעת אחרי ששואלים",
+              "headline": "״אפשר להחזיק אותו?״",
+              "body": "תגידי לה שמותר, אבל קודם שואלים.\nשבי איתה ותראי לה איך מחזיקים.\nוכשהיא עדינה, תגידי לה את זה.\nואם היא לא רוצה, אל תכריחי.",
+              "scene": {
+                "action": "The girl sits on the hospital bed with a pillow on her lap while her mother lays the swaddled baby in her arms.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "4: מעט אורחים בהתחלה",
+              "headline": "פגישה ראשונה בלי קהל",
+              "body": "## מה יעזור לה:\nביקור כשאין בחדר הרבה אנשים.\nואורחים שבאים אחר כך,\nששואלים גם אותה מה שלומה.\n> ״ספרי לי, מה עשית היום בגן?״",
+              "scene": {
+                "action": "A grandmother crouches down to talk with the girl by the door of the quiet hospital room, the mother and baby resting on the bed.",
+                "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "ואחרי שחוזרים הביתה",
+              "headline": "כמה דקות שהן רק שלה",
+              "body": "כל יום, כמה דקות רק איתה.\nכשהתינוק ישן, או כשמישהו אחר איתו.\nוכשאת מאכילה אותו,\nתזמיני אותה לשבת צמוד **אלייך**.",
+              "scene": {
+                "action": "The mother and the girl draw together at the kitchen table while the baby sleeps in a bassinet in the far background.",
+                "setting": "The Israeli kitchen at home: cream tiles, a wooden table, a window with soft light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "היא לא חייבת\nלהתאהב בו מיד",
+              "body": "זה יכול לקחת זמן, וזה בסדר.\nבינתיים, מספיק שהיא רואה\nשאת עדיין **שלה**.",
+              "scene": {
+                "action": "The girl leans on her mother on the sofa, gently holding the baby's tiny hand, all calm.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא פוגשת תינוק חדש",
+              "scene": {
+                "action": "The mother, the girl and the sleeping baby rest together on the sofa in warm evening light.",
+                "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "הגדולה שלך פוגשת מחר את התינוק, ואת חוששת שהיא תקנא?\nיש 4 דברים קטנים להכין לפני.\nלספר לה מראש שהוא יבכה הרבה, ושתאהבי אותה כמו קודם.\nמתנה קטנה ממנו, ולגעת רק אחרי ששואלים.\nפגישה ראשונה בלי הרבה אורחים, וכמה דקות ביום רק שלה.\nתשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא פוגשת תינוק חדש",
+          "sources": [
+            {
+              "id": "src-aap",
+              "title": "Preparing Your Older Child for a New Baby: How to Help Siblings Adjust",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be honest. Explain that the baby will be cute but will also cry and take a lot of your time and attention. ... Reassure your child that you will love them just as much after the baby is born, as you do now. ... Expect your child to regress a little. ... This is normal and is your older child's way of making sure they still have your love and attention. Instead of telling them to act their age, let him have the attention they need. Praise them when they act more grown-up. ... make them feel that they are a part of things by having them cuddle next to you when you feed the baby. ... Ask family and friends to spend time with your older child when they come to see the new baby. ... Have someone bring your child to the hospital to meet their new sibling, if your child is not already at the hospital. This will help them feel part of the growing family. ... Tell them they can hold the baby, although they must ask you first. Teach them how to hold the baby. Praise them when they are gentle and loving toward the baby. ... Make an effort to spend some time alone with them each day.",
+              "supports": "Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day."
+            },
+            {
+              "id": "src-kh",
+              "title": "Preparing Your Child for a New Sibling",
+              "publisher": "Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts)",
+              "url": "https://kidshealth.org/en/parents/sibling-prep.html",
+              "accessed": "2026-12-01",
+              "quote": "It's common for them to feel jealousy toward the newborn and to act out. But parents can prepare kids for an addition to the family. ... Consider letting your child visit you in the hospital as soon as possible after the baby is born, ideally when no other visitors are around ... If your child expresses no interest in the baby, don't be alarmed and don't force it. It can take time. ... set aside time each day for older kids to get one parent's undivided attention. ... Also remind relatives and friends that your older child might want to talk about something other than the new baby. ... a big brother or sister may want to entertain the baby during a diaper change, help push the carriage, talk to the baby ... Encourage older kids to talk about their feelings about the new baby.",
+              "supports": "Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings."
+            },
+            {
+              "id": "src-medline",
+              "title": "Preparing children for pregnancy and a new baby",
+              "publisher": "MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine",
+              "url": "https://medlineplus.gov/ency/patientinstructions/000635.htm",
+              "accessed": "2026-12-01",
+              "quote": "Plan for your child to visit you and the new baby in the hospital. Have your child visit when there are not a lot of other visitors. ... For younger children, a small gift (a toy or stuffed animal) from the baby is often helpful to help the child deal with the family adding a new baby. ... Ask visitors to play and talk with the older child as well as visit with the new baby. Let your child open the baby's gifts. When you breastfeed or bottle-feed your baby, read a story, sing, or cuddle with your older child too. Know that your child will have mixed feelings about the new baby.",
+              "supports": "A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "Recommended Reading: Books to Teach Kids About Feelings & Resilience",
+              "publisher": "HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025)",
+              "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Reading books together about common feelings can help children recognize their own emotions. ... Welcoming a new baby into the home can bring lots of new and big feelings. These books provide an opportunity to talk about changes both before and after a new baby joins the home.",
+              "supports": "Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "מוכר שגדולים מקנאים ומתפרעים, וההכנה עוזרת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: it's common for older siblings to feel jealousy and act out, and parents can prepare kids for the addition."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לספר שהוא יבכה וייקח הרבה זמן, ושתאהבי אותה כמו קודם",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: be honest, the baby will cry and take a lot of your time; reassure that you will love them just as much."
+            },
+            {
+              "slide": 4,
+              "wording_he": "מתנה קטנה מהתינוק ולפתוח את המתנות שלו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-medline"
+              ],
+              "supports": "MedlinePlus: a small gift from the baby is often helpful for younger children; let your child open the baby's gifts."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לשאול קודם, ללמד להחזיק, להגיד כשהיא עדינה, לא להכריח",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-kh"
+              ],
+              "supports": "AAP: hold after asking, teach how, praise gentleness; KidsHealth: don't force it."
+            },
+            {
+              "slide": 6,
+              "wording_he": "ביקור עם מעט אנשים, ואורחים ששואלים גם אותה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh",
+                "src-medline",
+                "src-aap"
+              ],
+              "supports": "KidsHealth and MedlinePlus: visit when few other visitors are around; AAP and MedlinePlus: visitors spend time and talk with the older child."
+            },
+            {
+              "slide": 7,
+              "wording_he": "כמה דקות ביום רק איתה, לשבת צמוד בזמן ההאכלה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh",
+                "src-aap"
+              ],
+              "supports": "KidsHealth: set aside time each day for older kids to get one parent's undivided attention; AAP: make them feel part of things by having them cuddle next to you when you feed the baby. When the baby sleeps or someone else holds him is our practical wording, not a source's."
+            },
+            {
+              "slide": 8,
+              "wording_he": "לוקח זמן, וזה בסדר, ובינתיים היא רואה שאת עדיין שלה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: don't be alarmed and don't force it, it can take time. AAP: reassure your child that you will love them just as much. The turn slide is no longer a recap."
+            },
+            {
+              "slide": 9,
+              "wording_he": "ספרים על תינוק חדש עוזרים לדבר על השינוי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת את הרגע (הגדולה פוגשת מחר את התינוק), את החשש של אמא (קנאה) ומה מקבלים: ארבעה דברים להכין, כל אחד בשקופית משלו.",
+          "post_text": {
+            "caption": "הגדולה שלך פוגשת מחר את התינוק, ואת חוששת שהיא תקנא? 🍼\nיש 4 דברים קטנים להכין לפני.\nלספר לה מראש שהוא יבכה הרבה, ושתאהבי אותה כמו קודם.\nמתנה קטנה ממנו, ולגעת רק אחרי ששואלים.\nפגישה ראשונה בלי הרבה אורחים, וכמה דקות ביום רק שלה.\nתשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש 🔖",
+            "fb_text": "היא בת 4, ומחר\nהיא פוגשת את התינוק 🍼\nמוכר מאוד שגדולים מקנאים בתינוק,\nולפעמים גם מתפרעים.\nאבל אפשר להכין אותה מראש.\nהנה ארבעה דברים קטנים לעשות לפני.\n\nתינוק זה לא רק חמוד\nתגידי לה מראש שהוא יבכה הרבה,\nויצטרך ממך הרבה זמן.\nושגם כשהוא בבית,\nתאהבי אותה בדיוק כמו קודם.\nככה היא יודעת למה לצפות.\n\nבובה קטנה ״מהתינוק״\nאצל ילדים צעירים, מתנה קטנה\nמהתינוק הרבה פעמים עוזרת.\nותני לה לפתוח גם\nאת המתנות שהביאו לו.\n״תראי, הוא הביא לך משהו״\n\n״אפשר להחזיק אותו?״\nתגידי לה שמותר, אבל קודם שואלים.\nשבי איתה ותראי לה איך מחזיקים.\nוכשהיא עדינה, תגידי לה את זה.\nואם היא לא רוצה, אל תכריחי.\n\nפגישה ראשונה בלי קהל\nמה יעזור לה:\nביקור כשאין בחדר הרבה אנשים.\nואורחים שבאים אחר כך,\nששואלים גם אותה מה שלומה.\n״ספרי לי, מה עשית היום בגן?״\n\nכמה דקות שהן רק שלה\nכל יום, כמה דקות רק איתה.\nכשהתינוק ישן, או כשמישהו אחר איתו.\nוכשאת מאכילה אותו,\nתזמיני אותה לשבת צמוד אלייך.\n\nהיא לא חייבת\nלהתאהב בו מיד\nזה יכול לקחת זמן, וזה בסדר.\nבינתיים, מספיק שהיא רואה\nשאת עדיין שלה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא פוגשת תינוק חדש 🔖"
+          },
+          "brand_on_cta": true
+        },
+        {
+          "id": "expert-3",
+          "title": "מה שלא מספרים לך: הגדול יכול לחזור לדבר כמו תינוק מאז שהתינוק בבית",
+          "angle": "יום אחד בשבוע הראשון שהתינוק בבית, שעה אחרי שעה, דרך ילד בן 4 שחוזר לדבר בקול של תינוק: תשומת לב ושמחה במה שהוא עושה כגדול, אורחים שמשחקים גם איתו, מקום צמוד בהאכלה, תפקיד בהחלפת חיתול, לשאול מה הוא מרגיש, וכמה דקות רק שלו.",
+          "target_parent": "אמהות בשבוע הראשון עם תינוק בבית, לילד בן 3 עד 5 שפתאום מתנהג כמו קטן.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "surprising_statement",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "hook": {
+            "formula": "nobody-tells",
+            "gap": "The older child may go back to baby talk once the baby is home: why does it happen, and what does mom do hour by hour?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e3",
+            "mechanism": "honest_curiosity",
+            "slide2_move": "name_trigger"
+          },
+          "structure": "one_day",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short dark brown wavy hair, olive skin, big brown eyes and deep dimples; about 104 cm tall.",
+            "parent": "His mother, mid thirties, olive skin, dark hair in a low bun, often holding the newborn swaddled in a pale yellow blanket.",
+            "wardrobe": "Boy: orange sweatshirt and grey joggers, striped pyjamas at night. Mother: soft lilac home sweater."
+          },
+          "image": {
+            "beat": "a big boy acting like a baby, half playful, half asking for a cuddle",
+            "action": "The boy faces the viewer and looks straight into the camera with a huge dramatic baby pout, bottom lip out, puffed cheeks and raised eyebrows, both arms stretched up as if asking to be picked up; behind him, soft and small, his mother sits on the sofa holding the newborn.",
+            "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft morning daylight through sheer curtains, the plain wall evenly lit.",
+            "wardrobe_objects": "A white wicker bassinet and a basket of baby clothes in the soft background.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 42,
+              "surface": "plain pale wall above the sofa"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "מה שלא מספרים לך\nהגדול יכול לחזור\nלדבר כמו תינוק",
+              "body": "מאז שהתינוק בבית. מה עושים בכל שעה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "07:30, בבוקר",
+              "headline": "הגדול, בן 4,\nבקול של תינוק",
+              "body": "התינוק בבית כבר שבוע,\nופתאום הוא מבקש שירימו גם אותו.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nחזרה קטנה אחורה צפויה אחרי לידה.\nככה הוא בודק שהוא עדיין **שלך**.",
+              "scene": {
+                "action": "The boy stands by the sofa with his arms raised to be picked up and a babyish pout, while his mother sits holding the newborn and looks at him kindly.",
+                "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "08:00, ארוחת בוקר",
+              "headline": "במקום ״די,\nתתנהג כמו גדול״",
+              "body": "## מה יעזור לו:\nלתת לו את תשומת הלב שהוא מבקש,\nולשמוח איתו בקול\nכשהוא עושה משהו של גדולים.\n> ״מזגת לבד? איזה גדול!״",
+              "scene": {
+                "action": "At the kitchen table the boy proudly pours milk into his own cereal bowl, his mother clapping and smiling beside him.",
+                "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "11:00, אורחים",
+              "headline": "כולם באים לראות\nאת התינוק",
+              "body": "האורחים רוכנים על העריסה,\nוהוא עומד בצד ומחכה.\n## מה יעזור לו:\nשתבקשי מהם לשחק ולדבר גם איתו,\nעל משהו חוץ מהתינוק.\nולתת לו לפתוח את המתנות של התינוק.",
+              "scene": {
+                "action": "A visiting aunt kneels on the rug building a block tower with the boy, a wrapped gift for the baby open beside them, the mother and the bassinet soft in the background.",
+                "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "13:00, בהאכלה",
+              "headline": "מקום צמוד אלייך,\nגם בהאכלה",
+              "body": "כשאת מאכילה את התינוק,\nתזמיני אותו לשבת צמוד אלייך.\nלקרוא לו סיפור, לשיר, או להתכרבל.\nככה הוא בפנים, ולא **בצד**.",
+              "scene": {
+                "action": "The mother feeds the newborn on the sofa while the boy snuggles close against her side, looking at a picture book open on his knees.",
+                "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "16:00, בהחלפת חיתול",
+              "headline": "תפקיד קטן של אח גדול",
+              "body": "להצחיק את התינוק בזמן ההחלפה,\nלדבר אליו, או לעזור לדחוף את העגלה.\nואם הוא לא רוצה, לא מכריחים.\nזה יכול לקחת זמן.",
+              "scene": {
+                "action": "The mother changes the baby's diaper on a changing mat while the boy leans in making a funny face at the baby, both of them laughing.",
+                "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "18:30, ארוחת ערב",
+              "headline": "מותר לו להרגיש גם וגם",
+              "body": "צפוי שיהיו לו רגשות מעורבים\nכלפי התינוק.\nאפשר לשאול אותו מה הוא מרגיש,\nולהקשיב עד הסוף.\n> ״מה הכי קשה לך מאז שהוא בא?״",
+              "scene": {
+                "action": "At the dinner table the mother leans toward the boy and listens closely as he talks, his chin resting on his hands, the bassinet soft in the corner.",
+                "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "19:30, לפני השינה",
+              "headline": "כמה דקות שהן רק שלו",
+              "body": "כל יום, רק את והוא.\nבלי התינוק, ובלי טלפון ביד.\nהוא בוחר: סיפור, משחק או סתם לדבר.\nככה הוא יודע שהמקום שלו **נשאר**.",
+              "scene": {
+                "action": "The mother and the boy sit alone on the boy's bed in pyjamas, playing a small card game under a warm reading lamp, the door half closed.",
+                "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "הוא לא חוזר אחורה,\nהוא בודק",
+              "body": "קול של תינוק אחרי לידה זה מוכר.\nהוא רק רוצה לדעת\nשגם בשבילו יש לך **זמן**.",
+              "scene": {
+                "action": "The boy and his mother on the sofa in the evening: the mother holding the sleeping baby, the boy snuggled beside her, grinning, her arm around him.",
+                "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא פוגש תינוק חדש",
+              "scene": {
+                "action": "The boy sleeps in his bed hugging a soft toy, his mother in the doorway smiling at him, warm light from the hall.",
+                "setting": "A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "הגדול חוזר פתאום לדבר כמו תינוק מאז שהתינוק בבית? זה צפוי.\nלתת לו תשומת לב, ולשמוח כשהוא עושה משהו של גדולים.\nלבקש מהאורחים לשחק גם איתו, ולהושיב אותו צמוד בהאכלה.\nוכמה דקות כל יום, רק את והוא.\nתשמרי את הפוסט לפעם הבאה שהוא פוגש תינוק חדש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא פוגש תינוק חדש",
+          "sources": [
+            {
+              "id": "src-aap",
+              "title": "Preparing Your Older Child for a New Baby: How to Help Siblings Adjust",
+              "publisher": "HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be honest. Explain that the baby will be cute but will also cry and take a lot of your time and attention. ... Reassure your child that you will love them just as much after the baby is born, as you do now. ... Expect your child to regress a little. ... This is normal and is your older child's way of making sure they still have your love and attention. Instead of telling them to act their age, let him have the attention they need. Praise them when they act more grown-up. ... make them feel that they are a part of things by having them cuddle next to you when you feed the baby. ... Ask family and friends to spend time with your older child when they come to see the new baby. ... Have someone bring your child to the hospital to meet their new sibling, if your child is not already at the hospital. This will help them feel part of the growing family. ... Tell them they can hold the baby, although they must ask you first. Teach them how to hold the baby. Praise them when they are gentle and loving toward the baby. ... Make an effort to spend some time alone with them each day.",
+              "supports": "Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day."
+            },
+            {
+              "id": "src-kh",
+              "title": "Preparing Your Child for a New Sibling",
+              "publisher": "Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts)",
+              "url": "https://kidshealth.org/en/parents/sibling-prep.html",
+              "accessed": "2026-12-01",
+              "quote": "It's common for them to feel jealousy toward the newborn and to act out. But parents can prepare kids for an addition to the family. ... Consider letting your child visit you in the hospital as soon as possible after the baby is born, ideally when no other visitors are around ... If your child expresses no interest in the baby, don't be alarmed and don't force it. It can take time. ... set aside time each day for older kids to get one parent's undivided attention. ... Also remind relatives and friends that your older child might want to talk about something other than the new baby. ... a big brother or sister may want to entertain the baby during a diaper change, help push the carriage, talk to the baby ... Encourage older kids to talk about their feelings about the new baby.",
+              "supports": "Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings."
+            },
+            {
+              "id": "src-medline",
+              "title": "Preparing children for pregnancy and a new baby",
+              "publisher": "MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine",
+              "url": "https://medlineplus.gov/ency/patientinstructions/000635.htm",
+              "accessed": "2026-12-01",
+              "quote": "Plan for your child to visit you and the new baby in the hospital. Have your child visit when there are not a lot of other visitors. ... For younger children, a small gift (a toy or stuffed animal) from the baby is often helpful to help the child deal with the family adding a new baby. ... Ask visitors to play and talk with the older child as well as visit with the new baby. Let your child open the baby's gifts. When you breastfeed or bottle-feed your baby, read a story, sing, or cuddle with your older child too. Know that your child will have mixed feelings about the new baby.",
+              "supports": "A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "Recommended Reading: Books to Teach Kids About Feelings & Resilience",
+              "publisher": "HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025)",
+              "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Reading books together about common feelings can help children recognize their own emotions. ... Welcoming a new baby into the home can bring lots of new and big feelings. These books provide an opportunity to talk about changes both before and after a new baby joins the home.",
+              "supports": "Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "חזרה קטנה אחורה צפויה אחרי לידה, ככה הוא בודק שהוא עדיין שלך",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: expect your child to regress a little; this is normal and is the older child's way of making sure they still have your love and attention."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לתת לו את תשומת הלב שהוא מבקש, ולשמוח כשהוא עושה משהו של גדולים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: instead of telling them to act their age, let him have the attention they need; praise them when they act more grown up."
+            },
+            {
+              "slide": 4,
+              "wording_he": "שתבקשי מהאורחים לשחק ולדבר גם איתו, על משהו חוץ מהתינוק, ולפתוח את המתנות של התינוק",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-medline",
+                "src-kh",
+                "src-aap"
+              ],
+              "supports": "MedlinePlus: ask visitors to play and talk with the older child, let your child open the baby's gifts; KidsHealth: the older child might want to talk about something other than the new baby; AAP: ask family and friends to spend time with your older child."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לשבת צמוד בזמן ההאכלה, סיפור, שיר או חיבוק",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-medline"
+              ],
+              "supports": "AAP: have them cuddle next to you when you feed the baby; MedlinePlus: when you feed the baby, read a story, sing, or cuddle with your older child too."
+            },
+            {
+              "slide": 6,
+              "wording_he": "להצחיק אותו בהחלפת חיתול, לדבר אליו, לדחוף את העגלה, לא להכריח, זה לוקח זמן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh"
+              ],
+              "supports": "KidsHealth: a big brother or sister may want to entertain the baby during a diaper change, help push the carriage, talk to the baby; if the child expresses no interest, don't force it, it can take time."
+            },
+            {
+              "slide": 7,
+              "wording_he": "רגשות מעורבים צפויים, לשאול מה הוא מרגיש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-medline",
+                "src-kh"
+              ],
+              "supports": "MedlinePlus: your child will have mixed feelings about the new baby; KidsHealth: encourage older kids to talk about their feelings about the new baby."
+            },
+            {
+              "slide": 8,
+              "wording_he": "כל יום, רק את והוא",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kh",
+                "src-aap"
+              ],
+              "supports": "KidsHealth: set aside time each day for older kids to get one parent's undivided attention; AAP: spend some time alone with them each day."
+            },
+            {
+              "slide": 9,
+              "wording_he": "קול של תינוק אחרי לידה מוכר, הוא רוצה לדעת שיש לך זמן גם בשבילו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-kh",
+                "src-medline"
+              ],
+              "supports": "AAP: expect your child to regress a little; this is normal and is your older child's way of making sure they still have your love and attention. The turn slide is no longer a recap."
+            },
+            {
+              "slide": 10,
+              "wording_he": "ספרים על תינוק חדש עוזרים לדבר על השינוי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה)",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת את השינוי במילים של אמא (הגדול חוזר לדבר כמו תינוק) והשורה הקטנה אומרת מתי: מאז שהתינוק בבית. אחריה יום אחד בבית, ובכל שעה דבר אחד לעשות עם מקור.",
+          "post_text": {
+            "caption": "הגדול חוזר פתאום לדבר כמו תינוק מאז שהתינוק בבית? זה צפוי. 👶\nלתת לו תשומת לב, ולשמוח כשהוא עושה משהו של גדולים.\nלבקש מהאורחים לשחק גם איתו, ולהושיב אותו צמוד בהאכלה.\nוכמה דקות כל יום, רק את והוא.\nתשמרי את הפוסט לפעם הבאה שהוא פוגש תינוק חדש 🔖",
+            "fb_text": "הגדול, בן 4,\nבקול של תינוק 👶\nהתינוק בבית כבר שבוע,\nופתאום הוא מבקש שירימו גם אותו.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nחזרה קטנה אחורה צפויה אחרי לידה.\nככה הוא בודק שהוא עדיין שלך.\n\nבמקום ״די,\nתתנהג כמו גדול״\nמה יעזור לו:\nלתת לו את תשומת הלב שהוא מבקש,\nולשמוח איתו בקול\nכשהוא עושה משהו של גדולים.\n״מזגת לבד? איזה גדול!״\n\nכולם באים לראות\nאת התינוק\nהאורחים רוכנים על העריסה,\nוהוא עומד בצד ומחכה.\nמה יעזור לו:\nשתבקשי מהם לשחק ולדבר גם איתו,\nעל משהו חוץ מהתינוק.\nולתת לו לפתוח את המתנות של התינוק.\n\nמקום צמוד אלייך,\nגם בהאכלה\nכשאת מאכילה את התינוק,\nתזמיני אותו לשבת צמוד אלייך.\nלקרוא לו סיפור, לשיר, או להתכרבל.\nככה הוא בפנים, ולא בצד.\n\nתפקיד קטן של אח גדול\nלהצחיק את התינוק בזמן ההחלפה,\nלדבר אליו, או לעזור לדחוף את העגלה.\nואם הוא לא רוצה, לא מכריחים.\nזה יכול לקחת זמן.\n\nמותר לו להרגיש גם וגם\nצפוי שיהיו לו רגשות מעורבים\nכלפי התינוק.\nאפשר לשאול אותו מה הוא מרגיש,\nולהקשיב עד הסוף.\n״מה הכי קשה לך מאז שהוא בא?״\n\nכמה דקות שהן רק שלו\nכל יום, רק את והוא.\nבלי התינוק, ובלי טלפון ביד.\nהוא בוחר: סיפור, משחק או סתם לדבר.\nככה הוא יודע שהמקום שלו נשאר.\n\nהוא לא חוזר אחורה,\nהוא בודק\nקול של תינוק אחרי לידה זה מוכר.\nהוא רק רוצה לדעת\nשגם בשבילו יש לך זמן.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא פוגש תינוק חדש 🔖"
+          },
+          "brand_on_cta": true
+        }
+      ]
+    }
+  ]
+}

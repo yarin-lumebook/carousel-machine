@@ -1,0 +1,552 @@
+[
+  {
+    "n": 1,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 72,
+    "bodySize": 36,
+    "splits": 0,
+    "clearance": 5,
+    "height": 356,
+    "maxH": 361,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "לילה ראשון שלה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אצל סבא וסבתא",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואת לא שם לידה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "4 דברים קטנים לעשות כבר השבוע",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 346,
+    "height": 554,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "הלילה הראשון שלה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "בלעדייך",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "היא אוהבת את סבא וסבתא מאוד,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ומכירה אותם טוב ביום.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אבל לישון שם, במיטה אחרת ובחושך,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "זה החלק החדש.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "הנה ארבעה דברים קטנים לעשות לפני.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 287,
+    "height": 613,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "1קודם צהריים",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "קודם צהריים,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ורק אחר כך לילה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לפני הלילה, תביאי אותה כמה פעמים",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לביקור קצר אצלם, בלעדייך.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "שעה אחת, אחר כך אחר צהריים שלם.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ככה היא מתרגלת להיות רחוק ממך.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 352,
+    "height": 548,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "2הבית בתיק",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "מה היא אורזת לתיק לילה?",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "השמיכה שלה, הבובה שהיא ישנה איתה,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואם היא רגילה, גם אור לילה קטן.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "תני לה לבחור ולארוז אותם בעצמה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 318,
+    "height": 582,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "3אותו ערב",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "אותו ערב, גם אצל סבתא",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מקלחת.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "פיג׳מה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "צחצוח שיניים.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אותו ספר מהבית.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "תשלחי לסבתא את הסדר, בדיוק ככה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 269,
+    "height": 631,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "4מתי חוזרים",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "להגיד מתי את חוזרת,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "במילים שהיא מבינה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "״מחר״ זה רחוק לילדה קטנה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "עדיף זמן שהיא מבינה:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "״אני באה בבוקר, אחרי שתישני.״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואז לבוא בדיוק כמו שאמרת.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 507,
+    "height": 393,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "פרידה קצרה, בלי לחזור",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "חיבוק, נשיקה, ״להתראות״, ויוצאים.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "גם אם היא בוכה בדלת.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כל חזרה לעוד חיבוק מאריכה את הפרידה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "וסבא וסבתא יודעים להחזיק את הרגע.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 475,
+    "height": 425,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "ובבוקר, את בדלת",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כמו שאמרת",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כשאת חוזרת בזמן שהבטחת,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "היא לומדת שאפשר לישון שם בלעדייך,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כי אמא חוזרת.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 56,
+    "splits": 0,
+    "clearance": 145,
+    "height": 375,
+    "maxH": 520,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "תשמרי את הפוסט",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לפעם הבאה שהיא ישנה אצל סבא וסבתא",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  }
+]

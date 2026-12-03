@@ -1,1091 +1,1052 @@
-# קרוסלות לבוקר 2026-12-01 · מקנא בתינוק החדש · המילים הראשונות
+# קרוסלות לבוקר 2026-12-01 · החנוכה הראשון שהם באמת מבינים
 
 <div dir="rtl" lang="he" style="direction:rtl;text-align:right">
 
-**למה הנושא הזה:** הנושא נקבע בתוכנית השבועית (חריץ 2 מתוך 7) ולא הופיע בחבילות האחרונות. הוא לא נשען על תאריך בלוח השנה: קנאה בתינוק החדש מוכרת מאוד אצל ילדים בני 3 עד 6 (KidsHealth, Child Mind Institute, קראתי היום), ובקטלוג יש את הספר אח חדש (בדקתי באתר היום). הספר משמש רק לבחירת הנושא ולא מוזכר בשקופיות. / הנושא נקבע בתוכנית השבועית (חריץ 2 מתוך 7) ולא הופיע בחבילות האחרונות. הוא לא נשען על תאריך בלוח השנה: הורים לילדים בני שנה עד שנתיים מחכים למילים הראשונות, ואפשר לתת להם דברים פשוטים לעשות (CDC, האקדמיה האמריקאית לרפואת ילדים, קראתי היום). בקטלוג יש את הספר חברים צבעוניים (בדקתי באתר היום), והוא משמש רק לבחירת הנושא.
+**למה הנושא הזה:** יום שלישי 01/12/2026, שלושה ימים לפני הנר הראשון: חנוכה תשפ"ז מתחיל בשקיעה ביום שישי 04/12/2026 ונגמר ב12/12/2026 (Hebcal, נקרא היום). זה הזמן שבו הורים לילדים בני 3 עד 5 מתכוננים להדלקה הראשונה שהילד באמת מבין. כל אופציה מלמדת מה לעשות ליד הנרות ובמטבח (שירותי כבאות), איך לשמור על שינה וסדר בחג (האקדמיה האמריקאית לרפואת ילדים, הרווארד), ומה לעשות בכוויה קטנה (FDNY).
 
-**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין בעמוד הסקירה. נכתב כמו שורות ה-after: דוגמה אחת או שתיים בשקופית, משפט להגיד במירכאות עם השם של הילד, ושאלת גשר קצרה בשקופית הסיכום.
+**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין בעמוד הסקירה (44 דוגמאות). נכתב כמו שורות ה after: משפטים קצרים, משפט להגיד בכרטיס, ובכל שקופית דבר אחד לעשות.
 
 בוחרים אפשרות ואומרים לקלוד למשל `produce kid-2`. אין יצירת תמונות בתשלום לפני בחירה ואישור.
 
-## הילד מספר להורים
+## הילד מספר לאמא
 
-### kid-1 · אמא ואבא, 5 דברים שיעזרו לי כשהתינוק בבית
+### kid-2 · לא נוגע בנר כדי לעצבן, לא יודע שזה שורף
 
-- **על מי:** רועי (בן), לשני ההורים
-- **זווית:** רועי, בן 4, אוהב את התינוק ועדיין קשה לו. הוא מבקש מההורים חמישה דברים: עשר דקות רק שלו כל יום, לעזור, לשאול מה הוא מרגיש, לכעוס במילים ולא בידיים, ותמונות שלו מכשהיה תינוק.
-- **למי:** הורים לילד בן 3 עד 6 שמקנא בתינוק שנולד.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-numbered-ask
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** רשימה קצרה של חמישה דברים, כל אחד בצורה אחרת, שהורים יכולים להתחיל כבר הערב. הכריכה שומרת על הבקשה הישירה מאמא ואבא.
-
-- **מבנה:** רשימה קצרה · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא ואבא**  
-**5 דברים שיעזרו לי**  
-**כשהתינוק בבית**  
-אני אוהב אותו, ועדיין קשה לי  
-
-#### שקופית 2 · סיפור
-
-**יש לנו תינוק בבית**  
-הוא קטן, הוא בוכה, כולם מחזיקים אותו.  
-ואני? אני אוהב אותו, באמת.  
-אבל לפעמים אני עומד בצד עם הרכבת,  
-ואף אחד לא שם לב **שאני פה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands at the edge of the room holding his wooden toy train, watching his parents bend over the newborn baby on the sofa. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 1: עשר דקות רק שלי
-
-**רק אני ואחד מכם**  
-כל יום חצי שעה, בלי התינוק.  
-אחד מכם, רק איתי, על השטיח.  
-בונים מסילה, מדברים, צוחקים.  
-ואני מרגיש שיש לי **מקום** אצלכם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his father build a wooden train track together on the rug, both laughing, the baby nowhere in sight. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 2: תנו לי לעזור
-
-**אני יכול לעזור איתו**  
-אני רץ לחדר.  
-מביא חיתול.  
-מגיש לכם.  
-״תודה רועי, עזרת לנו.״  
-ואני פתאום **גדל** בסנטימטר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy proudly holds out a folded diaper to his mother, who is changing the baby on a changing mat, smiling at him. The family's Israeli nursery corner: a changing table, a soft lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 3: לשאול מה אני מרגיש
-
-**״קשה לך שהוא איתנו?״**  
-כשאתם שואלים, משהו בי נפתח.  
-*מה יעזור לי:*  
-שתשאלו, ותקשיבו עד הסוף,  
-גם אם אני אומר ״אני לא אוהב אותו״.  
-אני רק מחפש איך להגיד **שקשה לי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* His mother sits on the floor with the boy in her lap, her face close to his, listening; he talks with a frown and his hands moving. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 4: לכעוס במילים
-
-**לכעוס זה בסדר, להרביץ לא**  
-לפעמים אני דוחף את העגלה שלו חזק.  
-אני כועס, ואין לי איפה לשים את זה.  
-*מה יעזור לי לשמוע:*  
-▪ ״כועסים במילים, לא בידיים.״  
-ולמצוא איתי מה **כן** אפשר לעשות.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stamps his feet with clenched fists next to the baby's pram, while his father kneels in front of him with calm open hands. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 5: תמונות שלי מפעם
-
-**גם אני הייתי קטן ככה**  
-*מה אתם רואים:*  
-אני מבקש לראות תמונות, שוב ושוב.  
-*מה קורה לי בפנים:*  
-אני בודק שגם אותי החזיקו ככה.  
-כשאתם מראים לי תמונות שלי מפעם,  
-אני רואה שגם אני הייתי **התינוק**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits between his parents on the sofa, pointing excitedly at a baby photo in an open family album. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · פנייה להורים
-
-**אני אח גדול, ועדיין שלכם**  
-תנו לי זמן רק שלי, משימה קטנה,  
-תשאלו איך אני מרגיש ותראו לי  
-תמונות מפעם.  
-ככה אני יכול לאהוב אותו,  
-**בלי לאבד** אתכם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy gently strokes the sleeping baby's tiny hand while his mother holds the baby and his father hugs the boy from behind. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הקנאה בתינוק**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "אח"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The whole family rests together on the sofa in warm evening light, the boy leaning on his father with his train, his mother holding the sleeping baby. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא ואבא 5 דברים שיעזרו לי כשהתינוק בבית ← יש לנו תינוק בבית ← רק אני ואחד מכם ← אני יכול לעזור איתו ← ״קשה לך שהוא איתנו?״ ← לכעוס זה בסדר, להרביץ לא ← גם אני הייתי קטן ככה ← אני אח גדול, ועדיין שלכם ← אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, אני אוהב את התינוק, ועדיין קשה לי.  
-תנו לי עשר דקות רק שלי כל יום, ותנו לי לעזור.  
-תשאלו מה אני מרגיש, ותגידו שכועסים במילים.  
-ותראו לי תמונות שלי מכשהייתי תינוק.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.  
-תכתבו "אח" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.
-תכתבו "אח" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Preparing Your Child for a New Sibling](https://childmind.org/article/preparing-child-new-sibling/) · Child Mind Institute (last reviewed or updated 2 Jan 2026): One on one time with each parent, regression is normal, praising mature behaviour, picture books about new babies in the bedtime ritual, holding the baby with adult supervision, and keeping the routines the child counts on.
-- [Preparing Your Child for a New Baby](https://kidshealth.org/en/parents/sibling-prep.html) · KidsHealth from Nemours (medically reviewed by KidsHealth Medical Experts, no date shown): Jealousy toward the newborn is common, daily undivided time with one parent, letting the child help, talking about feelings, feelings are fine but need appropriate ways to be expressed, and looking at the child's baby pictures.
-
-**טענות**
-
-- שקופית 2 · אני אוהב אותו, ולפעמים אני עומד בצד · sourced_fact · KidsHealth: it is common for older children to feel jealousy toward the newborn and to act out. Said as this child's feeling, not about every child.
-- שקופית 3 · עשר דקות כל יום רק עם אחד מכם · sourced_fact · KidsHealth: set aside time each day for older kids to get one parent's undivided attention; Child Mind Institute: maintaining one on one time with each parent helps reduce jealousy.
-- שקופית 4 · לעזור ולשמוע תודה · sourced_fact · KidsHealth: many kids want to help take care of a new baby; Child Mind Institute: praise the positive mature behaviors the child exhibits.
-- שקופית 5 · לשאול מה אני מרגיש ולהקשיב · sourced_fact · KidsHealth: encourage older kids to talk about their feelings about the new baby.
-- שקופית 6 · כועסים במילים, לא בידיים · sourced_fact · KidsHealth: although the child's feelings are important, they have to be expressed in appropriate ways.
-- שקופית 7 · תמונות שלי מכשהייתי תינוק · sourced_fact · KidsHealth: going through your child's baby pictures. Checking that he was held too is this child's imagined reason.
-- שקופית 8 · זמן רק שלי, משימה, שאלה, מילים לכעס ותמונות · lumebook_wording · Our recap of slides 3 to 7 in the child's imagined voice; no new fact.
-- שקופית 9 · ספרי תמונות על תינוק חדש יכולים להצטרף לשגרת השינה · sourced_fact · Child Mind Institute: board books and picture books about new babies are a great thing to add to the usual bedtime ritual. No promise of a result.
-- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; a free preview before paying.
-
-</details>
-
-### kid-2 · כשהתינוק אצלך כבד לי בבטן
-
-- **על מי:** הדר (בת), לאמא
-- **זווית:** הדר, בת 4, מספרת לאמא איך היה כשהיו רק שתיהן, מה קרה כשהתינוק הגיע הביתה, ומה קורה מאז: אבן בבטן, מדברת כמו תינוקת, נדחפת לעגלה, אומרת דברים לא יפים. מה עוזר: זמן קטן כל יום רק איתה, להרים בלי לכעוס, משימה קטנה ותודה, לשאול ולהקשיב, וספר על תינוק חדש לפני השינה.
-- **למי:** אמא לילדה בת 3 עד 6 שהתינוק החדש לוקח את כל תשומת הלב.
+- **על מי:** (בן), לאמא
+- **זווית:** ילד בן 5 עונה לאמא על מה שהיא חושבת כשהוא נדחק לחנוכייה: הוא רוצה תפקיד, מקום קבוע, שמבוגר יישאר ליד הנרות, שינה בזמן, והסבר קצר למה מדליקים.
+- **למי:** הורים לילד בן 4 עד 6 שלא מתרחק מהחנוכייה ומלחיץ אותם בהדלקה.
 - **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** child-body-moment
-- **נושא:** מקנא בתינוק החדש (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** פעם, ואז, ומאז: אמא רואה את הרגע שבו הבת הגדולה נשארה ליד הדלת, וכל שקופית של ״ומאז״ נותנת צעד אחד. הכריכה שומרת על התחושה בבטן.
-
-- **מבנה:** פעם ועכשיו · 11 שקופיות
-
-#### שקופית 1 · שער
-
-**כשהתינוק אצלך**  
-**כבד לי בבטן**  
-פעם, ואז, ומה שקורה לי עכשיו  
-
-#### שקופית 2 · סיפור · פעם
-
-**פעם היינו רק את ואני**  
-בבוקר צמות, בצהריים גן,  
-בערב אמבטיה ושיר, ועוד שיר.  
-כשרציתי לשבת עלייך, פשוט עליתי.  
-לא הייתי צריכה **לחכות** לאף אחד.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on her mother's lap on the sofa while her mother braids her hair, both smiling, the plush rabbit beside them. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · פעם
-
-**והשיר בערב היה רק שלנו**  
-את שרה, אני מחזיקה לך את האצבע,  
-והארנבת שלי מקשיבה גם.  
-והלכתי לישון עם הקול שלך  
-**באוזן**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother sits on the edge of the girl's bed singing softly, the girl holding her finger and hugging the plush rabbit. The girl's small Israeli bedroom at night: a low bed, a soft night light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · ואז
-
-**ואז הבאתם אותו הביתה**  
-קטן, אדום, עם כובע.  
-כולם באו לראות אותו.  
-את יושבת איתו על הספה כל היום,  
-ואני עומדת עם הארנבת ליד הדלת,  
-ומרגישה **שקופה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* Relatives crowd around the mother holding the newborn on the sofa, while the girl stands alone by the doorway clutching her plush rabbit. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · ומאז
-
-**כבד לי בבטן כשהוא אצלך**  
-אני אוהבת אותו. וגם מתגעגעת אלייך.  
-זה מרגיש כמו אבן קטנה בבטן.  
-*מה יעזור לי:*  
-זמן קטן כל יום, רק את ואני,  
-גם אם הוא **בוכה** ברקע.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and her mother sit together at the kitchen table doing a puzzle, just the two of them, the baby's empty bouncer in the far background. The family's Israeli kitchen: cream tiles, a wooden table, a window with soft light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · ומאז
-
-**פתאום אני מדברת כמו תינוקת**  
-״אני תינוקת, תרימי אותי!״  
-אני יודעת שאני גדולה.  
-אבל גם אני רוצה שיחזיקו אותי **ככה**.  
-*מה יעזור לי:*  
-להרים אותי בלי לכעוס. זה יעבור.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl lifts her arms up to her mother like a baby, pouting, while her mother bends down to pick her up with a soft smile. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ומאז
-
-**אני רוצה לעזור, ולא נותנים**  
-*מה את רואה:*  
-ילדה שנדחפת לעגלה.  
-*מה קורה לי בפנים:*  
-גם אני רוצה להיות חלק.  
-*מה יעזור לי:*  
-משימה קטנה, להביא חיתול, לשיר לו.  
-ו״תודה הדר, **עזרת לי**״.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl proudly carries a small folded blanket to the baby's pram while her mother smiles and holds out her hand to take it. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · ומאז
-
-**״קשה לך כשהוא איתי?״**  
-כשאת שואלת, אני סוף סוף מספרת.  
-*מה יעזור לי:*  
-שתקשיבי עד הסוף,  
-גם כשאני אומרת דברים לא יפים.  
-ושתגידי לי ״מותר לכעוס, **במילים**״.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the rug facing her mother, talking with a frown and crossed arms, while her mother listens closely at her eye level. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · סיפור · מה שמחזיר לי את פעם
-
-**ספר אחד לפני השינה**  
-את, אני והארנבת, בלי טלפון.  
-ספר על אחות גדולה ותינוק קטן,  
-והשיר שלנו בסוף, כמו **פעם**.  
-ואני נרדמת עם הקול שלך.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother and the girl read a picture book together in the girl's bed, the plush rabbit tucked between them. The girl's small Israeli bedroom at night: a low bed, a soft lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · פנייה להורים
-
-**אני לא רוצה להיות שקופה**  
-אני רק צריכה לראות שגם אני פה.  
-זמן קטן רק שלנו, משימה, שאלה,  
-וספר בערב.  
-ואז הבטן שלי **קלה** יותר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl leans against her mother on the sofa, smiling, gently touching the baby's foot as her mother holds him. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 11 · שמירה
-
-**תשמרי את הפוסט**  
-לפעם הבאה שהיא מקנאה בתינוק  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl hugs her mother from the side on the sofa while the baby sleeps in a bassinet nearby, warm and calm. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** כשהתינוק אצלך כבד לי בבטן ← פעם היינו רק את ואני ← והשיר בערב היה רק שלנו ← ואז הבאתם אותו הביתה ← כבד לי בבטן כשהוא אצלך ← פתאום אני מדברת כמו תינוקת ← אני רוצה לעזור, ולא נותנים ← ״קשה לך כשהוא איתי?״ ← ספר אחד לפני השינה ← אני לא רוצה להיות שקופה ← תשמרי את הפוסט
-
-**כיתוב לפוסט**
-
-אמא, כשהתינוק אצלך יש לי כמו אבן קטנה בבטן.  
-תני לי זמן קטן כל יום, רק את ואני.  
-תני לי משימה קטנה, ותשאלי אותי איך אני מרגישה.  
-ובערב, תקראי לי ספר על אחות גדולה ותינוק קטן.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-תשמרי את הפוסט לפעם הבאה שהיא מקנאה בתינוק  
-
-**CTA:** תשמרי את הפוסט
-לפעם הבאה שהיא מקנאה בתינוק
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Preparing Your Child for a New Sibling](https://childmind.org/article/preparing-child-new-sibling/) · Child Mind Institute (last reviewed or updated 2 Jan 2026): One on one time with each parent, regression is normal, praising mature behaviour, picture books about new babies in the bedtime ritual, holding the baby with adult supervision, and keeping the routines the child counts on.
-- [Preparing Your Child for a New Baby](https://kidshealth.org/en/parents/sibling-prep.html) · KidsHealth from Nemours (medically reviewed by KidsHealth Medical Experts, no date shown): Jealousy toward the newborn is common, daily undivided time with one parent, letting the child help, talking about feelings, feelings are fine but need appropriate ways to be expressed, and looking at the child's baby pictures.
-
-**טענות**
-
-- שקופית 1 · כשהתינוק אצלך כבד לי בבטן · sourced_fact · KidsHealth: it is common for older children to feel jealousy toward the newborn. The heavy tummy is this child's imagined feeling, not about every child.
-- שקופית 5 · זמן קטן כל יום, רק את ואני · sourced_fact · KidsHealth: set aside time each day for older kids to get one parent's undivided attention; Child Mind Institute: maintaining one on one time with each parent helps reduce jealousy.
-- שקופית 6 · להרים אותי בלי לכעוס, זה יעבור · sourced_fact · Child Mind Institute: regression behaviors are normal ways for children to seek attention and will pass with time.
-- שקופית 7 · משימה קטנה ותודה · sourced_fact · KidsHealth: many kids want to help take care of a new baby; Child Mind Institute: praise the positive mature behaviors.
-- שקופית 8 · לשאול, להקשיב, ומותר לכעוס במילים · sourced_fact · KidsHealth: encourage older kids to talk about their feelings; feelings are important but have to be expressed in appropriate ways.
-- שקופית 9 · ספר על אחות גדולה ותינוק קטן לפני השינה · sourced_fact · Child Mind Institute: board books and picture books about new babies are a great thing to add to the usual bedtime ritual; one on one time.
-- שקופית 10 · זמן קטן, משימה, שאלה וספר · lumebook_wording · Our recap of slides 5 to 9 in the child's imagined voice; no new fact.
-- שקופית 11 · ספרי תמונות על תינוק חדש יכולים להצטרף לשגרת השינה · sourced_fact · Child Mind Institute: board books and picture books about new babies are a great thing to add to the usual bedtime ritual. No promise of a result.
-- שקופית 11 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; a free preview before paying.
-
-</details>
-
-### kid-3 · ״למה הוא אצלך?״ אני שואל כל ערב
-
-- **על מי:** אדם (בן), לאמא
-- **זווית:** אדם, בן 5, מראה לאמא יום אחד שלו מאז שהתינוק נולד, מהבוקר עד המיטה, ושואל בערב ״למה הוא אצלך?״. מה עוזר: לתת לו לעזור ולהגיד תודה, לכעוס במילים, לפרגן כשהוא מחכה, לשאול מה הוא מרגיש, עשר דקות רק שלו, והשיר הקבוע לפני השינה.
-- **למי:** אמא לילד בן 4 עד 6 ששואל שוב ושוב למה התינוק תמיד אצלה.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** child-question
-- **נושא:** מקנא בתינוק החדש (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** יום אחד לפי השעון מראה לאמא מאיפה מגיעה השאלה של הערב, וכל שעה נותנת צעד אחד. הכריכה שומרת על השאלה שהיא שומעת כל ערב.
-
-- **מבנה:** יום אחד · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**״למה הוא אצלך?״**  
-**אני שואל כל ערב**  
-יום אחד שלי, מהבוקר עד המיטה  
-
-#### שקופית 2 · סיפור · 07:00, במטבח
-
-**בבוקר את עייפה**  
-התינוק היה ער כל הלילה,  
-ואת עם עיניים קטנות.  
-אני רוצה לספר לך על החלום שלי,  
-ואת אומרת ״רגע, אדם״.  
-עוד **רגע**. ועוד רגע.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy talks excitedly at the breakfast table while his tired mother rocks the baby with one arm and holds up a finger asking him to wait. The family's Israeli kitchen: cream tiles, a wooden table, a window with soft light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 13:30, בבית
-
-**הוא שוב אצלך**  
-חזרתי מהגן עם ציור, ואת מאכילה אותו.  
-*מה יעזור לי:*  
-שתתני לי לעזור. להביא מוצץ, לשיר לו.  
-ושתגידי לי ״תודה אדם, **עזרת לי**״.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy hands his mother a pacifier while she feeds the baby in an armchair; she smiles at him gratefully, his drawing lying on the armrest. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 16:00, בסלון
-
-**אני מפיל את המגדל**  
-בניתי מגדל גבוה, והתינוק בכה,  
-וכולם רצו אליו.  
-אז הפלתי הכל. **בכוונה**.  
-*מה יעזור לי לשמוע:*  
-▪ ״מותר לכעוס. כועסים במילים.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy kicks over a tall block tower with an angry face while his mother, holding the baby, looks at him calmly from the sofa. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 17:30, בגינה
-
-**חיכיתי בתור לנדנדה**  
-את עם העגלה, ואני מחכה בשקט,  
-בלי לבכות ובלי לדחוף.  
-*מה יעזור לי:*  
-שתראי את זה ותגידי ״ראיתי שחיכית״.  
-ואני מרגיש **גדול** באמת.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy waits patiently by a swing in a playground while his mother pushes the pram beside him and gives him a thumbs up. A small Israeli neighbourhood playground in late afternoon: swings, a sandpit, trees and a plain pale wall at the back. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 18:30, באמבטיה
-
-**״למה הוא תמיד אצלך?״**  
-את עונה ״כי הוא קטן״.  
-ואני שומע ״כי הוא יותר חשוב״.  
-*מה יעזור לי:*  
-שתשאלי מה אני מרגיש,  
-ותקשיבי לי **עד הסוף**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits in the bath with bubbles, looking up with a serious question on his face, while his mother kneels by the tub listening. The family's small Israeli bathroom in the evening: white tiles, a bathtub with bubbles, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 19:30, בחדר שלי
-
-**עשר דקות, רק את ואני**  
-התינוק אצל סבתא בסלון.  
-אנחנו על השטיח, בונים, מדברים.  
-לא ״רגע״, לא ״עוד מעט״.  
-רק אני ואת, כל ערב,  
-ואני יודע שעוד יש לי **מקום**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his mother sit on his bedroom rug building with blocks together, both laughing, no baby in the room. The boy's small Israeli bedroom in the evening: a low bed, a toy shelf, a soft lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · 20:00, במיטה
-
-**והשיר שלנו**  
-גם כשהתינוק ער, גם כשאת עייפה,  
-את שרה לי את אותו שיר, כמו תמיד.  
-הוא נשאר **שלי**.  
-ואני נרדם בלי לשאול שוב.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother sits on the edge of the boy's bed singing softly, stroking his hair; he is falling asleep with his red toy car in his hand. The boy's small Israeli bedroom at night: a low bed, a soft night light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**אני שואל כדי לבדוק**  
-לא כי אני רע, ולא כי אני לא אוהב אותו.  
-אני בודק שעוד יש לי מקום אצלך.  
-עזרה, מילים, זמן קטן ושיר,  
-ואני **בטוח** בתשובה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy hugs his mother tightly on the sofa while she cradles the baby with her other arm, all three calm. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**תשמרי את הפוסט**  
-לפעם הבאה שהוא מקנא בתינוק  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits close to his mother in an armchair in warm lamp light, gently holding the baby's tiny hand, smiling. The family's Israeli living room: a low grey sofa with a cream throw, a soft rug, a toy basket, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** ״למה הוא אצלך?״ אני שואל כל ערב ← בבוקר את עייפה ← הוא שוב אצלך ← אני מפיל את המגדל ← חיכיתי בתור לנדנדה ← ״למה הוא תמיד אצלך?״ ← עשר דקות, רק את ואני ← והשיר שלנו ← אני שואל כדי לבדוק ← תשמרי את הפוסט
-
-**כיתוב לפוסט**
-
-אמא, כל ערב אני שואל אותך למה התינוק תמיד אצלך.  
-תני לי לעזור, ותגידי לי תודה.  
-תשאלי מה אני מרגיש, ותני לי עשר דקות רק שלי.  
-ובלילה, תשירי לי את השיר שלנו, כמו תמיד.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-תשמרי את הפוסט לפעם הבאה שהוא מקנא בתינוק  
-
-**CTA:** תשמרי את הפוסט
-לפעם הבאה שהוא מקנא בתינוק
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Preparing Your Child for a New Sibling](https://childmind.org/article/preparing-child-new-sibling/) · Child Mind Institute (last reviewed or updated 2 Jan 2026): One on one time with each parent, regression is normal, praising mature behaviour, picture books about new babies in the bedtime ritual, holding the baby with adult supervision, and keeping the routines the child counts on.
-- [Preparing Your Child for a New Baby](https://kidshealth.org/en/parents/sibling-prep.html) · KidsHealth from Nemours (medically reviewed by KidsHealth Medical Experts, no date shown): Jealousy toward the newborn is common, daily undivided time with one parent, letting the child help, talking about feelings, feelings are fine but need appropriate ways to be expressed, and looking at the child's baby pictures.
-
-**טענות**
-
-- שקופית 1 · למה הוא אצלך? אני שואל כל ערב · sourced_fact · KidsHealth: it is common for older children to feel jealousy toward the newborn and to act out. The evening question is this child's imagined voice.
-- שקופית 3 · לתת לי לעזור ולהגיד תודה · sourced_fact · KidsHealth: many kids want to help take care of a new baby; Child Mind Institute: praise the positive mature behaviors.
-- שקופית 4 · מותר לכעוס, כועסים במילים · sourced_fact · KidsHealth: it is common to feel jealousy and act out; feelings are important but have to be expressed in appropriate ways.
-- שקופית 5 · ראיתי שחיכית · sourced_fact · Child Mind Institute: it is good to praise the positive mature behaviors the child exhibits.
-- שקופית 6 · לשאול מה אני מרגיש ולהקשיב · sourced_fact · KidsHealth: encourage older kids to talk about their feelings about the new baby. Hearing "more important" is this child's imagined voice.
-- שקופית 7 · עשר דקות כל ערב, רק את ואני · sourced_fact · KidsHealth: time each day with one parent's undivided attention; Child Mind Institute: one on one time with each parent.
-- שקופית 8 · אותו שיר לפני השינה · sourced_fact · Child Mind Institute: keep the important routines your child counts on (the page says to share them with caregivers ahead of time). The song is this child's routine.
-- שקופית 9 · אני בודק שעוד יש לי מקום אצלך · sourced_fact · KidsHealth: jealousy toward the newborn is common. The reason is said as this child's imagined voice, not about every child.
-- שקופית 10 · ספרי תמונות על תינוק חדש יכולים להצטרף לשגרת השינה · sourced_fact · Child Mind Institute: board books and picture books about new babies are a great thing to add to the usual bedtime ritual. No promise of a result.
-- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; a free preview before paying.
-
-</details>
-
-### kid-4 · אמא, אני כבר מנסה להגיד מילה ראשונה
-
-- **על מי:** ליה (בת), לאמא
-- **זווית:** ליה, בת שנה וחצי, כותבת לאמא מכתב: היא מבינה הרבה, והמילים עוד בפנים. מה עוזר: לרדת לגובה שלה, לתת שם לדברים לאט וברור, להגיד נכון בלי לצחוק ובלי לתקן, להוסיף עוד מילה, שאלות קטנות על האף והבטן, וספר בערב עם הצבעה על התמונות.
-- **למי:** אמא לילדה בת שנה עד שנתיים שמחכה למילים הראשונות.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-letter
-- **נושא:** המילים הראשונות (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** מכתב מפעוטה שעוד לא מדברת נותן לאמא קול למה שהיא כבר מבינה, וכל שקופית היא דבר אחד לעשות היום. הכריכה שומרת על ״אני כבר מנסה״.
-
-- **מבנה:** מכתב · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא, אני כבר**  
-**מנסה להגיד**  
-**מילה ראשונה**  
-מכתב קטן ממני אלייך  
-
-#### שקופית 2 · סיפור
-
-**אמא שלי,**  
-אני מבינה הרבה יותר ממה שאני אומרת.  
-כשאת אומרת ״אמבטיה״, אני רצה.  
-כשאת אומרת ״נעליים״, אני מביאה.  
-רק המילים שלי עוד **תקועות** בפנים.  
-אז הנה מה שעוזר לי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler girl toddles proudly toward her mother holding a pair of small shoes, her mother crouching with open arms. The family's bright Israeli hallway in the morning: a shoe bench, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור
-
-תרדי אליי, לגובה שלי.  
-ככה אני רואה את הפה שלך מקרוב,  
-ואיך המילה **יוצאת** ממנו.  
-ואז אני מנסה לעשות אותו דבר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother kneels on the play rug face to face with the toddler at her eye level, both with round open mouths, the toddler copying her. The family's bright Israeli living room in the morning: a soft play rug, wooden blocks, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור
-
-כשאני מצביעה על משהו,  
-תגידי לי איך קוראים לו.  
-״כדור. ליה, זה **כדור**.״  
-לאט, ברור, פעם ועוד פעם.  
-ואולי יום אחד זה ייצא גם לי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler points at a red ball on the rug while her mother holds it up and names it slowly, smiling. The family's bright Israeli living room in the morning: a soft play rug, wooden blocks, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור
-
-ואם יצא לי ״בבה״ במקום בקבוק,  
-אל תצחקי, ואל תתקני אותי.  
-פשוט תגידי ״כן, **בקבוק**״,  
-ואז אני שומעת איך זה נשמע נכון.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler reaches up for her bottle from her high chair while her mother hands it to her warmly. The family's bright Israeli kitchen: cream tiles, a high chair by the wooden table, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור
-
-וכשאני אומרת מילה אחת,  
-תוסיפי לה עוד אחת קטנה.  
-אני: ״כדור״.  
-את: ״כדור **אדום**״.  
-ככה המילה שלי גדלה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler holds the red ball high above her head with a proud grin while her mother claps softly beside her. The family's bright Israeli living room: a soft play rug, wooden blocks, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור
-
-ותשאלי אותי שאלות קטנות.  
-״איפה האף של ליה?״  
-ואני מצביעה על האף, וצוחקת.  
-עוד לא אומרת, אבל כבר **עונה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler giggles and points at her own nose while her mother points at her own nose too, both laughing. The family's bright Israeli living room: a soft play rug, a pale sofa, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור
-
-ובערב, ספר אחד על הברכיים שלך.  
-תצביעי על התמונות,  
-ותגידי לי איך קוראים להן.  
-אני מקשיבה גם כשאני שותקת, אמא.  
-
-**אוהבת, ליה**  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler sits on her mother's lap in an armchair while her mother points at a picture of a cow in a big board book. The family's cosy Israeli living room in the evening: an armchair, a soft lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**תשמרי את הפוסט**  
-לפעם הבאה שהיא לומדת להגיד מילים  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler falls asleep on her mother's shoulder holding a board book, warm lamp light around them. The toddler's small Israeli bedroom at night: a crib, a soft night light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא, אני כבר מנסה להגיד מילה ראשונה ← אמא שלי, ← תשמרי את הפוסט
-
-**כיתוב לפוסט**
-
-אמא, אני כבר מנסה להגיד את המילה הראשונה שלי.  
-תרדי אליי לגובה שלי, ותגידי לי איך קוראים לדברים.  
-אם יצא לי לא נכון, תגידי את המילה נכון, בלי לצחוק.  
-תוסיפי לי עוד מילה, ותקראי לי ספר בערב.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-תשמרי את הפוסט לפעם הבאה שהיא לומדת להגיד מילים  
-
-**CTA:** תשמרי את הפוסט
-לפעם הבאה שהיא לומדת להגיד מילים
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Important Milestones: Your Child By 18 Months](https://www.cdc.gov/act-early/milestones/18-months.html) · CDC, Learn the Signs. Act Early (last reviewed 16 May 2026): Face the child at eye level, name body parts, add to the words the child says, ask simple questions, read books and talk about the pictures with simple words. Around 18 months a child tries to say three or more words besides mama and dada.
-- [Language Development: 1 Year Olds](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Language-Development-1-Year-Olds.aspx) · HealthyChildren.org, American Academy of Pediatrics (from Caring for Your Baby and Young Child, 2009; page dated 8/1/2009): First words are often familiar people, favourite things and body parts; speak slowly and clearly with simple words, name objects and body parts, answer with the correct pronunciation and never ridicule mistakes. An older page (2009), used as general advice.
-
-**טענות**
-
-- שקופית 1 · אני כבר מנסה להגיד מילה ראשונה · sourced_fact · CDC: by 18 months a child tries to say three or more words besides mama or dada; AAP: first words often include familiar people, favourite possessions and body parts. Said as this child's voice, no milestone promise.
-- שקופית 3 · תרדי אליי לגובה שלי · sourced_fact · CDC: talk with your child by facing her and getting down to her eye level when possible. Seeing the mouth up close is this child's imagined reason.
-- שקופית 4 · תגידי לי איך קוראים לדברים, לאט וברור · sourced_fact · AAP (HealthyChildren): speak slowly and clearly using simple words; teach the correct names of objects. CDC: talk with simple words.
-- שקופית 5 · תגידי ״כן, בקבוק״, בלי לצחוק · sourced_fact · AAP (HealthyChildren): answer with a correct pronunciation of the word; don't ridicule his language mistakes.
-- שקופית 6 · תוסיפי עוד מילה: ״כדור אדום״ · sourced_fact · CDC: teach your child more words by adding to the words she says.
-- שקופית 7 · ״איפה האף של ליה?״ · sourced_fact · CDC: teach the names for body parts by pointing them out; ask simple questions. AAP: teach the correct names of body parts.
-- שקופית 8 · ספר בערב, להצביע על התמונות · sourced_fact · CDC: read books and talk about the pictures using simple words.
-- שקופית 9 · קריאת ספר והצבעה על התמונות עוזרת לשפה · sourced_fact · CDC: read books and talk about the pictures using simple words. No promise of a result.
-- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; a free preview before paying.
-
-</details>
-
-### kid-5 · לפני המילה הראשונה שלי, יום אחד שלי
-
-- **על מי:** אביב (בן), לשני ההורים
-- **זווית:** אביב, בן שנה ורבע, מראה לאמא ואבא יום אחד שלו, מהכיסא של האוכל עד המיטה: הוא מקשיב לכל מילה. מה עוזר: לדבר לאט במשפטים קצרים, לרדת לגובה שלו ולתת שם לדברים, להגיד נכון בלי לתקן, להוסיף מילה, שאלות קטנות על הגוף, וספר בערב.
-- **למי:** הורים לילד בן שנה עד שנתיים שעוד לא אמר מילה ראשונה ורוצים לעזור.
-- **שלב מודעות:** לא מודע
-- **פתיח:** milestone-week
-- **נושא:** המילים הראשונות (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** יום אחד לפי השעון מראה להורים כמה רגעים של מילים יש כבר עכשיו, מהבוקר עד המיטה, וכל רגע נותן דבר קטן אחד לעשות. הכריכה שומרת על ההמתנה למילה הראשונה.
-
-- **מבנה:** יום אחד · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**לפני המילה**  
-**הראשונה שלי**  
-יום אחד שלי, מלא במילים שלכם  
-
-#### שקופית 2 · סיפור · 07:00, בכיסא האוכל
-
-**אני מקשיב לכל מילה**  
-״בננה. אביב רוצה בננה?״  
-אני מסתכל לכם על הפה, ודופק על המגש.  
-*מה יעזור לי:*  
-לדבר אליי לאט, במשפטים קצרים.  
-אני עוד לא אומר, אבל **אוסף**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler bangs happily on his high chair tray, staring at his mother's mouth as she holds up a banana, his father pouring coffee behind. The family's Israeli kitchen: cream tiles, a wooden table, a window with soft light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 09:30, על השטיח
-
-**״כדור! זה כדור.״**  
-אני מצביע, ואתם נותנים לו שם.  
-*מה יעזור לי:*  
-לרדת אליי, לגובה של העיניים שלי,  
-ולהגיד את השם לאט וברור.  
-פעם אחת, ועוד **פעם**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The father lies on his tummy on the play rug, face to face with the toddler, holding up a ball between them. The family's bright Israeli living room in the morning: a play rug with wooden blocks, a pale sofa, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 11:00, בגינה
-
-**אני אומר ״בה״**  
-ואתם מבינים שאני רוצה את הבקבוק!  
-*מה יעזור לי לשמוע:*  
-▪ ״כן, אביב, בקבוק.״  
-בלי לתקן ובלי לצחוק.  
-ככה אני שומע איך זה נשמע **נכון**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* Sitting on a picnic blanket in the park, the toddler reaches for a bottle and his mother hands it to him with a warm smile. A green Israeli neighbourhood park in late morning: a picnic blanket on the grass, trees, a plain pale wall at the back. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 16:00, בסלון
-
-**מילה אחת, ועוד אחת**  
-אני אומר ״הב״ ומצביע על הכלב.  
-אתם אומרים ״כלב גדול, עושה הב״.  
-*מה יעזור לי:*  
-להוסיף עוד מילה קטנה למה שאמרתי.  
-ככה המילה שלי **גדלה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler points excitedly at the family dog lying on the rug while both parents lean in, smiling and talking to him. The family's bright Israeli living room in the afternoon: a play rug, a pale sofa, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 17:30, באמבטיה
-
-**״איפה הבטן של אביב?״**  
-אני מחפש, ומוצא, וצוחק.  
-*מה יעזור לי:*  
-לשאול אותי שאלות קטנות,  
-ולהראות לי אף, אוזן, **פה**.  
-אני מצביע, עוד לפני שאני אומר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler sits in a bubble bath pointing proudly at his round tummy while his mother kneels by the tub laughing. The family's small Israeli bathroom in the evening: white tiles, a bathtub with bubbles, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 19:00, על הספה
-
-**ספר אחד, שלושתנו**  
-אתם מצביעים על התמונות ואומרים:  
-״פרה. ברווז. ירח.״  
-ואני מצביע אחריכם עם אצבע קטנה.  
-זה החלק הכי **טוב** שלי ביום.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler sits between his parents on the sofa in pyjamas, pointing at a picture of a duck in a big board book. The family's cosy Israeli living room in the evening: a pale sofa, a soft lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · 20:00, במיטה
-
-**ואז, בחושך, אני מנסה**  
-״מה... מה...״  
-אני ממלמל לעצמי את המילים של היום.  
-עוד לא יוצא כמו אצלכם,  
-אבל אני מתאמן, **בשקט**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler lies in his crib in the dark, babbling to his yellow plush duck, moonlight on the blanket. The toddler's small Israeli bedroom at night: a crib, a soft night light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**אני עוד לא אומר, אבל שומע**  
-תדברו איתי לאט, בגובה שלי.  
-תנו שם לכל דבר, תוסיפו מילה,  
-ותחייכו על כל ״בה״.  
-והמילה הראשונה שלי  
-מתאמנת אצלי **בפנים**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler is held up between his smiling parents in the living room, giggling with his arms stretched out. The family's bright Israeli living room in warm evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**תשמרו את הפוסט**  
-לפעם הבאה שהוא לומד להגיד מילים  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The toddler sleeps peacefully in his crib hugging his yellow plush duck, his parents looking in from the doorway, smiling. The toddler's small Israeli bedroom at night: a crib, a soft night light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** לפני המילה הראשונה שלי ← אני מקשיב לכל מילה ← ״כדור! זה כדור.״ ← אני אומר ״בה״ ← מילה אחת, ועוד אחת ← ״איפה הבטן של אביב?״ ← ספר אחד, שלושתנו ← ואז, בחושך, אני מנסה ← אני עוד לא אומר, אבל שומע ← תשמרו את הפוסט
-
-**כיתוב לפוסט**
-
-אמא ואבא, לפני המילה הראשונה שלי אני מקשיב לכל מה שאתם אומרים.  
-תרדו אליי לגובה שלי, ותגידו לי לאט איך קוראים לדברים.  
-תוסיפו מילה למה שאמרתי, ותשאלו אותי שאלות קטנות.  
-ובערב, תקראו איתי ספר ותצביעו על התמונות.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-תשמרו את הפוסט לפעם הבאה שהוא לומד להגיד מילים  
-
-**CTA:** תשמרו את הפוסט
-לפעם הבאה שהוא לומד להגיד מילים
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Important Milestones: Your Child By 18 Months](https://www.cdc.gov/act-early/milestones/18-months.html) · CDC, Learn the Signs. Act Early (last reviewed 16 May 2026): Face the child at eye level, name body parts, add to the words the child says, ask simple questions, read books and talk about the pictures with simple words. Around 18 months a child tries to say three or more words besides mama and dada.
-- [Language Development: 1 Year Olds](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Language-Development-1-Year-Olds.aspx) · HealthyChildren.org, American Academy of Pediatrics (from Caring for Your Baby and Young Child, 2009; page dated 8/1/2009): First words are often familiar people, favourite things and body parts; speak slowly and clearly with simple words, name objects and body parts, answer with the correct pronunciation and never ridicule mistakes. An older page (2009), used as general advice.
-
-**טענות**
-
-- שקופית 2 · לדבר אליי לאט, במשפטים קצרים · sourced_fact · AAP (HealthyChildren): try speaking slowly and clearly, using simple words and short sentences.
-- שקופית 3 · לרדת לגובה העיניים ולהגיד את השם · sourced_fact · CDC: face your child and get down to his eye level; AAP: teach the correct names of objects, speak slowly and clearly.
-- שקופית 4 · ״כן, אביב, בקבוק״ בלי לתקן ובלי לצחוק · sourced_fact · AAP (HealthyChildren): answer with a correct pronunciation of the word; don't ridicule language mistakes.
-- שקופית 5 · להוסיף עוד מילה למה שאמרתי · sourced_fact · CDC: teach your child more words by adding to the words he says.
-- שקופית 6 · שאלות קטנות, אף, אוזן, פה · sourced_fact · CDC: teach the names for body parts by pointing them out; ask simple questions. AAP: teach the correct names of body parts.
-- שקופית 7 · ספר, להצביע על התמונות ולהגיד את השם · sourced_fact · CDC: read books and talk about the pictures using simple words.
-- שקופית 9 · לאט, בגובה שלי, שם לכל דבר, עוד מילה · lumebook_wording · Our recap of slides 2 to 7 in the child's imagined voice; no new fact.
-- שקופית 10 · קריאת ספר והצבעה על התמונות עוזרת לשפה · sourced_fact · CDC: read books and talk about the pictures using simple words. No promise of a result.
-- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; a free preview before paying.
-
-</details>
-
-### kid-6 · ״תגידי אמא״ כולם אומרים לי את זה כל היום
-
-- **על מי:** עלמה (בת), לאמא
-- **זווית:** עלמה, בת שנה וחצי, שומעת כל היום ״תגידי אמא״ ועונה על מה שאמא חושבת: ״היא לא מנסה״, ״אולי אם נחזור היא תגיד״, ״זה לא בבה, זה בקבוק״, ״היא אומרת רק מילה אחת״, ״מתי היא כבר תדבר?״. מה עוזר: לגובה שלה, לתת שם לדברים, להגיד נכון בלי לתקן, להוסיף מילה, ספר בערב.
-- **למי:** אמא לילדה בת שנה עד שנתיים שכולם מבקשים ממנה להגיד אמא.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** sentence-we-all-say
-- **מילת קוד:** מילים
-- **למה זה עשוי להמיר:** אמא מכירה את ה״תגידי אמא״ מכל ביקור, והפעוטה עונה על כל מחשבה עם דבר אחד שעוזר באמת. הכריכה שומרת על המשפט שכולם אומרים.
+- **פתיח:** child-not-because
+- **נושא:** החנוכה הראשון שהם באמת מבינים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה הופכת את מה שהורים רואים כשובבות לרצון להיות חלק, וכל תשובה נותנת להורים משהו מעשי להדלקה הראשונה.
 
 - **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**״תגידי אמא״**  
-**כולם אומרים לי**  
-**את זה כל היום**  
-ומה הייתי עונה לך, אם יכולתי  
+**אני לא נוגע בנר**  
+**כדי לעצבן אותך**  
+אני פשוט לא יודע שזה שורף  
 
 #### שקופית 2 · סיפור
 
-**אני רואה איך את מחכה**  
-״עלמה, תגידי אמא. אמא. נו, אמא.״  
-סבתא אומרת, הגננת אומרת, כולם מחכים.  
-ואני מסתכלת עלייך,  
-והמילה נשארת לי **בפה**.  
-אז הנה מה שהייתי עונה לך, אם יכולתי.  
+**השנה אני כבר גדול**  
+אני רואה איך את מסתכלת עליי  
+כשאני מתקרב לחנוכייה.  
+את מתוחה, ואני מבין למה.  
+אבל השנה אני יודע מה זה חנוכה,  
+ואני רוצה להיות חלק מזה, באמת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* Grandma, the mother and a kindergarten teacher all lean toward the toddler with eager faces, while she hugs her blue plush elephant and looks up shyly. The family's bright Israeli living room in the afternoon: a play rug, a pale sofa, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy hovers close to the table where the hanukkiah stands, while his mother watches with a slightly tense look from across the room. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 3 · סיפור · את חושבת:
+#### שקופית 3 · סיפור
 
-**״היא לא מנסה בכלל״**  
-אני מנסה כל הזמן. בשקט.  
-אני מסתכלת לך על הפה ומקשיבה.  
-כשאת **מתקרבת** לגובה שלי,  
-אני רואה איך עושים עם הפה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother lies on the rug face to face with the toddler at her eye level; the toddler studies her mouth with great concentration. The family's bright Israeli living room: a play rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · את חושבת:
-
-**״אולי אם נחזור על זה,**  
-**היא תגיד״**  
-״תגידי אמא, תגידי אמא...״  
-אחרי הפעם החמישית, אני מסתובבת.  
+**״הוא קטן מדי בשביל זה״**  
+לגפרורים אני קטן, זה נכון.  
+אבל לא קטן מדי לעזור.  
 *מה יעזור לי:*  
-לתת שם למה שאני מצביעה עליו.  
-״כדור״, ״כוס״, ״חתול״, **לאט** וברור.  
+תני לי לסדר את הנרות לפני ההדלקה,  
+והגפרורים יישארו אצלך, למעלה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The toddler points at a cat curled up on the sofa while her mother crouches beside her and names it slowly, smiling. The family's bright Israeli living room: a pale sofa, a play rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy concentrates as he pushes unlit candles into the hanukkiah, his mother beside him holding the match box high. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור · את חושבת:
+#### שקופית 4 · סיפור
 
-**״זה לא בבה, זה בקבוק!״**  
-אמרתי משהו! ואת מתקנת.  
-ואני מתביישת קצת.  
-*מה יעזור לי לשמוע:*  
-▪ ״כן, עלמה, בקבוק.״  
-ככה אני שומעת את המילה הנכונה,  
-ויודעת **שהבנת אותי**.  
+**״אם הוא קרוב, הוא ייגע״**  
+אם אני יודע איפה לעמוד, אני לא נוגע.  
+*מה יעזור לי:*  
+מקום קבוע שלי, צעד אחורה מהשולחן.  
+והחנוכייה על משהו יציב,  
+רחוק מהווילון ומהקצה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The toddler holds out her hands from her high chair and her mother gives her the bottle with a warm, approving smile. The family's bright Israeli kitchen: cream tiles, a high chair, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy stands proudly on a small round rug a step back from the table, the hanukkiah set on a solid tray well away from the curtains. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור · את חושבת:
+#### שקופית 5 · סיפור
 
-**״היא אומרת רק מילה אחת״**  
-״הב!״ אני אומרת, ומצביעה על הכלב.  
-*אני עונה:*  
-זאת התחלה. תוסיפי לה עוד אחת.  
-״כן, **כלב גדול**.״  
-ואני שומעת איך מילה נהיית שתיים.  
+**״למה הוא לא יושב בשקט?״**  
+כי לחכות ליד נר זה המון זמן בשבילי.  
+*מה יעזור לי:*  
+▪ ״הנרות דולקים, ואנחנו איתם.״  
+ובינתיים שרים, או מסובבים סביבון.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The toddler points at a big friendly dog in the garden with an excited shout, her mother kneeling beside her and pointing too. A small Israeli garden in the afternoon: green grass, a low fence, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy and his mother sit on the rug spinning a wooden dreidel together, the lit hanukkiah glowing on the table behind them, the mother glancing at it. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 7 · סיפור · ואחרונה:
+#### שקופית 6 · סיפור
 
-**״מתי היא כבר תדבר?״**  
-אני לא יודעת מתי, אמא.  
-אבל כל ערב, כשאת מצביעה בספר  
-ואומרת ״פרה״, ״ירח״, ״ברווז״,  
-אני אוספת עוד מילה **בשבילך**.  
+**״הוא יהיה עייף מחר״**  
+את צודקת. ערב ארוך,  
+ובבוקר אני על הקצה.  
+*מה יעזור לי:*  
+ללכת לישון קרוב לשעה הרגילה,  
+לא יותר משעה אחרי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The toddler sits on her mother's lap in the evening, both looking at a big board book with a moon on the page. The family's cosy Israeli living room in the evening: an armchair, a soft lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy in pyjamas walks to his bedroom holding his mother's hand, looking back at the glowing candles with a sleepy smile. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+**״הוא עוד לא מבין**  
+**מה זה חנוכה״**  
+אני מבין יותר ממה שנראה.  
+תספרי לי בקצרה למה מדליקים,  
+ומה יקרה בכל ערב, מי בא ומתי.  
+ככה אני יודע **למה לחכות**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* His mother kneels at his level, telling him something with gentle hand gestures, the boy listening with big curious eyes. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · פנייה להורים
 
-**אני מנסה, בקצב שלי**  
-תרדי אליי, תני שם לדברים,  
-תגידי נכון בלי לתקן,  
-ותקראי איתי בערב.  
-ואת המילה **אמא**,  
-אני שומרת בשבילך במיוחד.  
+**תני לי מקום ליד האור**  
+תפקיד קטן לפני ההדלקה, מקום קבוע,  
+מבוגר ליד הנרות עד הסוף,  
+ושינה קרוב לשעה הרגילה.  
+ככה אני לא ״השובב של החנוכייה״,  
+אני **חלק מהחג**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The toddler hugs her mother around the neck on the rug, the blue plush elephant squeezed between them, both smiling. The family's bright Israeli living room in warm evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy stands beside his mother on his little rug, both singing, the lit hanukkiah glowing safely on the table. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם המילים הראשונות**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "מילים"  
-ואשלח לך קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שמדליקים איתו נרות  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The toddler sleeps in her crib with the blue plush elephant while her mother tucks the blanket around her, smiling softly. The toddler's small Israeli bedroom at night: a crib, a soft night light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sleeps in his bed hugging a wooden dreidel, his mother in the doorway smiling at him, warm light from the hall. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** ״תגידי אמא״ כולם אומרים לי את זה כל היום ← אני רואה איך את מחכה ← ״היא לא מנסה בכלל״ ← ״אולי אם נחזור על זה, היא תגיד״ ← ״זה לא בבה, זה בקבוק!״ ← ״היא אומרת רק מילה אחת״ ← ״מתי היא כבר תדבר?״ ← אני מנסה, בקצב שלי ← אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** אני לא נוגע בנר כדי לעצבן אותך ← השנה אני כבר גדול ← ״הוא קטן מדי בשביל זה״ ← ״אם הוא קרוב, הוא ייגע״ ← ״למה הוא לא יושב בשקט?״ ← ״הוא יהיה עייף מחר״ ← ״הוא עוד לא מבין מה זה חנוכה״ ← תני לי מקום ליד האור ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, כולם אומרים לי ״תגידי אמא״, ואני באמת מנסה.  
-תרדי אליי לגובה שלי, ותני שם למה שאני מצביעה עליו.  
-אם אמרתי ״בבה״, תגידי ״כן, בקבוק״, ותוסיפי עוד מילה.  
-ובערב, תקראי איתי ספר ותצביעי על התמונות.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.  
-תכתבי "מילים" ואשלח לך קישור להכנת הספר  
+אמא, הנר מושך אותי, ואני לא יודע כמה הוא חם.  
+אני רוצה להיות חלק מהחג, באמת.  
+תני לי לסדר את הנרות, והגפרורים יישארו אצלך.  
+תני לי מקום קבוע, ותישארי ליד הנרות עד הסוף.  
+תשמרי את הפוסט לפעם הבאה שמדליקים איתו נרות  
 
-**CTA:** אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
-תכתבי "מילים" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט לפעם הבאה שמדליקים איתו נרות
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Important Milestones: Your Child By 18 Months](https://www.cdc.gov/act-early/milestones/18-months.html) · CDC, Learn the Signs. Act Early (last reviewed 16 May 2026): Face the child at eye level, name body parts, add to the words the child says, ask simple questions, read books and talk about the pictures with simple words. Around 18 months a child tries to say three or more words besides mama and dada.
-- [Language Development: 1 Year Olds](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Language-Development-1-Year-Olds.aspx) · HealthyChildren.org, American Academy of Pediatrics (from Caring for Your Baby and Young Child, 2009; page dated 8/1/2009): First words are often familiar people, favourite things and body parts; speak slowly and clearly with simple words, name objects and body parts, answer with the correct pronunciation and never ridicule mistakes. An older page (2009), used as general advice.
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [Hanukkah Safety Tips](https://lancsfirerescue.org.uk/safety/celebrations/hanukkah-safety-tips) · Lancashire Fire and Rescue Service: Candle care around children, never moving a lit candle, an adult with the lit menorah at all times, matches out of reach, a stable surface, a safety zone around frying.
+- [Hanukkah Safety Tips](https://fdnysmart.org/hanukkah) · FDNY Smart (New York City Fire Department): Menorah out of the child's reach; a burn is cooled under cool running water for at least 10 minutes, no ice or butter, then covered with a clean dry bandage.
+- [7 ways to prevent holiday stress, for your children](https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809) · Harvard Health Publishing (Claire McCarthy, MD, pediatrician): Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.
+- [Comfort & Joy: Tips to Reduce Family Stress & Support Kids’ Mental Health](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Comfort-and-Joy-Family-Tips-for-Enjoying-the-Winter-Holidays.aspx) · HealthyChildren.org, American Academy of Pediatrics: Sleep and naps over the holiday, the same bedtime story as an anchor, missed naps can bring meltdowns, telling the child what the holiday means.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
 
 **טענות**
 
-- שקופית 1 · תגידי אמא, ואני מנסה · sourced_fact · AAP: first words probably include the names of familiar people; CDC: by 18 months a child tries to say three or more words besides mama or dada. Said as this child's voice, no milestone promise.
-- שקופית 3 · כשאת מתקרבת לגובה שלי · sourced_fact · CDC: talk with your child by facing her and getting down to her eye level when possible. Watching the mouth is this child's imagined voice.
-- שקופית 4 · לתת שם למה שאני מצביעה עליו, לאט וברור · sourced_fact · AAP (HealthyChildren): teach the correct names of objects; speak slowly and clearly, using simple words; first words often include favourite possessions.
-- שקופית 5 · ״כן, עלמה, בקבוק״ · sourced_fact · AAP (HealthyChildren): answer with a correct pronunciation of the word; don't ridicule language mistakes.
-- שקופית 6 · תוסיפי לה עוד מילה: ״כלב גדול״ · sourced_fact · CDC: teach your child more words by adding to the words she says.
-- שקופית 7 · ספר בערב, להצביע ולהגיד את השם · sourced_fact · CDC: read books and talk about the pictures using simple words.
-- שקופית 8 · לגובה שלי, שם לדברים, נכון בלי לתקן, ספר · lumebook_wording · Our recap of slides 3 to 7 in the child's imagined voice; no new fact.
-- שקופית 9 · קריאת ספר והצבעה על התמונות עוזרת לשפה · sourced_fact · CDC: read books and talk about the pictures using simple words. No promise of a result.
-- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; a free preview before paying.
+- שקופית 3 · לסדר את הנרות לפני ההדלקה, והגפרורים אצלך, למעלה · sourced_fact · London Fire Brigade and Lancashire FRS: matches kept away from and out of reach of children; Harvard Health: family rituals done together.
+- שקופית 4 · מקום קבוע צעד אחורה, החנוכייה יציבה ורחוקה מהווילון · sourced_fact · London Fire Brigade: menorah on a stable surface, curtains out of the way; FDNY: keep menorahs out of reach of children.
+- שקופית 5 · הנרות דולקים, ואנחנו איתם · sourced_fact · London Fire Brigade: a lit menorah should not be left unattended; Lancashire FRS: lit menorahs must be attended at all times.
+- שקופית 6 · לישון קרוב לשעה הרגילה, לא יותר משעה אחרי · sourced_fact · Harvard Health: stay within an hour of usual times; AAP: missed sleep and sugary snacks can push young children toward meltdowns.
+- שקופית 7 · תספרי לי בקצרה למה מדליקים ומה יקרה בכל ערב · sourced_fact · AAP: talk with kids about the deeper meaning of the season; Harvard Health: let kids know up front what they can expect.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
+
+</details>
+
+### kid-3 · אמא, בהדלקת הנרות היד שלי זזה לבד אל האש
+
+- **על מי:** (בת), לאמא
+- **זווית:** דקה אחת של ההדלקה הראשונה, לאט, מהעיניים של ילדה בת 4: היד שזזה קדימה מהתרגשות, אמא שמחזיקה, תפקיד רחוק מהאש, איפה עומדת החנוכייה, ומה עושים אם בכל זאת נגעה.
+- **למי:** אמא לילדה בת 3 עד 5 שמתרגשת מהאש ומושכת קדימה בהדלקה.
+- **שלב מודעות:** לא מודע
+- **פתיח:** child-body-moment
+- **נושא:** החנוכה הראשון שהם באמת מבינים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדברת ולמי (הילדה לאמא) ועל איזה רגע (ההדלקה של החנוכייה), והפחד אמיתי: היד שזזה לבד אל האש. כל שקופית היא עוד כמה שניות מהדקה, עם מה לעשות בהן.
+
+- **מבנה:** דקה אחת · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**אמא, בהדלקת הנרות**  
+**היד שלי זזה**  
+**לבד אל האש**  
+מה עוזר לי בדקה של ההדלקה  
+
+#### שקופית 2 · סיפור · הדקה מתחילה
+
+**את מוציאה את הגפרורים**  
+זה החנוכה הראשון שאני באמת מבינה.  
+אני עומדת ליד השולחן,  
+והבטן שלי פשוט מתרגשת.  
+אני רוצה לגעת, אני רוצה לנשוף,  
+אני רוצה **הכול** ביחד.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl bounces on her toes beside the table, eyes fixed on the match box in her mother's hand. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · עשר שניות
+
+**הגפרור נדלק, ויש אש**  
+ואז היד שלי זזה קדימה, לבד.  
+בלי שאני מחליטה.  
+אני רק רוצה לגעת באור היפה הזה.  
+ואת רואה את זה לפניי.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl's small hand drifts toward the table while her mother, holding the tiny flame away, notices with a calm glance. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · עשרים שניות
+
+**את מחזיקה לי את היד**  
+בלי לצעוק ובלי למשוך חזק.  
+את פשוט שמה את היד שלי ביד שלך,  
+ואומרת לי בשקט:  
+▪ ״אנחנו עומדות פה ומסתכלות על האור״  
+ואז היד שלי נרגעת.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother gently holds the girl's hand in hers, both standing a step back from the table, the girl looking up at her. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · שלושים שניות
+
+**הנרות דולקים, ואני קופצת**  
+*מה את רואה:*  
+אני קופצת במקום ומנסה להתקרב.  
+*מה קורה לי בפנים:*  
+זה פשוט יפה לי מדי.  
+ואני עוד לא יודעת כמה חם שם.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl jumps on the spot with delight a step back from the glowing candles, her mother's arm around her. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ארבעים שניות
+
+**את נותנת לי תפקיד**  
+אני שרה הכי חזק בבית,  
+ומחזיקה את הקופסה של הנרות.  
+ככה הידיים שלי עסוקות,  
+ואני כבר לא נמשכת קדימה.  
+*מה יעזור לי:*  
+תפקיד קטן, רחוק מהאש.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sings with her mouth wide open, hugging a small cardboard candle box to her chest, standing back from the table beside her mother. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · בערב
+
+**מה עוד עוזר לי ליד הנרות**  
+*מה יעזור לי:*  
+שהחנוכייה תעמוד על משטח יציב,  
+רחוק מהווילון ומהידיים שלי.  
+שהגפרורים יחזרו למעלה מיד.  
+ושתישארי איתי עד שהנרות כבים לגמרי.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Mother and daughter sit together on the sofa watching the small flames burn down on a solid tray in the middle of the table, far from the curtains. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**ואם בכל זאת נגעתי באש?**  
+*מה יעזור לי:*  
+מים קרירים שזורמים על המקום,  
+לפחות 10 דקות.  
+בלי קרח ובלי חמאה.  
+ואחר כך פלסטר נקי, חיבוק,  
+ומחר מדליקים שוב ביחד.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother holds the girl's hand under a gently running kitchen tap, kneeling beside her and smiling to comfort her. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שמדליקים איתה נרות  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl falls asleep leaning on her mother's shoulder on the sofa, the candles burned low in a calm golden room. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, בהדלקת הנרות היד שלי זזה לבד אל האש ← את מוציאה את הגפרורים ← הגפרור נדלק, ויש אש ← את מחזיקה לי את היד ← הנרות דולקים, ואני קופצת ← את נותנת לי תפקיד ← מה עוד עוזר לי ליד הנרות ← ואם בכל זאת נגעתי באש? ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, בהדלקה של החנוכייה היד שלי פשוט נמשכת לבד אל האש.  
+אני רוצה להתקרב, ואני עוד לא יודעת כמה זה חם.  
+תחזיקי לי את היד בשקט, ותני לי תפקיד קטן רחוק מהאש.  
+ותישארי איתי ליד הנרות עד שהם כבים.  
+תשמרי את הפוסט לפעם הבאה שמדליקים איתה נרות  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שמדליקים איתה נרות
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [Hanukkah Safety Tips](https://lancsfirerescue.org.uk/safety/celebrations/hanukkah-safety-tips) · Lancashire Fire and Rescue Service: Candle care around children, never moving a lit candle, an adult with the lit menorah at all times, matches out of reach, a stable surface, a safety zone around frying.
+- [Hanukkah Safety Tips](https://fdnysmart.org/hanukkah) · FDNY Smart (New York City Fire Department): Menorah out of the child's reach; a burn is cooled under cool running water for at least 10 minutes, no ice or butter, then covered with a clean dry bandage.
+- [7 ways to prevent holiday stress, for your children](https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809) · Harvard Health Publishing (Claire McCarthy, MD, pediatrician): Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+
+**טענות**
+
+- שקופית 4 · אמא מחזיקה את היד: עומדות פה ומסתכלות על האור · sourced_fact · FDNY: keep menorahs out of reach of children; Lancashire FRS: good candle safety particularly around children.
+- שקופית 6 · תפקיד קטן, רחוק מהאש · sourced_fact · London Fire Brigade: matches and lighters kept well away from children; Harvard Health: family rituals done together (singing, holding the candle box).
+- שקופית 7 · חנוכייה על משטח יציב, רחוק מהווילון ומהידיים שלה, גפרורים למעלה, ואמא נשארת עד שהנרות כבים · sourced_fact · London Fire Brigade: stable surface, curtains out of the way, matches away from children, never left unattended; Lancashire FRS: attended at all times.
+- שקופית 8 · מים קרירים שזורמים לפחות 10 דקות, בלי קרח ובלי חמאה, ואחר כך פלסטר נקי · sourced_fact · FDNY: cool a burn with cool running water for at least 10 minutes, no ice or butter, then cover it with a clean dry nonstick bandage.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
+
+</details>
+
+### kid-4 · אמא, השנה בחנוכה אני כבר יודעת איפה הגפרורים: 3 בקשות קטנות
+
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 4 כותבת לאמא מכתב לפני החנוכה הראשון שהיא באמת מבינה: שלוש בקשות (הגפרורים אצל אמא והנרות אצלה, לא מזיזים נר דולק ואמא נשארת, לספר מראש מה יהיה), ועוד שתיים (שינה קרוב לשעה הרגילה, לעזור בסופגניות מרחוק).
+- **למי:** אמא לילדה בת 3 עד 5 שמחכה לחנוכה ורוצה להיות חלק מההדלקה.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** child-letter
+- **נושא:** החנוכה הראשון שהם באמת מבינים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי כותבת ולמי (הילדה לאמא), על איזה רגע (חנוכה, הנר הראשון) ומה הפחד (היא כבר יודעת איפה הגפרורים). כל בקשה במכתב היא משהו לעשות כבר בשישי.
+
+- **מבנה:** מכתב · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**אמא, השנה בחנוכה**  
+**אני כבר יודעת**  
+**איפה הגפרורים**  
+3 בקשות קטנות לפני הנר הראשון  
+
+#### שקופית 2 · סיפור
+
+**אמא שלי,**  
+השנה אני כבר מבינה מה זה חנוכה.  
+בגן שרים על נרות ועל סביבון,  
+ואני סופרת על האצבעות כמה לילות נשארו.  
+ביום שישי בערב מדליקים אצלנו נר ראשון.  
+אז כתבתי לך **3 בקשות קטנות**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits at the table drawing with crayons on a big sheet of paper, counting on her fingers with her tongue out in concentration. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור
+
+*בקשה ראשונה:*  
+הגפרורים אצלך, במקום גבוה.  
+אני רוצה לעזור, אבל לא עם האש.  
+אז תני לי לשים את הנרות בחנוכייה  
+לפני שמדליקים,  
+ולשיר הכי חזק בבית.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl carefully pushes colourful unlit candles into the hanukkiah on the tray while her mother stands beside her holding the match box high up near her shoulder. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור
+
+*בקשה שנייה:*  
+כשהנר דולק, אני נשארת במקום שלי.  
+לא נוגעת בו ולא מזיזה אותו,  
+ואת נשארת איתי ליד החנוכייה.  
+▪ ״נר דולק לא מזיזים, רק מסתכלים״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Mother and daughter sit side by side a step back from the table, the girl's hands folded in her lap, both gazing at the small candle flames on the tray. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור
+
+*בקשה שלישית:*  
+תספרי לי מראש מה יהיה בכל ערב.  
+מי בא, מתי מדליקים,  
+ומתי אני הולכת לישון.  
+אפשר לצייר את זה ביחד על דף,  
+ואז אני מסמנת כל ערב שעבר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother lean over a big sheet of paper on the floor, drawing eight little flames together with crayons, the girl pointing proudly. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור
+
+ויש עוד משהו קטן.  
+גם בחנוכה אני צריכה לישון.  
+כשאני ערה עד מאוחר כל לילה,  
+בבוקר אני בוכה על כל דבר.  
+אז שעה אחרי הרגיל, זה עוד בסדר.  
+יותר מזה, פשוט קשה לי.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl yawns hugely in her pyjamas on the sofa, rubbing one eye, while her mother smiles and holds out her hand toward the bedroom. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+וכשאת מטגנת סופגניות,  
+גם אני רוצה לעזור במטבח.  
+תני לי לפזר אבקת סוכר  
+ליד השולחן, רחוק מהכיריים,  
+רחוק מהמחבת ומהשמן החם.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl kneels on a chair at the far side of the kitchen table dusting powdered sugar over sufganiyot, while her mother fries at the stove across the room. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור
+
+ואת יודעת למה אני הכי מחכה?  
+לא לסביבון ולא לסופגנייה.  
+לרגע שנשב קרוב, רק שתינו,  
+ואת מספרת לי סיפור ליד הנרות.  
+**אוהבת, הבת שלך**  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl snuggles into her mother's side on the sofa as the mother tells a story with animated hands, the hanukkiah glowing softly on the table behind them. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שמדליקים איתה נרות  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sleeps peacefully on the sofa under a soft blanket, her mother stroking her hair, the candles burned low on the tray in a warm quiet room. The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, השנה בחנוכה אני כבר יודעת איפה הגפרורים ← אמא שלי, ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, השנה בחנוכה אני כבר יודעת איפה הגפרורים, אז כתבתי לך מכתב.  
+הגפרורים אצלך למעלה, ואני שמה את הנרות לפני שמדליקים.  
+כשהנר דולק, את נשארת איתי ואף אחד לא מזיז אותו.  
+תספרי לי מראש מה יהיה בכל ערב, ותני לי לישון בזמן.  
+תשמרי את הפוסט לפעם הבאה שמדליקים איתה נרות  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שמדליקים איתה נרות
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Chanukah 2026](https://www.hebcal.com/holidays/chanukah-2026) · Hebcal (Jewish calendar): The first candle is lit on Friday evening, 4 December 2026; Hanukkah ends on 12 December 2026.
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [Hanukkah Safety Tips](https://lancsfirerescue.org.uk/safety/celebrations/hanukkah-safety-tips) · Lancashire Fire and Rescue Service: Candle care around children, never moving a lit candle, an adult with the lit menorah at all times, matches out of reach, a stable surface, a safety zone around frying.
+- [7 ways to prevent holiday stress, for your children](https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809) · Harvard Health Publishing (Claire McCarthy, MD, pediatrician): Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.
+- [12 Tips to Keep Families Joyful this Season](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx) · HealthyChildren.org, American Academy of Pediatrics: Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+
+**טענות**
+
+- שקופית 2 · ביום שישי בערב מדליקים נר ראשון · sourced_fact · Hebcal: Hanukkah 5787 begins at sundown on Friday 4 December 2026.
+- שקופית 3 · הגפרורים אצל אמא במקום גבוה, והילדה שמה את הנרות לפני שמדליקים · sourced_fact · London Fire Brigade and Lancashire FRS: matches and lighters kept away from and out of reach of children. Harvard Health: build family holiday rituals done together (her part is placing the unlit candles).
+- שקופית 4 · נר דולק לא מזיזים, ואמא נשארת ליד החנוכייה · sourced_fact · London Fire Brigade: a lit menorah should not be left unattended, once a candle is lit don't move it; Lancashire FRS: never move a lit candle, lit menorahs attended at all times.
+- שקופית 5 · לספר מראש מה יהיה בכל ערב, ולסמן על דף כל ערב שעבר · sourced_fact · Harvard Health: let kids know up front what they can and can't expect, sit together and look at the calendar.
+- שקופית 6 · שעה אחרי הרגיל זה עוד בסדר, יותר מזה קשה לי · sourced_fact · Harvard Health: try to stay within an hour of usual sleep times. That she cries in the morning is this girl's imagined voice.
+- שקופית 7 · לפזר אבקת סוכר ליד השולחן, רחוק מהכיריים · sourced_fact · AAP: cooking with children can bond and give a sense of accomplishment; London Fire Brigade: children stay at least 3 feet from the hob.
+- שקופית 8 · ואת מספרת לי סיפור ליד הנרות · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
+
+</details>
+
+## גישה מקצועית מבוססת מקורות
+
+### expert-1 · החנוכייה שלך בגובה של היד של בן 3? 4 צעדים לפני הנר הראשון
+
+- **על מי:** (בן), לאמא
+- **זווית:** ארבעה צעדים של שירותי הכבאות, בשפה של הורים: גפרורים למעלה ותפקיד לילד, חנוכייה יציבה ורחוקה, מבוגר ליד הנרות, מטר מהמחבת. ובסוף מה עושים בכוויה קטנה.
+- **למי:** הורים לפעוט בן 2 עד 4 בחנוכה הראשון שהוא מבין, שרוצים לשתף אותו בלי לחץ.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** practical-question
+- **נושא:** החנוכה הראשון שהם באמת מבינים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה נשארה: היא כבר אומרת בשורה אחת על מה מדובר (החנוכייה), על מי (בן 3) ומה הפחד (היד שלו מגיעה לאש). בפנים, כל צעד בשקופית משלו ובלי רשימת סיכום בסוף.
+
+- **מבנה:** רשימה קצרה · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**החנוכייה שלך**  
+**בגובה של היד**  
+**של בן 3?**  
+4 צעדים לפני הנר הראשון  
+
+#### שקופית 2 · סיפור
+
+**השנה הוא כבר מבין**  
+**מה זה חנוכה**  
+בגן שרים על נרות, בבית יש סופגניות,  
+והוא פשוט רוצה להיות קרוב לאש.  
+מכבי האש באנגליה מזכירים:  
+ליד ילדים, צריך להיזהר עם נרות במיוחד.  
+אז הנה 4 צעדים לפני ההדלקה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The toddler presses his nose to the edge of the table, gazing at the unlit hanukkiah, while his mother smiles behind him. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 1: גפרורים למעלה
+
+**הגפרורים נשארים אצלך**  
+לפני ההדלקה וגם אחריה,  
+הגפרורים במקום גבוה שהוא לא מגיע אליו.  
+ובינתיים הוא מסדר את הנרות בחנוכייה,  
+זה התפקיד שלו לפני שמדליקים.  
+ככה האש נשארת אצל המבוגרים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The toddler carefully places unlit candles into the hanukkiah while his mother puts a match box onto a high shelf. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 2: מקום יציב ורחוק
+
+**איפה לשים את החנוכייה?**  
+על משטח יציב, שלא זז ולא מתנדנד.  
+רחוק מהווילון ומהתריס.  
+ומחוץ להישג היד שלו,  
+גם כשהוא עומד על קצות האצבעות.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The hanukkiah stands on a solid metal tray in the middle of a wide table, curtains tied back, the toddler on tiptoe far from reaching it. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 3: לא זזים מהנרות
+
+**כשהנרות דולקים,**  
+**מבוגר נשאר לידם**  
+לא מזיזים נר אחרי שהוא כבר דולק,  
+ולא יוצאים מהחדר כשהחנוכייה דולקת.  
+▪ ״אנחנו נשארים פה עד שהנרות כבים״  
+ואם הולכים לישון לפני, מכבים קודם.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother sits on the rug near the glowing hanukkiah with the toddler in her lap, both watching the flames. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 4: מטגנים במרחק
+
+**כשמטגנים סופגניות,**  
+**הוא במרחק מטר**  
+כל עוד יש שמן חם על הכיריים,  
+הוא עומד ליד השולחן, בערך מטר מהמחבת.  
+הידיות של המחבת פונות פנימה,  
+והוא עוזר מרחוק: מפזר אבקת סוכר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother fries at the stove while the toddler, at the far end of the table, sprinkles powdered sugar on sufganiyot with great concentration. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+**ואם בכל זאת הוא נכווה?**  
+שמים את המקום מתחת למים קרירים  
+שזורמים לפחות 10 דקות.  
+בלי קרח, בלי חמאה ובלי תרופות סבתא.  
+ואחר כך מכסים בפלסטר נקי ויבש.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother holds the toddler's hand under a gently running kitchen tap, her face calm and reassuring, the boy watching the water. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**הוא לא צריך לגעת**  
+**כדי להיות חלק**  
+מספיק לו תפקיד אחד קטן,  
+מקום קבוע לידך מול החנוכייה,  
+ושיר שהוא שר הכי חזק בבית.  
+והאש עצמה נשארת **אצלך**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Mother and son sing by the glowing hanukkiah, the toddler on his mother's hip, both relaxed and smiling. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שמדליקים איתו נרות  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The toddler sleeps in his cot hugging a soft toy, his mother tiptoeing out, warm hall light falling across the room. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** החנוכייה שלך בגובה של היד של בן 3? ← השנה הוא כבר מבין מה זה חנוכה ← הגפרורים נשארים אצלך ← איפה לשים את החנוכייה? ← כשהנרות דולקים, מבוגר נשאר לידם ← כשמטגנים סופגניות, הוא במרחק מטר ← ואם בכל זאת הוא נכווה? ← הוא לא צריך לגעת כדי להיות חלק ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+החנוכייה בגובה של הידיים שלו? 4 צעדים לפני הנר הראשון.  
+הגפרורים אצלך במקום גבוה, והוא מסדר את הנרות לפני ההדלקה.  
+החנוכייה על משטח יציב, רחוק מהווילון ומהידיים שלו.  
+מבוגר נשאר ליד הנרות עד שהם כבים, וכשמטגנים הוא במרחק מטר.  
+תשמרי את הפוסט לפעם הבאה שמדליקים איתו נרות  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שמדליקים איתו נרות
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [Hanukkah Safety Tips](https://lancsfirerescue.org.uk/safety/celebrations/hanukkah-safety-tips) · Lancashire Fire and Rescue Service: Candle care around children, never moving a lit candle, an adult with the lit menorah at all times, matches out of reach, a stable surface, a safety zone around frying.
+- [Hanukkah Safety Tips](https://fdnysmart.org/hanukkah) · FDNY Smart (New York City Fire Department): Menorah out of the child's reach; a burn is cooled under cool running water for at least 10 minutes, no ice or butter, then covered with a clean dry bandage.
+- [12 Tips to Keep Families Joyful this Season](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx) · HealthyChildren.org, American Academy of Pediatrics: Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+
+**טענות**
+
+- שקופית 2 · ליד ילדים, צריך להיזהר עם נרות במיוחד · sourced_fact · Lancashire Fire and Rescue Service: it is extremely important to observe good candle safety, particularly around children.
+- שקופית 3 · הגפרורים במקום גבוה שהוא לא מגיע אליו, והוא מסדר את הנרות · sourced_fact · London Fire Brigade: matches or lighters kept well away from children; Lancashire FRS: out of reach of children. Placing the unlit candles is our suggestion for his part.
+- שקופית 4 · משטח יציב, רחוק מהווילון ומהתריס, מחוץ להישג היד שלו · sourced_fact · London Fire Brigade: stable surface, curtains or blinds well out of the way; FDNY: keep menorahs out of reach of children.
+- שקופית 5 · לא מזיזים נר דולק, לא יוצאים מהחדר, מכבים לפני השינה · sourced_fact · London Fire Brigade: don't move a lit candle, never unattended, blow out candles before bed; Lancashire FRS: attended at all times.
+- שקופית 6 · בערך מטר מהמחבת, הידיות פנימה, והוא מפזר סוכר מהשולחן · sourced_fact · London Fire Brigade: children at least 3 feet (about a metre) from the hob and unable to reach pan handles; AAP: cooking with children gives a sense of accomplishment.
+- שקופית 7 · מים קרירים שזורמים לפחות 10 דקות, בלי קרח וחמאה, פלסטר נקי ויבש · sourced_fact · FDNY: cool running water for at least 10 minutes, no home remedies such as ice or butter, then a clean dry nonstick bandage.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
+
+</details>
+
+### expert-2 · 17:00, הדלקת נרות, ובת 4 עייפה מהחג קופצת ליד האש
+
+- **על מי:** (בת), לאמא
+- **זווית:** יום אחד של חנוכה עם ילדה בת 4, לפי השעון: לספר מראש ולסמן על דף, לשמור על הסדר של הבית, לטגן במרחק מטר, להכין את פינת החנוכייה, להדליק ולהישאר, ולישון קרוב לשעה הרגילה.
+- **למי:** אמא לילדה בת 3 עד 5 שמחכה לחג כל היום ומתפרקת בערב.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** moment-time
+- **נושא:** החנוכה הראשון שהם באמת מבינים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת באיזה רגע (17:00, הדלקת נרות בחנוכה), על מי (בת 4 עייפה) ומה הפחד (היא קופצת ליד האש). בפנים, דבר אחד לעשות בכל שעה של היום, בלי רשימת סיכום בסוף.
+
+- **מבנה:** יום אחד · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**17:00, הדלקת נרות**  
+**בת 4 עייפה מהחג**  
+**וקופצת ליד האש**  
+יום של חנוכה, ומה עוזר בכל שעה  
+
+#### שקופית 2 · סיפור · 07:30, בבוקר
+
+**בבוקר היא כבר שואלת**  
+**מתי מדליקים**  
+עוד כמה לילות? מי בא? מתי סופגנייה?  
+ובשבילה, לחכות זו עבודה קשה.  
+אז כבר בבוקר, תספרי לה מה יהיה היום,  
+ותסמני איתה את הערב על דף במקרר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the breakfast table the girl counts on her fingers excitedly while her mother points to a big hand-drawn paper of little flames stuck on the fridge. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 10:00, בבית
+
+**גם בחג, שומרים**  
+**על הסדר של הבית**  
+ארוחות בזמן, ומנוחה כשהיא צריכה.  
+▪ ״קודם אוכלים צהריים, ואז סביבון״  
+האקדמיה האמריקאית לרפואת ילדים אומרת  
+ששמירה על הסדר עוזרת למנוע התפרצויות.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl plays with blocks on the rug while her mother folds laundry nearby, a calm ordinary morning at home. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 13:00, במטבח
+
+**את מטגנת סופגניות,**  
+**והיא ליד השולחן**  
+בערך מטר בינה לבין המחבת,  
+כל עוד יש שמן חם על האש.  
+הידיות של הסירים פונות פנימה,  
+והתפקיד שלה: לפזר אבקת סוכר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother fries sufganiyot at the stove while the girl, at the far end of the table, dusts them with powdered sugar, beaming. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 16:00, אחר הצהריים
+
+**לפני ההדלקה,**  
+**מכינים פינה לחנוכייה**  
+החנוכייה עומדת על משטח יציב,  
+רחוק מהווילון ומהתריס.  
+הגפרורים אצלך, במקום גבוה.  
+והיא מסדרת את הנרות בחנוכייה,  
+וזה התפקיד הגדול שלה הערב.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl arranges unlit candles in the hanukkiah on a solid tray in the middle of the table, the curtains tied back, her mother watching. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 17:00, ההדלקה
+
+**את מדליקה, והיא שרה**  
+מרגע שהנר דולק, לא מזיזים אותו,  
+ולא משאירים את החנוכייה לבד.  
+▪ ״אנחנו נשארות פה עד שהנרות כבים״  
+ובינתיים תספרי לה בקצרה למה מדליקים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother lights the candles while the girl stands a step back singing with her arms wide, the flames glowing warmly. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 19:30, במיטה
+
+**לישון קרוב**  
+**לשעה הרגילה**  
+ערב חג הוא ערב ארוך,  
+אז זה בסדר שהיא נרדמת קצת יותר מאוחר.  
+רק לא יותר משעה אחרי הרגיל.  
+ובמיטה, אותו סיפור כמו בכל לילה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl lies in bed under a starry duvet while her mother reads her a picture book, a soft night lamp glowing. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**השנה היא כבר מבינה**  
+**שזה חג**  
+היא לא צריכה ערב מושלם.  
+מספיק לה יום בסדר הרגיל שלו,  
+תפקיד קטן ליד הנרות,  
+ואת לידה, מול **האור**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Mother and daughter cuddle on the sofa watching the candles, the girl's head on her mother's shoulder, both calm and content. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שמדליקים איתה נרות  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sleeps hugging a soft toy, a tiny night lamp glowing, the room calm and warm. The small Israeli kitchen and living room on a Hanukkah evening: a stove at the back, a wooden table with a bowl of sufganiyot, a simple metal hanukkiah on a tray by the window, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** 17:00, הדלקת נרות בת 4 עייפה מהחג וקופצת ליד האש ← בבוקר היא כבר שואלת מתי מדליקים ← גם בחג, שומרים על הסדר של הבית ← את מטגנת סופגניות, והיא ליד השולחן ← לפני ההדלקה, מכינים פינה לחנוכייה ← את מדליקה, והיא שרה ← לישון קרוב לשעה הרגילה ← השנה היא כבר מבינה שזה חג ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+בת 4 עייפה מהחג, ובערב היא קופצת ליד הנרות הדולקים.  
+בבוקר תספרי לה מה יהיה, ותסמני איתה את הערב על דף.  
+במטבח היא מפזרת סוכר, בערך מטר מהמחבת.  
+בהדלקה, הגפרורים אצלך, ואת נשארת ליד הנרות עד שהם כבים.  
+תשמרי את הפוסט לפעם הבאה שמדליקים איתה נרות  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שמדליקים איתה נרות
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [7 ways to prevent holiday stress, for your children](https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809) · Harvard Health Publishing (Claire McCarthy, MD, pediatrician): Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.
+- [12 Tips to Keep Families Joyful this Season](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx) · HealthyChildren.org, American Academy of Pediatrics: Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.
+- [Comfort & Joy: Tips to Reduce Family Stress & Support Kids’ Mental Health](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Comfort-and-Joy-Family-Tips-for-Enjoying-the-Winter-Holidays.aspx) · HealthyChildren.org, American Academy of Pediatrics: Sleep and naps over the holiday, the same bedtime story as an anchor, missed naps can bring meltdowns, telling the child what the holiday means.
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [Hanukkah Safety Tips](https://lancsfirerescue.org.uk/safety/celebrations/hanukkah-safety-tips) · Lancashire Fire and Rescue Service: Candle care around children, never moving a lit candle, an adult with the lit menorah at all times, matches out of reach, a stable surface, a safety zone around frying.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+
+**טענות**
+
+- שקופית 2 · לספר לה מראש מה יהיה היום, ולסמן את הערב על דף · sourced_fact · Harvard Health: let kids know up front what they can and can't expect; sit together and look at the calendar.
+- שקופית 3 · גם בחג שומרים על הסדר: ארוחות בזמן ומנוחה, וזה עוזר למנוע התפרצויות · sourced_fact · AAP: maintaining household routines helps ward off tantrums; sleep including naps, missed naps can bring meltdowns.
+- שקופית 4 · בערך מטר מהמחבת כשיש שמן על האש, הידיות פנימה, והיא מפזרת סוכר · sourced_fact · London Fire Brigade: children at least 3 feet from the hob and away from pan handles; AAP: cooking together gives a sense of accomplishment.
+- שקופית 5 · חנוכייה על משטח יציב, רחוק מהווילון ומהתריס, גפרורים במקום גבוה · sourced_fact · London Fire Brigade: stable surface, curtains out of the way, matches away from children; Lancashire FRS: out of reach of children.
+- שקופית 6 · לא מזיזים נר דולק, לא משאירים לבד, מספרים לה למה מדליקים · sourced_fact · London Fire Brigade: don't move a lit candle, never unattended; AAP: talk with kids about the deeper meaning of the season.
+- שקופית 7 · לא יותר משעה אחרי הרגיל, ואותו סיפור כמו בכל לילה · sourced_fact · Harvard Health: stay within an hour of usual times; AAP: reading the same bedtime story as a small anchor.
+- שקופית 9 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 9 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
+
+</details>
+
+### expert-3 · בחנוכה שעברה הוא היה על הידיים, השנה הוא רץ למחבת
+
+- **על מי:** (בן), לאמא
+- **זווית:** פעם ואז: בחנוכה הקודם הוא היה בן שנתיים ועל הידיים, השנה הוא בן 3 ורץ למטבח כשמטגנים. שלושה שינויים של שירותי הכבאות והאקדמיה האמריקאית לרפואת ילדים: מטר מהמחבת, ידיות פנימה וצלחות חמות רחוק מהקצה, ותפקיד ליד השולחן. ומה עושים בערב עם אורחים.
+- **למי:** הורים לילד בן 3 שבחנוכה הזה כבר רץ למטבח כשמטגנים סופגניות.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** numbered-small-things
+- **נושא:** החנוכה הראשון שהם באמת מבינים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר (הטיגון בחנוכה), על מי (ילד שהשנה כבר רץ למטבח) ומה הפחד (המחבת עם השמן החם). בפנים, שלושה שינויים קטנים, כל אחד בשקופית משלו.
+
+- **מבנה:** פעם ועכשיו · 10 שקופיות
+
+#### שקופית 1 · שער
+
+**בחנוכה שעברה**  
+**הוא היה על הידיים**  
+**השנה הוא רץ למחבת**  
+3 שינויים קטנים כשמטגנים סופגניות  
+
+#### שקופית 2 · סיפור · פעם
+
+**בחנוכה שעברה**  
+**הוא היה בן שנתיים**  
+כשטיגנו סופגניות, הוא היה על הידיים  
+או בכיסא האוכל, רחוק מהכיריים.  
+הוא הסתכל על הבועות בשמן,  
+ומחא כפיים לכל סופגנייה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* A toddler in a high chair at the far end of the table claps his hands, watching from afar as his mother fries at the stove. The bright small Israeli kitchen on a Hanukkah afternoon: a stove with a frying pan at the back, a long wooden table with a bowl of sufganiyot and a sugar shaker, a simple metal hanukkiah on the windowsill, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · פעם
+
+**השמן החם היה שם,**  
+**אבל הוא לא הגיע אליו**  
+הוא עוד לא הלך לבד למטבח.  
+לא גרר כיסא, ולא הושיט יד לשיש.  
+הוא פשוט ישב רחוק,  
+והסתכל עלייך מטגנת.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The toddler sits on the living room rug stacking soft blocks, the kitchen far behind him through the doorway. The bright small Israeli kitchen on a Hanukkah afternoon: a stove with a frying pan at the back, a long wooden table with a bowl of sufganiyot and a sugar shaker, a simple metal hanukkiah on the windowsill, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · ואז
+
+**השנה הוא בן 3,**  
+**ורץ ישר למטבח**  
+הוא רץ, מטפס ומושיט יד לכל דבר.  
+וכשהריח של השמן ממלא את הבית,  
+הוא רוצה להיות בדיוק שם, ליד המחבת.  
+אז הנה שלושה שינויים קטנים במטבח.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The three-year-old runs into the kitchen on his toes, eyes bright, toward the smell of frying, his mother turning to meet him. The bright small Israeli kitchen on a Hanukkah afternoon: a stove with a frying pan at the back, a long wooden table with a bowl of sufganiyot and a sugar shaker, a simple metal hanukkiah on the windowsill, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · ומאז
+
+**כשיש שמן על האש,**  
+**הוא במרחק מטר**  
+הוא עומד ליד השולחן,  
+והמחבת על הכיריים.  
+בערך מטר ביניהם, כל הזמן שמטגנים.  
+מכבי האש קוראים לזה אזור בטוח.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy stands at the table end while his mother fries at the stove, a clear wide space of floor between them. The bright small Israeli kitchen on a Hanukkah afternoon: a stove with a frying pan at the back, a long wooden table with a bowl of sufganiyot and a sugar shaker, a simple metal hanukkiah on the windowsill, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ומאז
+
+**הידיות של המחבת**  
+**פונות פנימה**  
+*מה עושים:*  
+כל מחבת וכל סיר עם הידית פנימה,  
+שלא תבלוט מעבר לכיריים.  
+והצלחת עם הסופגניות החמות  
+עוברת לעומק השיש, רחוק מהקצה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother turns the frying pan handle inward over the stove and slides a plate of hot sufganiyot to the back of the counter, the boy watching from the table. The bright small Israeli kitchen on a Hanukkah afternoon: a stove with a frying pan at the back, a long wooden table with a bowl of sufganiyot and a sugar shaker, a simple metal hanukkiah on the windowsill, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · ומאז
+
+**ויש לו תפקיד משלו**  
+**ליד השולחן**  
+▪ ״הסוכר באחריות שלך, בסדר?״  
+הוא מפזר אבקת סוכר על הסופגניות  
+שכבר התקררו, רחוק מהכיריים.  
+ככה הידיים שלו עסוקות,  
+והוא מרגיש **גאווה גדולה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy proudly shakes powdered sugar over cooled sufganiyot at the table, a cloud of sugar and a big smile. The bright small Israeli kitchen on a Hanukkah afternoon: a stove with a frying pan at the back, a long wooden table with a bowl of sufganiyot and a sugar shaker, a simple metal hanukkiah on the windowsill, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · מה מחזיר את פעם
+
+**ערב עם אורחים,**  
+**וכולם במטבח**  
+כולם מדברים, כולם מטגנים,  
+ואף אחד לא שם לב איפה הוא.  
+*מה עוזר:*  
+מבוגר אחד שכל התפקיד שלו הוא הילד,  
+עד שהשמן יורד מהאש.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* A busy kitchen full of relatives chatting; the mother kneels beside the boy at the table, keeping him company away from the stove. The bright small Israeli kitchen on a Hanukkah afternoon: a stove with a frying pan at the back, a long wooden table with a bowl of sufganiyot and a sugar shaker, a simple metal hanukkiah on the windowsill, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · פנייה להורים
+
+**השנה הוא רוצה**  
+**להיות במטבח**  
+ולא צריך לסגור לו את הדלת.  
+צריך רק לתת לו מקום משלו,  
+רחוק מספיק מהשמן, וקרוב מספיק אלייך.  
+ואז גם את מטגנת קצת יותר **בנחת**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother and the boy sit at the table sharing sugared sufganiyot, the stove off behind them, the boy beaming. The bright small Israeli kitchen on a Hanukkah afternoon: a stove with a frying pan at the back, a long wooden table with a bowl of sufganiyot and a sugar shaker, a simple metal hanukkiah on the windowsill, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שמדליקים איתו נרות  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps in his bed hugging a soft toy, powdered sugar still on his pyjama sleeve, warm hall light across the room. The bright small Israeli kitchen on a Hanukkah afternoon: a stove with a frying pan at the back, a long wooden table with a bowl of sufganiyot and a sugar shaker, a simple metal hanukkiah on the windowsill, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** בחנוכה שעברה הוא היה על הידיים השנה הוא רץ למחבת ← בחנוכה שעברה הוא היה בן שנתיים ← השמן החם היה שם, אבל הוא לא הגיע אליו ← השנה הוא בן 3, ורץ ישר למטבח ← כשיש שמן על האש, הוא במרחק מטר ← הידיות של המחבת פונות פנימה ← ויש לו תפקיד משלו ליד השולחן ← ערב עם אורחים, וכולם במטבח ← השנה הוא רוצה להיות במטבח ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+בחנוכה שעברה הוא היה על הידיים, והשנה הוא רץ ישר למחבת.  
+מטר בינו לבין המחבת, כל עוד יש שמן על האש.  
+הידיות פונות פנימה, והצלחת החמה רחוק מהקצה של השיש.  
+והוא מפזר סוכר ליד השולחן, תפקיד רק שלו.  
+תשמרי את הפוסט לפעם הבאה שמדליקים איתו נרות  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שמדליקים איתו נרות
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Hanukkah safety advice](https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/) · London Fire Brigade: Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.
+- [Hanukkah Safety Tips](https://lancsfirerescue.org.uk/safety/celebrations/hanukkah-safety-tips) · Lancashire Fire and Rescue Service: Candle care around children, never moving a lit candle, an adult with the lit menorah at all times, matches out of reach, a stable surface, a safety zone around frying. Pan handles that do not stick out from the hob.
+- [12 Tips to Keep Families Joyful this Season](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/12-Tips-to-Keep-Families-Joyful-this-Season.aspx) · HealthyChildren.org, American Academy of Pediatrics: Keeping the household routine over the holiday, cooking together for a sense of accomplishment, hot food away from the edge.
+- [To grow up healthy, children need to sit less and play more](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) · World Health Organization (guidelines for children under 5, 24 Apr 2019): For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.
+
+**טענות**
+
+- שקופית 5 · בערך מטר מהמחבת כל הזמן שמטגנים, אזור בטוח · sourced_fact · London Fire Brigade: children at least 3 feet (about a metre) from the hob; Lancashire FRS: a 3-foot safety zone when frying latkes to protect children.
+- שקופית 6 · ידיות פנימה, לא בולטות מהכיריים, וצלחת חמה רחוק מהקצה · sourced_fact · Lancashire FRS: pan handles do not stick out from the hob; London Fire Brigade: children can't reach the handles of any pans; AAP: keep hot foods and liquids away from the counter's edge.
+- שקופית 7 · תפקיד ליד השולחן, מפזר סוכר, גאווה · sourced_fact · AAP: cooking and preparing meals with your children can offer a sense of accomplishment to budding chefs.
+- שקופית 8 · מבוגר אחד שכל התפקיד שלו הוא הילד, עד שהשמן יורד מהאש · sourced_fact · Lancashire FRS: a safety zone when frying to protect children; London Fire Brigade: children kept 3 feet from the hob. Naming one adult to keep him there on a busy evening is our wording of keeping that zone.
+- שקופית 10 · שמירה לערב הבא, וסיפור עם מבוגר שקרוב · sourced_fact · WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts.
+- שקופית 10 · השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא) · product_fact · Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name.
 
 </details>
 
 ## עובדות מוצר שנבדקו
 
-- Parents see a free preview before paying · [רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-10-29
-- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-10-29
-- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-10-29
-- A catalogue book about welcoming a new brother or sister exists (book 2, ages 3 to 6) · [הספר מלווה את הילד בתהליך ההכנה והקבלה של אח חדש למשפחה](https://lumebook.com/IL/he/books/2) · 2026-10-29
-- A catalogue book for one year olds with simple repeating text exists (book 29, ages 1 to 2) · [סיפור מקסים שמכניס תינוקות לעולם הצבעים והחיות דרך טקסט פשוט וחוזר וצלילים משחקיים](https://lumebook.com/IL/he/books/29) · 2026-10-29
+- The child's name is in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-12-01
+- Creating the book and the preview are free; parents pay only if they love it · [רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-12-01
+- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-12-01
 
 </div>

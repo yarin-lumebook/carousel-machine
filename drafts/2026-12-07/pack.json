@@ -826,7 +826,7 @@
               "number": 1,
               "role": "hook",
               "headline": "״אמא, למה שוב\nנרטבתי?״\nאני שואלת בשקט",
-              "body": "מה את חושבת, ומה עוזר לי"
+              "body": "מה עוזר לי"
             },
             {
               "number": 2,
@@ -841,9 +841,8 @@
             {
               "number": 3,
               "role": "beat",
-              "label": "את חושבת:",
               "headline": "״היא עושה את זה בכוונה״",
-              "body": "## אני עונה:\nלא כדי להרגיז אותך.\nלפעמים אני פשוט באמצע משחק.\n## מה יעזור לי לשמוע:\n> ״אגם, קרה. זה בסדר. בפעם הבאה נצליח.״",
+              "body": "לא כדי להרגיז אותך.\nלפעמים אני פשוט באמצע משחק.\n## מה יעזור לי לשמוע:\n> ״אגם, קרה. זה בסדר. בפעם הבאה נצליח.״",
               "scene": {
                 "action": "The girl sits on the rug with a half-built tower of blocks, glancing up at her mother who kneels beside her with a calm, kind face.",
                 "setting": "An Israeli living room with a soft rug and a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -852,9 +851,8 @@
             {
               "number": 4,
               "role": "beat",
-              "label": "את חושבת:",
               "headline": "״שוב? כבר למדנו את זה״",
-              "body": "## אני עונה:\nאני רואה שאת מתאכזבת.\nאני מרגישה את זה בלב.\n## מה יעזור לי:\nפנים רגועות, ולשמוע שאני בדרך הנכונה.",
+              "body": "אני רואה שאת מתאכזבת.\nאני מרגישה את זה בלב.\n## מה יעזור לי:\nפנים רגועות, ולשמוע שאני בדרך הנכונה.",
               "scene": {
                 "action": "The mother hugs the girl softly and smiles at her reassuringly while the girl rests her cheek on her mother's shoulder.",
                 "setting": "A bright Israeli hallway with a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -863,9 +861,8 @@
             {
               "number": 5,
               "role": "beat",
-              "label": "את חושבת:",
               "headline": "״אשאל אותה כל כמה דקות״",
-              "body": "## אני עונה:\nכשאת שואלת כל רגע, אני מחזיקה חזק,\nואז כבר מאוחר מדי.\n## מה יעזור לי:\nשאגיד לבד, ובואי נשב על הסיר\nאחרי כל ארוחה.",
+              "body": "כשאת שואלת כל רגע, אני מחזיקה חזק,\nואז כבר מאוחר מדי.\n## מה יעזור לי:\nשאגיד לבד, ובואי נשב על הסיר\nאחרי כל ארוחה.",
               "scene": {
                 "action": "The mother and the girl sit side by side at the kitchen table finishing a snack, the mother relaxed and not looking at the girl, the girl munching happily.",
                 "setting": "A bright Israeli kitchen with a wooden table and a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -874,9 +871,8 @@
             {
               "number": 6,
               "role": "beat",
-              "label": "את חושבת:",
               "headline": "״אולי נחזיר חיתול\nליתר ביטחון״",
-              "body": "## אני עונה:\nחיתול גורם לי להרגיש כמו תינוקת.\n## מה יעזור לי:\nתחתון ועליו מכנסון אימון,\nסיר בחדר שלי, ושתבואי איתי\nלשירותים של הגן.",
+              "body": "חיתול גורם לי להרגיש כמו תינוקת.\n## מה יעזור לי:\nתחתון ועליו מכנסון אימון,\nסיר בחדר שלי, ושתבואי איתי\nלשירותים של הגן.",
               "scene": {
                 "action": "The mother places a small potty chair in a corner of the girl's bedroom while the girl watches with her plush giraffe, nodding.",
                 "setting": "A cosy Israeli child bedroom with a low bed and a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -885,9 +881,8 @@
             {
               "number": 7,
               "role": "beat",
-              "label": "ואחרונה:",
               "headline": "״אולי קרה משהו\nשאני לא יודעת?״",
-              "body": "## אני עונה:\nאולי כן. אולי משהו השתנה בגן או בבית,\nואין לי מילים לזה.\nתשאלי אותי ״מה קשה לך?״\nותקשיבי עד הסוף.",
+              "body": "אולי כן. אולי משהו השתנה בגן או בבית,\nואין לי מילים לזה.\nתשאלי אותי ״מה קשה לך?״\nותקשיבי עד הסוף.",
               "scene": {
                 "action": "The mother sits on the floor facing the girl at eye level, listening closely while the girl talks and gestures with her plush giraffe.",
                 "setting": "A cosy Israeli living room with a soft rug and a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1048,7 +1043,7 @@
           "code_word": "פספוס",
           "post_text": {
             "caption": "אמא, למה שוב נרטבתי? אני שואלת את זה בשקט. 💛\nאל תעשי פרצוף מאוכזב, תגידי לי שזה קורה.\nתני לי להגיד לבד, ובואי נשב על הסיר אחרי האוכל.\nותשאלי אותי מה קשה לי, ותקשיבי עד הסוף.\nובערב אפשר להמשיך עם סיפור שבו אני הגיבורה\nאפשר גם לעזור להם עם הפספוסים אחרי הגמילה בעזרת ספר מותאם אישית.\nתכתבי \"פספוס\" ואשלח לך קישור להכנת הספר 📖",
-            "fb_text": "אני רואה איך את מסתכלת 💛\nאחרי כל פספוס יש לך מבט.\nאני לא שומעת מה את חושבת,\nאבל אני מנחשת.\nאז הנה מה שאני עונה.\n\n״היא עושה את זה בכוונה״\nאני עונה:\nלא כדי להרגיז אותך.\nלפעמים אני פשוט באמצע משחק.\nמה יעזור לי לשמוע:\n״אגם, קרה. זה בסדר. בפעם הבאה נצליח.״\n\n״שוב? כבר למדנו את זה״\nאני עונה:\nאני רואה שאת מתאכזבת.\nאני מרגישה את זה בלב.\nמה יעזור לי:\nפנים רגועות, ולשמוע שאני בדרך הנכונה.\n\n״אשאל אותה כל כמה דקות״\nאני עונה:\nכשאת שואלת כל רגע, אני מחזיקה חזק,\nואז כבר מאוחר מדי.\nמה יעזור לי:\nשאגיד לבד, ובואי נשב על הסיר\nאחרי כל ארוחה.\n\n״אולי נחזיר חיתול\nליתר ביטחון״\nאני עונה:\nחיתול גורם לי להרגיש כמו תינוקת.\nמה יעזור לי:\nתחתון ועליו מכנסון אימון,\nסיר בחדר שלי, ושתבואי איתי\nלשירותים של הגן.\n\n״אולי קרה משהו\nשאני לא יודעת?״\nאני עונה:\nאולי כן. אולי משהו השתנה בגן או בבית,\nואין לי מילים לזה.\nתשאלי אותי ״מה קשה לך?״\nותקשיבי עד הסוף.\n\nאני לא רוצה לפספס\nאמא, אני לא מפספסת כדי להרגיז.\nהרבה ילדים חוזרים לפספס, ואז זה עובר\nאחרי כמה ימים או שבועות.\nואם זה נשאר, נבדוק גם עם הרופא.\nתהיי איתי, ונחזור לצחוק.\n\nאפשר גם לעזור להם\nעם הפספוסים אחרי הגמילה\nבעזרת ספר מותאם אישית.\nתכתבי \"פספוס\"\nואשלח לך קישור להכנת הספר 📖"
+            "fb_text": "אני רואה איך את מסתכלת 💛\nאחרי כל פספוס יש לך מבט.\nאני לא שומעת מה את חושבת,\nאבל אני מנחשת.\nאז הנה מה שאני עונה.\n\n״היא עושה את זה בכוונה״\nלא כדי להרגיז אותך.\nלפעמים אני פשוט באמצע משחק.\nמה יעזור לי לשמוע:\n״אגם, קרה. זה בסדר. בפעם הבאה נצליח.״\n\n״שוב? כבר למדנו את זה״\nאני רואה שאת מתאכזבת.\nאני מרגישה את זה בלב.\nמה יעזור לי:\nפנים רגועות, ולשמוע שאני בדרך הנכונה.\n\n״אשאל אותה כל כמה דקות״\nכשאת שואלת כל רגע, אני מחזיקה חזק,\nואז כבר מאוחר מדי.\nמה יעזור לי:\nשאגיד לבד, ובואי נשב על הסיר\nאחרי כל ארוחה.\n\n״אולי נחזיר חיתול\nליתר ביטחון״\nחיתול גורם לי להרגיש כמו תינוקת.\nמה יעזור לי:\nתחתון ועליו מכנסון אימון,\nסיר בחדר שלי, ושתבואי איתי\nלשירותים של הגן.\n\n״אולי קרה משהו\nשאני לא יודעת?״\nאולי כן. אולי משהו השתנה בגן או בבית,\nואין לי מילים לזה.\nתשאלי אותי ״מה קשה לך?״\nותקשיבי עד הסוף.\n\nאני לא רוצה לפספס\nאמא, אני לא מפספסת כדי להרגיז.\nהרבה ילדים חוזרים לפספס, ואז זה עובר\nאחרי כמה ימים או שבועות.\nואם זה נשאר, נבדוק גם עם הרופא.\nתהיי איתי, ונחזור לצחוק.\n\nאפשר גם לעזור להם\nעם הפספוסים אחרי הגמילה\nבעזרת ספר מותאם אישית.\nתכתבי \"פספוס\"\nואשלח לך קישור להכנת הספר 📖"
           }
         },
         {

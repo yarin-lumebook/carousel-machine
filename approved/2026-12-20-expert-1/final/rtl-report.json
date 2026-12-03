@@ -1,0 +1,531 @@
+[
+  {
+    "n": 1,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 104,
+    "bodySize": 52,
+    "splits": 0,
+    "clearance": 146,
+    "height": 394,
+    "maxH": 540,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "איך מספרים לבן 4",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "שעוברים דירה?",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "4 דברים לפני המעבר ואחריו",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 346,
+    "height": 554,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "במעבר, הרבה משתנה בבת אחת",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "החדר, הרחוב, הריחות, הדרך לגן.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לפי מדריך של אוניברסיטת אילינוי,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כדאי לשמור כמה שיותר על מה שהוא מכיר:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "האוכל, השינה, הספרים והשירים.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אז הנה 4 דברים, לפני ואחרי המעבר.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 269,
+    "height": 631,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "1לספר ולהראות",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "מספרים לו כמה ימים לפני",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "במילים פשוטות:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "״כולנו עוברים ביחד לבית חדש.״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואם אפשר, מבקרים שם ביחד.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואם רחוק, מראים לו תמונות בטלפון.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 384,
+    "height": 516,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "2ארגז רק שלו",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "נותנים לו ארגז משלו",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "הוא בוחר מה נכנס לארגז,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "סוגר אותו בעצמו, ומצייר עליו.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ככה הוא רואה שהצעצועים שלו",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לא נשארים מאחור, הם באים איתו.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 287,
+    "height": 613,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "3החדר שלו קודם",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "מה מסדרים ראשון בבית החדש?",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "את החדר שלו, עוד ביום הראשון.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "המיטה, השמיכה המוכרת, הבובה,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "והוא בוחר איפה הן יעמדו.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ככה יש לו פינה אחת מוכרת.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 221,
+    "height": 679,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "4אותו ערב",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "אותו ערב, ולא עוד שינויים",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אותה ארוחה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אותו סדר במיטה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אותו ספר, אותו שיר.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ועכשיו לא גמילה מטיטול,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "וגם לא מעבר למיטה גדולה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 410,
+    "height": 490,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "השבועיים הראשונים",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "הם בדרך כלל הכי קשים",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואם הוא נצמד יותר, או מתנהג כמו קטן,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "זה מוכר אחרי מעבר.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אז תגידי לו שוב ושוב",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "שאת אוהבת אותו, ושאת פה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 475,
+    "height": 425,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "ומה מחכה לו בשכונה החדשה?",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מספרים לו מה יש שם שהוא יאהב:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "גינה, גלידרייה, כלב של השכנים.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ככה יש לו גם משהו לחכות לו.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 56,
+    "splits": 0,
+    "clearance": 243,
+    "height": 277,
+    "maxH": 520,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "תשמרי את הפוסט",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לפעם הבאה שהוא עובר דירה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  }
+]

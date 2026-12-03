@@ -1,0 +1,157 @@
+{
+  "order": [
+    "slide-01",
+    "slide-02",
+    "slide-03",
+    "slide-04",
+    "slide-05",
+    "slide-06",
+    "slide-07",
+    "slide-08",
+    "slide-09"
+  ],
+  "story": true,
+  "reference_job": "slide-01",
+  "backend": "openai",
+  "max_replacements_per_job": 2,
+  "jobs": {
+    "slide-01": {
+      "mode": "generate",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Characters, identical on every slide: A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall. Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work. Wardrobe: Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf.\n\nScene: The girl clings to her mother's leg at the gate, faces the viewer and looks straight into the camera with a dramatic pout, puffed cheeks and huge wet eyes; her mother is soft in the background, one hand on the girl's head. Setting: The gate of the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers.\n\nCover image, composed like an animated film poster: the child is the subject and FACES THE VIEWER, head and shoulders or waist up, the face large in the frame, eyes looking straight into the camera. One big, exaggerated, instantly readable expression that fits the emotional beat (for example huge wide eyes with raised eyebrows, a dramatic pout with puffed cheeks, an open-mouthed gasp, a jaw-dropped stare, a giant grin). The whole face is visible: never from behind, never in profile, never hidden by hair, hands or objects. A parent may appear only small or soft in the background. This cover framing overrides any wider framing asked for elsewhere in this prompt.\n\nEmotional beat: a dramatic pout at the kindergarten gate\n\nCamera: Close waist-up shot at the girl's eye level, the face large in the lower half of the frame. Lighting: Bright soft winter morning light on the plain wall behind.\n\nWardrobe and objects in this scene: A small yellow backpack on her shoulders.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, staged stock-photo poses and any uncanny or distorted hands or faces. The exaggeration is in the expression, the way an animated film exaggerates, never in broken anatomy.\n\nComposition: vertical 4:5. Reserve the top 45% of the frame as clean, quiet negative space (plain pale yellow kindergarten wall above the gate) for editable Hebrew typography, and keep every face, hand and important object out of that zone. That zone is light and warm (cream, soft beige or a pale sky), never dark, blue, grey or saturated, so dark type reads at high contrast; in an evening or night scene a warm lamp lights that wall.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge."
+      },
+      "refs": [],
+      "purpose": "slide 1 · cover · a dramatic pout at the kindergarten gate",
+      "text_zone": {
+        "edge": "top",
+        "percent": 45,
+        "surface": "plain pale yellow kindergarten wall above the gate"
+      },
+      "estimated_cost_usd": 0.0165
+    },
+    "slide-02": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall. Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work. Wardrobe: Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf.\n\nScene: The girl clings to her mother's leg at the kindergarten gate while other children run inside behind them. Setting: An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 2 · beat · The girl clings to her mother's leg at the kindergarten gate while other children run insi",
+      "estimated_cost_usd": 0.0277
+    },
+    "slide-03": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall. Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work. Wardrobe: Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf.\n\nScene: The evening before, the mother and girl sit on the sofa looking at a few photos of the girl's kindergarten friends on the mother's phone, the girl smiling. Setting: An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 3 · beat · The evening before, the mother and girl sit on the sofa looking at a few photos of the gir",
+      "estimated_cost_usd": 0.0278
+    },
+    "slide-04": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall. Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work. Wardrobe: Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf.\n\nScene: At the gate the mother gives the girl one warm hug and a kiss on the forehead, already standing to leave. Setting: An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 4 · beat · At the gate the mother gives the girl one warm hug and a kiss on the forehead, already sta",
+      "estimated_cost_usd": 0.0277
+    },
+    "slide-05": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall. Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work. Wardrobe: Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf.\n\nScene: The mother walks away down the path without looking back, while inside the yard the girl holds the teacher's hand. Setting: An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 5 · beat · The mother walks away down the path without looking back, while inside the yard the girl h",
+      "estimated_cost_usd": 0.0277
+    },
+    "slide-06": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall. Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work. Wardrobe: Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf.\n\nScene: Kneeling at the girl's eye level at the gate, the mother counts on her fingers as she explains when she will come back. Setting: An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 6 · beat · Kneeling at the girl's eye level at the gate, the mother counts on her fingers as she expl",
+      "estimated_cost_usd": 0.0277
+    },
+    "slide-07": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall. Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work. Wardrobe: Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf.\n\nScene: The mother speaks quietly with the kind kindergarten teacher at the gate while the girl peeks out from behind her coat. Setting: An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 7 · beat · The mother speaks quietly with the kind kindergarten teacher at the gate while the girl pe",
+      "estimated_cost_usd": 0.0277
+    },
+    "slide-08": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall. Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work. Wardrobe: Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf.\n\nScene: At pickup the girl runs out of the gate into her mother's open arms, both laughing. Setting: An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 8 · turn · At pickup the girl runs out of the gate into her mother's open arms, both laughing.",
+      "estimated_cost_usd": 0.0276
+    },
+    "slide-09": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall. Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work. Wardrobe: Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf.\n\nScene: Mother and girl walk home hand in hand along a sunny street, the yellow backpack bouncing on the girl's back. Setting: An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 9 · story_cta · Mother and girl walk home hand in hand along a sunny street, the yellow backpack bouncing ",
+      "estimated_cost_usd": 0.0277
+    }
+  }
+}

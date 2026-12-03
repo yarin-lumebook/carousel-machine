@@ -194,7 +194,7 @@ def test_state():
     return {"batch": tb.ID, "test": True, "test_batch": test_info(), "batches": batches(), "items": its,
             "week_he": tb.plan().get("title_he", ""),
             "grades": {k: v for k, v in grades.load()["grades"].items() if k in keys},
-            "runs": {k: v for k, v in producer.load()["runs"].items() if k in keys},
+            "runs": {k: producer.with_postiz(v) for k, v in producer.load()["runs"].items() if k in keys},
             "unsent": bool(grades_unsent()), "next_run_he": when_he(next_cloud_run()), "qa": list(producer.QA_CHECKS_HE),
             "backend": lib.picture_backend(), "post_hour": 20,
             "types": {k: {"he": v["he"], "cat": cats.get(k, {}).get("cat", 0), "about_he": v["about_he"]} for k, v in tb.TYPES.items()}}
@@ -220,7 +220,7 @@ def state(batch_id=None):
     return {"batch": plan["id"], "batches": weeks, "items": its,
             "week_he": f"{int(dates[0][8:])}.{int(dates[0][5:7])} עד {int(dates[-1][8:])}.{int(dates[-1][5:7])}",
             "grades": {k: v for k, v in grades.load()["grades"].items() if k in keys},
-            "runs": {k: v for k, v in producer.load()["runs"].items() if k in keys},
+            "runs": {k: producer.with_postiz(v) for k, v in producer.load()["runs"].items() if k in keys},
             "unsent": bool(grades_unsent()), "next_run_he": when_he(nxt), "qa": list(producer.QA_CHECKS_HE),
             "backend": lib.picture_backend(),   # "openai" since 03 Nov 2026: the only picture source; every stage waits for Yarin's budget and yes
             "post_hour": int((lib.read_json(lib.ROOT / "shared" / "facts.json").get("postiz") or {}).get("default_hour", 6)),
@@ -233,27 +233,23 @@ APP_CSS = """
 :root{--font-display:var(--font)}
 body{margin:0;font-family:var(--font);background:var(--bg);color:var(--text);direction:rtl;text-align:right;-webkit-font-smoothing:antialiased}
 button{font-family:inherit}
-/* The shell (8 Nov 2026, Yarin: "i want the carousel machine to have the same design treatment as the creator map and the reel
-   calendar"): lb-app with the page's own sidebar (lb-sidebar: the views with their counts, the days of the batch, the batch
-   menu and the cloud buttons), a sticky glass top bar (lb-topbar lb-edge) with the view's title, the grading meter, one
-   search and the actions, each day as a glass card (lb-glass-card), and the picks as a glass panel on the left. The page
-   scrolls as one; no scrollbar is drawn anywhere (lumebook.css). */
-.hs-shell{grid-template-columns:var(--sidebar-w) minmax(0,1fr) 20rem}
-.hs-side .lb-brand span{display:grid;gap:1px;min-width:0}
-.hs-side .lb-nav-item{min-width:0}
-.hs-side .lb-nav-item .dd{display:grid;gap:1px;min-width:0;line-height:1.25}
-.hs-side .lb-nav-item .dd small{font-family:var(--font-2);font-size:var(--fs-caption);color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.hs-side .hs-week{width:100%}
-.hs-side .lb-sidebar-foot .lb-row{gap:var(--sp-1)}
-.hs-side .lb-sidebar-foot .lb-btn{flex:1;justify-content:center}
-.hs-top .lb-topbar-in{max-width:none;gap:var(--sp-3);padding-inline:var(--sp-5)}
-.hs-top h1{font-size:var(--fs-title);font-weight:700;letter-spacing:-.014em;white-space:nowrap}
-.hs-meter{display:flex;align-items:center;gap:var(--sp-2);font-family:var(--font-2);font-size:var(--fs-footnote);font-weight:600;color:var(--text-2);white-space:nowrap;font-variant-numeric:tabular-nums}
-.hs-meter .lb-bar{width:7rem}
-.hs-meter .lb-bar i{transition:width .3s}
-.hs-search{flex:0 1 17rem;min-width:9rem}
-.hs-pickbtn{display:none}
-.hs-page{max-width:none;padding:var(--sp-4) var(--sp-5) var(--sp-7);gap:var(--sp-4)}
+/* The shell (30 Nov 2026, back in HQ for the kid books, on HQ's macOS system: shared/design/HQ-MACOS.md). HQ's one side bar
+   holds the page's lists (data-hq-side, ids kept): the views with their counts, the test batch and the posting days; one
+   hq-toolbar holds the title with the batch dates and the grading count, the batch menu, the cloud actions and the search; each
+   day is a card; the picks are an inspector on the left (RULES L6), a drawer in a window under 1100 px. The page scrolls as one;
+   no scrollbar is drawn anywhere. Before (8 Nov 2026): its own lb-sidebar, a glass top bar and a glass picks panel. */
+.hs-shell{display:grid;grid-template-columns:minmax(0,1fr) var(--hq-insp-w);min-height:100vh}
+.hs-main{min-width:0}
+.hq-side .hs-side{display:contents}
+/* the side bar lists: buttons drawn like the shell's rows; the page's own choice in grey, the blue stays on the tool's row */
+.hs-side button.hq-side-item{width:100%;border:0;background:none;text-align:start;cursor:default}
+.hs-side button.hq-side-item:hover{background:var(--hq-fill-4)}
+.hs-side .hq-side-item[aria-pressed="true"]{background:var(--hq-sel-blur);color:var(--hq-label);font-weight:600}
+.hs-side .hq-side-item[aria-pressed="true"] .hq-side-n{color:var(--hq-label)}
+.hs-side .hq-side-item.is-dim:not([aria-pressed="true"]) .hq-side-name{color:var(--hq-label-2)}
+.hs-top .hs-week{width:auto;max-width:13rem}
+.hs-pickbtn-g{display:none}
+.hs-page{display:grid;gap:var(--sp-4);padding:var(--hq-s4) var(--hq-s6) var(--hq-s9);min-width:0}
 #hs-groups{display:grid;gap:var(--sp-4);container-type:inline-size;min-width:0}
 .hs-group{border-radius:var(--r-lg);padding:var(--sp-4) var(--sp-5) var(--sp-5);scroll-margin-top:5.5rem;min-width:0}
 .hs-group>h2{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-headline);font-weight:700;letter-spacing:-.01em;margin:0 0 var(--sp-3)}
@@ -282,7 +278,7 @@ button{font-family:inherit}
 .gc-meta{display:flex;flex-wrap:wrap;align-items:center;gap:2px var(--sp-2);font-family:var(--font-2);font-size:var(--fs-caption);color:var(--text-3);min-width:0}
 .gc-meta .who{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .gc-meta .lb-chip{flex:none;font-size:var(--fs-caption);padding-inline:.45rem} /* compact chips under a thumbnail */
-.hs-picks{position:sticky;top:calc(var(--lb-gnav-top, 0px) + .625rem);height:calc(100vh - var(--lb-gnav-top, 0px) - 1.25rem);margin:.625rem;margin-inline-start:0;overflow-y:auto;border-radius:var(--r-xl);background:var(--glass-sheen),var(--glass-card);box-shadow:var(--glass-card-rim),var(--glass-card-lift);padding:var(--sp-5) var(--sp-4) var(--sp-5);display:flex;flex-direction:column;gap:var(--sp-3);min-width:0}
+.hs-picks{position:sticky;top:0;height:100vh;overflow-y:auto;overscroll-behavior:contain;background:var(--hq-pane);border-inline-start:1px solid var(--hq-sep);padding:var(--hq-s7) var(--hq-s6);display:flex;flex-direction:column;gap:var(--sp-3);min-width:0}
 .pk-head{display:flex;align-items:baseline;gap:var(--sp-2)}
 .pk-head h2{margin:0;font-size:var(--fs-headline);font-weight:700}
 .pk-head .c{font-family:var(--font-2);color:var(--text-3);font-variant-numeric:tabular-nums}
@@ -295,7 +291,7 @@ button{font-family:inherit}
 .pk-row:hover{background:var(--fill)}
 .pk-open{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:var(--sp-3);align-items:center;padding:0;border:0;background:none;color:var(--text);text-align:right;cursor:pointer;min-width:0}
 .pk-mini{display:block;width:2.6rem;aspect-ratio:4/5;border-radius:var(--r-xs);overflow:hidden;border:1px solid var(--line)}
-.pk-mini.kid{background:#F8F4FF}.pk-mini.expert{background:#FCF7EE}.pk-mini.reco{background:var(--info-soft)}
+.pk-mini.kid,.pk-mini.expert{background:var(--hq-fill-3,var(--fill))}.pk-mini.reco{background:var(--info-soft)}
 .pk-mini img{display:block;width:100%;height:100%;object-fit:cover}
 .pk-open .t{font-size:var(--fs-footnote);font-weight:500;line-height:1.35}
 .pk-open .m{display:block;font-family:var(--font-2);font-size:var(--fs-caption);color:var(--text-3);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -440,42 +436,28 @@ pre.lb-callout{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
 .bk-copy{position:absolute;top:70px;left:70px;right:70px;text-align:center}
 .bk-h{font-size:62px;line-height:1.16;white-space:pre-line}
 .bk-b{font-size:52px;line-height:1.3;margin-top:24px}
-.bk-w{color:#E6B762}
+.bk-w{color:#FFEA00}
 /* the booklet itself: compose_slides.BOOKLET_CSS and booklet_html (the 3D booklet, 31 Oct 2026) */
 .ss-book{background:var(--surface-2);border-radius:var(--r-sm);padding:var(--sp-2);font-size:var(--fs-callout);line-height:1.6;color:var(--text)}
 .ss-key{font-family:var(--font-2);font-size:var(--fs-caption);color:var(--text-3);margin:0 0 var(--sp-3)}
 .ss-key code{font-family:inherit;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 .3rem;margin-inline-end:.2rem}
-@media (max-width:1280px){.hs-shell{grid-template-columns:var(--sidebar-w) minmax(0,1fr) 17.5rem}.op-body{grid-template-columns:minmax(0,1fr) 18rem}.hs-stage{padding-inline:var(--sp-5)}.st-save{margin-inline:calc(-1 * var(--sp-5))}.hs-meter .lb-bar{display:none}}
+@media (max-width:1280px){.op-body{grid-template-columns:minmax(0,1fr) 18rem}.hs-stage{padding-inline:var(--sp-5)}.st-save{margin-inline:calc(-1 * var(--sp-5))}}
+/* a narrower window (HQ is desktop only, 29 Nov 2026): the picks become a sheet from the toolbar's להפקה, the open carousel one column */
 @media (max-width:1100px){
-  .hs-shell{grid-template-columns:var(--sidebar-w) minmax(0,1fr)}
-  .hs-pickbtn{display:inline-flex}
-  .hs-picks{position:fixed;top:.5rem;bottom:.5rem;height:auto;inset-inline-end:.5rem;margin:0;width:min(88vw,22rem);z-index:40;transform:translateX(-110%);visibility:hidden;transition:transform .22s var(--ease,ease),visibility 0s linear .22s;box-shadow:var(--glass-card-rim),var(--shadow-3)}
-  .hs-picks.open{transform:none;visibility:visible;transition:transform .22s var(--ease,ease)}
+  .hs-shell{grid-template-columns:minmax(0,1fr)}
+  .hs-pickbtn-g{display:inline-flex}
+  .hs-picks{position:fixed;top:var(--hq-s4);bottom:var(--hq-s4);left:var(--hq-s4);height:auto;width:min(88vw,22rem);z-index:40;border:0;border-radius:var(--hq-r-sheet);box-shadow:var(--hq-shadow-sheet);transform:translateX(-110%);visibility:hidden;transition:transform .22s var(--hq-ease,ease),visibility 0s linear .22s}
+  .hs-picks.open{transform:none;visibility:visible;transition:transform .22s var(--hq-ease,ease)}
 }
 @media (max-width:860px){
-  .hs-shell{grid-template-columns:minmax(0,1fr)}
-  .hs-top .lb-topbar-in{padding-inline:var(--sp-3);gap:var(--sp-2);flex-wrap:wrap;padding-block:var(--sp-2)}
-  .hs-top h1{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
-  .hs-meter{display:none}
-  .hs-top .lb-spacer{display:none}
-  .hs-search{order:9;flex:1 1 100%;min-width:0}
   .hs-day,.hs-lane,.hs-cards,.gc,.gc-meta{min-width:0}
-  .hs-page{padding:var(--sp-3) var(--sp-3) var(--sp-6)}
-  .hs-group{padding:var(--sp-3) var(--sp-3) var(--sp-4)}
   .hs-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-4) var(--sp-3)}
-  .hs-open{padding:0}
-  .op-sheet{border-radius:0}
   .op-body{display:block;overflow-y:auto}
   .hs-stage{overflow:visible;padding:var(--sp-4)}
   .hs-insp{overflow:visible;margin:var(--sp-3);padding:var(--sp-4)}
-  .st-slides{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:11rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:var(--sp-2)}
-  .st-slides>*{scroll-snap-align:start}
   .st-save{margin:var(--sp-4) calc(-1 * var(--sp-4)) 0;padding-inline:var(--sp-4)}
   .ss-deck{grid-template-columns:minmax(0,1fr)}
-  .ss-row{grid-template-columns:9.5rem minmax(0,1fr)}
 }
-@media (max-width:560px){.hs-top h1{font-size:var(--fs-headline)}.hs-top .opt{display:none}}
-@media (max-width:480px){.ss-row,.ss-row.book{grid-template-columns:minmax(0,1fr)}.ss-prev{max-width:15rem}}
 """
 
 APP_JS = r"""
@@ -530,7 +512,8 @@ function visible() {
   const q = query.trim().toLowerCase();
   return S.items.filter(it => inView(it, filter) && (!q || hay(it).includes(q)));
 }
-const who = it => isTest(it) ? `${it.option_he}${it.addressee_he ? ' · ל' + it.addressee_he : ''} · ${it.angle_he || it.title}` : it.kind === 'reco' ? `${it.id === 'reco' ? 'משחקים וספרים 1' : 'משחקים וספרים 2'} · ${it.skill_he}` : `${it.id}${it.child_name ? ' · ' + it.child_name : ''}`;
+const who = it => isTest(it) ? `${it.option_he}${it.addressee_he ? ' · ל' + it.addressee_he : ''} · ${it.angle_he || it.title}` : it.kind === 'reco' ? `${it.id === 'reco' ? 'משחקים וספרים 1' : 'משחקים וספרים 2'} · ${it.skill_he}` : `${it.id}${kidOf(it) ? ' · ' + kidOf(it) : ''}`;
+const kidOf = it => it.child_name || (it.child_gender === 'girl' ? 'בת' : it.child_gender === 'boy' ? 'בן' : '');   // no names since 02 Dec 2026 (cast mom_child)
 function firstImage(it) { const r = run(it.key); return (r && r.status === 'done' && (r.slides || [])[0]) || (it.images || [])[0] || ''; }
 function card(it) {
   const s = g(it.key), r = run(it.key);
@@ -578,7 +561,7 @@ function renderGrid() {
 /* ---------- the page sidebar: the views with their counts and the days of the batch (8 Nov 2026) ---------- */
 function renderSide() {
   document.querySelectorAll('.hs-side [data-f]').forEach(b => {
-    const on = b.dataset.f === filter; if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+    b.setAttribute('aria-pressed', String(b.dataset.f === filter));
     const n = S.items.filter(it => inView(it, b.dataset.f)).length, c = $('#hs-n-' + b.dataset.f); if (c) c.textContent = n ? String(n) : '';
   });
   $('#hs-title').textContent = query ? `חיפוש: ${query}` : (S.test && filter === 'all' ? 'סבב ניסוי: קרוסלות מסוג אחר' : VIEW_TITLE[filter]);
@@ -586,9 +569,11 @@ function renderSide() {
   const seen = new Set(), shown = new Set(visible().map(it => it.slot));
   S.items.forEach(it => {
     if (seen.has(it.slot)) return; seen.add(it.slot);
-    const b = el('button', 'lb-nav-item'); b.type = 'button'; b.dataset.day = it.slot; if (!shown.has(it.slot)) b.style.opacity = '.45';
-    const dd = el('span', 'dd'); dd.append(el('span', null, it.date ? day(it.date) : 'יום ' + it.slot), el('small', null, (it.day_topics ? it.day_topics.join(' · ') : it.topic_he) + (isTest(it) ? ' · ' + it.post_time : '')));
-    b.append(dd, el('span', 'lb-nav-n', String(S.items.filter(x => x.slot === it.slot && inView(x, filter)).length || '')));
+    const b = el('button', 'hq-side-item' + (shown.has(it.slot) ? '' : ' is-dim')); b.type = 'button'; b.dataset.day = it.slot;
+    b.title = (it.day_topics ? it.day_topics.join(' · ') : it.topic_he) + (isTest(it) ? ' · ' + it.post_time : '');   // the day's topics (one line per row, RULES)
+    b.append(el('span', 'hq-side-ico', ''), el('span', 'hq-side-name', it.date ? day(it.date) : 'יום ' + it.slot),
+      el('span', 'hq-side-n', String(S.items.filter(x => x.slot === it.slot && inView(x, filter)).length || '')));
+    b.firstChild.innerHTML = ICON_DAY;
     b.onclick = () => goDay(it.slot); days.append(b);
   });
 }
@@ -599,8 +584,7 @@ function goDay(slot) {
   sec.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
   sec.classList.add('is-flash'); setTimeout(() => sec.classList.remove('is-flash'), 1400);
 }
-function openSide() { $('#hs-side').classList.add('is-open'); $('#hs-scrim').hidden = false; $('#hs-menu').setAttribute('aria-expanded', 'true'); }
-function closeSide() { $('#hs-side').classList.remove('is-open'); $('#hs-scrim').hidden = true; $('#hs-menu').setAttribute('aria-expanded', 'false'); }
+function closeSide() {}   // the lists live in HQ's side bar since 30 Nov 2026; nothing of the page's own to close
 
 /* ---------- the side panel: what is picked to produce ---------- */
 const RUN_ORDER = s => s === 'review' || s === 'approval' ? 0 : BUSY.includes(s) ? 1 : s === 'failed' ? 2 : 3;
@@ -636,7 +620,6 @@ function closePicks() { $('#hs-picks').classList.remove('open'); }
 function meter() {
   const graded = S.items.filter(i => g(i.key).score).length, total = S.items.length;
   $('#hs-meter-n').textContent = `דורגו ${graded} מתוך ${total}`;
-  $('#hs-meter-bar').style.width = (total ? Math.round(100 * graded / total) : 0) + '%';
   const rv = Object.values(S.runs).filter(ASKING).length;
   const c = $('#hs-review'); c.hidden = !rv; c.textContent = `מחכות לאישור: ${rv}`;
   $('#hs-push').hidden = !S.unsent;
@@ -730,7 +713,7 @@ function renderStage() {
   const chips = el('div', 'st-chips');
   chips.append(el('span', 'lb-chip ' + CHIP[it.kind], KIND[it.kind]));
   chips.append(el('span', 'lb-chip', it.kind === 'reco' ? (it.id === 'reco' ? 'קרוסלה 1' : 'קרוסלה 2') : it.id));
-  if (it.child_name) chips.append(el('span', 'lb-chip', it.child_name));
+  if (kidOf(it)) chips.append(el('span', 'lb-chip', kidOf(it)));
   if (isStory(it)) chips.append(el('span', 'lb-chip tint', it.structure_he || 'בלי מבנה'), el('span', 'lb-chip', `${it.slides.length} שקופיות`));
   if (it.skill_he) chips.append(el('span', 'lb-chip', it.skill_he + (it.ages ? ' · ' + it.ages : '')));
   if (it.event) chips.append(el('span', 'lb-chip accent', 'אירוע · ' + it.event));
@@ -984,17 +967,19 @@ const localIso = d => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.get
 const whenHe = v => new Date(v).toLocaleString('he-IL', {weekday: 'long', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit'});
 function postizBox(it, r, box) {
   const w = el('div', 'in-postiz'); w.append(el('h2', null, 'פרסום דרך Postiz'));
-  if (r.postiz) w.append(el('p', 'in-keys', (r.postiz.status === 'schedule' ? 'מתוזמן ל' : 'טיוטה ל') + whenHe(r.postiz.date)));
+  if (r.postiz) w.append(el('p', 'in-keys', (r.postiz.status === 'schedule' ? 'מתוזמן ל' : 'טיוטה ל') + whenHe(r.postiz.date) + ' · אותו מצב מופיע בלוח התוכן'));
   const t = el('input', 'lb-input'); t.type = 'datetime-local'; t.dir = 'ltr'; t.min = localIso(new Date());
   t.value = r.postiz && r.postiz.date ? localIso(new Date(r.postiz.date)) : it.post_time ? `${r.date}T${it.post_time}` : (S.kid_times || {})[new Date(r.date + 'T12:00').getDay()] ? `${r.date}T${S.kid_times[new Date(r.date + 'T12:00').getDay()]}` : `${r.date}T${pad2(S.post_hour ?? 6)}:00`;
+  if (r.export_stale) w.append(el('p', 'in-keys', '⚠ יש עריכה שנשמרה ועוד לא יוצאה מחדש. קודם ״ייצוא מחדש אחרי עריכה״, אחרת ישלחו השקופיות הישנות.'));
   const row = el('div', 'in-btns');
   const pv = el('button', 'lb-btn ghost', 'איך זה ייראה'); pv.type = 'button'; pv.onclick = () => { const sec = $('#st-postiz'); if (sec) sec.scrollIntoView({behavior: 'smooth', block: 'start'}); };
-  const go = el('button', 'lb-btn', r.postiz ? 'לתזמן שוב' : 'לתזמן'); go.type = 'button';
+  const go = el('button', 'lb-btn', r.postiz ? 'לשנות מועד' : 'לתזמן'); go.type = 'button';
   const dr = el('button', 'lb-btn secondary', 'טיוטה בלבד'); dr.type = 'button'; dr.title = 'נשמר ב-Postiz בלי תזמון, מתזמנים שם';
   const send = async (draft) => {
     if (!t.value) { t.focus(); toast('בחרו תאריך ושעה'); return; }
-    const again = r.postiz ? 'הקרוסלה כבר נשלחה ל-Postiz, זה ייצור פוסט נוסף.\n' : '';
-    if (!confirm(again + (draft ? `לשמור טיוטה ב-Postiz ל${whenHe(t.value)}?` : `לפרסם באינסטגרם ובפייסבוק ב${whenHe(t.value)}?`))) return;
+    const stale = r.export_stale ? 'יש עריכה שנשמרה ועוד לא יוצאה מחדש: ישלחו השקופיות הישנות.\nלבטל, ללחוץ ״ייצוא מחדש אחרי עריכה״ ואז לשנות מועד.\n\n' : '';
+    const again = r.postiz ? 'הקרוסלה כבר ב-Postiz: הפוסט הישן יימחק והחדש ייכנס במקומו (גם בלוח התוכן).\n' : '';
+    if (!confirm(stale + again + (draft ? `לשמור טיוטה ב-Postiz ל${whenHe(t.value)}?` : `לפרסם באינסטגרם ובפייסבוק ב${whenHe(t.value)}?`))) return;
     go.disabled = dr.disabled = true; (draft ? dr : go).textContent = 'שולח ל-Postiz...';
     await act('postiz', {when: t.value, draft});
     const p = S.runs[it.key] && S.runs[it.key].postiz; if (p && p.sent_at !== (r.postiz || {}).sent_at) toast(p.status === 'schedule' ? 'מתוזמן ב-Postiz' : 'נשמר כטיוטה ב-Postiz');
@@ -1065,8 +1050,7 @@ function zoom(n) { const it = item(cur); if (!it.images || !it.images.length) re
 
 document.querySelectorAll('.hs-side [data-f]').forEach(b => b.onclick = () => { filter = b.dataset.f; closeSide(); renderGrid(); window.scrollTo({top: 0}); if (isOpen()) renderInsp(); });
 $('#hs-q').oninput = e => { query = e.target.value; renderGrid(); };
-$('#hs-menu').onclick = () => $('#hs-side').classList.contains('is-open') ? closeSide() : openSide();
-$('#hs-scrim').onclick = () => closeSide();
+addEventListener('scroll', () => $('#hs-top').classList.toggle('is-scrolled', scrollY > 2), {passive: true});   // the toolbar's bar once the page moves under it
 $('#hs-review').onclick = () => { filter = 'review'; renderGrid(); const f = visible()[0]; if (f) openCar(f.key); };
 $('#hs-pickbtn').onclick = () => $('#hs-picks').classList.toggle('open');
 $('#op-close').onclick = () => closeCar();
@@ -1099,7 +1083,7 @@ document.addEventListener('keydown', e => {
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 's') { e.preventDefault(); saveEdits(); return; }
   if ($('#hs-box').classList.contains('open')) { if (e.key === 'Escape') $('#hs-box').classList.remove('open'); else if (e.key === 'ArrowLeft') zoom(zoomN + 1); else if (e.key === 'ArrowRight') zoom(zoomN - 1); return; }
   if (e.target.closest('[contenteditable], textarea, input, select') || e.metaKey || e.ctrlKey || e.altKey) { if (e.key === 'Escape') e.target.blur(); return; }
-  if (e.key === 'Escape') { if ($('#hs-side').classList.contains('is-open')) closeSide(); else if ($('#hs-picks').classList.contains('open')) closePicks(); else if (isOpen()) closeCar(); return; }
+  if (e.key === 'Escape') { if ($('#hs-picks').classList.contains('open')) closePicks(); else if (isOpen()) closeCar(); return; }
   if (!isOpen()) return;
   if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { e.preventDefault(); step(1); }
   else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { e.preventDefault(); step(-1); }
@@ -1114,7 +1098,7 @@ if (S.items.length) {
   if (S.items.some(i => i.key === want)) openCar(want);
   poll();
 } else { $('#hs-groups').textContent = ''; $('#hs-groups').append(el('p', 'hs-empty', S.test ? 'אין עדיין קרוסלות בסבב הניסוי.' : 'אין עדיין באץ\' שבועי עם חבילות.')); }
-if (S.test) document.querySelectorAll('.hs-side [data-f]').forEach(b => { const t = b.querySelector('.lb-nav-text'); if (t && b.dataset.f === 'all') t.textContent = 'כל סבב הניסוי'; });
+if (S.test) document.querySelectorAll('.hs-side [data-f]').forEach(b => { const t = b.querySelector('.hq-side-name'); if (t && b.dataset.f === 'all') t.textContent = 'כל סבב הניסוי'; });
 """
 
 
@@ -1128,47 +1112,42 @@ def app_page(batch_id=None):
     tbi = st.get("test_batch") or {}
     if tbi:   # the test batch (10 Nov 2026): in the batch menu, and its own place in the sidebar
         weeks = f'<option value="{esc(tbi["id"])}"{" selected" if st.get("test") else ""}>{esc(tbi["title_he"])}</option>' + weeks
-        test_nav = ('<nav class="lb-nav" aria-label="סבב ניסוי"><div class="lb-nav-label">סבב ניסוי</div>'
-                    + ('<a class="lb-nav-item" href="?">' + design.icon("slides") + '<span class="lb-nav-text">החבילה החודשית</span></a>' if st.get("test")
-                       else f'<a class="lb-nav-item" href="?batch={esc(tbi["id"])}">{design.icon("target")}<span class="lb-nav-text">קרוסלות מסוג אחר</span><span class="lb-nav-n">{tbi["n"] or ""}</span></a>')
-                    + '</nav>')
+        test_nav = ('<section class="hq-side-sec" aria-label="סבב ניסוי"><div class="hq-side-h"><span>סבב ניסוי</span></div><div class="hq-side-list">'
+                    + ('<a class="hq-side-item" href="?"><span class="hq-side-ico">' + design.icon("slides") + '</span><span class="hq-side-name">החבילה החודשית</span></a>' if st.get("test")
+                       else f'<a class="hq-side-item" href="?batch={esc(tbi["id"])}"><span class="hq-side-ico">{design.icon("target")}</span><span class="hq-side-name">קרוסלות מסוג אחר</span><span class="hq-side-n">{tbi["n"] or ""}</span></a>')
+                    + '</div></section>')
     else:
         test_nav = ""
-    # the views, with their counts (8 Nov 2026: the sidebar of the creator map and the reel calendar)
-    views = "".join(f'<button type="button" class="lb-nav-item" data-f="{k}">{design.icon(ic)}<span class="lb-nav-text">{v}</span><span class="lb-nav-n" id="hs-n-{k}"></span></button>'
+    # the views, with their counts (in HQ's side bar since 30 Nov 2026)
+    views = "".join(f'<button type="button" class="hq-side-item" data-f="{k}" aria-pressed="false"><span class="hq-side-ico">{design.icon(ic)}</span><span class="hq-side-name">{v}</span><span class="hq-side-n" id="hs-n-{k}"></span></button>'
                     for k, v, ic in (("all", "כל הקרוסלות", "slides"), ("open", "לדירוג", "bars"), ("pick", "הפקה", "target"), ("review", "מחכות לאישור", "clock")))
     fonts = ('<style>@font-face{font-family:"Rubik Slide";src:url("/assets/fonts/Rubik-VariableFont_wght.ttf") format("truetype");font-weight:300 900}'
              '@font-face{font-family:"Heebo Slide";src:url("/assets/fonts/Heebo-Black.ttf") format("truetype");font-weight:900}'
              # the story look's Varela Round (review_server.py serves /assets/fonts/ from shared/brand/fonts when the pipeline has no copy)
              + create_review.story_fonts_css("/assets/fonts") + '</style>')
-    search = ('<label class="lb-search hs-search"><span class="lb-sr">חיפוש קרוסלה</span>' + design.icon("search")
-              + '<input class="lb-input" id="hs-q" type="search" placeholder="חיפוש: נושא, ילד, פתיח" autocomplete="off"></label>')
+    search = ('<label class="hq-tb-search hs-search"><span class="lb-sr">חיפוש קרוסלה</span>' + design.icon("search")
+              + '<input id="hs-q" type="search" dir="rtl" placeholder="חיפוש: נושא, ילד, פתיח" autocomplete="off" aria-label="חיפוש קרוסלה"></label>')
     return ('<!doctype html>\n<html lang="he" dir="rtl">\n<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>מכונת הקרוסלות{" · סבב ניסוי" if st.get("test") else ""}</title>{design.head()}{fonts}<style>{create_review.STORY_CSS}{compose_slides.BOOKLET_CSS}{APP_CSS}</style></head>\n<body dir="rtl">'
-            '<div class="lb-app hs-shell" dir="rtl" lang="he">'
-            '<aside class="lb-sidebar hs-side" id="hs-side" aria-label="מכונת הקרוסלות">'
-            f'<a class="lb-brand" href="/" ><img src="{design.logo_data_uri()}" alt=""><span><b>מכונת הקרוסלות</b><small id="hs-range">{esc(st.get("week_he", ""))}</small></span></a>'
-            f'<nav class="lb-nav" aria-label="תצוגה"><div class="lb-nav-label">תצוגה</div>{views}</nav>{test_nav}'
-            '<nav class="lb-nav" aria-label="ימי החבילה"><div class="lb-nav-label">ימי הפרסום</div><div id="hs-days"></div></nav>'
-            '<div class="lb-sidebar-foot">'
-            f'<label class="lb-field">החבילה<select class="lb-select hs-week" id="hs-week" aria-label="חבילה">{weeks}</select></label>'
-            '<div class="lb-row"><button class="lb-btn secondary sm" type="button" id="hs-push" hidden>שליחת הדירוגים לענן</button>'
-            f'<button class="lb-btn secondary sm" type="button" id="hs-sync" title="בדיקת חבילות חדשות מהענן">{icon("sync", 16)}בדיקה בענן</button></div>'
-            f'<span>הבאץ\' הבא בענן: {esc(st.get("next_run_he", ""))}</span>'
-            # the content calendar (11 Nov 2026): every carousel and reel of the month in one place, on the project server
-            f'<a class="lb-btn secondary sm" href="http://localhost:8780/sites/content-calendar/">{design.icon("calendar")}לוח תוכן</a>'
-            '</div></aside>'
-            '<div class="lb-scrim" id="hs-scrim" hidden></div>'
-            '<main class="lb-main hs-main" aria-label="הקרוסלות של החבילה">'
-            '<header class="lb-topbar lb-edge hs-top"><div class="lb-topbar-in">'
-            f'<button class="lb-btn secondary sm lb-menu-btn" type="button" id="hs-menu" aria-controls="hs-side" aria-expanded="false">{icon("menu", 16)}תפריט</button>'
-            '<h1 id="hs-title">כל הקרוסלות</h1>'
-            '<span class="hs-meter"><span id="hs-meter-n"></span><span class="lb-bar is-tint"><i id="hs-meter-bar"></i></span></span>'
-            '<span class="lb-spacer"></span>' + search +
-            '<button class="lb-btn secondary sm opt" type="button" id="hs-review" hidden></button>'
-            '<button class="lb-btn secondary sm hs-pickbtn" type="button" id="hs-pickbtn" aria-controls="hs-picks">להפקה <span id="hs-pickbtn-n"></span></button>'
-            '</div></header>'
-            '<div class="lb-page hs-page"><div id="hs-groups"></div></div>'
+            # HQ's one side bar takes these lists (data-hq-side); the tools and the content calendar are already in it
+            '<aside class="hs-side" id="hs-side" data-hq-side aria-label="מכונת הקרוסלות">'
+            f'<section class="hq-side-sec" aria-label="תצוגה"><div class="hq-side-h"><span>תצוגה</span></div><div class="hq-side-list">{views}</div></section>{test_nav}'
+            '<section class="hq-side-sec" aria-label="ימי הפרסום"><div class="hq-side-h"><span>ימי הפרסום</span></div><div class="hq-side-list" id="hs-days"></div></section>'
+            '</aside>'
+            '<div class="hs-shell" dir="rtl" lang="he">'
+            '<main class="hs-main" aria-label="הקרוסלות של החבילה">'
+            '<header class="hq-toolbar hs-top" id="hs-top">'
+            f'<div class="hq-tb-title"><h1 id="hs-title">כל הקרוסלות</h1><small><span id="hs-range">{esc(st.get("week_he", ""))}</span> · <span id="hs-meter-n"></span></small></div>'
+            '<span class="hq-tb-flex"></span>'
+            f'<select class="lb-select hs-week" id="hs-week" aria-label="חבילה">{weeks}</select>'
+            '<div class="hq-tb-group">'
+            '<button type="button" id="hs-review" hidden></button>'
+            '<button type="button" id="hs-push" hidden>שליחת הדירוגים לענן</button>'
+            f'<button type="button" id="hs-sync" title="בדיקת חבילות חדשות מהענן" aria-label="בדיקת חבילות חדשות מהענן">{icon("sync", 16)}</button>'
+            '</div>' + search +
+            '<div class="hq-tb-group is-primary hs-pickbtn-g"><button type="button" id="hs-pickbtn" aria-controls="hs-picks">להפקה <span id="hs-pickbtn-n"></span></button></div>'
+            '</header>'
+            '<div class="hs-page"><div id="hs-groups"></div></div>'
             '</main>'
             '<aside class="hs-picks" id="hs-picks" aria-label="נבחרו להפקה">'
             '<div class="pk-head"><h2>נבחרו להפקה</h2><span class="c" id="pk-count"></span></div>'
@@ -1185,4 +1164,4 @@ def app_page(batch_id=None):
             '</div></div>'
             '<div class="hs-box" id="hs-box"><button class="lb-btn secondary sm" type="button" data-close>סגירה</button><img alt=""></div>'
             '<div class="lb-toast" id="hs-toast" role="status" hidden></div>'
-            f'<script type="application/json" id="hs-state">{blob}</script><script>{create_review.STORY_JS}{APP_JS}</script></body></html>')
+            f'<script type="application/json" id="hs-state">{blob}</script><script>const ICON_DAY = {json.dumps(design.icon("calendar"))};\n{create_review.STORY_JS}{APP_JS}</script></body></html>')

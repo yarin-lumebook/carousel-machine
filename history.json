@@ -3990,133 +3990,114 @@
     },
     {
       "date": "2026-12-01",
-      "generated_at": "2026-10-29T19:30:00+00:00",
-      "topic_id": "new-sibling-jealousy",
-      "topic": "מקנא בתינוק החדש",
-      "topic_ids": [
-        "new-sibling-jealousy",
-        "first-words"
-      ],
-      "topics": [
-        "מקנא בתינוק החדש",
-        "המילים הראשונות"
-      ],
+      "generated_at": "2026-12-01T19:40:00+02:00",
+      "topic_id": "first-hanukkah",
+      "topic": "החנוכה הראשון שהם באמת מבינים",
       "hook_families": [
         "child_pov",
-        "child_quote",
-        "milestone",
+        "gentle_outcome",
         "moment",
-        "sentences_we_say"
+        "practical_question"
       ],
-      "code_words": [
-        "אח",
-        "מילים"
-      ],
+      "code_words": [],
       "hooks": [
-        "אמא ואבא 5 דברים שיעזרו לי כשהתינוק בבית",
-        "כשהתינוק אצלך כבד לי בבטן",
-        "״למה הוא אצלך?״ אני שואל כל ערב",
-        "אמא, אני כבר מנסה להגיד מילה ראשונה",
-        "לפני המילה הראשונה שלי",
-        "״תגידי אמא״ כולם אומרים לי את זה כל היום"
+        "אני לא נוגע בנר כדי לעצבן אותך",
+        "אמא, בהדלקת הנרות היד שלי זזה לבד אל האש",
+        "אמא, השנה בחנוכה אני כבר יודעת איפה הגפרורים",
+        "החנוכייה שלך בגובה של היד של בן 3?",
+        "17:00, הדלקת נרות בת 4 עייפה מהחג וקופצת ליד האש",
+        "בחנוכה שעברה הוא היה על הידיים השנה הוא רץ למחבת"
       ],
       "slide2_hooks": [
-        "יש לנו תינוק בבית",
-        "פעם היינו רק את ואני",
-        "בבוקר את עייפה",
+        "השנה אני כבר גדול",
+        "את מוציאה את הגפרורים",
         "אמא שלי,",
-        "אני מקשיב לכל מילה",
-        "אני רואה איך את מחכה"
+        "השנה הוא כבר מבין מה זה חנוכה",
+        "בבוקר היא כבר שואלת מתי מדליקים",
+        "בחנוכה שעברה הוא היה בן שנתיים"
       ],
       "options": [
         {
-          "id": "kid-1",
-          "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": "אח",
-          "child_name": "רועי",
-          "title": "אמא ואבא, 5 דברים שיעזרו לי כשהתינוק בבית",
-          "topic_id": "new-sibling-jealousy",
-          "structure": "short_list",
-          "mechanism": "practical_utility",
-          "shape": "numbered",
-          "slide2_move": "promise",
-          "awareness_stage": "solution_aware"
-        },
-        {
           "id": "kid-2",
-          "hook_family": "moment",
-          "hook_formula": "child-body-moment",
+          "hook_family": "child_pov",
+          "hook_formula": "child-not-because",
           "code_word": null,
-          "child_name": "הדר",
-          "title": "כשהתינוק אצלך כבד לי בבטן",
-          "topic_id": "new-sibling-jealousy",
-          "structure": "before_after",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
+          "child_name": "",
+          "title": "לא נוגע בנר כדי לעצבן, לא יודע שזה שורף",
+          "structure": "thoughts_answers",
+          "mechanism": "reframe",
+          "shape": "negation",
+          "slide2_move": "other_side",
           "awareness_stage": "problem_aware"
         },
         {
           "id": "kid-3",
-          "hook_family": "child_quote",
-          "hook_formula": "child-question",
+          "hook_family": "moment",
+          "hook_formula": "child-body-moment",
           "code_word": null,
-          "child_name": "אדם",
-          "title": "״למה הוא אצלך?״ אני שואל כל ערב",
-          "topic_id": "new-sibling-jealousy",
-          "structure": "one_day",
-          "mechanism": "honest_curiosity",
-          "shape": "quote",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "problem_aware"
+          "child_name": "",
+          "title": "אמא, בהדלקת הנרות היד שלי זזה לבד אל האש",
+          "structure": "one_minute",
+          "mechanism": "recognition",
+          "shape": "time_place",
+          "slide2_move": "zoom_in",
+          "awareness_stage": "unaware"
         },
         {
           "id": "kid-4",
           "hook_family": "child_pov",
           "hook_formula": "child-letter",
           "code_word": null,
-          "child_name": "ליה",
-          "title": "אמא, אני כבר מנסה להגיד מילה ראשונה",
-          "topic_id": "first-words",
+          "child_name": "",
+          "title": "אמא, השנה בחנוכה אני כבר יודעת איפה הגפרורים: 3 בקשות קטנות",
           "structure": "letter",
           "mechanism": "perspective_shift",
           "shape": "address",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
+          "code_word": null,
+          "child_name": "",
+          "title": "החנוכייה שלך בגובה של היד של בן 3? 4 צעדים לפני הנר הראשון",
+          "structure": "short_list",
+          "mechanism": "practical_utility",
+          "shape": "question",
           "slide2_move": "first_answer",
           "awareness_stage": "solution_aware"
         },
         {
-          "id": "kid-5",
-          "hook_family": "milestone",
-          "hook_formula": "milestone-week",
+          "id": "expert-2",
+          "hook_family": "moment",
+          "hook_formula": "moment-time",
           "code_word": null,
-          "child_name": "אביב",
-          "title": "לפני המילה הראשונה שלי, יום אחד שלי",
-          "topic_id": "first-words",
+          "child_name": "",
+          "title": "17:00, הדלקת נרות, ובת 4 עייפה מהחג קופצת ליד האש",
           "structure": "one_day",
-          "mechanism": "anticipation",
+          "mechanism": "recognition",
           "shape": "time_place",
           "slide2_move": "name_trigger",
-          "awareness_stage": "unaware"
+          "awareness_stage": "problem_aware"
         },
         {
-          "id": "kid-6",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
-          "code_word": "מילים",
-          "child_name": "עלמה",
-          "title": "״תגידי אמא״ כולם אומרים לי את זה כל היום",
-          "topic_id": "first-words",
-          "structure": "thoughts_answers",
-          "mechanism": "recognition",
-          "shape": "quote",
-          "slide2_move": "other_side",
+          "id": "expert-3",
+          "hook_family": "gentle_outcome",
+          "hook_formula": "numbered-small-things",
+          "code_word": null,
+          "child_name": "",
+          "title": "בחנוכה שעברה הוא היה על הידיים, השנה הוא רץ למחבת",
+          "structure": "before_after",
+          "mechanism": "practical_utility",
+          "shape": "numbered",
+          "slide2_move": "contrast",
           "awareness_stage": "problem_aware"
         }
       ],
       "selected": [
-        "kid-1",
-        "kid-6"
+        "kid-2"
       ]
     },
     {
@@ -4248,50 +4229,93 @@
     },
     {
       "date": "2026-12-03",
-      "generated_at": "2026-10-29T19:14:30+00:00",
-      "topic_id": "giving-up",
-      "topic": "מוותר מהר כשמשהו קשה",
-      "topic_ids": [
-        "giving-up",
-        "sorry-on-command"
-      ],
-      "topics": [
-        "מוותר מהר כשמשהו קשה",
-        "קשה לו להגיד סליחה"
-      ],
+      "generated_at": "2026-12-01T20:30:00+02:00",
+      "topic_id": "hanukkah-break-home",
+      "topic": "שבוע חופש בבית בלי גן",
       "hook_families": [
         "child_pov",
-        "milestone",
+        "gentle_outcome",
         "moment",
-        "reframe",
-        "sentences_we_say"
+        "practical_question",
+        "story"
       ],
       "code_words": [],
       "hooks": [
-        "אמא ואבא 5 דברים שיעזרו לי לא לוותר",
-        "17:40 אני זורקת את הפאזל",
-        "אמא, אל תעשי במקומי כשקשה לי",
-        "״תגידי סליחה!״ אני לא מצליחה",
-        "כשמכריחים אני שותק כשמבינים אני מתנצל",
-        "בגיל ארבע אני עוד לומדת סליחה"
+        "אמא, שבוע בבית ובערב אני מתפוצצת על שטויות",
+        "אני לא נתלה עלייך כדי להציק לך אני אבוד בלי הגן",
+        "15:00, עוד מסך ועוד מסך ואני לא זז מהספה",
+        "יום שני של החופש מעיין בת 4 עוד ערה שעתיים אחרי הרגיל",
+        "שבוע בבית ועידו בן 4 כבר מטפס על הקירות",
+        "הלביבות במחבת ואגם בת 3 גוררת כיסא לכיריים?"
       ],
       "slide2_hooks": [
-        "המגדל נפל, שוב",
-        "פאזל של חמישים חלקים",
         "אמא שלי,",
-        "אני רואה איך אתם מסתכלים עליי",
-        "פעם, ״תגיד סליחה!״",
-        "חטפתי את הבובה"
+        "שבוע בבית, רק את ואני",
+        "אין גן, ואני יודע את זה",
+        "החופש הקודם, בלי תוכנית",
+        "מיום ראשון, שבוע בלי גן",
+        "חופש, ומטגנים לביבות"
       ],
       "options": [
         {
-          "id": "kid-1",
+          "id": "kid-2",
           "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
+          "hook_formula": "child-letter",
           "code_word": null,
-          "child_name": "אלון",
-          "title": "אמא ואבא, 5 דברים שיעזרו לי לא לוותר",
-          "topic_id": "giving-up",
+          "child_name": "שקד",
+          "title": "אמא, שבוע בבית, ובערב אני מתפוצצת על שטויות",
+          "structure": "letter",
+          "mechanism": "perspective_shift",
+          "shape": "address",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "kid-3",
+          "hook_family": "child_pov",
+          "hook_formula": "child-not-because",
+          "code_word": null,
+          "child_name": "נדב",
+          "title": "אני לא נתלה עלייך כדי להציק, אני אבוד בלי הגן",
+          "structure": "thoughts_answers",
+          "mechanism": "reframe",
+          "shape": "negation",
+          "slide2_move": "other_side",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-5",
+          "hook_family": "moment",
+          "hook_formula": "moment-time",
+          "code_word": null,
+          "child_name": "אופק",
+          "title": "15:00, עוד מסך ועוד מסך, ואני לא זז מהספה",
+          "structure": "one_day",
+          "mechanism": "recognition",
+          "shape": "time_place",
+          "slide2_move": "zoom_in",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "story",
+          "hook_formula": "story-unresolved",
+          "code_word": null,
+          "child_name": "מעיין",
+          "title": "יום שני של החופש, ומעיין בת 4 עוד ערה שעתיים אחרי הרגיל",
+          "structure": "before_after",
+          "mechanism": "narrative_tension",
+          "shape": "story_open",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-2",
+          "hook_family": "gentle_outcome",
+          "hook_formula": "numbered-small-things",
+          "code_word": null,
+          "child_name": "עידו",
+          "title": "שבוע בבית, ועידו בן 4 כבר מטפס על הקירות",
           "structure": "short_list",
           "mechanism": "practical_utility",
           "shape": "numbered",
@@ -4299,79 +4323,21 @@
           "awareness_stage": "solution_aware"
         },
         {
-          "id": "kid-2",
-          "hook_family": "moment",
-          "hook_formula": "moment-time",
+          "id": "expert-3",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
           "code_word": null,
-          "child_name": "טליה",
-          "title": "17:40, אני זורקת את הפאזל",
-          "topic_id": "giving-up",
+          "child_name": "אגם",
+          "title": "הלביבות במחבת, ואגם בת 3 גוררת כיסא לכיריים",
           "structure": "one_minute",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-3",
-          "hook_family": "child_pov",
-          "hook_formula": "child-dont",
-          "code_word": null,
-          "child_name": "תומר",
-          "title": "אמא, אל תעשי במקומי כשקשה לי",
-          "topic_id": "giving-up",
-          "structure": "letter",
-          "mechanism": "perspective_shift",
-          "shape": "command",
-          "slide2_move": "first_answer",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-4",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
-          "code_word": null,
-          "child_name": "שקד",
-          "title": "״תגידי סליחה!״ אני לא מצליחה",
-          "topic_id": "sorry-on-command",
-          "structure": "thoughts_answers",
-          "mechanism": "reframe",
-          "shape": "quote",
-          "slide2_move": "other_side",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-5",
-          "hook_family": "reframe",
-          "hook_formula": "two-faces",
-          "code_word": null,
-          "child_name": "אופק",
-          "title": "כשמכריחים אני שותק, כשמבינים אני מתנצל",
-          "topic_id": "sorry-on-command",
-          "structure": "before_after",
           "mechanism": "honest_curiosity",
-          "shape": "contrast_pair",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-6",
-          "hook_family": "milestone",
-          "hook_formula": "milestone-week",
-          "code_word": null,
-          "child_name": "הילה",
-          "title": "בגיל ארבע אני עוד לומדת סליחה",
-          "topic_id": "sorry-on-command",
-          "structure": "one_day",
-          "mechanism": "anticipation",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
+          "shape": "question",
+          "slide2_move": "first_answer",
           "awareness_stage": "solution_aware"
         }
       ],
       "selected": [
-        "kid-1",
-        "kid-4"
+        "kid-3"
       ]
     },
     {
@@ -4631,130 +4597,115 @@
     },
     {
       "date": "2026-12-06",
-      "generated_at": "2026-10-29T19:24:40+00:00",
-      "topic_id": "pacifier-weaning",
-      "topic": "פרידה מהמוצץ",
-      "topic_ids": [
-        "pacifier-weaning",
-        "birthday-expectations"
-      ],
-      "topics": [
-        "פרידה מהמוצץ",
-        "יום הולדת שלא הולך לפי התוכנית"
-      ],
+      "generated_at": "2026-12-01T17:30:00+02:00",
+      "topic_id": "first-gan-party",
+      "topic": "המסיבה הראשונה בגן מול ההורים",
       "hook_families": [
         "child_pov",
+        "child_quote",
         "moment",
-        "reframe",
-        "sentences_we_say",
-        "story"
+        "objection",
+        "practical_question"
       ],
       "code_words": [],
       "hooks": [
-        "אמא ואבא, להיפרד מהמוצץ אני צריכה 5 דברים",
-        "יש לי סוד על המוצץ בשתיים בלילה",
-        "בלילה אני לא נרדמת בלי מוצץ, ומשפט אחד עוזר לי",
-        "אמא, ״זה לא נורא״ כשהעוגה שלי נופלת",
-        "16:45 אף אחד לא בא ואני מתפרקת",
-        "אמא ואבא, בדמיון: יום מושלם באמת: העוגה נשברת"
+        "אמא, רציתי להגיד לך שאני מפחד להיתקע",
+        "״ואם אשכח את השיר מול כולם?״ אני שואלת כל ערב",
+        "אמא ואבא הבטן שלי מתכווצת לפני הבמה בגן",
+        "10:15, הקהל מסתכל ואלון קופא על הבמה",
+        "איך מכינים בת 4 שנבהלת מהקהל למסיבה בגן?",
+        "״ואם הוא יבכה מול ההורים?״ במסיבת חנוכה"
       ],
       "slide2_hooks": [
-        "אני יודעת שהגיע הזמן",
-        "ביום כבר אין לי מוצץ",
-        "פעם המוצץ היה כל הזמן",
-        "העוגה שלי על הרצפה",
-        "היום יום ההולדת שלי!",
-        "אמא ואבא שלי,"
+        "אמא שלי,",
+        "אני רואה איך את מסתכלת עליי",
+        "השבוע יש מסיבת חנוכה בגן",
+        "אלון בן 4 עומד בשורה",
+        "בוקר רגיל, בלי נאום",
+        "במסיבת ראש השנה, הוא בכה"
       ],
       "options": [
         {
-          "id": "kid-1",
-          "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": null,
-          "child_name": "רוני",
-          "title": "אמא ואבא, להיפרד מהמוצץ אני צריכה 5 דברים",
-          "topic_id": "pacifier-weaning",
-          "structure": "short_list",
-          "mechanism": "practical_utility",
-          "shape": "numbered",
-          "slide2_move": "first_answer",
-          "awareness_stage": "solution_aware"
-        },
-        {
           "id": "kid-2",
           "hook_family": "child_pov",
-          "hook_formula": "child-secret",
+          "hook_formula": "child-letter",
           "code_word": null,
-          "child_name": "עומר",
-          "title": "יש לי סוד על המוצץ בשתיים בלילה",
-          "topic_id": "pacifier-weaning",
-          "structure": "one_minute",
-          "mechanism": "honest_curiosity",
-          "shape": "secret",
-          "slide2_move": "zoom_in",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-3",
-          "hook_family": "story",
-          "hook_formula": "one-sentence-changes",
-          "code_word": null,
-          "child_name": "אלמה",
-          "title": "אני לא נרדמת בלי מוצץ, ומשפט אחד עוזר לי",
-          "topic_id": "pacifier-weaning",
-          "structure": "before_after",
-          "mechanism": "narrative_tension",
-          "shape": "story_open",
+          "child_name": "נדב",
+          "title": "אמא, רציתי להגיד לך שאני מפחד להיתקע על הבמה",
+          "structure": "letter",
+          "mechanism": "perspective_shift",
+          "shape": "address",
           "slide2_move": "scene_restart",
           "awareness_stage": "problem_aware"
         },
         {
-          "id": "kid-4",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
+          "id": "kid-3",
+          "hook_family": "child_quote",
+          "hook_formula": "child-question",
           "code_word": null,
-          "child_name": "יואב",
-          "title": "אמא, ״זה לא נורא״ כשהעוגה שלי נופלת",
-          "topic_id": "birthday-expectations",
+          "child_name": "אגם",
+          "title": "״ואם אשכח את השיר מול כולם?״ מה עוזר לי כשכל העיניים עליי",
           "structure": "thoughts_answers",
-          "mechanism": "reframe",
+          "mechanism": "honest_curiosity",
           "shape": "quote",
-          "slide2_move": "other_side",
+          "slide2_move": "zoom_in",
           "awareness_stage": "problem_aware"
         },
         {
-          "id": "kid-5",
+          "id": "kid-4",
+          "hook_family": "child_pov",
+          "hook_formula": "child-numbered-ask",
+          "code_word": null,
+          "child_name": "שירה",
+          "title": "אמא ואבא, הבטן שלי מתכווצת לפני הבמה: 4 דברים שיעזרו לי",
+          "structure": "short_list",
+          "mechanism": "practical_utility",
+          "shape": "numbered",
+          "slide2_move": "promise",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-1",
           "hook_family": "moment",
           "hook_formula": "moment-time",
           "code_word": null,
-          "child_name": "מיכל",
-          "title": "16:45, אף אחד לא בא ואני מתפרקת",
-          "topic_id": "birthday-expectations",
-          "structure": "one_day",
+          "child_name": "אלון",
+          "title": "הקהל מסתכל, ואלון קופא על הבמה: מה עושים בדקה הזאת",
+          "structure": "one_minute",
           "mechanism": "recognition",
           "shape": "time_place",
-          "slide2_move": "name_trigger",
+          "slide2_move": "zoom_in",
           "awareness_stage": "problem_aware"
         },
         {
-          "id": "kid-6",
-          "hook_family": "reframe",
-          "hook_formula": "two-faces",
+          "id": "expert-2",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
           "code_word": null,
-          "child_name": "ליאור",
-          "title": "בדמיון יום מושלם, באמת העוגה נשברת",
-          "topic_id": "birthday-expectations",
-          "structure": "letter",
-          "mechanism": "honest_curiosity",
-          "shape": "contrast_pair",
-          "slide2_move": "contrast",
+          "child_name": "טליה",
+          "title": "איך מכינים בת 4 שנבהלת מהקהל למסיבת חנוכה בגן? יום המסיבה שעה אחרי שעה",
+          "structure": "one_day",
+          "mechanism": "practical_utility",
+          "shape": "question",
+          "slide2_move": "first_answer",
           "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-3",
+          "hook_family": "objection",
+          "hook_formula": "parent-worry-quote",
+          "code_word": null,
+          "child_name": "רועי",
+          "title": "״ואם הוא יבכה מול ההורים?״ מה עזר לרועי מהמסיבה הקודמת",
+          "structure": "before_after",
+          "mechanism": "reassurance",
+          "shape": "quote",
+          "slide2_move": "other_side",
+          "awareness_stage": "problem_aware"
         }
       ],
       "selected": [
-        "kid-5",
-        "kid-1"
+        "kid-3"
       ]
     },
     {
@@ -4885,6 +4836,120 @@
       "selected": []
     },
     {
+      "date": "2026-12-08",
+      "generated_at": "2026-12-01T17:45:00+02:00",
+      "topic_id": "big-kid-bed",
+      "topic": "עוברים ממיטת תינוק למיטה של גדולים",
+      "hook_families": [
+        "child_pov",
+        "child_quote",
+        "milestone",
+        "objection",
+        "reframe"
+      ],
+      "code_words": [],
+      "hooks": [
+        "אמא ואבא בלילה אני יורד ומסתובב בבית",
+        "״למה נבהלת, אמא?״ רק טיפסתי על המעקה",
+        "אמא ואבא, בחושך המיטה ענקית ואני בודק שאתם פה",
+        "היא יוצאת מהמיטה גם 20 פעמים בערב? תפסיקו לדבר",
+        "הלילה הראשון שלו בלי סורגים מתחיל כבר בבוקר",
+        "״ואם היא תיפול מהמיטה החדשה?״ בלי סורגים בכלל"
+      ],
+      "slide2_hooks": [
+        "יש לי מיטה חדשה בחדר",
+        "פעם ישנתי עם סורגים",
+        "אמא ואבא שלי,",
+        "ליה בת 3 עברה למיטה חדשה",
+        "מספרים לו מה יקרה היום",
+        "רגל על המעקה, ועוד רגל"
+      ],
+      "options": [
+        {
+          "id": "kid-1",
+          "hook_family": "child_pov",
+          "hook_formula": "child-numbered-ask",
+          "code_word": null,
+          "child_name": "עידו",
+          "title": "אמא ואבא, בלילה אני יורד מהמיטה ומסתובב: 4 דברים שיעזרו לי",
+          "structure": "short_list",
+          "mechanism": "practical_utility",
+          "shape": "numbered",
+          "slide2_move": "promise",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "kid-2",
+          "hook_family": "child_quote",
+          "hook_formula": "child-question",
+          "code_word": null,
+          "child_name": "מעיין",
+          "title": "״למה נבהלת, אמא?״ רק טיפסתי על המעקה",
+          "structure": "before_after",
+          "mechanism": "honest_curiosity",
+          "shape": "quote",
+          "slide2_move": "zoom_in",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-3",
+          "hook_family": "child_pov",
+          "hook_formula": "child-letter",
+          "code_word": null,
+          "child_name": "תומר",
+          "title": "אמא ואבא, בחושך המיטה ענקית ואני בודק שאתם פה",
+          "structure": "letter",
+          "mechanism": "perspective_shift",
+          "shape": "address",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "reframe",
+          "hook_formula": "stop-one-thing",
+          "code_word": null,
+          "child_name": "ליה",
+          "title": "היא יוצאת מהמיטה גם 20 פעמים בערב? תפסיקו לדבר",
+          "structure": "one_minute",
+          "mechanism": "reframe",
+          "shape": "command",
+          "slide2_move": "contrast",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-2",
+          "hook_family": "milestone",
+          "hook_formula": "milestone-week",
+          "code_word": null,
+          "child_name": "אופק",
+          "title": "הלילה הראשון שלו בלי סורגים מתחיל כבר בבוקר",
+          "structure": "one_day",
+          "mechanism": "anticipation",
+          "shape": "time_place",
+          "slide2_move": "name_trigger",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-3",
+          "hook_family": "objection",
+          "hook_formula": "parent-worry-quote",
+          "code_word": null,
+          "child_name": "הדר",
+          "title": "״ואם היא תיפול מהמיטה החדשה?״ מה בודקים בחדר לפני הלילה",
+          "structure": "before_after",
+          "mechanism": "reassurance",
+          "shape": "quote",
+          "slide2_move": "other_side",
+          "awareness_stage": "problem_aware"
+        }
+      ],
+      "selected": [
+        "expert-3",
+        "kid-3"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "generated_at": "2026-10-31T04:08:01+00:00",
       "topic_id": "birthday-at-gan",
@@ -5011,6 +5076,119 @@
         }
       ],
       "selected": []
+    },
+    {
+      "date": "2026-12-10",
+      "generated_at": "2026-12-01T17:30:00+02:00",
+      "topic_id": "first-thunderstorm",
+      "topic": "הסערה הראשונה שהם שומעים באמת",
+      "hook_families": [
+        "child_pov",
+        "moment",
+        "objection",
+        "practical_question",
+        "reframe"
+      ],
+      "code_words": [],
+      "hooks": [
+        "אמא ואבא כל בום נשמע לי כאילו הבית נשבר",
+        "אמא רציתי להגיד לך שהלב שלי עוד דופק",
+        "ברק לבן בחלון והבטן שלי כבר מחכה לבום",
+        "הסיבה האמיתית שבת 4 רועדת בכל רעם",
+        "איך מסבירים לבת 4 מה זה רעם לפני הבום הראשון?",
+        "״ומה אם רעם יעיר אותו בלילה, לבד?״"
+      ],
+      "slide2_hooks": [
+        "הלילה היה בום ענק",
+        "אמא שלי,",
+        "ברק לבן בחלון",
+        "רעם ראשון ונועה מתחת לשמיכה",
+        "מדברים על זה לפני",
+        "באמצע הלילה, ברק בחלון"
+      ],
+      "options": [
+        {
+          "id": "kid-1",
+          "hook_family": "child_pov",
+          "hook_formula": "child-numbered-ask",
+          "code_word": null,
+          "child_name": "עידו",
+          "title": "אמא ואבא, כל בום נשמע לי כאילו הבית נשבר",
+          "structure": "short_list",
+          "mechanism": "practical_utility",
+          "shape": "numbered",
+          "slide2_move": "promise",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "kid-2",
+          "hook_family": "child_pov",
+          "hook_formula": "child-letter",
+          "code_word": null,
+          "child_name": "שירה",
+          "title": "אמא, רציתי להגיד לך שהלב שלי עוד דופק מהרעם",
+          "structure": "letter",
+          "mechanism": "perspective_shift",
+          "shape": "address",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-3",
+          "hook_family": "moment",
+          "hook_formula": "child-body-moment",
+          "code_word": null,
+          "child_name": "אורי",
+          "title": "ברק בחלון, והבטן שלי כבר מחכה לבום",
+          "structure": "one_minute",
+          "mechanism": "recognition",
+          "shape": "time_place",
+          "slide2_move": "zoom_in",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "reframe",
+          "hook_formula": "real-reason",
+          "code_word": null,
+          "child_name": "נועה",
+          "title": "הסיבה האמיתית שבת 4 רועדת בכל רעם",
+          "structure": "before_after",
+          "mechanism": "reframe",
+          "shape": "statement",
+          "slide2_move": "first_answer",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-2",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
+          "code_word": null,
+          "child_name": "מאיה",
+          "title": "איך מסבירים לבת 4 מה זה רעם לפני הבום הראשון",
+          "structure": "one_day",
+          "mechanism": "practical_utility",
+          "shape": "question",
+          "slide2_move": "first_answer",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-3",
+          "hook_family": "objection",
+          "hook_formula": "parent-worry-quote",
+          "code_word": null,
+          "child_name": "איתן",
+          "title": "״ומה אם רעם יעיר אותו בלילה, לבד?״ הדקה הראשונה שלו",
+          "structure": "one_minute",
+          "mechanism": "honest_curiosity",
+          "shape": "quote",
+          "slide2_move": "other_side",
+          "awareness_stage": "problem_aware"
+        }
+      ],
+      "selected": [
+        "kid-1"
+      ]
     },
     {
       "date": "2026-12-11",
@@ -5142,195 +5320,154 @@
     },
     {
       "date": "2026-12-13",
-      "generated_at": "2026-10-31T04:08:01+00:00",
-      "topic_id": "birthday-countdown",
-      "topic": "סופר את הימים עד יום ההולדת",
-      "topic_ids": [
-        "birthday-countdown",
-        "sharing-toys"
-      ],
-      "topics": [
-        "סופר את הימים עד יום ההולדת",
-        "לא רוצה לתת לאף אחד את הצעצוע"
-      ],
+      "generated_at": "2026-12-01T17:30:00+02:00",
+      "topic_id": "back-after-break",
+      "topic": "חוזרים לגן אחרי החופש",
       "hook_families": [
         "child_pov",
-        "milestone",
-        "reframe",
-        "sentences_we_say",
-        "story"
+        "gentle_outcome",
+        "moment",
+        "parent_identity",
+        "reframe"
       ],
-      "code_words": [
-        "הולדת",
-        "לשתף"
-      ],
+      "code_words": [],
       "hooks": [
-        "״עוד 6 ימים״, אתם אומרים לי. כמה זה בכלל?",
-        "אמא, רציתי להגיד לך על הימים עד ההולדת",
-        "השבוע שלפני יום ההולדת שלי היה פעם אחר",
-        "בגן אני מחלקת הכול בבית אני מחביאה את הדובי שלי",
-        "אמא ואבא, אל תגידו ״תן לו״ 4 דברים שיעזרו לי",
-        "גינה רגילה, ואני לא נותנת את הדלי. מה שעזר היה קטן"
+        "אני לא בוכה כי רע לי בגן שכחתי איך נפרדים",
+        "07:40 ואני שוכב על הרצפה בכניסה",
+        "אמא ואבא אל תשאלו אם בא לי כי אני אגיד לא",
+        "שבוע בבית ומחר בבוקר הבכי בשער חוזר?",
+        "תפסיקי לחזור לחיבוק אחרון פרידה שנייה בשבילו",
+        "לאמא של ילדה שבוכה בשער כבר בוקר שלישי"
       ],
       "slide2_hooks": [
-        "אני רואה איך אתם מסתכלים עליי",
-        "אמא שלי,",
-        "פעם שאלתי כל דקה",
-        "הדובי נכנס לתיק",
-        "אני לא רע, אני לומד",
-        "הדלי הכתום שלי"
+        "הבוקר הראשון אחרי חנוכה",
+        "שבוע ישנתי עד מאוחר",
+        "אמא ואבא שלי,",
+        "שבוע בבית, וחוזרים לגן",
+        "כולנו חוזרות להציץ",
+        "שלושה בקרים של בכי בשער"
       ],
       "options": [
         {
           "id": "kid-1",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
-          "code_word": "הולדת",
-          "child_name": "עידו",
-          "title": "״עוד 6 ימים״ ואני לא יודע כמה זה",
-          "topic_id": "birthday-countdown",
+          "hook_family": "child_pov",
+          "hook_formula": "child-not-because",
+          "code_word": null,
+          "child_name": "תמר",
+          "title": "אני לא בוכה כי רע לי בגן, שכחתי איך נפרדים",
           "structure": "thoughts_answers",
-          "mechanism": "recognition",
-          "shape": "quote",
+          "mechanism": "perspective_shift",
+          "shape": "negation",
           "slide2_move": "other_side",
           "awareness_stage": "problem_aware"
         },
         {
           "id": "kid-2",
-          "hook_family": "child_pov",
-          "hook_formula": "child-letter",
-          "code_word": "הולדת",
-          "child_name": "שירה",
-          "title": "מכתב לאמא על הימים עד ההולדת",
-          "topic_id": "birthday-countdown",
-          "structure": "letter",
-          "mechanism": "perspective_shift",
-          "shape": "address",
-          "slide2_move": "first_answer",
-          "awareness_stage": "solution_aware"
-        },
-        {
-          "id": "kid-3",
-          "hook_family": "milestone",
-          "hook_formula": "milestone-week",
-          "code_word": "הולדת",
-          "child_name": "אורי",
-          "title": "השבוע שלפני יום ההולדת היה פעם אחר",
-          "topic_id": "birthday-countdown",
-          "structure": "before_after",
-          "mechanism": "anticipation",
+          "hook_family": "moment",
+          "hook_formula": "moment-time",
+          "code_word": null,
+          "child_name": "עומר",
+          "title": "07:40, ואני שוכב על הרצפה בכניסה",
+          "structure": "one_day",
+          "mechanism": "recognition",
           "shape": "time_place",
           "slide2_move": "name_trigger",
           "awareness_stage": "problem_aware"
         },
         {
-          "id": "kid-4",
-          "hook_family": "reframe",
-          "hook_formula": "two-faces",
-          "code_word": "לשתף",
-          "child_name": "נטע",
-          "title": "בגן אני מחלקת הכול, בבית אני מחביאה",
-          "topic_id": "sharing-toys",
-          "structure": "one_day",
-          "mechanism": "honest_curiosity",
-          "shape": "contrast_pair",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "unaware"
-        },
-        {
-          "id": "kid-5",
+          "id": "kid-3",
           "hook_family": "child_pov",
           "hook_formula": "child-dont",
-          "code_word": "לשתף",
-          "child_name": "גיא",
-          "title": "אל תגידו ״תן לו״, 4 דברים שיעזרו לי",
-          "topic_id": "sharing-toys",
+          "code_word": null,
+          "child_name": "ליה",
+          "title": "אמא ואבא, אל תשאלו אם בא לי, כי אני אגיד לא",
+          "structure": "letter",
+          "mechanism": "honest_curiosity",
+          "shape": "command",
+          "slide2_move": "first_answer",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "gentle_outcome",
+          "hook_formula": "numbered-small-things",
+          "code_word": null,
+          "child_name": "נדב",
+          "title": "שבוע בבית, ומחר הבכי בשער חוזר? 4 דברים קטנים לערב שלפני",
           "structure": "short_list",
-          "mechanism": "perspective_shift",
+          "mechanism": "practical_utility",
+          "shape": "numbered",
+          "slide2_move": "promise",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-2",
+          "hook_family": "reframe",
+          "hook_formula": "stop-one-thing",
+          "code_word": null,
+          "child_name": "יונתן",
+          "title": "תפסיקי לחזור לחיבוק אחרון: פרידה שנייה בשבילו",
+          "structure": "one_minute",
+          "mechanism": "reframe",
           "shape": "command",
           "slide2_move": "first_answer",
           "awareness_stage": "problem_aware"
         },
         {
-          "id": "kid-6",
-          "hook_family": "story",
-          "hook_formula": "story-unresolved",
-          "code_word": "לשתף",
-          "child_name": "אגם",
-          "title": "דקה אחת בגינה עם הדלי הכתום",
-          "topic_id": "sharing-toys",
-          "structure": "one_minute",
-          "mechanism": "narrative_tension",
-          "shape": "story_open",
-          "slide2_move": "scene_restart",
-          "awareness_stage": "solution_aware"
+          "id": "expert-3",
+          "hook_family": "parent_identity",
+          "hook_formula": "parent-identity",
+          "code_word": null,
+          "child_name": "עלמה",
+          "title": "לאמא של ילדה שבוכה בשער כבר בוקר שלישי",
+          "structure": "before_after",
+          "mechanism": "identity_filter",
+          "shape": "identity_label",
+          "slide2_move": "zoom_in",
+          "awareness_stage": "problem_aware"
         }
       ],
-      "selected": []
+      "selected": [
+        "kid-1"
+      ]
     },
     {
       "date": "2026-12-15",
-      "generated_at": "2026-10-31T04:07:54+00:00",
-      "topic_id": "new-sibling-jealousy",
-      "topic": "מקנא בתינוק החדש",
-      "topic_ids": [
-        "new-sibling-jealousy",
-        "first-words"
-      ],
-      "topics": [
-        "מקנא בתינוק החדש",
-        "המילים הראשונות"
-      ],
+      "generated_at": "2026-12-01T17:15:00+02:00",
+      "topic_id": "first-haircut",
+      "topic": "התספורת הראשונה",
       "hook_families": [
         "child_pov",
-        "milestone",
+        "gentle_outcome",
         "moment",
-        "reframe",
-        "sentences_we_say"
+        "practical_question",
+        "surprising_statement"
       ],
-      "code_words": [
-        "אח",
-        "מילים"
-      ],
+      "code_words": [],
       "hooks": [
-        "17:40 אמא מרימה אותו ואני נהיה שקוף",
-        "אמא ואבא, אני אוהבת אותו, אבל קשה לי איתו",
-        "איתך לבד אני מלאך כשהוא בחדר אני הר געש",
-        "אמא ואבא, 5 דברים שיעזרו לי להגיד מילים",
-        "״מה אומרים?״ שואלים אותי כל יום ואני רק מקשיב",
-        "פעם רק הצבעתי ואז אמרתי ״כדור״"
+        "אמא מחר מספריים ליד הראש שלי",
+        "16:00 בכיסא הגבוה משהו מזמזם ליד האוזן שלי",
+        "אמא, אני לא מתפתלת כדי לעצבן אותך השערות עוקצות לי",
+        "מספריים ליד הראש של בן 3 שלא יושב רגע?",
+        "פעם ראשונה במספרה יד זרה על הראש שלו איך מכינים אותו?",
+        "מה שלא מספרים לך רעש, אורות וריחות יכולים להלחיץ בת 3"
       ],
       "slide2_hooks": [
-        "התינוק ישן, ואת איתי",
-        "אמא ואבא שלי,",
-        "אנחנו רק אני ואת",
-        "אני מקשיבה, גם כשאני שותקת",
-        "אני רואה איך את מסתכלת",
-        "פעם רק הצבעתי"
+        "אמא שלי,",
+        "שמים עליי סינר גדול",
+        "את מחייכת אליי במראה",
+        "יש ילדים שקשה להם בכיסא",
+        "מספרים לו מה יקרה היום",
+        "במספרה הראשונה טליה בכתה כבר בדלת"
       ],
       "options": [
         {
           "id": "kid-1",
-          "hook_family": "moment",
-          "hook_formula": "moment-time",
-          "code_word": "אח",
-          "child_name": "אורי",
-          "title": "אמא, 17:40 ואני נהיה שקוף",
-          "topic_id": "new-sibling-jealousy",
-          "structure": "one_day",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-2",
           "hook_family": "child_pov",
           "hook_formula": "child-letter",
-          "code_word": "אח",
-          "child_name": "תמר",
-          "title": "אמא ואבא, אני אוהבת אותו אבל קשה לי",
-          "topic_id": "new-sibling-jealousy",
+          "code_word": null,
+          "child_name": "מאיה",
+          "title": "אמא, מחר מספריים ליד הראש שלי",
           "structure": "letter",
           "mechanism": "perspective_shift",
           "shape": "address",
@@ -5338,27 +5475,38 @@
           "awareness_stage": "problem_aware"
         },
         {
-          "id": "kid-3",
-          "hook_family": "reframe",
-          "hook_formula": "two-faces",
-          "code_word": "אח",
-          "child_name": "יונתן",
-          "title": "איתך לבד אני מלאך, כשהוא בחדר אני הר געש",
-          "topic_id": "new-sibling-jealousy",
+          "id": "kid-2",
+          "hook_family": "moment",
+          "hook_formula": "moment-time",
+          "code_word": null,
+          "child_name": "עידו",
+          "title": "16:00, משהו מזמזם ליד האוזן שלי",
           "structure": "one_minute",
-          "mechanism": "honest_curiosity",
-          "shape": "contrast_pair",
-          "slide2_move": "other_side",
+          "mechanism": "recognition",
+          "shape": "time_place",
+          "slide2_move": "zoom_in",
           "awareness_stage": "problem_aware"
         },
         {
-          "id": "kid-4",
+          "id": "kid-3",
           "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": "מילים",
-          "child_name": "מאיה",
-          "title": "אמא ואבא, 5 דברים שיעזרו לי להגיד מילים",
-          "topic_id": "first-words",
+          "hook_formula": "child-not-because",
+          "code_word": null,
+          "child_name": "נטע",
+          "title": "אני לא מתפתלת כדי לעצבן, השערות עוקצות לי",
+          "structure": "thoughts_answers",
+          "mechanism": "reframe",
+          "shape": "negation",
+          "slide2_move": "other_side",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "gentle_outcome",
+          "hook_formula": "numbered-small-things",
+          "code_word": null,
+          "child_name": "יואב",
+          "title": "מספריים ליד הראש של בן 3 שלא יושב רגע?",
           "structure": "short_list",
           "mechanism": "practical_utility",
           "shape": "numbered",
@@ -5366,99 +5514,125 @@
           "awareness_stage": "solution_aware"
         },
         {
-          "id": "kid-5",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
-          "code_word": "מילים",
-          "child_name": "עידו",
-          "title": "״מה אומרים?״ שואלים אותי כל יום ואני רק מקשיב",
-          "topic_id": "first-words",
-          "structure": "thoughts_answers",
-          "mechanism": "reframe",
-          "shape": "quote",
-          "slide2_move": "other_side",
-          "awareness_stage": "problem_aware"
+          "id": "expert-2",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
+          "code_word": null,
+          "child_name": "אופק",
+          "title": "פעם ראשונה במספרה, יד זרה על הראש שלו",
+          "structure": "one_day",
+          "mechanism": "honest_curiosity",
+          "shape": "question",
+          "slide2_move": "first_answer",
+          "awareness_stage": "solution_aware"
         },
         {
-          "id": "kid-6",
-          "hook_family": "milestone",
-          "hook_formula": "milestone-week",
-          "code_word": "מילים",
-          "child_name": "שירה",
-          "title": "פעם רק הצבעתי, ואז אמרתי ״כדור״",
-          "topic_id": "first-words",
+          "id": "expert-3",
+          "hook_family": "surprising_statement",
+          "hook_formula": "nobody-tells",
+          "code_word": null,
+          "child_name": "טליה",
+          "title": "מה שלא מספרים לך על המספרה בעיניים של בת 3",
           "structure": "before_after",
-          "mechanism": "anticipation",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
-          "awareness_stage": "unaware"
+          "mechanism": "honest_curiosity",
+          "shape": "secret",
+          "slide2_move": "first_answer",
+          "awareness_stage": "problem_aware"
         }
       ],
-      "selected": []
+      "selected": [
+        "expert-3"
+      ]
     },
     {
       "date": "2026-12-17",
-      "generated_at": "2026-10-31T04:08:02+00:00",
-      "topic_id": "potty-start",
-      "topic": "מתחילים להיפרד מהטיטול",
-      "topic_ids": [
-        "potty-start",
-        "first-grade-mornings"
-      ],
-      "topics": [
-        "מתחילים להיפרד מהטיטול",
-        "בוקר לחוץ לפני בית הספר"
-      ],
+      "generated_at": "2026-12-01T17:15:00+02:00",
+      "topic_id": "new-babysitter",
+      "topic": "ערב ראשון עם בייביסיטר",
       "hook_families": [
         "child_pov",
-        "child_quote",
-        "milestone",
-        "reframe",
+        "gentle_outcome",
+        "moment",
+        "practical_question",
         "sentences_we_say"
       ],
-      "code_words": [
-        "טיטול",
-        "כיתה"
-      ],
+      "code_words": [],
       "hooks": [
-        "״תשב כבר״ אני שומע כל יום ויש משפט שעוזר לי",
-        "אמא, 4 דברים שאני צריכה ממך לפני הסיר הראשון",
-        "אמא ואבא, השבוע הראשון בלי טיטול יום אחד שלי",
-        "אמא, רציתי להגיד לך משהו על הבקרים",
-        "״למה אתם מסתכלים כל הזמן בשעון?״ אני לא עושה דווקא",
-        "אמא, בגן הבוקר היה רגוע. בכיתה א׳ אני נתקעת"
+        "אמא, הערב אני נשארת עם מישהי שאני לא מכירה",
+        "אל תצאו בשקט אני מרים את הראש מהלגו, ואתם לא פה",
+        "20:00, הדלת נסגרת ואני לא יודעת מתי את חוזרת",
+        "״אני תכף חוזרת״ ובן 3 מחכה בדלת ולא יודע עד מתי",
+        "בת 3, בייביסיטר שהיא לא מכירה ו״אל תלכי״ בדלת?",
+        "בייביסיטר חדשה ושעת השינה בלעדיכם איך מכינים בן 4?"
       ],
       "slide2_hooks": [
-        "הסיר כבר שלושה ימים בבית",
-        "אני כבר מתחילה, אמא",
-        "אני קם עם תחתונים יבשים",
         "אמא שלי,",
-        "אני רואה איך אתם מסתכלים בשעון",
-        "פעם בגן קמנו לאט"
+        "אתם מחכים שאשחק ואז יוצאים",
+        "ערב אחד, פתאום מישהי אחרת",
+        "הבייביסיטר בפנים, התיק ביד",
+        "ערב ראשון עם מישהי חדשה",
+        "מספרים לו כבר בבוקר"
       ],
       "options": [
         {
           "id": "kid-1",
+          "hook_family": "child_pov",
+          "hook_formula": "child-letter",
+          "code_word": null,
+          "child_name": "שירה",
+          "title": "אמא, הערב אני נשארת עם מישהי שאני לא מכירה",
+          "structure": "letter",
+          "mechanism": "perspective_shift",
+          "shape": "address",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-2",
+          "hook_family": "child_pov",
+          "hook_formula": "child-dont",
+          "code_word": null,
+          "child_name": "איתן",
+          "title": "אל תצאו בשקט, אני מרים את הראש מהלגו ואתם לא פה",
+          "structure": "thoughts_answers",
+          "mechanism": "honest_curiosity",
+          "shape": "command",
+          "slide2_move": "other_side",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "kid-3",
+          "hook_family": "moment",
+          "hook_formula": "moment-time",
+          "code_word": null,
+          "child_name": "ליה",
+          "title": "20:00, הדלת נסגרת ואני לא יודעת מתי את חוזרת",
+          "structure": "before_after",
+          "mechanism": "recognition",
+          "shape": "time_place",
+          "slide2_move": "zoom_in",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-1",
           "hook_family": "sentences_we_say",
           "hook_formula": "sentence-we-all-say",
-          "code_word": "טיטול",
-          "child_name": "רון",
-          "title": "״תשב כבר״ אני שומע כל יום, ויש משפט שעוזר לי",
-          "topic_id": "potty-start",
+          "code_word": null,
+          "child_name": "נדב",
+          "title": "״אני תכף חוזרת״, ובן 3 מחכה בדלת ולא יודע עד מתי",
           "structure": "one_minute",
           "mechanism": "reframe",
           "shape": "quote",
           "slide2_move": "contrast",
-          "awareness_stage": "problem_aware"
+          "awareness_stage": "solution_aware"
         },
         {
-          "id": "kid-2",
-          "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": "טיטול",
-          "child_name": "ליה",
-          "title": "אמא, 4 דברים שאני צריכה ממך לפני הסיר הראשון",
-          "topic_id": "potty-start",
+          "id": "expert-2",
+          "hook_family": "gentle_outcome",
+          "hook_formula": "numbered-small-things",
+          "code_word": null,
+          "child_name": "הדר",
+          "title": "בת 3, בייביסיטר שהיא לא מכירה, ו״אל תלכי״ בדלת?",
           "structure": "short_list",
           "mechanism": "practical_utility",
           "shape": "numbered",
@@ -5466,494 +5640,172 @@
           "awareness_stage": "solution_aware"
         },
         {
-          "id": "kid-3",
-          "hook_family": "milestone",
-          "hook_formula": "milestone-week",
-          "code_word": "טיטול",
-          "child_name": "איתן",
-          "title": "אמא ואבא, השבוע הראשון בלי טיטול: יום אחד שלי",
-          "topic_id": "potty-start",
+          "id": "expert-3",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
+          "code_word": null,
+          "child_name": "אורי",
+          "title": "בייביסיטר חדשה ושעת השינה בלעדיכם, איך מכינים בן 4?",
           "structure": "one_day",
-          "mechanism": "anticipation",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-4",
-          "hook_family": "child_pov",
-          "hook_formula": "child-letter",
-          "code_word": "כיתה",
-          "child_name": "עלמה",
-          "title": "אמא, רציתי להגיד לך משהו על הבקרים",
-          "topic_id": "first-grade-mornings",
-          "structure": "letter",
-          "mechanism": "perspective_shift",
-          "shape": "address",
-          "slide2_move": "scene_restart",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-5",
-          "hook_family": "child_quote",
-          "hook_formula": "child-question",
-          "code_word": "כיתה",
-          "child_name": "אלון",
-          "title": "״למה אתם תמיד מסתכלים בשעון?״ אני לא עושה דווקא",
-          "topic_id": "first-grade-mornings",
-          "structure": "thoughts_answers",
-          "mechanism": "honest_curiosity",
-          "shape": "quote",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-6",
-          "hook_family": "reframe",
-          "hook_formula": "two-faces",
-          "code_word": "כיתה",
-          "child_name": "ליבי",
-          "title": "אמא, בגן הבוקר היה רגוע, בכיתה א׳ אני נתקעת",
-          "topic_id": "first-grade-mornings",
-          "structure": "before_after",
-          "mechanism": "recognition",
-          "shape": "contrast_pair",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "problem_aware"
+          "mechanism": "practical_utility",
+          "shape": "question",
+          "slide2_move": "first_answer",
+          "awareness_stage": "solution_aware"
         }
       ],
       "selected": []
     },
     {
       "date": "2026-12-20",
-      "generated_at": "2026-10-31T04:08:05+00:00",
-      "topic_id": "sorry-on-command",
-      "topic": "קשה לו להגיד סליחה",
-      "topic_ids": [
-        "sorry-on-command",
-        "giving-up"
-      ],
-      "topics": [
-        "קשה לו להגיד סליחה",
-        "מוותר מהר כשמשהו קשה"
-      ],
-      "hook_families": [
-        "child_pov",
-        "moment",
-        "reframe",
-        "sentences_we_say"
-      ],
-      "code_words": [
-        "ניסיון",
-        "סליחה"
-      ],
-      "hooks": [
-        "17:05, בגינה דחפתי חברה, ועכשיו כולם מחכים לסליחה",
-        "״תגיד סליחה!״ אתם אומרים לי והנה למה אני שותק",
-        "אמא, 4 דברים שיעזרו לי להגיד סליחה באמת",
-        "אמא, רציתי להגיד לך משהו על הרגע שבו אני מוותר",
-        "כשהפאזל לא יוצא מרגישה את זה בבטן ואומרת ״עזבו״",
-        "בכדורגל אני ממשיך בשרוכים אני מוותר הנה מה שמשנה את זה"
-      ],
-      "slide2_hooks": [
-        "דחפתי, וזה יצא חזק מדי",
-        "אני רואה איך אתם מסתכלים עליי",
-        "דחפתי, ואני נתקעת",
-        "אמא שלי,",
-        "אני מנסה לסגור את הרוכסן",
-        "פעם, ככה זה היה"
-      ],
-      "options": [
-        {
-          "id": "kid-1",
-          "hook_family": "moment",
-          "hook_formula": "moment-time",
-          "code_word": "סליחה",
-          "child_name": "שירה",
-          "title": "אמא, דחפתי חברה ואני נתקעת עם הסליחה",
-          "topic_id": "sorry-on-command",
-          "structure": "one_minute",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-2",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
-          "code_word": "סליחה",
-          "child_name": "אורי",
-          "title": "״תגיד סליחה!״ והנה למה אני שותק",
-          "topic_id": "sorry-on-command",
-          "structure": "thoughts_answers",
-          "mechanism": "reframe",
-          "shape": "quote",
-          "slide2_move": "other_side",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-3",
-          "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": "סליחה",
-          "child_name": "נטע",
-          "title": "אמא, 4 דברים שיעזרו לי להגיד סליחה באמת",
-          "topic_id": "sorry-on-command",
-          "structure": "short_list",
-          "mechanism": "practical_utility",
-          "shape": "numbered",
-          "slide2_move": "promise",
-          "awareness_stage": "solution_aware"
-        },
-        {
-          "id": "kid-4",
-          "hook_family": "child_pov",
-          "hook_formula": "child-letter",
-          "code_word": "ניסיון",
-          "child_name": "גיא",
-          "title": "מכתב לאמא: מה יעזור לי להמשיך לנסות",
-          "topic_id": "giving-up",
-          "structure": "letter",
-          "mechanism": "perspective_shift",
-          "shape": "address",
-          "slide2_move": "scene_restart",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-5",
-          "hook_family": "moment",
-          "hook_formula": "child-body-moment",
-          "code_word": "ניסיון",
-          "child_name": "אגם",
-          "title": "יום אחד שלי: מה עוזר לי כשאני רוצה לוותר",
-          "topic_id": "giving-up",
-          "structure": "one_day",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-6",
-          "hook_family": "reframe",
-          "hook_formula": "two-faces",
-          "code_word": "ניסיון",
-          "child_name": "עידו",
-          "title": "בכדורגל אני ממשיך, בשרוכים אני מוותר",
-          "topic_id": "giving-up",
-          "structure": "before_after",
-          "mechanism": "honest_curiosity",
-          "shape": "contrast_pair",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "solution_aware"
-        }
-      ],
-      "selected": []
-    },
-    {
-      "date": "2026-12-22",
-      "generated_at": "2026-10-31T04:07:33+00:00",
-      "topic_id": "first-grade-ready",
-      "topic": "מתכוננים לכיתה א׳",
-      "topic_ids": [
-        "first-grade-ready",
-        "toilet-setbacks"
-      ],
-      "topics": [
-        "מתכוננים לכיתה א׳",
-        "פספוסים אחרי גמילה"
-      ],
-      "hook_families": [
-        "child_pov",
-        "moment",
-        "reframe",
-        "sentences_we_say"
-      ],
-      "code_words": [
-        "גמילה",
-        "כיתה"
-      ],
-      "hooks": [
-        "אמא ואבא, 3 דברים שיעזרו לי ביום הראשון בכיתה א׳",
-        "בגן הייתי הגדול בכיתה א׳ אני הכי קטן",
-        "כשאני רואה את התיק החדש של כיתה א׳ אני מרגישה בבטן",
-        "אמא על הפספוסים שלי רציתי להגיד משהו",
-        "״למה עשית?״ אני שומעת את זה אחרי כל פספוס",
-        "10:15 אני באמצע משחק ואומר ״עוד רגע״"
-      ],
-      "slide2_hooks": [
-        "קנינו לי תיק חדש",
-        "ידעתי איפה התיק שלי",
-        "התיק עומד ליד הדלת",
-        "אמא שלי,",
-        "אני רואה איך אתם מסתכלים",
-        "הסיבוב הכי מהיר שלי"
-      ],
-      "options": [
-        {
-          "id": "kid-1",
-          "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": "כיתה",
-          "child_name": "שירה",
-          "title": "אמא ואבא, 3 דברים שיעזרו לי ביום הראשון בכיתה א׳",
-          "topic_id": "first-grade-ready",
-          "structure": "short_list",
-          "mechanism": "practical_utility",
-          "shape": "numbered",
-          "slide2_move": "promise",
-          "awareness_stage": "solution_aware"
-        },
-        {
-          "id": "kid-2",
-          "hook_family": "reframe",
-          "hook_formula": "two-faces",
-          "code_word": "כיתה",
-          "child_name": "גיא",
-          "title": "בגן הייתי הגדול, בכיתה א׳ אני הכי קטן",
-          "topic_id": "first-grade-ready",
-          "structure": "before_after",
-          "mechanism": "honest_curiosity",
-          "shape": "contrast_pair",
-          "slide2_move": "other_side",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-3",
-          "hook_family": "moment",
-          "hook_formula": "child-body-moment",
-          "code_word": "כיתה",
-          "child_name": "תמר",
-          "title": "כשאני רואה את התיק החדש אני מרגישה בבטן",
-          "topic_id": "first-grade-ready",
-          "structure": "one_day",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-4",
-          "hook_family": "child_pov",
-          "hook_formula": "child-letter",
-          "code_word": "גמילה",
-          "child_name": "אורי",
-          "title": "אמא, רציתי להגיד לך משהו על הפספוסים",
-          "topic_id": "toilet-setbacks",
-          "structure": "letter",
-          "mechanism": "perspective_shift",
-          "shape": "address",
-          "slide2_move": "scene_restart",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-5",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
-          "code_word": "גמילה",
-          "child_name": "אגם",
-          "title": "״למה עשית?״ אני שומעת את זה אחרי כל פספוס",
-          "topic_id": "toilet-setbacks",
-          "structure": "thoughts_answers",
-          "mechanism": "reframe",
-          "shape": "quote",
-          "slide2_move": "other_side",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-6",
-          "hook_family": "moment",
-          "hook_formula": "moment-time",
-          "code_word": "גמילה",
-          "child_name": "יונתן",
-          "title": "10:15, אני באמצע משחק ואומר ״עוד רגע״",
-          "topic_id": "toilet-setbacks",
-          "structure": "one_minute",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
-          "awareness_stage": "problem_aware"
-        }
-      ],
-      "selected": []
-    },
-    {
-      "date": "2026-12-24",
-      "generated_at": "2026-10-31T04:08:09+00:00",
-      "topic_id": "kindness-small-acts",
-      "topic": "מגלה כמה כיף לעזור לאחרים",
-      "topic_ids": [
-        "kindness-small-acts",
-        "birthday-at-gan"
-      ],
-      "topics": [
-        "מגלה כמה כיף לעזור לאחרים",
-        "חוגגים לה יום הולדת בגן"
-      ],
-      "hook_families": [
-        "child_pov",
-        "moment",
-        "sentences_we_say",
-        "story"
-      ],
-      "code_words": [
-        "הולדת",
-        "נתינה"
-      ],
-      "hooks": [
-        "אמא, גיליתי שכיף לי לעזור הנה מה שיעזור לי",
-        "אני בן 4 ולא נתתי לאף אחד לגעת בשום דבר",
-        "אמא ואבא, 4 דברים שיעזרו לי לעזור לאחרים בעצמי",
-        "08:20, בדרך לגן יש לי יום הולדת ואני רוצה ולא רוצה",
-        "הכתר על הראש, כולם שרים לי והלב שלי דופק",
-        "״תחייך לתמונה!״ כולם אומרים לי ביום ההולדת שלי"
-      ],
-      "slide2_hooks": [
-        "אמא שלי,",
-        "פעם הכול היה שלי",
-        "אני אוהבת לעזור",
-        "היום יום ההולדת שלי",
-        "הגננת אומרת ״בואי לכיסא״",
-        "אני רואה איך אתם מסתכלים"
-      ],
-      "options": [
-        {
-          "id": "kid-1",
-          "hook_family": "child_pov",
-          "hook_formula": "child-letter",
-          "code_word": "נתינה",
-          "child_name": "אגם",
-          "title": "אמא, גיליתי שכיף לי לעזור",
-          "topic_id": "kindness-small-acts",
-          "structure": "letter",
-          "mechanism": "perspective_shift",
-          "shape": "address",
-          "slide2_move": "scene_restart",
-          "awareness_stage": "solution_aware"
-        },
-        {
-          "id": "kid-2",
-          "hook_family": "story",
-          "hook_formula": "through-the-ages",
-          "code_word": "נתינה",
-          "child_name": "גיא",
-          "title": "אני בן 4 ולא נתתי לאף אחד לגעת",
-          "topic_id": "kindness-small-acts",
-          "structure": "before_after",
-          "mechanism": "narrative_tension",
-          "shape": "ages_sequence",
-          "slide2_move": "same_template",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-3",
-          "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": "נתינה",
-          "child_name": "תמר",
-          "title": "אמא ואבא, 4 דברים שיעזרו לי לעזור",
-          "topic_id": "kindness-small-acts",
-          "structure": "short_list",
-          "mechanism": "practical_utility",
-          "shape": "numbered",
-          "slide2_move": "first_answer",
-          "awareness_stage": "solution_aware"
-        },
-        {
-          "id": "kid-4",
-          "hook_family": "moment",
-          "hook_formula": "moment-time",
-          "code_word": "הולדת",
-          "child_name": "אורי",
-          "title": "08:20 בדרך לגן ויש לי יום הולדת",
-          "topic_id": "birthday-at-gan",
-          "structure": "one_day",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-5",
-          "hook_family": "moment",
-          "hook_formula": "child-body-moment",
-          "code_word": "הולדת",
-          "child_name": "נטע",
-          "title": "הכתר על הראש והלב שלי דופק",
-          "topic_id": "birthday-at-gan",
-          "structure": "one_minute",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-6",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
-          "code_word": "הולדת",
-          "child_name": "עידו",
-          "title": "״תחייך לתמונה״ ביום ההולדת שלי",
-          "topic_id": "birthday-at-gan",
-          "structure": "thoughts_answers",
-          "mechanism": "reframe",
-          "shape": "quote",
-          "slide2_move": "other_side",
-          "awareness_stage": "problem_aware"
-        }
-      ],
-      "selected": []
-    },
-    {
-      "date": "2026-12-27",
-      "generated_at": "2026-10-31T04:08:00+00:00",
-      "topic_id": "new-sibling-coming",
-      "topic": "מכינים את הגדול לתינוק שבדרך",
-      "topic_ids": [
-        "new-sibling-coming",
-        "baby-reading"
-      ],
-      "topics": [
-        "מכינים את הגדול לתינוק שבדרך",
-        "תינוק שלא יושב רגע עם ספר ביד"
-      ],
+      "generated_at": "2026-12-01T21:00:00+02:00",
+      "topic_id": "moving-home",
+      "topic": "עוברים דירה",
       "hook_families": [
         "child_pov",
         "milestone",
-        "moment",
-        "sentences_we_say",
-        "story"
+        "practical_question",
+        "reframe",
+        "surprising_statement"
       ],
-      "code_words": [
-        "אח",
-        "קריאה"
-      ],
+      "code_words": [],
       "hooks": [
-        "17:40, את נכנסת עם התינוק בידיים ואני עומד בדלת",
-        "אני בת 4, ופתאום אני אחות גדולה",
-        "אמא ואבא, שבוע לפני התינוק היום שלי, שעה שעה",
-        "אמא ואבא, 5 דברים שיעזרו לי לאהוב ספר",
-        "אמא, רציתי להגיד לך משהו על ספרים",
-        "״שבי רגע, נקרא״ אני יודעת מה את חושבת כשאני בורחת"
+        "אמא, עוברים דירה ואני חושבת שהצעצועים נעלמים",
+        "אמא, בבית הישן נרדמתי לבד ובחדש אני מפחד",
+        "אמא, אני לא בוכה על הבית הישן אני מפחדת שאשאר פה",
+        "איך מספרים לבן 4 שעוברים דירה?",
+        "יום ההובלה מובילים, רעש, בלגן ואיפה בת 4 בכל זה?",
+        "מה שלא מספרים לך על הרגע שהמובילים לוקחים לו את המיטה"
       ],
       "slide2_hooks": [
-        "הראית לי תמונות שלי",
-        "פעם היינו רק שלושתנו",
-        "אני מתעורר ושואל",
-        "אני זזה, ואני גם שומעת",
         "אמא שלי,",
-        "אני יודעת מה את חושבת"
+        "בבית הישן היה לי חדר",
+        "את אורזת, ואני בוכה",
+        "במעבר, הרבה משתנה בבת אחת",
+        "בוקר אחרון בבית הישן",
+        "המיטה שלו יוצאת מהדלת"
+      ],
+      "options": [
+        {
+          "id": "kid-1",
+          "hook_family": "child_pov",
+          "hook_formula": "child-letter",
+          "code_word": null,
+          "child_name": "",
+          "title": "אמא, עוברים דירה ואני חושבת שהצעצועים נעלמים",
+          "structure": "letter",
+          "mechanism": "perspective_shift",
+          "shape": "address",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-2",
+          "hook_family": "reframe",
+          "hook_formula": "two-faces",
+          "code_word": null,
+          "child_name": "",
+          "title": "אמא, בבית הישן נרדמתי לבד, ובחדש אני מפחד",
+          "structure": "before_after",
+          "mechanism": "recognition",
+          "shape": "contrast_pair",
+          "slide2_move": "name_trigger",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-3",
+          "hook_family": "child_pov",
+          "hook_formula": "child-not-because",
+          "code_word": null,
+          "child_name": "",
+          "title": "אמא, אני לא בוכה על הבית הישן, אני מפחדת שאשאר פה",
+          "structure": "thoughts_answers",
+          "mechanism": "reframe",
+          "shape": "negation",
+          "slide2_move": "other_side",
+          "awareness_stage": "unaware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
+          "code_word": null,
+          "child_name": "",
+          "title": "איך מספרים לבן 4 שעוברים דירה וכל הבית בארגזים?",
+          "structure": "short_list",
+          "mechanism": "practical_utility",
+          "shape": "question",
+          "slide2_move": "promise",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-2",
+          "hook_family": "milestone",
+          "hook_formula": "milestone-week",
+          "code_word": null,
+          "child_name": "",
+          "title": "יום ההובלה: מובילים, רעש, בלגן, ואיפה בת 4 בכל זה?",
+          "structure": "one_day",
+          "mechanism": "anticipation",
+          "shape": "time_place",
+          "slide2_move": "zoom_in",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-3",
+          "hook_family": "surprising_statement",
+          "hook_formula": "nobody-tells",
+          "code_word": null,
+          "child_name": "",
+          "title": "מה שלא מספרים לך על הרגע שהמובילים לוקחים לו את המיטה",
+          "structure": "one_minute",
+          "mechanism": "honest_curiosity",
+          "shape": "secret",
+          "slide2_move": "first_answer",
+          "awareness_stage": "problem_aware"
+        }
+      ],
+      "selected": [
+        "expert-1"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "generated_at": "2026-12-01T21:30:00+02:00",
+      "topic_id": "first-night-grandparents",
+      "topic": "הלילה הראשון אצל סבא וסבתא",
+      "hook_families": [
+        "child_pov",
+        "gentle_outcome",
+        "moment",
+        "objection",
+        "parent_identity",
+        "sentences_we_say"
+      ],
+      "code_words": [],
+      "hooks": [
+        "כשהדלת נסגרת אצל סבתא ובבטן: את תחזרי?",
+        "אמא ואבא, אל תתגנבו מסבתא ככה אני לא נרדמת",
+        "״זה רק סבתא״ אבל בלילה, בחושך אין שם אמא",
+        "4 דברים קטנים לפני שהיא ישנה במיטה לא שלה",
+        "לאמא שמפחדת מהבכי בדלת של סבתא",
+        "״ומה אם בלילה הוא יתעורר ויחפש אותי?״"
+      ],
+      "slide2_hooks": [
+        "את מתכופפת אליי בדלת",
+        "אמא ואבא שלי,",
+        "אני רואה איך את אורזת",
+        "לילה ראשון בלי אמא ואבא",
+        "אורזות ביחד תיק לילה",
+        "הניסיון הראשון, בלי הכנה"
       ],
       "options": [
         {
           "id": "kid-1",
           "hook_family": "moment",
-          "hook_formula": "moment-time",
-          "code_word": "אח",
-          "child_name": "אדם",
-          "title": "אמא, 17:40 ואת נכנסת עם התינוק, ואני עומד בדלת",
-          "topic_id": "new-sibling-coming",
+          "hook_formula": "child-body-moment",
+          "code_word": null,
+          "child_name": "עידו",
+          "title": "כשהדלת נסגרת אצל סבתא, ובבטן: את תחזרי?",
           "structure": "one_minute",
           "mechanism": "recognition",
           "shape": "time_place",
@@ -5962,140 +5814,37 @@
         },
         {
           "id": "kid-2",
-          "hook_family": "story",
-          "hook_formula": "through-the-ages",
-          "code_word": "אח",
-          "child_name": "עלמה",
-          "title": "אני בת 4, ופתאום אני אחות גדולה",
-          "topic_id": "new-sibling-coming",
-          "structure": "before_after",
-          "mechanism": "narrative_tension",
-          "shape": "ages_sequence",
-          "slide2_move": "scene_restart",
+          "hook_family": "child_pov",
+          "hook_formula": "child-dont",
+          "code_word": null,
+          "child_name": "הדר",
+          "title": "אמא ואבא, אל תתגנבו מסבתא, ככה אני לא נרדמת",
+          "structure": "letter",
+          "mechanism": "perspective_shift",
+          "shape": "command",
+          "slide2_move": "other_side",
           "awareness_stage": "solution_aware"
         },
         {
           "id": "kid-3",
-          "hook_family": "milestone",
-          "hook_formula": "milestone-week",
-          "code_word": "אח",
-          "child_name": "אריאל",
-          "title": "אמא ואבא, שבוע לפני התינוק, היום שלי שעה שעה",
-          "topic_id": "new-sibling-coming",
-          "structure": "one_day",
-          "mechanism": "anticipation",
-          "shape": "time_place",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "unaware"
-        },
-        {
-          "id": "kid-4",
-          "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": "קריאה",
-          "child_name": "מעיין",
-          "title": "אמא ואבא, 5 דברים שיעזרו לי לאהוב ספר",
-          "topic_id": "baby-reading",
-          "structure": "short_list",
-          "mechanism": "practical_utility",
-          "shape": "numbered",
-          "slide2_move": "first_answer",
-          "awareness_stage": "solution_aware"
-        },
-        {
-          "id": "kid-5",
-          "hook_family": "child_pov",
-          "hook_formula": "child-letter",
-          "code_word": "קריאה",
-          "child_name": "נדב",
-          "title": "אמא, רציתי להגיד לך משהו על ספרים",
-          "topic_id": "baby-reading",
-          "structure": "letter",
-          "mechanism": "perspective_shift",
-          "shape": "address",
-          "slide2_move": "other_side",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-6",
           "hook_family": "sentences_we_say",
           "hook_formula": "sentence-we-all-say",
-          "code_word": "קריאה",
-          "child_name": "אלה",
-          "title": "״שבי רגע, נקרא״ ואני יודעת מה את חושבת כשאני בורחת",
-          "topic_id": "baby-reading",
+          "code_word": null,
+          "child_name": "נדב",
+          "title": "״זה רק סבתא״, אבל בלילה, בחושך, אין שם אמא",
           "structure": "thoughts_answers",
           "mechanism": "reframe",
           "shape": "quote",
           "slide2_move": "contrast",
-          "awareness_stage": "problem_aware"
-        }
-      ],
-      "selected": []
-    },
-    {
-      "date": "2026-12-29",
-      "generated_at": "2026-10-31T04:08:04+00:00",
-      "topic_id": "pacifier-first-nights",
-      "topic": "הלילות הראשונים בלי מוצץ",
-      "topic_ids": [
-        "pacifier-first-nights",
-        "birthday-countdown"
-      ],
-      "topics": [
-        "הלילות הראשונים בלי מוצץ",
-        "סופר את הימים עד יום ההולדת"
-      ],
-      "hook_families": [
-        "child_pov",
-        "moment",
-        "reframe",
-        "sentences_we_say",
-        "story"
-      ],
-      "code_words": [
-        "הולדת",
-        "מוצץ"
-      ],
-      "hooks": [
-        "אני קם כל לילה ומחפש את המוצץ ומשפט אחד מרגיע",
-        "אמא, 5 דברים שיעזרו לי לישון בלי מוצץ",
-        "אמא ואבא, רציתי לכתוב לכם על הלילה בלי מוצץ",
-        "20:15 במיטה אני שואלת בפעם העשרים: כמה עוד?",
-        "״עוד שבוע״ ככה אתם עונים לי כל פעם שאני שואל",
-        "מבחוץ אני רגועה מבפנים אני מתפוצצת מהתרגשות"
-      ],
-      "slide2_hooks": [
-        "פעם הוא היה איתי בכל מקום",
-        "הלילה הראשון מתקרב",
-        "אמא ואבא שלי,",
-        "אני במיטה, והראש רץ",
-        "אני פותח עיניים ושואל",
-        "את רואה אותי רגועה"
-      ],
-      "options": [
-        {
-          "id": "kid-1",
-          "hook_family": "story",
-          "hook_formula": "one-sentence-changes",
-          "code_word": "מוצץ",
-          "child_name": "עוז",
-          "title": "אני קם כל לילה ומחפש את המוצץ",
-          "topic_id": "pacifier-first-nights",
-          "structure": "before_after",
-          "mechanism": "narrative_tension",
-          "shape": "story_open",
-          "slide2_move": "scene_restart",
-          "awareness_stage": "problem_aware"
+          "awareness_stage": "unaware"
         },
         {
-          "id": "kid-2",
-          "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": "מוצץ",
-          "child_name": "אגם",
-          "title": "אמא, 5 דברים שיעזרו לי לישון בלי מוצץ",
-          "topic_id": "pacifier-first-nights",
+          "id": "expert-1",
+          "hook_family": "gentle_outcome",
+          "hook_formula": "numbered-small-things",
+          "code_word": null,
+          "child_name": "טליה",
+          "title": "4 דברים קטנים לפני שהיא ישנה במיטה לא שלה",
           "structure": "short_list",
           "mechanism": "practical_utility",
           "shape": "numbered",
@@ -6103,190 +5852,488 @@
           "awareness_stage": "solution_aware"
         },
         {
-          "id": "kid-3",
+          "id": "expert-2",
+          "hook_family": "parent_identity",
+          "hook_formula": "parent-identity",
+          "code_word": null,
+          "child_name": "רוני",
+          "title": "לאמא שמפחדת מהבכי בדלת של סבתא",
+          "structure": "one_day",
+          "mechanism": "identity_filter",
+          "shape": "identity_label",
+          "slide2_move": "name_trigger",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-3",
+          "hook_family": "objection",
+          "hook_formula": "parent-worry-quote",
+          "code_word": null,
+          "child_name": "אביב",
+          "title": "״ומה אם בלילה הוא יתעורר ויחפש אותי?״",
+          "structure": "before_after",
+          "mechanism": "reassurance",
+          "shape": "quote",
+          "slide2_move": "other_side",
+          "awareness_stage": "problem_aware"
+        }
+      ],
+      "selected": [
+        "expert-1"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "generated_at": "2026-12-01T17:30:00+02:00",
+      "topic_id": "new-sibling-first-meeting",
+      "topic": "הפגישה הראשונה עם התינוק",
+      "hook_families": [
+        "child_pov",
+        "gentle_outcome",
+        "milestone",
+        "reframe",
+        "surprising_statement"
+      ],
+      "code_words": [],
+      "hooks": [
+        "אמא, מחר אני פוגשת את התינוק החדש ומפחדת שאהיה בצד",
+        "אמא, אל תשימי לי את התינוק בידיים עוד לא יודע איך",
+        "חיכיתי 9 חודשים לפגוש את אח שלי",
+        "הגדול שלך רואה תינוק בידיים שלך בבית החולים",
+        "הגדולה שלך פוגשת את התינוק מחר ומה אם היא תקנא?",
+        "מה שלא מספרים לך הגדול יכול לחזור לדבר כמו תינוק"
+      ],
+      "slide2_hooks": [
+        "אמא שלי,",
+        "אני עומד בדלת, והתינוק בידיים שלך",
+        "פעם הייתי הכי קטנה בבית",
+        "הגדול שלך, בן 3, נכנס לחדר",
+        "היא בת 4, ומחר היא פוגשת את התינוק",
+        "הגדול, בן 4, בקול של תינוק"
+      ],
+      "options": [
+        {
+          "id": "kid-1",
           "hook_family": "child_pov",
           "hook_formula": "child-letter",
-          "code_word": "מוצץ",
-          "child_name": "גיא",
-          "title": "מכתב על הלילה הראשון בלי המוצץ שלי",
-          "topic_id": "pacifier-first-nights",
+          "code_word": null,
+          "child_name": "",
+          "title": "אמא, מחר אני פוגשת את התינוק החדש ומפחדת שאהיה בצד: מכתב",
           "structure": "letter",
           "mechanism": "perspective_shift",
           "shape": "address",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-2",
+          "hook_family": "child_pov",
+          "hook_formula": "child-dont",
+          "code_word": null,
+          "child_name": "",
+          "title": "אמא, אל תשימי לי את התינוק בידיים, אני עוד לא יודע איך",
+          "structure": "thoughts_answers",
+          "mechanism": "honest_curiosity",
+          "shape": "command",
+          "slide2_move": "other_side",
+          "awareness_stage": "unaware"
+        },
+        {
+          "id": "kid-3",
+          "hook_family": "reframe",
+          "hook_formula": "two-faces",
+          "code_word": null,
+          "child_name": "",
+          "title": "חיכיתי 9 חודשים לפגוש את אח שלי, ונתקעתי ליד הדלת",
+          "structure": "before_after",
+          "mechanism": "recognition",
+          "shape": "contrast_pair",
+          "slide2_move": "name_trigger",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "milestone",
+          "hook_formula": "milestone-week",
+          "code_word": null,
+          "child_name": "",
+          "title": "הגדול שלך רואה תינוק בידיים שלך בבית החולים: מה עושים בדקה הראשונה",
+          "structure": "one_minute",
+          "mechanism": "anticipation",
+          "shape": "time_place",
+          "slide2_move": "name_trigger",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-2",
+          "hook_family": "gentle_outcome",
+          "hook_formula": "numbered-small-things",
+          "code_word": null,
+          "child_name": "",
+          "title": "הגדולה שלך פוגשת מחר את התינוק, ומה אם היא תקנא? 4 דברים להכין לפני",
+          "structure": "short_list",
+          "mechanism": "practical_utility",
+          "shape": "numbered",
+          "slide2_move": "promise",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-3",
+          "hook_family": "surprising_statement",
+          "hook_formula": "nobody-tells",
+          "code_word": null,
+          "child_name": "",
+          "title": "מה שלא מספרים לך: הגדול יכול לחזור לדבר כמו תינוק מאז שהתינוק בבית",
+          "structure": "one_day",
+          "mechanism": "honest_curiosity",
+          "shape": "secret",
+          "slide2_move": "name_trigger",
+          "awareness_stage": "problem_aware"
+        }
+      ],
+      "selected": [
+        "kid-3"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "generated_at": "2026-12-01T17:30:00+02:00",
+      "topic_id": "first-loose-tooth",
+      "topic": "השן הראשונה שמתנדנדת",
+      "hook_families": [
+        "child_pov",
+        "moment",
+        "practical_question",
+        "reframe",
+        "surprising_statement"
+      ],
+      "code_words": [],
+      "hooks": [
+        "יש לי סוד השן שלי זזה שבוע ואני מסתיר ממך",
+        "אני לא מפחדת שהשן תיפול אני מפחדת מהדם",
+        "18:40, ביס בתפוח השן נשארת בפנים ואני מתחיל לבכות",
+        "מה שלא מספרים לך על שן שמתנדנדת: מתי לדאוג",
+        "תפסיקו למשוך את השן שמתנדנדת יש סיכון לזיהום",
+        "השן נפלה והחור עדיין ריק כמה זמן מחכים?"
+      ],
+      "slide2_hooks": [
+        "אמא שלי,",
+        "אני רואה איך אתם מסתכלים",
+        "אני נוגס בתפוח, וקראק",
+        "מעיין בת 6 מגלה שן זזה",
+        "גיא בן 6 והשן הראשונה",
+        "שירה בת 6 והחיוך המלא"
+      ],
+      "options": [
+        {
+          "id": "kid-1",
+          "hook_family": "child_pov",
+          "hook_formula": "child-secret",
+          "code_word": null,
+          "child_name": "איתן",
+          "title": "יש לי סוד: השן זזה שבוע ואני מסתיר ממך",
+          "structure": "letter",
+          "mechanism": "honest_curiosity",
+          "shape": "secret",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-2",
+          "hook_family": "child_pov",
+          "hook_formula": "child-not-because",
+          "code_word": null,
+          "child_name": "טליה",
+          "title": "אני לא מפחדת מהשן, אני מפחדת מהדם",
+          "structure": "thoughts_answers",
+          "mechanism": "perspective_shift",
+          "shape": "negation",
+          "slide2_move": "first_answer",
+          "awareness_stage": "unaware"
+        },
+        {
+          "id": "kid-3",
+          "hook_family": "moment",
+          "hook_formula": "moment-time",
+          "code_word": null,
+          "child_name": "עוז",
+          "title": "18:40, ביס בתפוח, השן נשארת בפנים ואני בוכה",
+          "structure": "one_minute",
+          "mechanism": "recognition",
+          "shape": "time_place",
+          "slide2_move": "zoom_in",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "surprising_statement",
+          "hook_formula": "nobody-tells",
+          "code_word": null,
+          "child_name": "מעיין",
+          "title": "שן ראשונה שמתנדנדת: מתי לדאוג, שעה אחרי שעה",
+          "structure": "one_day",
+          "mechanism": "honest_curiosity",
+          "shape": "secret",
+          "slide2_move": "name_trigger",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-2",
+          "hook_family": "reframe",
+          "hook_formula": "stop-one-thing",
+          "code_word": null,
+          "child_name": "גיא",
+          "title": "תפסיקו למשוך את השן שמתנדנדת: יש סיכון לזיהום",
+          "structure": "short_list",
+          "mechanism": "reframe",
+          "shape": "command",
           "slide2_move": "first_answer",
           "awareness_stage": "solution_aware"
         },
         {
-          "id": "kid-4",
-          "hook_family": "moment",
-          "hook_formula": "moment-time",
-          "code_word": "הולדת",
-          "child_name": "עדי",
-          "title": "20:15 במיטה, אני שואלת בפעם העשרים",
-          "topic_id": "birthday-countdown",
-          "structure": "one_minute",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-5",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
-          "code_word": "הולדת",
-          "child_name": "רון",
-          "title": "״עוד שבוע״, ככה אתם עונים לי",
-          "topic_id": "birthday-countdown",
-          "structure": "one_day",
-          "mechanism": "reframe",
-          "shape": "quote",
-          "slide2_move": "other_side",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-6",
-          "hook_family": "reframe",
-          "hook_formula": "two-faces",
-          "code_word": "הולדת",
-          "child_name": "נטע",
-          "title": "מבחוץ אני רגועה, מבפנים אני מתפוצצת",
-          "topic_id": "birthday-countdown",
-          "structure": "thoughts_answers",
-          "mechanism": "honest_curiosity",
-          "shape": "contrast_pair",
-          "slide2_move": "name_trigger",
+          "id": "expert-3",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
+          "code_word": null,
+          "child_name": "שירה",
+          "title": "השן נפלה והחור עדיין ריק: כמה זמן מחכים",
+          "structure": "before_after",
+          "mechanism": "practical_utility",
+          "shape": "question",
+          "slide2_move": "first_answer",
           "awareness_stage": "problem_aware"
         }
       ],
-      "selected": []
+      "selected": [
+        "expert-2"
+      ]
     },
     {
-      "date": "2026-12-31",
-      "generated_at": "2026-10-31T04:08:09+00:00",
-      "topic_id": "new-sibling-jealousy",
-      "topic": "מקנא בתינוק החדש",
-      "topic_ids": [
-        "new-sibling-jealousy",
-        "first-words"
-      ],
-      "topics": [
-        "מקנא בתינוק החדש",
-        "המילים הראשונות"
-      ],
+      "date": "2026-12-29",
+      "generated_at": "2026-12-01T17:15:00+02:00",
+      "topic_id": "first-playdate-away",
+      "topic": "ביקור ראשון לבד אצל חבר מהגן",
       "hook_families": [
         "child_pov",
-        "milestone",
+        "gentle_outcome",
         "moment",
-        "sentences_we_say"
+        "objection",
+        "practical_question"
       ],
-      "code_words": [
-        "אח",
-        "מילה"
-      ],
+      "code_words": [],
       "hooks": [
-        "״אורי, תהיה גדול״ אני שומע את זה מאז שהתינוק נולד",
-        "17:40 את עם התינוק ואני לידך",
-        "כשהתינוק בוכה ואתם רצים אליו אני מרגיש בבטן",
-        "אמא, יש לי משהו להגיד לך על המילים שלי",
-        "המילה הראשונה שלי יצאה ליד המקרר",
-        "אמא, 3 דברים שיעזרו לי להגיד את המילה הבאה"
+        "אמא, אצל החברה אני לא יודעת איפה השירותים",
+        "אל תתגנבו החוצה אני אחפש אתכם בבית שאני לא מכיר",
+        "16:00, בדלת ואמא שלה יודעת שאסור לי בוטנים?",
+        "מי ישגיח עליו בבית של החבר כשאתם לא שם?",
+        "בת 4, לבד בבית שאת עוד לא מכירה?",
+        "״יש להם טרמפולינה או כלב גדול?״"
       ],
       "slide2_hooks": [
-        "אני רואה איך אתם מסתכלים עליי",
-        "אני קמה ורצה אלייך",
-        "אתם קוראים לי סיפור",
         "אמא שלי,",
-        "פעם רק הצבעתי",
-        "אני לא שותקת, אמא"
+        "אני רואה איך אתם דואגים",
+        "כל הדרך שרתי באוטו",
+        "ביקור ראשון בלי אתכם",
+        "מספרים לה מה יהיה היום",
+        "כל המשחקים היו אצלנו"
       ],
       "options": [
         {
           "id": "kid-1",
-          "hook_family": "sentences_we_say",
-          "hook_formula": "sentence-we-all-say",
-          "code_word": "אח",
-          "child_name": "אורי",
-          "title": "״אורי, תהיה גדול״ מה אתם חושבים ומה יעזור לי",
-          "topic_id": "new-sibling-jealousy",
-          "structure": "thoughts_answers",
-          "mechanism": "reframe",
-          "shape": "quote",
-          "slide2_move": "other_side",
+          "hook_family": "child_pov",
+          "hook_formula": "child-letter",
+          "code_word": null,
+          "child_name": "נטע",
+          "title": "אמא, אצל החברה אני לא יודעת איפה השירותים",
+          "structure": "letter",
+          "mechanism": "perspective_shift",
+          "shape": "address",
+          "slide2_move": "scene_restart",
           "awareness_stage": "problem_aware"
         },
         {
           "id": "kid-2",
-          "hook_family": "moment",
-          "hook_formula": "moment-time",
-          "code_word": "אח",
-          "child_name": "מאיה",
-          "title": "17:40 את עם התינוק ואני לידך",
-          "topic_id": "new-sibling-jealousy",
-          "structure": "one_day",
-          "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "zoom_in",
+          "hook_family": "child_pov",
+          "hook_formula": "child-dont",
+          "code_word": null,
+          "child_name": "עידו",
+          "title": "אל תתגנבו החוצה, אני אחפש אתכם בבית שאני לא מכיר",
+          "structure": "thoughts_answers",
+          "mechanism": "honest_curiosity",
+          "shape": "command",
+          "slide2_move": "other_side",
           "awareness_stage": "problem_aware"
         },
         {
           "id": "kid-3",
           "hook_family": "moment",
-          "hook_formula": "child-body-moment",
-          "code_word": "אח",
-          "child_name": "גיא",
-          "title": "כשהתינוק בוכה ואתם רצים אליו",
-          "topic_id": "new-sibling-jealousy",
+          "hook_formula": "moment-time",
+          "code_word": null,
+          "child_name": "אגם",
+          "title": "16:00, בדלת: ואמא שלה יודעת שאסור לי בוטנים?",
           "structure": "one_minute",
           "mechanism": "recognition",
-          "shape": "time_place",
-          "slide2_move": "name_trigger",
-          "awareness_stage": "problem_aware"
-        },
-        {
-          "id": "kid-4",
-          "hook_family": "child_pov",
-          "hook_formula": "child-letter",
-          "code_word": "מילה",
-          "child_name": "תמר",
-          "title": "אמא, יש לי משהו להגיד לך על המילים שלי",
-          "topic_id": "first-words",
-          "structure": "letter",
-          "mechanism": "perspective_shift",
-          "shape": "address",
-          "slide2_move": "scene_restart",
-          "awareness_stage": "solution_aware"
-        },
-        {
-          "id": "kid-5",
-          "hook_family": "milestone",
-          "hook_formula": "milestone-week",
-          "code_word": "מילה",
-          "child_name": "רון",
-          "title": "המילה הראשונה שלי יצאה ליד המקרר",
-          "topic_id": "first-words",
-          "structure": "before_after",
-          "mechanism": "anticipation",
           "shape": "time_place",
           "slide2_move": "zoom_in",
           "awareness_stage": "problem_aware"
         },
         {
-          "id": "kid-6",
-          "hook_family": "child_pov",
-          "hook_formula": "child-numbered-ask",
-          "code_word": "מילה",
-          "child_name": "נטע",
-          "title": "אמא, 3 דברים שיעזרו לי להגיד את המילה הבאה",
-          "topic_id": "first-words",
+          "id": "expert-1",
+          "hook_family": "gentle_outcome",
+          "hook_formula": "numbered-small-things",
+          "code_word": null,
+          "child_name": "אופק",
+          "title": "מי ישגיח עליו בבית של החבר כשאתם לא שם?",
           "structure": "short_list",
           "mechanism": "practical_utility",
           "shape": "numbered",
           "slide2_move": "promise",
           "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-2",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
+          "code_word": null,
+          "child_name": "טליה",
+          "title": "בת 4, לבד בבית שאת עוד לא מכירה?",
+          "structure": "one_day",
+          "mechanism": "honest_curiosity",
+          "shape": "question",
+          "slide2_move": "first_answer",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-3",
+          "hook_family": "objection",
+          "hook_formula": "parent-worry-quote",
+          "code_word": null,
+          "child_name": "איתן",
+          "title": "יש להם טרמפולינה או כלב גדול?",
+          "structure": "before_after",
+          "mechanism": "reassurance",
+          "shape": "quote",
+          "slide2_move": "other_side",
+          "awareness_stage": "problem_aware"
         }
       ],
-      "selected": []
+      "selected": [
+        "expert-2"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "generated_at": "2026-12-01T17:15:00+02:00",
+      "topic_id": "first-dry-nights",
+      "topic": "הלילות הראשונים בלי טיטול",
+      "hook_families": [
+        "child_pov",
+        "child_quote",
+        "moment",
+        "practical_question",
+        "reframe",
+        "sentences_we_say"
+      ],
+      "code_words": [],
+      "hooks": [
+        "אמא, ומה אם אתעורר רטוב באמצע הלילה?",
+        "״למה אני רטובה?״ אני ישנה ולא מרגישה כלום",
+        "06:45, אני ממשש את הסדין ומפחד שהוא רטוב",
+        "תפסיקו להעיר אותה לפיפי בשתיים בלילה",
+        "הוא רטוב ובוכה במקום ״שוב?!״ נסי ״נחליף ביחד״",
+        "בת 5, ועדיין קמה רטובה רוב הלילות?"
+      ],
+      "slide2_hooks": [
+        "אמא שלי,",
+        "אני רואה איך אתם מחכים",
+        "יבש! או רטוב?",
+        "השעון המעורר של 02:00",
+        "הלילות הראשונים בלי טיטול",
+        "כל בוקר, אותו סדין"
+      ],
+      "options": [
+        {
+          "id": "kid-1",
+          "hook_family": "child_pov",
+          "hook_formula": "child-letter",
+          "code_word": null,
+          "child_name": "יונתן",
+          "title": "אמא, ומה אם אתעורר רטוב באמצע הלילה?",
+          "structure": "letter",
+          "mechanism": "perspective_shift",
+          "shape": "address",
+          "slide2_move": "scene_restart",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-2",
+          "hook_family": "child_quote",
+          "hook_formula": "child-question",
+          "code_word": null,
+          "child_name": "עלמה",
+          "title": "״למה אני רטובה?״ אני ישנה ולא מרגישה כלום",
+          "structure": "thoughts_answers",
+          "mechanism": "honest_curiosity",
+          "shape": "quote",
+          "slide2_move": "name_trigger",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "kid-3",
+          "hook_family": "moment",
+          "hook_formula": "moment-time",
+          "code_word": null,
+          "child_name": "נדב",
+          "title": "06:45, אני ממשש את הסדין ומפחד שהוא רטוב",
+          "structure": "one_day",
+          "mechanism": "recognition",
+          "shape": "time_place",
+          "slide2_move": "zoom_in",
+          "awareness_stage": "problem_aware"
+        },
+        {
+          "id": "expert-1",
+          "hook_family": "reframe",
+          "hook_formula": "stop-one-thing",
+          "code_word": null,
+          "child_name": "מאיה",
+          "title": "תפסיקו להעיר אותה לפיפי בשתיים בלילה",
+          "structure": "short_list",
+          "mechanism": "reframe",
+          "shape": "command",
+          "slide2_move": "first_answer",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-2",
+          "hook_family": "sentences_we_say",
+          "hook_formula": "instead-of-say",
+          "code_word": null,
+          "child_name": "אורי",
+          "title": "הוא רטוב ובוכה: במקום ״שוב?!״ נסי ״נחליף ביחד״",
+          "structure": "one_minute",
+          "mechanism": "practical_utility",
+          "shape": "contrast_pair",
+          "slide2_move": "first_answer",
+          "awareness_stage": "solution_aware"
+        },
+        {
+          "id": "expert-3",
+          "hook_family": "practical_question",
+          "hook_formula": "practical-question",
+          "code_word": null,
+          "child_name": "שקד",
+          "title": "בת 5, ועדיין קמה רטובה רוב הלילות?",
+          "structure": "before_after",
+          "mechanism": "practical_utility",
+          "shape": "question",
+          "slide2_move": "promise",
+          "awareness_stage": "problem_aware"
+        }
+      ],
+      "selected": [
+        "expert-1"
+      ]
     }
   ]
 }

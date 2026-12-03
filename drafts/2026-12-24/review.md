@@ -1,1042 +1,1107 @@
-# קרוסלות לבוקר 2026-12-24 · מגלה כמה כיף לעזור לאחרים · חוגגים לה יום הולדת בגן
+# קרוסלות לבוקר 2026-12-24 · הפגישה הראשונה עם התינוק
 
 <div dir="rtl" lang="he" style="direction:rtl;text-align:right">
 
-**למה הנושא הזה:** הנושא נקבע בתוכנית האצווה (חריץ 9 מתוך 12) ולכן נבחר בלי קשר לתאריך. יש בו חומר מעשי ברור משלושה עמודים שקראתי היום: רשימת רעיונות של Bright Horizons, מאמר של מרכז Greater Good בברקלי וטיפים של ZERO TO THREE. הם מדברים על לראות ולהגיד כשילד עוזר, על מטלות לפי הגיל, על להזמין לשחק ועל לשאול איך מישהו מרגיש. בקטלוג יש ספר על חסד ונדיבות (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה. / הנושא נקבע בתוכנית האצווה (חריץ 9 מתוך 12) ולכן נבחר בלי קשר לתאריך. קראתי היום ארבעה עמודים: בית החולים Lurie על ילדים ביישנים במסיבות (להגיד מראש מה יקרה, הפסקה קצרה, לחגוג צעדים קטנים), שני עמודים של PBS על מסיבות יום הולדת, ועמוד של איגוד רופאי הילדים האמריקאי על קהל גדול שמציף ילדים קטנים. הם על מסיבות ולא על גן, והמקורות אומרים את זה. בקטלוג יש ספר יום הולדת (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה.
+**למה הנושא הזה:** חמישי 24 / 12 / 2026 בסדרת דצמבר (דבר חדש בחיים של הילד). אין לו חיבור ללוח השנה ולא צריך: נושאי האח החדש הגיעו להכי הרבה אנשים בקרוסלות של אוקטובר ונובמבר. המקורות נקראו היום: האקדמיה האמריקאית לרפואת ילדים, KidsHealth ו MedlinePlus.
 
-**סטטוס קול:** קול מכויל. נכתב בקול של ירין לפי 40 תיקונים מאושרים מעמוד הסקירה (מכוון), ובהתאם לכללי הקול: משפטים קצרים של ילד שמדבר להורים, בלי מקף ובלי נקודה פסיק.
+**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין. שלוש אופציות בקול הילד לאמא או להורים, ושתיים מידעיות עם מקור לכל צעד.
 
 בוחרים אפשרות ואומרים לקלוד למשל `produce kid-2`. אין יצירת תמונות בתשלום לפני בחירה ואישור.
 
-## הילד מספר להורים
+## הילד מספר לאמא
 
-### kid-1 · אמא, גיליתי שכיף לי לעזור
+### kid-1 · אמא, מחר אני פוגשת את התינוק החדש ומפחדת שאהיה בצד: מכתב
 
-- **על מי:** אגם (בת), לאמא
-- **זווית:** אגם, בת 5, כותבת לאמא מכתב על המדבקה שנתנה לחברה ועל מה שיעזור לה להמשיך לעזור: לראות ולהגיד, מטלה קטנה בבית, שאלה על איך מרגישים, להזמין לשחק, ציור למי שצריך, וסבלנות כשלא בא לה לתת.
-- **למי:** אמהות לילדה בת 4 עד 8 שרואות שהיא נותנת ורוצות לחזק את זה בלי להכריח.
-- **שלב מודעות:** מחפש פתרון
+- **על מי:** (בת), לאמא
+- **זווית:** הילדה, בת 4, כותבת לאמא מכתב ערב הפגישה הראשונה עם אחיה הקטן: מעט אנשים בחדר, מתנה קטנה ממנו, לגעת רק כשאמא אומרת ואיך, לא להכריח אותה להסתכל, להגיד לה את האמת, וזמן קטן רק שלהן.
+- **למי:** אמא בסוף ההריון או בימים הראשונים אחרי הלידה, עם בת גדולה בגיל 3 עד 5.
+- **שלב מודעות:** מכיר את הבעיה
 - **פתיח:** child-letter
-- **מילת קוד:** נתינה
-- **למה זה עשוי להמיר:** הכריכה מבטיחה מכתב ומה יעזור לילדה, שקופית 2 מספרת את הרגע שבו נתנה מדבקה, ושש שקופיות מכתב נותנות לאמא דברים קטנים לעשות מחר: להגיד מה ראתה, מטלה בבית, שאלה על איך מישהו מרגיש, הזמנה לשחק וציור. מבנה של מכתב, שונה משתי האפשרויות האחרות בנושא.
+- **נושא:** הפגישה הראשונה עם התינוק (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי כותבת, למי ועל מה: הבת הגדולה לאמא, ערב הפגישה עם התינוק החדש, והפחד להישאר בצד. כל שקופית במכתב היא בקשה אחת שאמא יכולה לעשות מחר.
 
-- **מבנה:** מכתב · 9 שקופיות
+- **מבנה:** מכתב · 10 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא, גיליתי**  
-**שכיף לי לעזור**  
-**הנה מה שיעזור לי**  
-מכתב: מה לעשות כשאני עוזרת  
+**אמא, מחר אני פוגשת**  
+**את התינוק החדש**  
+**ומפחדת שאהיה בצד**  
+מכתב: מה עוזר לי ברגע הראשון  
 
 #### שקופית 2 · סיפור
 
 **אמא שלי,**  
-היום נתתי לדנה את המדבקה האחרונה.  
-היא חייכה, ובלב שלי היה חם.  
-לא ידעתי שאפשר גם **לקבל**  
-כשנותנים.  
-אז כתבתי לך מה יעזור לי  
-לעשות את זה עוד.  
+מחר אני פוגשת את התינוק.  
+כולם אומרים שעכשיו אני אחות גדולה.  
+אבל אני עדיין בת 4,  
+והבטן שלי קצת מתהפכת.  
+אז כתבתי לך מה יעזור **לי**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl hands a shiny gold star sticker to a smiling little friend at a low table in the kindergarten corner, the friend beaming. A bright Israeli kindergarten classroom with low wooden tables and soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sits at a small table drawing with crayons, her mother sitting beside her and watching with a gentle smile. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור
 
-כשאני עוזרת למישהו,  
-תגידי לי מה ראית.  
-▪ ״ראיתי שנתת לנועם את הכובע.״  
-ככה אני יודעת שזה **נחשב**.  
+כשאני נכנסת אלייך לחדר,  
+שלא יהיו שם המון אנשים.  
+רק את, אני והתינוק.  
+ככה אני יכולה להסתכל עליו בשקט,  
+בלי שכולם מסתכלים **עליי**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl hands a fallen sun hat back to a smaller boy in the playground while her mother watches from a bench and smiles. A sunny Israeli neighbourhood playground with a low fence and a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl peeks into the quiet hospital room from the doorway; her mother sits alone on the bed with the baby in the clear bassinet beside her. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור
 
-תני לי לעזור בבית, גם כשזה לוקח זמן.  
-לשים צלחות, לסדר נעליים.  
-אני לא מתלוננת.  
-אני מרגישה **גדולה**.  
+ואם התינוק מביא לי מתנה קטנה,  
+אפילו בובה קטנה,  
+זה ישמח אותי מאוד.  
+ככה גם **אני** חלק מזה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl stands on a small stool at the kitchen table setting plates one by one, slowly and carefully, her mother waiting patiently beside her. A bright Israeli family kitchen in the late afternoon with a wooden table. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl holds a small plush giraffe with a big surprised smile, her mother smiling at her from the hospital bed. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור
 
-אל תגידי לי ״תהיי נחמדה״,  
-אני לא תמיד יודעת איך.  
-תשאלי אותי במקום:  
-▪ ״מה אפשר לעשות שיהיה לו יותר טוב?״  
-ככה אני **חושבת עליו**.  
+אני רוצה לגעת בו, אבל לאט.  
+תגידי לי מתי אפשר,  
+ותראי לי איך מחזיקים אותו.  
+ואם הייתי עדינה, תגידי לי:  
+▪ ״איזה ידיים עדינות יש לך״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl looks at a small boy who is crying on a bench and thinks with a hand on her chin while her mother crouches beside her. An Israeli playground with a bench and a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sits on the hospital bed with a pillow on her lap while her mother gently places the swaddled baby in her arms, guiding her hands. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור
 
-כשיש ילדה שיושבת לבד,  
-תשאלי איך אני חושבת שהיא מרגישה.  
-ואז תשאלי מה אפשר לעשות.  
-לפעמים אני **מזמינה** אותה לשחק,  
-ולפעמים אני רק מחייכת אליה.  
+ואם אני לא רוצה להסתכל עליו בכלל,  
+זה בסדר, אל תכריחי אותי.  
+אני צריכה עוד קצת **זמן**,  
+ואני אתקרב כשאהיה מוכנה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl waves to a girl sitting alone on a bench, inviting her to join a group playing ball, and the lone girl begins to smile. A school yard with a tree, a low bench and a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl stands half behind the bed rail hugging her plush giraffe, glancing at the bassinet from a distance, her mother relaxed and not pushing. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-אני אוהבת לצייר.  
-בואי נעשה ציורים לסבתא,  
-ולילדים שנמצאים בבית חולים.  
-אני אעשה את זה בכיף,  
-וזה יהיה **שלנו**.  
+ותגידי לי את האמת:  
+הוא יבכה הרבה, והוא יצטרך אותך.  
+וגם תגידי לי שאת אוהבת אותי  
+בדיוק **כמו קודם**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother sit at the table side by side drawing colourful pictures on folded cards, crayons spread between them. A cosy Israeli living room table in the afternoon with crayons and paper. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother hugs the girl tightly on the sofa at home, the baby asleep in the bassinet nearby. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · סיפור
 
-ויש ימים שאני לא רוצה לחלוק.  
-אל תכעסי, זה לוקח לי זמן.  
-אני רואה אותך נותנת בלי לחשוב,  
-ואני לומדת **ממך**.  
-
-**אוהבת, אגם**  
+ובבית, כשאת מאכילה אותו,  
+תני לי לשבת צמוד אלייך.  
+ופעם ביום, רק את ואני.  
+גם כמה דקות זה **שלנו**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits cuddled against her mother on the sofa with a small paper heart in her hands, both smiling. A cosy Israeli living room in the evening with a warm lamp. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother feeds the baby on the sofa while the girl snuggles right against her side holding a picture book. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 9 · שמירה
+#### שקופית 9 · פנייה להורים
 
-**אפשר גם לעזור להם**  
-**עם נתינה לאחרים**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "נתינה"  
-ואשלח לך קישור להכנת הספר  
+אני אלמד להיות אחות גדולה,  
+לאט, בקצב שלי.  
+רק תחזיקי לי את היד  
+כשאני נכנסת אליו בפעם הראשונה.  
+**אוהבת, הבת שלך**  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sleeps peacefully hugging a soft plush bunny, her mother's hand resting gently on the blanket. A cosy Israeli child bedroom at night with a warm night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl and her mother walk hand in hand toward the door of the hospital room, the girl holding the plush giraffe. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** אמא, גיליתי שכיף לי לעזור הנה מה שיעזור לי ← אמא שלי, ← אפשר גם לעזור להם עם נתינה לאחרים בעזרת ספר מותאם אישית.
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא פוגשת תינוק חדש  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits close to her mother on the sofa, both looking down warmly at the sleeping baby in the bassinet. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, מחר אני פוגשת את התינוק החדש ומפחדת שאהיה בצד ← אמא שלי, ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, גיליתי שכיף לי לעזור.  
-תגידי לי מה ראית כשאני עוזרת.  
-תני לי לעזור בבית, גם כשזה לוקח זמן.  
-תשאלי אותי מה אפשר לעשות כדי שלמישהו יהיה יותר טוב.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם נתינה לאחרים בעזרת ספר מותאם אישית.  
-תכתבי "נתינה" ואשלח לך קישור להכנת הספר  
+אמא, מחר אני פוגשת את התינוק, ומפחדת שלא יישאר לי מקום לידך.  
+תדאגי שיהיו מעט אנשים בחדר כשאני נכנסת.  
+תגידי לי מתי אפשר לגעת בו, ותראי לי איך.  
+ואם אני עוד לא רוצה להסתכל עליו, תחכי לי.  
+ופעם ביום, כמה דקות רק את ואני.  
+תשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש  
 
-**CTA:** אפשר גם לעזור להם עם נתינה לאחרים בעזרת ספר מותאם אישית.
-תכתבי "נתינה" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהיא פוגשת תינוק חדש
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [10 Ways to Teach Kindness to Preschoolers](https://www.brighthorizons.com/Resources/Blog/10-ways-teach-kindness-to-preschoolers) · Bright Horizons, From Our Blog (a parent's list, no date shown): Inviting everyone to play, age-appropriate chores, pointing out kindness when you see it, a drawing for a relative, sharing a toy and modelling kindness. A childcare company blog list for preschoolers, used as general advice for ages 4 to 8.
-- [How to Be a Kindness Role Model for Your Kids](https://greatergood.berkeley.edu/article/item/how_to_be_a_kindness_role_model_for_your_kids) · Greater Good Science Center, UC Berkeley (adapted from The Kindness Advantage): Parents modelling kindness and talking about why they do it, asking how someone else might feel, and turning a child's drawings into cards for others. A university research centre article, used as general advice.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE: Talking about how another child feels, suggesting a way to help, and that empathy takes time. The page is written about infants and toddlers; applied to older children as general advice. Reading stories about feelings is the only support for the personalised story, with no promise of a result.
+- [Preparing Your Older Child for a New Baby: How to Help Siblings Adjust](https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026): Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day.
+- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings.
+- [Preparing children for pregnancy and a new baby](https://medlineplus.gov/ency/patientinstructions/000635.htm) · MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine: A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result.
 
 **טענות**
 
-- שקופית 3 · להגיד לילדה מה ראית כשעזרה · sourced_fact · Bright Horizons: if you see someone being or doing something nice, point it out to your child.
-- שקופית 4 · מטלה קטנה בבית לפי הגיל · sourced_fact · Bright Horizons: help mom and dad with age-appropriate chores.
-- שקופית 5 · לשאול מה אפשר לעשות כדי שמישהו ירגיש טוב יותר · sourced_fact · ZERO TO THREE: talk about others' feelings and suggest how children can show empathy; Greater Good: ask how someone else might feel.
-- שקופית 6 · להזמין ילדה שיושבת לבד לשחק · sourced_fact · Bright Horizons: invite all friends to play; ZERO TO THREE: talk about others' feelings.
-- שקופית 7 · ציור לסבתא ולילדים בבית חולים · sourced_fact · Bright Horizons: draw a picture for a relative; Greater Good: turn drawings into cards for people in the hospital.
-- שקופית 8 · לא לכעוס, זה לוקח זמן · sourced_fact · ZERO TO THREE: developing empathy takes time; Greater Good: kids learn from watching parents practise kindness.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · ZERO TO THREE: read stories about feelings. The page is about empathy in toddlers; used only as support for reading a story about this moment, with no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד שלכם הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; creating the book and the preview are free.
+- שקופית 3 · שלא יהיו המון אנשים כשאני נכנסת אלייך לחדר · sourced_fact · KidsHealth: the first visit ideally when no other visitors are around; MedlinePlus: visit when there are not a lot of other visitors.
+- שקופית 4 · מתנה קטנה מהתינוק · sourced_fact · MedlinePlus: for younger children a small gift from the baby is often helpful.
+- שקופית 5 · להגיד מתי אפשר לגעת, להראות איך מחזיקים, ולהגיד שהייתי עדינה · sourced_fact · AAP: they can hold the baby but ask first; teach them how to hold the baby; praise them when they are gentle.
+- שקופית 6 · לא להכריח, צריך זמן · sourced_fact · KidsHealth: if the child shows no interest, don't force it, it can take time.
+- שקופית 7 · להגיד את האמת שהוא יבכה, ושאוהבים כמו קודם · sourced_fact · AAP: be honest that the baby will cry and take time; reassure the child you will love them just as much.
+- שקופית 8 · לשבת צמוד בזמן ההאכלה, וזמן קטן כל יום רק איתי · sourced_fact · AAP: cuddle next to you when you feed the baby; time alone each day. KidsHealth: daily undivided time with one parent.
+- שקופית 9 · לאט, בקצב שלי · sourced_fact · KidsHealth: it can take time. The hand holding is our wording.
+- שקופית 10 · ספרים על תינוק חדש עוזרים לדבר על השינוי · sourced_fact · AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
 
 </details>
 
-### kid-2 · אני בן 4 ולא נתתי לאף אחד לגעת
+### kid-2 · אמא, אל תשימי לי את התינוק בידיים, אני עוד לא יודע איך
 
-- **על מי:** גיא (בן), לשני ההורים
-- **זווית:** גיא מספר מה היה פעם (הכול שלו, הוא בורח לשחק לבד), מה השתנה כשראה את ההורים עושים, ומה הוא עושה מאז ומה עוזר לו: מטלה בבית, לשים לב לאחרים, להזמין לשחק, ולהיות סבלניים כשפעם חוזר.
-- **למי:** הורים לילד בן 4 עד 6 שלא רוצה לחלוק וצריכים דרך להראות לו טוב לב בלי להכריח.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** through-the-ages
-- **מילת קוד:** נתינה
-- **למה זה עשוי להמיר:** הכריכה בונה פער של לפני ואחרי (בן 4 שלא נותן, בן 6 שכבר אחר) ומבטיחה לספר מה עזר, שקופיות פעם ואז ומאז מראות את השינוי ומה עוזר בבית, ובסוף פנייה להורים כשפעם חוזר. מבנה של לפני ואחרי, שונה מהמכתב והרשימה בנושא.
+- **על מי:** (בן), לאמא
+- **זווית:** הילד, בן 4, עונה למחשבות של אמא ברגע הפגישה הראשונה: הוא לא אוהב אותו, למה הוא נדבק לאמא, איזה כיף לו עם כל האורחים, הוא יפיל אותו, למה הוא מדבר כמו תינוק, הוא כבר אח גדול.
+- **למי:** אמהות לבן 3 עד 5 שפוגש עכשיו את האח או האחות החדשים.
+- **שלב מודעות:** לא מודע
+- **פתיח:** child-dont
+- **נושא:** הפגישה הראשונה עם התינוק (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה פותחת ב״אמא״ ואומרת על מה מדובר: הילד מבקש לא לשים לו את התינוק החדש בידיים, כי הוא עוד לא יודע איך. אחריה הוא עונה לכל מחשבה של אמא, וכל תשובה נגמרת בצעד אחד.
 
-- **מבנה:** פעם ועכשיו · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אני בן 4 ולא**  
-**נתתי לאף אחד**  
-**לגעת בשום דבר**  
-אני בן 6, ומה שעזר לי להשתנות  
-
-#### שקופית 2 · סיפור · פעם
-
-**פעם הכול היה שלי**  
-כשהיה לי צעצוע, הסתרתי אותו  
-מאחורי הגב.  
-כשחבר בא, אמרתי ״זה שלי״.  
-לא כי אני רע.  
-**לא ידעתי** מה עושים אחרת.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy hides a small toy truck behind his back with a stubborn pout while a friend reaches toward it. A bright Israeli living room with a soft rug in the afternoon. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · פעם
-
-**ואתם אמרתם ״תהיה נחמד״**  
-שמעתי ״תשתף״ ו״תהיה נחמד״.  
-שמעתי מילים, ולא ידעתי  
-איך עושים את זה בפועל.  
-אז הלכתי לשחק לבד.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy plays alone on the rug with his back half turned to friends laughing in the background, his parents watching with gentle concern. A bright Israeli living room with a soft rug in the afternoon. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · ואז
-
-**ואז ראיתי אתכם**  
-ראיתי את אמא ואבא מביאים  
-לשכנה סיר מרק.  
-ראיתי אתכם עוזרים לשכן לסחוב ארגז.  
-אף אחד לא אמר לכם להיות נחמדים.  
-פשוט **עשיתם**, ושמחתם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy watches from the doorway as his mother carries a pot of soup to a neighbour and his father helps an older man lift a box. The entrance of an Israeli apartment building with a plain wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · ומאז
-
-**מאז אני עוזר בבית**  
-אני שם צלחות על השולחן,  
-גם כשזה לוקח לי הרבה זמן.  
-תנו לי לסיים, בלי לתקן אחריי.  
-זה הפך להיות **התפקיד שלי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy carefully places plates on the dining table one by one while his parents wait patiently beside him. A bright Israeli dining area in the late afternoon with a wooden table. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · ומאז
-
-**מאז אני שם לב לאחרים**  
-כשילד בוכה בגן, אני מסתכל עליו.  
-אתם עוזרים לי לחשוב:  
-▪ ״איך הוא מרגיש עכשיו?״  
-ואז אני יודע מה אפשר **לעשות**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy kneels next to a small crying child in the playground and looks at him kindly while his mother stands close behind. A sunny Israeli playground with a low fence and a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ומאז
-
-**מאז אני מזמין לשחק**  
-אני מזמין לשחק גם את מי  
-שעומד בצד.  
-תגידו לי כשראיתם, זה מחזק אותי.  
-אני אשמע ״ראינו אותך, גיא״  
-ואני **אעשה שוב**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy waves to a lone child standing aside, inviting him into a game of ball, and several children turn to smile. A kindergarten yard with a tree and a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · פנייה להורים · כשפעם חוזר
-
-**ופעם עוד חוזר לפעמים**  
-לפעמים אני עדיין מסתיר צעצוע.  
-אל תכעסו ואל תגידו שאני אנוכי.  
-תגידו ״צריך עוד זמן״,  
-ותשבו איתי לבחור **מה לתת**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy hesitates holding a toy truck while his parents sit beside him on the rug, calm and kind, with a small box ready for choosing. A bright Israeli living room with a soft rug in the evening. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם נתינה לאחרים**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "נתינה"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits happily on the rug handing a toy truck to a smiling friend, his parents smiling behind them. A bright Israeli living room with a soft rug and warm evening light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אני בן 4 ולא נתתי לאף אחד לגעת בשום דבר ← פעם הכול היה שלי ← ואתם אמרתם ״תהיה נחמד״ ← ואז ראיתי אתכם ← מאז אני עוזר בבית ← מאז אני שם לב לאחרים ← מאז אני מזמין לשחק ← ופעם עוד חוזר לפעמים ← אפשר גם לעזור להם עם נתינה לאחרים בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, בגיל 4 לא נתתי לאף אחד לגעת בצעצועים שלי.  
-תנו לי לעזור בבית, גם כשזה לוקח זמן.  
-תשאלו אותי איך ילד אחר מרגיש כשהוא בוכה.  
-תגידו לי כשראיתם שהזמנתי מישהו לשחק.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם נתינה לאחרים בעזרת ספר מותאם אישית.  
-תכתבו "נתינה" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם נתינה לאחרים בעזרת ספר מותאם אישית.
-תכתבו "נתינה" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [10 Ways to Teach Kindness to Preschoolers](https://www.brighthorizons.com/Resources/Blog/10-ways-teach-kindness-to-preschoolers) · Bright Horizons, From Our Blog (a parent's list, no date shown): Inviting everyone to play, age-appropriate chores, pointing out kindness when you see it, a drawing for a relative, sharing a toy and modelling kindness. A childcare company blog list for preschoolers, used as general advice for ages 4 to 8.
-- [How to Be a Kindness Role Model for Your Kids](https://greatergood.berkeley.edu/article/item/how_to_be_a_kindness_role_model_for_your_kids) · Greater Good Science Center, UC Berkeley (adapted from The Kindness Advantage): Parents modelling kindness and talking about why they do it, asking how someone else might feel, and turning a child's drawings into cards for others. A university research centre article, used as general advice.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE: Talking about how another child feels, suggesting a way to help, and that empathy takes time. The page is written about infants and toddlers; applied to older children as general advice. Reading stories about feelings is the only support for the personalised story, with no promise of a result.
-
-**טענות**
-
-- שקופית 4 · ילדים לומדים מזה שרואים את ההורים עושים טוב · sourced_fact · Greater Good: parents modelling kindness lets kids see it in action; Bright Horizons: the best way to teach kindness is to model the behavior yourself.
-- שקופית 5 · מטלה קטנה בבית לפי הגיל · sourced_fact · Bright Horizons: help mom and dad with age-appropriate chores.
-- שקופית 6 · לשאול איך ילד אחר מרגיש · sourced_fact · ZERO TO THREE: talk about others' feelings; Greater Good: talk about how someone might feel.
-- שקופית 7 · להזמין לשחק ולהגיד מה ראינו · sourced_fact · Bright Horizons: invite all friends to play; point out when you see someone doing something nice.
-- שקופית 8 · פעם חוזר, צריך עוד זמן ולבחור מה לתת · sourced_fact · ZERO TO THREE: developing empathy takes time; Bright Horizons: share a favorite toy with a friend.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · ZERO TO THREE: read stories about feelings. The page is about empathy in toddlers; used only as support for reading a story about this moment, with no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד שלכם הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; creating the book and the preview are free.
-
-</details>
-
-### kid-3 · אמא ואבא, 4 דברים שיעזרו לי לעזור
-
-- **על מי:** תמר (בת), לשני ההורים
-- **זווית:** תמר מבקשת מההורים ארבעה דברים כדי להמשיך לעזור: לעשות מולה, להגיד מה ראו, לשאול איך מישהו מרגיש, ולתת לה לעשות בעצמה, ואיך להגיב כשלא בא לה לתת.
-- **למי:** הורים לילדה בת 5 עד 8 שרוצים לעודד נתינה ולא יודעים מאיפה להתחיל.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-numbered-ask
-- **מילת קוד:** נתינה
-- **למה זה עשוי להמיר:** מספר וערך על הכריכה (4 דברים שיעזרו לי לעזור), והרשימה קצרה ושונה בצורה בין שקופית לשקופית: מונולוג, כרטיס עם משפט להגיד, שאלה ושורות קצרות. שקופית 7 עונה על הרגע שלא בא לה לתת, והפנייה האחרונה מזכירה להורים שהם כבר עושים את זה.
-
-- **מבנה:** רשימה קצרה · 9 שקופיות
+- **מבנה:** אתם חושבים, אני עונה · 10 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא ואבא,**  
-**4 דברים שיעזרו לי**  
-**לעזור לאחרים בעצמי**  
-כדי שאמשיך גם כשקשה לי  
+**אמא, אל תשימי לי**  
+**את התינוק בידיים**  
+**עוד לא יודע איך**  
+איך כן לגעת בו  
 
 #### שקופית 2 · סיפור
 
-**אני אוהבת לעזור**  
-בגן נשאתי לילד קטן את התיק,  
-והרגשתי **גדולה**.  
-בבית אני לפעמים שוכחת,  
-ולפעמים מתעצלת.  
-אני צריכה מכם ארבעה דברים  
-כדי שזה יישאר.  
+**אני עומד בדלת,**  
+**והתינוק בידיים שלך**  
+את מחכה שאני ארוץ אליו,  
+ואני נצמד לקיר.  
+אני רואה איך את מסתכלת עליי.  
+אז הנה מה שאת חושבת,  
+ומה אני **עונה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl carries a smaller boy's backpack across the yard as he walks beside her smiling. A sunny Israeli kindergarten yard with a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy stands pressed against the doorframe of the hospital room while his mother looks at him hopefully, holding the baby. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 3 · סיפור · 1: תראו לי איך
+#### שקופית 3 · סיפור
 
-**תעשו את זה מולי**  
-אני רואה אתכם מביאים לשכנה מרק  
-ומחזירים כובע שנפל.  
-אני לומדת ממה שאתם **עושים**,  
-לא ממה שאתם אומרים.  
+**״הוא יפיל אותו בטעות״**  
+אני רוצה לגעת, אבל לא יודע איך.  
+*מה יעזור לי:*  
+שאשאל אותך קודם, ושתראי לי  
+איך מחזיקים אותו, על הספה.  
+ואחר כך, שתגידי לי שהייתי **עדין**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl watches with bright eyes as her parents carry a pot of soup to a neighbour at the door. The entrance of an Israeli apartment with a plain wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sits on the sofa with a cushion on his lap and holds the swaddled baby, his mother's hands guiding his arms. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 4 · סיפור · 2: תגידו מה ראיתם
+#### שקופית 4 · סיפור
 
-**תגידו לי מה ראיתם**  
-כשעזרתי, תגידו רק מה ראיתם:  
-▪ ״ראיתי שהחזרת לאורי את הכובע, תמר.״  
-זה עושה לי חשק **לעוד**.  
+**״הוא לא אוהב את התינוק״**  
+אני פשוט עוד לא מכיר אותו.  
+*מה יעזור לי:*  
+לא לדחוף אותי אליו.  
+תני לי להסתכל מרחוק, כמה שצריך.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl returns a fallen cap to a boy at the playground while her father nods warmly nearby. A sunny Israeli playground with a low fence and a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy watches the baby from a chair across the room, swinging his legs, while his mother smiles and waits. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור · 3: תשאלו אותי
+#### שקופית 5 · סיפור
 
-**איך לדעתי הוא מרגיש?**  
-כשילד בוכה, שאלו אותי ככה.  
-אני מסתכלת עליו ומנחשת.  
-אחר כך תשאלו **מה אפשר לעשות**,  
-ואני אציע חיבוק או לקרוא לגננת.  
+**״למה הוא נדבק אליי?״**  
+כי פתאום יש עוד מישהו אצלך.  
+*מה יעזור לי:*  
+חיבוק, ומשפט אחד:  
+▪ ״אני אוהבת אותך בדיוק כמו קודם״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl looks at a crying small boy on a bench with her head tilted thoughtfully while her mother crouches beside her. An Israeli playground with a bench and a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy hugs his mother's arm on the hospital bed while the baby sleeps in the clear bassinet beside them. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור · 4: תנו לי לעשות בעצמי
+#### שקופית 6 · סיפור
 
-**תנו לי לעשות בעצמי**  
-לצייר ציור לסבתא.  
-לשים אותו במעטפה.  
-להוריד אותו בתיבת הדואר.  
-לראות אותה **שמחה**.  
+**״כמה אורחים, איזה כיף לו״**  
+כולם שואלים רק על התינוק.  
+*מה יעזור לי:*  
+שתבקשי מהם לשחק גם איתי,  
+ולשאול אותי על הגן שלי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl draws a colourful picture at the kitchen table and slides it into an envelope, her father sitting beside her. A bright Israeli kitchen table in the afternoon with crayons. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* A grandmother kneels on the living room rug playing with blocks with the boy, while other relatives look at the baby in the bassinet. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-**ואם לא בא לי לתת**  
-יש ימים שאני רוצה רק את הצעצוע שלי.  
-זה לא אומר שאני לא טובה.  
-תשבו איתי ותגידו:  
-▪ ״אפשר לתת אחר כך.״  
-גם **זה** בסדר.  
+**״למה הוא מדבר כמו תינוק?״**  
+אני בודק שגם אותי עוד אוהבים.  
+*מה יעזור לי:*  
+שלא תכעסי עליי,  
+ושתשמחי כשאני עושה משהו של **גדולים**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl hugs a favourite teddy to her chest while her parents sit on the floor beside her, calm and understanding. A cosy Israeli living room rug in the afternoon. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy proudly carries a folded blanket to the bassinet while his mother gives him a high five. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · פנייה להורים
+#### שקופית 8 · סיפור
 
-**אתם כבר עושים את זה**  
-כשאתם מחייכים לשכנה, אני רואה.  
-כשאתם נותנים לאוטו לעבור, אני רואה.  
-אז אני **מעתיקה**,  
-אמא ואבא.  
+**״הוא כבר אח גדול״**  
+אני אח גדול שעדיין צריך אותך.  
+*מה יעזור לי:*  
+כמה דקות כל יום, רק את ואני.  
+לשחק, לקרוא, או סתם לדבר.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her parents wave goodbye to a neighbour from the building entrance, the girl smiling. The entrance of an Israeli apartment building in warm afternoon light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy and his mother build a block tower on the rug together while the baby sleeps in the bassinet in the far background. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 9 · שמירה
+#### שקופית 9 · פנייה להורים
 
-**אפשר גם לעזור להם**  
-**עם נתינה לאחרים**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "נתינה"  
-ואשלח לכם קישור להכנת הספר  
+**אני אתקרב אליו**  
+**בקצב שלי**  
+יום אחד אני אצחיק אותו  
+כשמחליפים לו חיתול,  
+ואדבר איתו המון.  
+בינתיים, רק תהיי לידי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sleeps peacefully hugging a soft teddy bear, her parents' hands resting gently on the blanket. A cosy Israeli child bedroom at night with a warm night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy makes a funny face at the baby lying on the changing mat while his mother changes the diaper and laughs. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** אמא ואבא, 4 דברים שיעזרו לי לעזור לאחרים בעצמי ← אני אוהבת לעזור ← תעשו את זה מולי ← תגידו לי מה ראיתם ← איך לדעתי הוא מרגיש? ← תנו לי לעשות בעצמי ← ואם לא בא לי לתת ← אתם כבר עושים את זה ← אפשר גם לעזור להם עם נתינה לאחרים בעזרת ספר מותאם אישית.
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא פוגש תינוק חדש  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy leans against his mother on the sofa, both looking warmly at the baby asleep in her arms. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, אל תשימי לי את התינוק בידיים עוד לא יודע איך ← אני עומד בדלת, והתינוק בידיים שלך ← ״הוא יפיל אותו בטעות״ ← ״הוא לא אוהב את התינוק״ ← ״למה הוא נדבק אליי?״ ← ״כמה אורחים, איזה כיף לו״ ← ״למה הוא מדבר כמו תינוק?״ ← ״הוא כבר אח גדול״ ← אני אתקרב אליו בקצב שלי ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, 4 דברים שיעזרו לי לעזור לאחרים.  
-תעשו את זה מולי, אני לומדת ממה שאתם עושים.  
-תגידו לי מה ראיתם כשעזרתי.  
-תנו לי לעשות בעצמי, גם כשזה לוקח זמן.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם נתינה לאחרים בעזרת ספר מותאם אישית.  
-תכתבו "נתינה" ואשלח לכם קישור להכנת הספר  
+אמא, עוד לא החזקתי תינוק, ואני מפחד שהוא ייפול לי.  
+תגידי לי לשאול אותך קודם, ותראי לי איך מחזיקים אותו.  
+תני לי להסתכל עליו מרחוק, כמה שצריך.  
+ותני לי כמה דקות כל יום, רק איתך.  
+תשמרי את הפוסט לפעם הבאה שהוא פוגש תינוק חדש  
 
-**CTA:** אפשר גם לעזור להם עם נתינה לאחרים בעזרת ספר מותאם אישית.
-תכתבו "נתינה" ואשלח לכם קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהוא פוגש תינוק חדש
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [10 Ways to Teach Kindness to Preschoolers](https://www.brighthorizons.com/Resources/Blog/10-ways-teach-kindness-to-preschoolers) · Bright Horizons, From Our Blog (a parent's list, no date shown): Inviting everyone to play, age-appropriate chores, pointing out kindness when you see it, a drawing for a relative, sharing a toy and modelling kindness. A childcare company blog list for preschoolers, used as general advice for ages 4 to 8.
-- [How to Be a Kindness Role Model for Your Kids](https://greatergood.berkeley.edu/article/item/how_to_be_a_kindness_role_model_for_your_kids) · Greater Good Science Center, UC Berkeley (adapted from The Kindness Advantage): Parents modelling kindness and talking about why they do it, asking how someone else might feel, and turning a child's drawings into cards for others. A university research centre article, used as general advice.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE: Talking about how another child feels, suggesting a way to help, and that empathy takes time. The page is written about infants and toddlers; applied to older children as general advice. Reading stories about feelings is the only support for the personalised story, with no promise of a result.
+- [Preparing Your Older Child for a New Baby: How to Help Siblings Adjust](https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026): Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day.
+- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings.
+- [Preparing children for pregnancy and a new baby](https://medlineplus.gov/ency/patientinstructions/000635.htm) · MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine: A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result.
 
 **טענות**
 
-- שקופית 3 · הילדים לומדים ממה שההורים עושים · sourced_fact · Greater Good: we can inspire kids to be kinder by practicing kindness ourselves; Bright Horizons: model the behavior yourself.
-- שקופית 4 · להגיד לילדה מה ראית כשעזרה · sourced_fact · Bright Horizons: if you see someone being or doing something nice, point it out to your child.
-- שקופית 5 · לשאול איך ילד אחר מרגיש ומה אפשר לעשות · sourced_fact · ZERO TO THREE: talk about others' feelings and suggest how children can show empathy; Greater Good: ask how someone might feel.
-- שקופית 6 · ציור לסבתא ששולחים בדואר · sourced_fact · Bright Horizons: draw a picture for a relative and send it in the mail; Greater Good: turn drawings into cards for others.
-- שקופית 7 · לא כל יום בא לה לתת, וזה בסדר · sourced_fact · ZERO TO THREE: developing empathy takes time; a big and normal part of being little is focusing on me and mine.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · ZERO TO THREE: read stories about feelings. The page is about empathy in toddlers; used only as support for reading a story about this moment, with no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד שלכם הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; creating the book and the preview are free.
+- שקופית 3 · לשאול קודם, להראות איך מחזיקים, להגיד שהייתי עדין · sourced_fact · AAP: they can hold the baby but must ask first; teach them how; praise them when they are gentle.
+- שקופית 4 · לא לדחוף אותי אליו, להסתכל מרחוק · sourced_fact · KidsHealth: if the child shows no interest, don't force it, it can take time.
+- שקופית 5 · חיבוק ו״אני אוהבת אותך כמו קודם״ · sourced_fact · AAP: reassure your child that you will love them just as much after the baby is born.
+- שקופית 6 · שתבקשי מהאורחים לשחק גם איתי ולשאול על הגן · sourced_fact · AAP: ask family and friends to spend time with the older child; MedlinePlus: ask visitors to play and talk with the older child; KidsHealth: he may want to talk about something other than the baby.
+- שקופית 7 · לא לכעוס על דיבור של תינוק, לשמוח כשהוא עושה משהו של גדולים · sourced_fact · AAP: regression is normal, a way of making sure they still have your love; instead of telling them to act their age, give attention; praise grown up behaviour.
+- שקופית 8 · כמה דקות כל יום רק איתי · sourced_fact · AAP: spend some time alone with them each day; KidsHealth: daily undivided time with one parent.
+- שקופית 9 · להצחיק אותו בהחלפת חיתול ולדבר איתו · sourced_fact · KidsHealth: a big brother may want to entertain the baby during a diaper change and talk to the baby.
+- שקופית 10 · ספרים על תינוק חדש עוזרים לדבר על השינוי · sourced_fact · AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
 
 </details>
 
-### kid-4 · 08:20 בדרך לגן ויש לי יום הולדת
+### kid-3 · חיכיתי 9 חודשים לפגוש את אח שלי, ונתקעתי ליד הדלת
 
-- **על מי:** אורי (בן), לאמא
-- **זווית:** אורי, בן 5, מספר לאמא את היום שלו לפי השעון: הוא רוצה כתר וגם רוצה להיעלם. מה עוזר לו: לדעת מראש מה יקרה, לצאת רגע אם יותר מדי, לבחור משהו בעצמו, שאלה אחת בשער, שקט בבית ומה שראית בערב.
-- **למי:** אמהות לילד בן 4 עד 6 שיש לו יום הולדת בגן והוא גם מתרגש וגם מתבייש.
+- **על מי:** (בת), לאמא
+- **זווית:** הילדה, בת 5, מספרת איך חיכתה לתינוק, איך בחדר המלא אנשים הסתתרה מאחורי אמא, ומה עוזר לה מאז: להראות איך נוגעים, אורחים ששואלים גם עליה, לשבת צמוד בזמן ההאכלה, וזמן קטן רק שלהן.
+- **למי:** אמא לילדה בת 4 עד 6 שהפגישה הראשונה עם התינוק לא הלכה כמו שדמיינו.
 - **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** moment-time
-- **מילת קוד:** הולדת
-- **למה זה עשוי להמיר:** השעה על הכריכה היא רגע מדויק והסתירה (רוצה ולא רוצה) פותחת פער, והיום לפי השעון נותן לאמא פעולה לכל שעה: לספר מראש, לצאת רגע, לבחור ביחד, שאלה אחת בשער, שקט בבית ומה שראתה בערב. מבנה של יום אחד, שונה מדקה אחת וממחשבות ותשובות.
+- **פתיח:** two-faces
+- **נושא:** הפגישה הראשונה עם התינוק (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת במילים פשוטות מה קרה ולמי: הבת הגדולה חיכתה לפגוש את אח שלה, ונתקעה ליד הדלת. הפנייה לאמא כבר בשורה הקטנה, ובחלק ״ומאז״ יש צעד לכל רגע קשה.
 
-- **מבנה:** יום אחד · 9 שקופיות
+- **מבנה:** פעם ועכשיו · 10 שקופיות
 
 #### שקופית 1 · שער
 
-**08:20, בדרך לגן**  
-**יש לי יום הולדת**  
-**ואני רוצה ולא רוצה**  
-היום שלי שעה אחרי שעה, ומה יעזור  
+**חיכיתי 9 חודשים**  
+**לפגוש את אח שלי**  
+אמא, מה עוזר לי להתקרב אליו  
 
-#### שקופית 2 · סיפור · 07:30, בבית
+#### שקופית 2 · סיפור · פעם
 
-**היום יום ההולדת שלי**  
-התעוררתי מוקדם, ויש לי פרפרים.  
-אני רוצה כתר, ואני גם קצת  
-רוצה **להיעלם**.  
+**פעם הייתי**  
+**הכי קטנה בבית**  
+כולם שאלו אותי מה שלומי.  
+סבתא הביאה לי במבה,  
+ואת הקראת לי סיפור כל ערב.  
+לא היה לי עם מי **להתחלק**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits on her mother's lap on the sofa reading a picture book together, her pregnant mother smiling. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · פעם
+
+**וחיכיתי לתינוק**  
+**המון זמן**  
+ציירתי לו ציור, ובחרתי לו בגד.  
+אמרת לי שהוא יבכה הרבה,  
+ושיהיה לך פחות זמן בשבילי.  
+ואמרת שתאהבי אותי **כמו קודם**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl lays a tiny baby outfit on her pregnant mother's belly as they sit on the bed together, both laughing. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · ואז
+
+**ואז נכנסתי לחדר שלך**  
+**בבית החולים**  
+היו שם סבתא, דודה והמון קולות.  
+כולם רכנו על התינוק.  
+עמדתי ליד הדלת עם הציור,  
+ואף אחד לא ראה **אותי**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Relatives crowd around the mother and the baby in the hospital room, while the girl stands alone by the door holding a rolled up drawing. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · ומאז
+
+**אני רוצה לגעת בתינוק,**  
+**אבל מפחדת**  
+*מה את רואה:*  
+ילדה שעומדת רחוק מהעריסה.  
+*מה קורה לי בפנים:*  
+אני רוצה לגעת, ולא יודעת איך.  
 *מה יעזור לי:*  
-שתספרי לי מה יקרה היום בגן,  
-מה קודם ומה אחר כך.  
+שתגידי לי מתי אפשר, ותראי לי איך.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits up in bed in the morning hugging his knees, a small paper crown on the bedside table, his mother sitting on the edge of the bed. A cosy Israeli child bedroom in the morning with soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl stands a step away from the bassinet with her hands behind her back, looking at the baby with curiosity. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 3 · סיפור · 08:20, בדרך לגן
+#### שקופית 6 · סיפור · ומאז
 
-**אני שותק באוטו**  
-אני שותק ומסתכל מהחלון.  
-לא כי אין לי חשק לחגיגה.  
-אני מנסה לדמיין **איך זה יהיה**.  
-▪ ״אם יהיה יותר מדי, נצא רגע ונחזור.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits in the back seat looking out of the window quietly, his mother glancing at him kindly from the driver's seat. Inside a family car in the morning with a pale sky outside. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 09:30, במעגל
-
-**כולם שרים ומסתכלים**  
-כולם שרים לי, ואני לא יודע  
-לאן להסתכל.  
-הרגליים שלי נעצרות.  
-אל תגידי לי ״תחייך״.  
-אני צריך רגע, ואז אני **בפנים**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits on a small chair in the middle of a circle of singing, clapping children with his hands still in his lap, the teacher beaming. A colourful kindergarten circle rug in the morning. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 09:45, ליד העוגה
-
-**אני רוצה לבחור משהו**  
-אני רוצה לבחור מי יעזור לי  
-לחלק את העוגה.  
-כשאני מחליט, אני מרגיש **גדול**.  
+**כולם שואלים רק על התינוק**  
+כל מי שבא, מסתכל רק עליו.  
 *מה יעזור לי:*  
-שנבחר את זה ביחד אתמול בערב.  
+שתבקשי מהאורחים לשחק גם איתי,  
+ולשאול אותי על הגן שלי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy stands beside the teacher at a low table and points at the friend he chose to help hand out the cake. A kindergarten classroom with a low table and a plain wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* An aunt sits on the rug drawing with the girl while the baby sleeps in the bassinet in the background. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור · 13:30, בשער האיסוף
+#### שקופית 7 · סיפור · ומאז
 
-**בשער אני אומר ״היה בסדר״**  
-זה כל מה שיש לי כוח להגיד.  
-אל תשאלי עשר שאלות.  
-▪ ״מה היה הכי כיף בכתר?״  
-נספר **אחר כך**.  
+**כשאת מאכילה אותו,**  
+**אני מחכה בצד**  
+אני יושבת רחוק ומסתכלת.  
+*מה יעזור לי:*  
+שתקראי לי לשבת צמוד אלייך,  
+ואולי גם סיפור בזמן שהוא אוכל.  
+▪ ״בואי, יש פה מקום בשבילך״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy stands at the kindergarten gate beside his mother, tired, giving a small nod while she crouches and smiles softly. The gate of an Israeli kindergarten in the afternoon with a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother feeds the baby on the sofa with one arm around the girl, who snuggles against her side. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 7 · סיפור · 17:30, בבית
+#### שקופית 8 · סיפור · מה שמחזיר לי את פעם
 
-**בבית אני צריך שקט**  
-היה יום מלא קולות ואנשים.  
-בבית אני רוצה מיטה ושקט.  
-תני לי זמן **בלי כלום**,  
-ואחר כך תהיה לנו חגיגה קטנה  
-רק שלנו.  
+**כמה דקות כל יום,**  
+**רק שלנו**  
+בלי טלפון, ובלי התינוק.  
+אני בוחרת: פאזל, ציור או סיפור.  
+ואז אני שוב הכי **שלך**,  
+גם אם רק לרגע.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits on the living room floor surrounded by cushions with a blanket over his shoulders, quiet, his mother sitting a little way off giving him space. A cosy Israeli living room in the late afternoon. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl and her mother do a puzzle together at the kitchen table, just the two of them, both smiling. The Israeli kitchen at home: cream tiles, a wooden table, a window with soft light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · סיפור · 20:00, במיטה
+#### שקופית 9 · פנייה להורים
 
-**תגידי לי מה ראית**  
-במיטה אני נזכר בשיר.  
-אני אוהב כשאת מספרת מה ראית:  
-▪ ״ראיתי שחייכת כשהביאו עוגה, אורי.״  
-זה היום שלי, ותודה שנשארת **איתי**.  
+**אני לא רחוקה ממנו, אמא**  
+אני רק צריכה עוד קצת זמן.  
+תני לי להתקרב בקצב שלי,  
+ותראי אותי גם כשהוא בחדר.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy lies in bed with a small paper crown on the shelf, his mother sitting beside him, both smiling softly as she tells him something. A cosy Israeli child bedroom at night with a warm lamp. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl gently touches the baby's tiny foot in the bassinet while her mother kneels beside her, smiling. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 9 · שמירה
+#### שקופית 10 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם יום ההולדת בגן**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "הולדת"  
-ואשלח לך קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא פוגשת תינוק חדש  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sleeps peacefully with the paper crown beside his pillow, his mother's hand resting on the blanket. A cosy Israeli child bedroom at night with a warm night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl leans her head on her mother's shoulder on the sofa while the baby sleeps peacefully nearby. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** 08:20, בדרך לגן יש לי יום הולדת ואני רוצה ולא רוצה ← היום יום ההולדת שלי ← אני שותק באוטו ← כולם שרים ומסתכלים ← אני רוצה לבחור משהו ← בשער אני אומר ״היה בסדר״ ← בבית אני צריך שקט ← תגידי לי מה ראית ← אפשר גם לעזור להם עם יום ההולדת בגן בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** חיכיתי 9 חודשים לפגוש את אח שלי ← פעם הייתי הכי קטנה בבית ← וחיכיתי לתינוק המון זמן ← ואז נכנסתי לחדר שלך בבית החולים ← אני רוצה לגעת בתינוק, אבל מפחדת ← כולם שואלים רק על התינוק ← כשאת מאכילה אותו, אני מחכה בצד ← כמה דקות כל יום, רק שלנו ← אני לא רחוקה ממנו, אמא ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, יש לי יום הולדת בגן, ואני רוצה וגם לא רוצה.  
-תספרי לי מה יקרה היום, מה קודם ומה אחר כך.  
-אם יהיה לי יותר מדי, תני לי לצאת רגע ולחזור.  
-בבית תני לי שקט, ואחר כך נחגוג רק שנינו.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם יום ההולדת בגן בעזרת ספר מותאם אישית.  
-תכתבי "הולדת" ואשלח לך קישור להכנת הספר  
+אמא, חיכיתי לאח שלי חודשים, ובבית החולים לא הצלחתי להתקרב אליו.  
+תגידי לי מתי אפשר לגעת בו, ותראי לי איך.  
+תבקשי מהאורחים לשחק גם איתי.  
+ותני לי כמה דקות כל יום, רק איתך.  
+תשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש  
 
-**CTA:** אפשר גם לעזור להם עם יום ההולדת בגן בעזרת ספר מותאם אישית.
-תכתבי "הולדת" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהיא פוגשת תינוק חדש
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Helping Young Kids Cope with Social Anxiety](https://www.luriechildrens.org/en/blog/helping-young-kids-cope-with-social-anxiety/) · Lurie Children's Hospital of Chicago (Pritzker Department of Psychiatry and Behavioral Health): Telling the child in advance what will happen, short breaks and coming back, no pushing, and celebrating small steps. The page is about birthday parties and preschool for shy children, not about the kindergarten circle; applied to a birthday at gan as general advice.
-- [Age-by-Age Birthday Party Guide](https://www.pbs.org/parents/thrive/age-by-age-birthday-party-guide) · PBS KIDS for Parents: Singing and circle activities suit young children, a shy child needs a plan that fits, and five-year-olds enjoy being part of the planning. A parenting page about home parties, applied to a birthday at gan as general advice.
-- [Keeping Birthday Stress to a Minimum](https://www.pbs.org/parents/thrive/keeping-birthday-stress-to-a-minimum) · PBS KIDS for Parents: Letting the child choose parts of the celebration, and a small celebration. A parenting page quoting parent educators, applied to a birthday at gan as general advice.
-- [Playful Birthday Party Ideas & Tips for Young Children](https://www.healthychildren.org/English/family-life/power-of-play/Pages/playful-birthday-party-ideas-and-tips-for-young-children.aspx) · HealthyChildren.org (American Academy of Pediatrics): Big crowds can overwhelm young children, so keep the celebration small and short. Written about birthday parties for young children; applied to a birthday at gan as general advice.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE: Talking about how another child feels, suggesting a way to help, and that empathy takes time. The page is written about infants and toddlers; applied to older children as general advice. Reading stories about feelings is the only support for the personalised story, with no promise of a result.
+- [Preparing Your Older Child for a New Baby: How to Help Siblings Adjust](https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026): Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day.
+- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings.
+- [Preparing children for pregnancy and a new baby](https://medlineplus.gov/ency/patientinstructions/000635.htm) · MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine: A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result.
 
 **טענות**
 
-- שקופית 2 · לספר לילד מראש מה יקרה היום · sourced_fact · Lurie: talk about what will happen. The page is about birthday parties and preschool for shy children; applied to a birthday at gan.
-- שקופית 3 · אם יהיה יותר מדי, יוצאים רגע וחוזרים · sourced_fact · Lurie: you can take short breaks outside or in the bathroom before returning.
-- שקופית 4 · לא לדחוף אותו להיות מוחצן · sourced_fact · Lurie: the goal isn't to push your child into being outgoing; it's to help them feel safe and supported.
-- שקופית 5 · לתת לילד לבחור חלק מהחגיגה · sourced_fact · PBS: they can pick their favorite theme, games, friends and food; five-year-olds enjoy being involved in the planning.
-- שקופית 6 · להישאר רגועים ולא לצפות ליותר מדי · sourced_fact · Lurie: stay calm and neutral, and keep expectations realistic.
-- שקופית 7 · קהל גדול יכול להציף ילדים קטנים · sourced_fact · HealthyChildren.org: big crowds can overwhelm young kids.
-- שקופית 8 · לחגוג צעדים קטנים · sourced_fact · Lurie: celebrate small steps, like waving at another child or staying for the whole party.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · ZERO TO THREE: read stories about feelings. The page is about empathy in toddlers; used only as support for reading a story about this moment, with no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד שלכם הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; creating the book and the preview are free.
+- שקופית 3 · הוא יבכה הרבה, יהיה פחות זמן, ותאהבי אותי כמו קודם · sourced_fact · AAP: be honest that the baby will cry and take your time; reassure the child you will love them just as much.
+- שקופית 5 · שתגידי לי מתי אפשר לגעת, ותראי לי איך · sourced_fact · AAP: they can hold the baby after asking first; teach them how to hold the baby.
+- שקופית 6 · לבקש מהאורחים לשחק גם איתי · sourced_fact · AAP and MedlinePlus: ask visitors to spend time, play and talk with the older child; KidsHealth: remind relatives she may want to talk about something other than the baby.
+- שקופית 7 · לשבת צמוד ולקרוא סיפור בזמן ההאכלה · sourced_fact · AAP: cuddle next to you when you feed the baby; MedlinePlus: read a story or cuddle with the older child while feeding.
+- שקופית 8 · כמה דקות כל יום רק איתי · sourced_fact · KidsHealth: time each day with one parent's undivided attention; AAP: time alone each day.
+- שקופית 9 · להתקרב בקצב שלי · sourced_fact · KidsHealth: don't force interest, it can take time.
+- שקופית 10 · ספרים על תינוק חדש עוזרים לדבר על השינוי · sourced_fact · AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
 
 </details>
 
-### kid-5 · הכתר על הראש והלב שלי דופק
+## גישה מקצועית מבוססת מקורות
 
-- **על מי:** נטע (בת), לשני ההורים
-- **זווית:** נטע, בת 5, מראה להורים את הדקה שבה כולם שרים לה בגן, שנייה אחרי שנייה: היא קופאת, מחפשת אותם, צריכה רגע. מה עוזר לה: שיעמדו קרוב, לא להגיד תחייכי, לצאת רגע ולחזור, ובערב להגיד מה ראו.
-- **למי:** הורים לילדה בת 4 עד 6 שמתביישת כשכולם מסתכלים עליה.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** child-body-moment
-- **מילת קוד:** הולדת
-- **למה זה עשוי להמיר:** הכריכה תופסת רגע אחד בגוף (כתר, לב שדופק) ומבטיחה את מה שעוזר בדקה הזאת. שקופיות שנייה אחרי שנייה מראות מה רואים בחוץ ומה קורה בפנים, ואחריהן מה עוזר: לעמוד קרוב, לא להגיד תחייכי, לצאת רגע ולחזור ולהגיד אחר כך מה ראו. מבנה של דקה אחת, שונה מיום ומחשבות ותשובות.
+### expert-1 · הגדול שלך רואה תינוק בידיים שלך בבית החולים: מה עושים בדקה הראשונה
 
-- **מבנה:** דקה אחת · 9 שקופיות
+- **על מי:** (בן), לאמא
+- **זווית:** הפגישה הראשונה לאט, שנייה אחרי שנייה, דרך ילד בן 3: מעט מבקרים, מתנה קטנה מהתינוק, לא להכריח, לשאול לפני שמחזיקים, ואחר כך זמן רק איתו ושמחה במה שהוא עושה כגדול.
+- **למי:** אמהות לפני לידה או ביום הלידה, עם ילד בן 2 עד 5 שבא לפגוש את התינוק.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** milestone-week
+- **נושא:** הפגישה הראשונה עם התינוק (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה פונה לאמא ואומרת את הרגע עצמו: הגדול שלה רואה בבית החולים תינוק בידיים שלה, בפעם הראשונה. אחריה הדקה הזאת שלב אחרי שלב, ובכל שלב פעולה אחת עם מקור.
+
+- **מבנה:** דקה אחת · 10 שקופיות
 
 #### שקופית 1 · שער
 
-**הכתר על הראש,**  
-**כולם שרים לי**  
-**והלב שלי דופק**  
-הדקה הזאת, ומה עוזר לי בה  
+**הגדול שלך רואה**  
+**תינוק בידיים שלך**  
+**בבית החולים**  
+מה עושים בדקה הראשונה  
 
 #### שקופית 2 · סיפור · הדקה מתחילה
 
-**הגננת אומרת ״בואי לכיסא״**  
-הכתר עולה לי על הראש.  
-כולם מסתכלים עליי.  
-אני רוצה לחייך, ומשהו בבטן  
-כבר **מתחיל**.  
+**הגדול שלך, בן 3,**  
+**נכנס לחדר**  
+הוא מחזיק חזק ביד של סבתא,  
+ומחפש אותך בעיניים.  
+*מה יעזור לו:*  
+ביקור ראשון מוקדם,  
+כשאין בחדר הרבה אורחים.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The teacher gently places a gold paper crown on the girl's head as she sits on a small chair in the circle, the girl wide-eyed. A colourful kindergarten circle rug in the morning. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy walks into the quiet hospital room holding his grandmother's hand, looking toward his mother in the bed. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור · עשר שניות
 
-**שרים לי ואני קופאת**  
-*מה אתם רואים:*  
-אני יושבת ולא זזה.  
-*מה קורה לי בפנים:*  
-הלב רץ, והרגליים **כבדות**.  
+**אולי הוא מחפש**  
+**קודם אותך**  
+לא את התינוק, אותך.  
+*מה יעזור לו:*  
+חיבוק, ומשפט אחד שאפשר להגיד לו:  
+▪ ״אני אוהבת אותך בדיוק כמו קודם״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits frozen on the chair with the crown while the children sing, her hands in her lap and a faint worried smile. A colourful kindergarten circle rug in the morning. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother opens her arms from the hospital bed and the boy climbs in for a hug, the baby asleep in the clear bassinet nearby. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור · עשרים שניות
 
-**אני מחפשת אתכם**  
-אני מחפשת בין כולם פנים מוכרות.  
-כשאני מוצאת אתכם, קל לי יותר.  
-אז תעמדו קרוב,  
-**שאוכל לראות אתכם**.  
+**מתנה קטנה ״מהתינוק״**  
+בובה קטנה, או צעצוע פשוט.  
+אצל ילדים צעירים זה הרבה פעמים עוזר.  
+*מה יעזור לו:*  
+לתת לו לפתוח גם  
+את המתנות שהביאו לתינוק.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl scans the kindergarten doorway while her parents stand near the door and wave gently. A kindergarten classroom doorway with a plain wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy unwraps a small gift box and pulls out a plush elephant, beaming, sitting on the hospital bed. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור · שלושים שניות
+#### שקופית 5 · סיפור · ארבעים שניות
 
-**אל תגידו ״תחייכי״**  
-אם תגידו ״תחייכי״,  
-אני מרגישה שאני עושה משהו לא נכון.  
-אני לא מעמידה פנים.  
-אני פשוט **צריכה רגע**.  
+**נשאר ליד הדלת? זה בסדר**  
+אל תכריחי אותו להתקרב.  
+לפעמים זה פשוט לוקח זמן.  
+בלי לבקש ממנו נשיקה,  
+ובלי ״תראה כמה הוא חמוד״.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl looks down at her lap, shy, while the children clap softly around her and her father stands nearby with a calm face. A colourful kindergarten circle rug in the morning. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy stands by the wall hugging the plush elephant, watching the baby from a distance, his mother relaxed and smiling. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור · ארבעים שניות
+#### שקופית 6 · סיפור · דקה
 
-**אני יוצאת רגע**  
-*מה יעזור לי:*  
-שהגננת תסמן לכם שאני צריכה רגע.  
-אני שותה מים וחוזרת, והשיר ממשיך.  
-״אפשר לצאת ולחזור, נחכה לך.״  
+**״אמא, אפשר להחזיק אותו?״**  
+*מה יעזור לו:*  
+להגיד לו שמותר, אבל קודם שואלים.  
+לשבת איתו ולהראות לו איך מחזיקים.  
+וכשהוא עדין, להגיד לו את זה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl steps out to a quiet corner with a small cup of water, the teacher kneeling beside her kindly and her mother standing close. A quiet corner of a kindergarten classroom with a plain wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sits propped on pillows in the hospital bed holding the swaddled baby, his mother's hands under his arms helping him. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור · בערב
 
-**בערב אני מספרת לכם**  
-*מה יעזור לי:*  
-שתגידו לי מה ראיתם:  
-▪ ״ראינו שעמדת עד סוף השיר, נטע.״  
-צעד קטן, והוא **שלי**.  
+**אחרי שכולם הולכים הביתה**  
+*מה יעזור לו:*  
+כמה דקות רק איתו, כל יום.  
+סיפור, משחק, או סתם לדבר.  
+וכשאת מאכילה את התינוק,  
+לקרוא לו לשבת **צמוד** אלייך.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits between her parents on the sofa in the evening with a small paper crown in her lap, the three of them talking quietly and smiling. A cosy Israeli living room in the evening with a warm lamp. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* At home the mother feeds the baby on the sofa while the boy snuggles against her side, holding a picture book. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · פנייה להורים
+#### שקופית 8 · סיפור · בימים הבאים
 
-**לא חייבת להיות כמו כולם**  
-יש חברים שעולים על הכיסא ורוקדים.  
-אני לא חייבת להיות כמוהם.  
-תגידו לי שזה בסדר שאני **אחרת**,  
-ותתכננו איתי את החגיגה.  
+**אם הוא חוזר**  
+**לדבר כמו תינוק**  
+זה צפוי, וזה בסדר.  
+ככה הוא בודק שאת עדיין שלו.  
+*מה יעזור לו:*  
+לא לכעוס, ולשמוח איתו  
+כשהוא עושה משהו של **גדולים**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits on a low stool at the kitchen table drawing a plan of a small party with her parents, a few paper cups on the table. A bright Israeli kitchen table in the afternoon. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy proudly puts on his own shoes by the front door while his mother claps for him, holding the baby. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 9 · שמירה
+#### שקופית 9 · פנייה להורים
 
-**אפשר גם לעזור להם**  
-**עם יום ההולדת בגן**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "הולדת"  
-ואשלח לכם קישור להכנת הספר  
+**הדקה הראשונה**  
+**היא רק התחלה**  
+הוא יתקרב לתינוק בקצב שלו.  
+מה שהוא צריך לראות עכשיו  
+זה שהמקום שלו אצלך **נשאר**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sleeps peacefully with a gold paper crown on the shelf beside her bed, her parents' hands resting on the blanket. A cosy Israeli child bedroom at night with a warm night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy gently strokes the baby's head while sitting next to his mother on the sofa, both smiling. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** הכתר על הראש, כולם שרים לי והלב שלי דופק ← הגננת אומרת ״בואי לכיסא״ ← שרים לי ואני קופאת ← אני מחפשת אתכם ← אל תגידו ״תחייכי״ ← אני יוצאת רגע ← בערב אני מספרת לכם ← לא חייבת להיות כמו כולם ← אפשר גם לעזור להם עם יום ההולדת בגן בעזרת ספר מותאם אישית.
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא פוגש תינוק חדש  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother and the boy rest together on the sofa in warm evening light, the boy holding the plush elephant and leaning on his mother. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** הגדול שלך רואה תינוק בידיים שלך בבית החולים ← הגדול שלך, בן 3, נכנס לחדר ← אולי הוא מחפש קודם אותך ← מתנה קטנה ״מהתינוק״ ← נשאר ליד הדלת? זה בסדר ← ״אמא, אפשר להחזיק אותו?״ ← אחרי שכולם הולכים הביתה ← אם הוא חוזר לדבר כמו תינוק ← הדקה הראשונה היא רק התחלה ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, כשהכתר על הראש הלב שלי דופק חזק.  
-תעמדו קרוב, שאוכל לראות אתכם.  
-אל תגידו לי ״תחייכי״, אני צריכה רגע.  
-תגידו לי אחר כך מה ראיתם שעשיתי.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם יום ההולדת בגן בעזרת ספר מותאם אישית.  
-תכתבו "הולדת" ואשלח לכם קישור להכנת הספר  
+הגדול שלך רואה בפעם הראשונה תינוק בידיים שלך. מה עושים בדקה הזאת?  
+ביקור ראשון כשאין בחדר הרבה אורחים.  
+חיבוק, ומשפט אחד: ״אני אוהבת אותך בדיוק כמו קודם״.  
+מתנה קטנה מהתינוק, ובלי לבקש ממנו נשיקה.  
+להחזיק רק אחרי ששואלים, ולהגיד לו כשהוא היה עדין.  
+תשמרי את הפוסט לפעם הבאה שהוא פוגש תינוק חדש  
 
-**CTA:** אפשר גם לעזור להם עם יום ההולדת בגן בעזרת ספר מותאם אישית.
-תכתבו "הולדת" ואשלח לכם קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהוא פוגש תינוק חדש
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Helping Young Kids Cope with Social Anxiety](https://www.luriechildrens.org/en/blog/helping-young-kids-cope-with-social-anxiety/) · Lurie Children's Hospital of Chicago (Pritzker Department of Psychiatry and Behavioral Health): Telling the child in advance what will happen, short breaks and coming back, no pushing, and celebrating small steps. The page is about birthday parties and preschool for shy children, not about the kindergarten circle; applied to a birthday at gan as general advice.
-- [Age-by-Age Birthday Party Guide](https://www.pbs.org/parents/thrive/age-by-age-birthday-party-guide) · PBS KIDS for Parents: Singing and circle activities suit young children, a shy child needs a plan that fits, and five-year-olds enjoy being part of the planning. A parenting page about home parties, applied to a birthday at gan as general advice.
-- [Keeping Birthday Stress to a Minimum](https://www.pbs.org/parents/thrive/keeping-birthday-stress-to-a-minimum) · PBS KIDS for Parents: Letting the child choose parts of the celebration, and a small celebration. A parenting page quoting parent educators, applied to a birthday at gan as general advice.
-- [Playful Birthday Party Ideas & Tips for Young Children](https://www.healthychildren.org/English/family-life/power-of-play/Pages/playful-birthday-party-ideas-and-tips-for-young-children.aspx) · HealthyChildren.org (American Academy of Pediatrics): Big crowds can overwhelm young children, so keep the celebration small and short. Written about birthday parties for young children; applied to a birthday at gan as general advice.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE: Talking about how another child feels, suggesting a way to help, and that empathy takes time. The page is written about infants and toddlers; applied to older children as general advice. Reading stories about feelings is the only support for the personalised story, with no promise of a result.
+- [Preparing Your Older Child for a New Baby: How to Help Siblings Adjust](https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026): Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day.
+- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings.
+- [Preparing children for pregnancy and a new baby](https://medlineplus.gov/ency/patientinstructions/000635.htm) · MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine: A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result.
 
 **טענות**
 
-- שקופית 4 · לעמוד קרוב כדי שהילדה תוכל למצוא אתכם · sourced_fact · Lurie: if he decides to play, you'll stay nearby so he can always find you.
-- שקופית 5 · לא לדחוף ילדה ביישנית להיות מוחצנת · sourced_fact · Lurie: the goal isn't to push your child into being outgoing; it's to help them feel safe and supported.
-- שקופית 6 · אפשר לצאת רגע ולחזור · sourced_fact · Lurie: you can take short breaks outside or in the bathroom before returning.
-- שקופית 7 · להגיד מה ראינו, צעד קטן · sourced_fact · Lurie: celebrate small steps, like waving at another child or staying for the whole party.
-- שקופית 8 · לתכנן את החגיגה יחד עם הילדה שמתביישת · sourced_fact · PBS: if your child is shy keep that in mind when making your plan; five-year-olds enjoy being involved in planning.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · ZERO TO THREE: read stories about feelings. The page is about empathy in toddlers; used only as support for reading a story about this moment, with no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד שלכם הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; creating the book and the preview are free.
+- שקופית 2 · ביקור ראשון מוקדם כשאין הרבה אורחים · sourced_fact · KidsHealth: visit as soon as possible after the birth, ideally when no other visitors are around; MedlinePlus: visit when there are not a lot of other visitors.
+- שקופית 3 · ״אני אוהבת אותך כמו קודם״ · sourced_fact · AAP: reassure your child that you will love them just as much after the baby is born. 'Maybe he looks for you first' is said as a possibility about this one child.
+- שקופית 4 · מתנה קטנה מהתינוק עוזרת הרבה פעמים אצל ילדים צעירים, ולפתוח את המתנות של התינוק · sourced_fact · MedlinePlus: for younger children a small gift from the baby is often helpful; let your child open the baby's gifts.
+- שקופית 5 · לא להכריח, זה לוקח זמן · sourced_fact · KidsHealth: if your child expresses no interest, don't force it, it can take time.
+- שקופית 6 · לשאול קודם, ללמד איך מחזיקים, להגיד כשהוא עדין · sourced_fact · AAP: they can hold the baby but must ask first; teach them how; praise them when they are gentle.
+- שקופית 7 · זמן רק איתו כל יום, לשבת צמוד בזמן ההאכלה · sourced_fact · AAP: time alone each day; cuddle next to you when you feed the baby. KidsHealth: daily undivided time.
+- שקופית 8 · דיבור כמו תינוק צפוי, לא לכעוס ולשמוח במה שהוא עושה כגדול · sourced_fact · AAP: expect a little regression, it is normal and a way of making sure they still have your love; praise grown up behaviour. KidsHealth: some children revert to baby talk.
+- שקופית 9 · בקצב שלו, והמקום שלו אצלך נשאר · sourced_fact · KidsHealth: if your child expresses no interest, don't force it, it can take time. AAP: reassure your child that you will love them just as much. The turn slide is no longer a recap.
+- שקופית 10 · ספרים על תינוק חדש עוזרים לדבר על השינוי · sourced_fact · AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
 
 </details>
 
-### kid-6 · ״תחייך לתמונה״ ביום ההולדת שלי
+### expert-2 · הגדולה שלך פוגשת מחר את התינוק, ומה אם היא תקנא? 4 דברים להכין לפני
 
-- **על מי:** עידו (בן), לשני ההורים
-- **זווית:** עידו, בן 5, עונה להורים על המחשבות שהוא רואה אצלם ביום ההולדת בגן (ביישן, אולי לוותר, תחייך לתמונה, מה אם יבכה, יום מושלם) ואומר מה יעזור לו: לדעת מראש, חגיגה קטנה שבוחרים יחד, בלי לדחוף, יציאה רגע וחזרה, ולהגיד מה ראו.
-- **למי:** הורים לילד בן 4 עד 6 שמתרגש ושותק ביום ההולדת בגן ומודאגים מזה.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** sentence-we-all-say
-- **מילת קוד:** הולדת
-- **למה זה עשוי להמיר:** המשפט ״תחייך לתמונה״ מוכר להורים והכריכה מבטיחה את מה שהילד עונה עליו. כל שקופית לוקחת מחשבה של הורה ונותנת תשובה ופעולה: להגיד מראש, חגיגה קטנה, בלי לדחוף, לצאת רגע ולהגיד מה ראו. מבנה של מחשבות ותשובות, שונה מיום ומדקה.
+- **על מי:** (בת), לאמא
+- **זווית:** ארבע הכנות לפני שילדה בת 4 פוגשת את התינוק: לספר את האמת, מתנה קטנה ממנו, לגעת רק אחרי ששואלים, ופגישה בלי קהל. ואחרי: כמה דקות רק שלה וישיבה צמודה בזמן ההאכלה.
+- **למי:** אמא בחודש האחרון להריון עם בת גדולה בגיל 3 עד 6.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** numbered-small-things
+- **נושא:** הפגישה הראשונה עם התינוק (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת את הרגע (הגדולה פוגשת מחר את התינוק), את החשש של אמא (קנאה) ומה מקבלים: ארבעה דברים להכין, כל אחד בשקופית משלו.
 
-- **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
+- **מבנה:** רשימה קצרה · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**״תחייך לתמונה!״**  
-**כולם אומרים לי**  
-**ביום ההולדת שלי**  
-המשפט הזה, ומה אני עונה עליו  
+**הגדולה שלך פוגשת**  
+**את התינוק מחר**  
+**ומה אם היא תקנא?**  
+4 דברים קטנים להכין לפני הפגישה  
 
 #### שקופית 2 · סיפור
 
-**אני רואה איך אתם מסתכלים**  
-ביום ההולדת שלי בגן אתם  
-מסתכלים עליי, ויש לכם מחשבות.  
-אני לא יכול להגיד אותן בקול,  
-אז הנה מה **שאני עונה**.  
+**היא בת 4, ומחר**  
+**היא פוגשת את התינוק**  
+מוכר מאוד שגדולים מקנאים בתינוק,  
+ולפעמים גם מתפרעים.  
+אבל אפשר להכין אותה מראש.  
+הנה ארבעה דברים קטנים לעשות לפני.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy stands in the kindergarten doorway wearing a paper crown, looking toward his two parents who look back at him with hopeful, curious faces. A kindergarten classroom doorway in the morning with a plain wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sits on the rug next to her pregnant mother, both looking at a small baby hat together. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 3 · סיפור · אתם חושבים:
+#### שקופית 3 · סיפור · 1: לספר את האמת
 
-**״הוא סתם ביישן״**  
-*אני עונה:*  
-אני לא ביישן, אני מתרגש.  
-זה שונה, והגוף שלי **יודע**.  
-*מה יעזור לי:*  
-שתגידו לי מראש מה יקרה בגן.  
+**תינוק זה לא רק חמוד**  
+תגידי לה מראש שהוא יבכה הרבה,  
+ויצטרך ממך הרבה זמן.  
+ושגם כשהוא בבית,  
+תאהבי אותה בדיוק כמו קודם.  
+ככה היא יודעת למה **לצפות**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits on a stool as his father kneels at his eye level and calmly explains something while his mother listens. A cosy Israeli living room in the afternoon. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother sits on the sofa with the girl on her lap, her hand on her own belly, talking softly while the girl listens. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 4 · סיפור · אתם חושבים:
+#### שקופית 4 · סיפור · 2: מתנה קטנה ממנו
 
-**״אולי לוותר על החגיגה?״**  
-*אני עונה:*  
-אני רוצה חגיגה, רק קטנה יותר.  
-מספיק שיר אחד ועוגה, לא **המון**.  
-*מה יעזור לי:*  
-שנבחר ביחד מה עושים.  
+**בובה קטנה ״מהתינוק״**  
+אצל ילדים צעירים, מתנה קטנה  
+מהתינוק הרבה פעמים עוזרת.  
+ותני לה לפתוח גם  
+את המתנות שהביאו לו.  
+▪ ״תראי, הוא הביא לך משהו״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy and his mother choose party items at the kitchen table, a small cake and two paper plates, the boy pointing at what he wants. A bright Israeli kitchen table in the afternoon. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl opens a small wrapped gift on the hospital bed next to her mother and the baby, her face lighting up. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור · אתם חושבים:
+#### שקופית 5 · סיפור · 3: לגעת אחרי ששואלים
 
-**״תחייך, נעשה תמונה״**  
-*אני עונה:*  
-כשאתם אומרים ״תחייך״, אני שוכח איך.  
-*מה יעזור לי:*  
-שלא תדחפו אותי להיות מוחצן,  
-ושתצלמו אותי כשאני **משחק**.  
+**״אפשר להחזיק אותו?״**  
+תגידי לה שמותר, אבל קודם שואלים.  
+שבי איתה ותראי לה איך מחזיקים.  
+וכשהיא עדינה, תגידי לה את זה.  
+ואם היא לא רוצה, אל תכריחי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits in the circle with his crown looking down quietly while his father gently lowers his phone. A colourful kindergarten circle rug in the morning. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sits on the hospital bed with a pillow on her lap while her mother lays the swaddled baby in her arms. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור · אתם חושבים:
+#### שקופית 6 · סיפור · 4: מעט אורחים בהתחלה
 
-**״מה אם הוא יבכה מול כולם?״**  
-*אני עונה:*  
-אז אבכה, וזה לא אסון.  
-*מה יעזור לי:*  
-לצאת רגע עם הגננת,  
-ולחזור כשאני **מוכן**.  
+**פגישה ראשונה בלי קהל**  
+*מה יעזור לה:*  
+ביקור כשאין בחדר הרבה אנשים.  
+ואורחים שבאים אחר כך,  
+ששואלים גם אותה מה שלומה.  
+▪ ״ספרי לי, מה עשית היום בגן?״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy takes a short break in a quiet corner of the yard with his teacher while the children sing in the background. A kindergarten yard with a tree and a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* A grandmother crouches down to talk with the girl by the door of the quiet hospital room, the mother and baby resting on the bed. A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 7 · סיפור · ואחרונה:
+#### שקופית 7 · סיפור · ואחרי שחוזרים הביתה
 
-**״אנחנו רוצים לו יום מושלם״**  
-*אני עונה:*  
-היום שלי כבר טוב אם אתם שם.  
-*מה יעזור לי:*  
-שתגידו לי מה ראיתם:  
-״ראינו שעמדת עם הכתר, עידו.״  
+**כמה דקות שהן רק שלה**  
+כל יום, כמה דקות רק איתה.  
+כשהתינוק ישן, או כשמישהו אחר איתו.  
+וכשאת מאכילה אותו,  
+תזמיני אותה לשבת צמוד **אלייך**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits proudly on his chair with the crown and a slice of cake while his parents smile from the back of the room. A colourful kindergarten classroom in the morning. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother and the girl draw together at the kitchen table while the baby sleeps in a bassinet in the far background. The Israeli kitchen at home: cream tiles, a wooden table, a window with soft light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · פנייה להורים
 
-**אני אוהב אתכם גם בקהל**  
-אם תראו אותי רק עומד ושותק,  
-גם זו חגיגה.  
-אני שמח שבאתם, ובא לי להגיד  
-**תודה**, אחרי שהכול נרגע.  
+**היא לא חייבת**  
+**להתאהב בו מיד**  
+זה יכול לקחת זמן, וזה בסדר.  
+בינתיים, מספיק שהיא רואה  
+שאת עדיין **שלה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy hugs both parents at the kindergarten gate with his eyes closed and a happy smile. The gate of an Israeli kindergarten in the afternoon with a pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl leans on her mother on the sofa, gently holding the baby's tiny hand, all calm. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם יום ההולדת בגן**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "הולדת"  
-ואשלח לכם קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא פוגשת תינוק חדש  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sleeps peacefully with the paper crown on the shelf beside his bed, his parents' hands resting on the blanket. A cosy Israeli child bedroom at night with a warm night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother, the girl and the sleeping baby rest together on the sofa in warm evening light. The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** ״תחייך לתמונה!״ כולם אומרים לי ביום ההולדת שלי ← אני רואה איך אתם מסתכלים ← ״הוא סתם ביישן״ ← ״אולי לוותר על החגיגה?״ ← ״תחייך, נעשה תמונה״ ← ״מה אם הוא יבכה מול כולם?״ ← ״אנחנו רוצים לו יום מושלם״ ← אני אוהב אתכם גם בקהל ← אפשר גם לעזור להם עם יום ההולדת בגן בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** הגדולה שלך פוגשת את התינוק מחר ומה אם היא תקנא? ← היא בת 4, ומחר היא פוגשת את התינוק ← תינוק זה לא רק חמוד ← בובה קטנה ״מהתינוק״ ← ״אפשר להחזיק אותו?״ ← פגישה ראשונה בלי קהל ← כמה דקות שהן רק שלה ← היא לא חייבת להתאהב בו מיד ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, ״תחייך לתמונה״ אני שומע את זה ביום ההולדת שלי.  
-תספרו לי מראש מה יקרה בגן.  
-תנו לי לבחור איתכם איך החגיגה תהיה.  
-אל תדחפו אותי להיות מי שאני לא, ותשמחו שבאתם.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם יום ההולדת בגן בעזרת ספר מותאם אישית.  
-תכתבו "הולדת" ואשלח לכם קישור להכנת הספר  
+הגדולה שלך פוגשת מחר את התינוק, ואת חוששת שהיא תקנא?  
+יש 4 דברים קטנים להכין לפני.  
+לספר לה מראש שהוא יבכה הרבה, ושתאהבי אותה כמו קודם.  
+מתנה קטנה ממנו, ולגעת רק אחרי ששואלים.  
+פגישה ראשונה בלי הרבה אורחים, וכמה דקות ביום רק שלה.  
+תשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש  
 
-**CTA:** אפשר גם לעזור להם עם יום ההולדת בגן בעזרת ספר מותאם אישית.
-תכתבו "הולדת" ואשלח לכם קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהיא פוגשת תינוק חדש
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Helping Young Kids Cope with Social Anxiety](https://www.luriechildrens.org/en/blog/helping-young-kids-cope-with-social-anxiety/) · Lurie Children's Hospital of Chicago (Pritzker Department of Psychiatry and Behavioral Health): Telling the child in advance what will happen, short breaks and coming back, no pushing, and celebrating small steps. The page is about birthday parties and preschool for shy children, not about the kindergarten circle; applied to a birthday at gan as general advice.
-- [Age-by-Age Birthday Party Guide](https://www.pbs.org/parents/thrive/age-by-age-birthday-party-guide) · PBS KIDS for Parents: Singing and circle activities suit young children, a shy child needs a plan that fits, and five-year-olds enjoy being part of the planning. A parenting page about home parties, applied to a birthday at gan as general advice.
-- [Keeping Birthday Stress to a Minimum](https://www.pbs.org/parents/thrive/keeping-birthday-stress-to-a-minimum) · PBS KIDS for Parents: Letting the child choose parts of the celebration, and a small celebration. A parenting page quoting parent educators, applied to a birthday at gan as general advice.
-- [Playful Birthday Party Ideas & Tips for Young Children](https://www.healthychildren.org/English/family-life/power-of-play/Pages/playful-birthday-party-ideas-and-tips-for-young-children.aspx) · HealthyChildren.org (American Academy of Pediatrics): Big crowds can overwhelm young children, so keep the celebration small and short. Written about birthday parties for young children; applied to a birthday at gan as general advice.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE: Talking about how another child feels, suggesting a way to help, and that empathy takes time. The page is written about infants and toddlers; applied to older children as general advice. Reading stories about feelings is the only support for the personalised story, with no promise of a result.
+- [Preparing Your Older Child for a New Baby: How to Help Siblings Adjust](https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026): Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day.
+- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings.
+- [Preparing children for pregnancy and a new baby](https://medlineplus.gov/ency/patientinstructions/000635.htm) · MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine: A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result.
 
 **טענות**
 
-- שקופית 3 · לספר לילד מראש מה יקרה בגן · sourced_fact · Lurie: talk about what will happen.
-- שקופית 4 · חגיגה קטנה שבוחרים יחד · sourced_fact · HealthyChildren.org: big crowds can overwhelm young kids; PBS: they can pick their favorite theme, games, friends and food.
-- שקופית 5 · לא לדחוף ילד להיות מוחצן · sourced_fact · Lurie: the goal isn't to push your child into being outgoing; it's to help them feel safe and supported.
-- שקופית 6 · אפשר לצאת רגע ולחזור כשמוכנים · sourced_fact · Lurie: take short breaks outside before returning; going back teaches the child they can handle hard situations.
-- שקופית 7 · להגיד מה ראינו, ולחגוג צעדים קטנים · sourced_fact · Lurie: celebrate small steps; PBS: an intimate party lets every guest feel special.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · ZERO TO THREE: read stories about feelings. The page is about empathy in toddlers; used only as support for reading a story about this moment, with no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד שלכם הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; creating the book and the preview are free.
+- שקופית 2 · מוכר שגדולים מקנאים ומתפרעים, וההכנה עוזרת · sourced_fact · KidsHealth: it's common for older siblings to feel jealousy and act out, and parents can prepare kids for the addition.
+- שקופית 3 · לספר שהוא יבכה וייקח הרבה זמן, ושתאהבי אותה כמו קודם · sourced_fact · AAP: be honest, the baby will cry and take a lot of your time; reassure that you will love them just as much.
+- שקופית 4 · מתנה קטנה מהתינוק ולפתוח את המתנות שלו · sourced_fact · MedlinePlus: a small gift from the baby is often helpful for younger children; let your child open the baby's gifts.
+- שקופית 5 · לשאול קודם, ללמד להחזיק, להגיד כשהיא עדינה, לא להכריח · sourced_fact · AAP: hold after asking, teach how, praise gentleness; KidsHealth: don't force it.
+- שקופית 6 · ביקור עם מעט אנשים, ואורחים ששואלים גם אותה · sourced_fact · KidsHealth and MedlinePlus: visit when few other visitors are around; AAP and MedlinePlus: visitors spend time and talk with the older child.
+- שקופית 7 · כמה דקות ביום רק איתה, לשבת צמוד בזמן ההאכלה · sourced_fact · KidsHealth: set aside time each day for older kids to get one parent's undivided attention; AAP: make them feel part of things by having them cuddle next to you when you feed the baby. When the baby sleeps or someone else holds him is our practical wording, not a source's.
+- שקופית 8 · לוקח זמן, וזה בסדר, ובינתיים היא רואה שאת עדיין שלה · sourced_fact · KidsHealth: don't be alarmed and don't force it, it can take time. AAP: reassure your child that you will love them just as much. The turn slide is no longer a recap.
+- שקופית 9 · ספרים על תינוק חדש עוזרים לדבר על השינוי · sourced_fact · AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
+
+</details>
+
+### expert-3 · מה שלא מספרים לך: הגדול יכול לחזור לדבר כמו תינוק מאז שהתינוק בבית
+
+- **על מי:** (בן), לאמא
+- **זווית:** יום אחד בשבוע הראשון שהתינוק בבית, שעה אחרי שעה, דרך ילד בן 4 שחוזר לדבר בקול של תינוק: תשומת לב ושמחה במה שהוא עושה כגדול, אורחים שמשחקים גם איתו, מקום צמוד בהאכלה, תפקיד בהחלפת חיתול, לשאול מה הוא מרגיש, וכמה דקות רק שלו.
+- **למי:** אמהות בשבוע הראשון עם תינוק בבית, לילד בן 3 עד 5 שפתאום מתנהג כמו קטן.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** nobody-tells
+- **נושא:** הפגישה הראשונה עם התינוק (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת את השינוי במילים של אמא (הגדול חוזר לדבר כמו תינוק) והשורה הקטנה אומרת מתי: מאז שהתינוק בבית. אחריה יום אחד בבית, ובכל שעה דבר אחד לעשות עם מקור.
+
+- **מבנה:** יום אחד · 10 שקופיות
+
+#### שקופית 1 · שער
+
+**מה שלא מספרים לך**  
+**הגדול יכול לחזור**  
+**לדבר כמו תינוק**  
+מאז שהתינוק בבית. מה עושים בכל שעה  
+
+#### שקופית 2 · סיפור · 07:30, בבוקר
+
+**הגדול, בן 4,**  
+**בקול של תינוק**  
+התינוק בבית כבר שבוע,  
+ופתאום הוא מבקש שירימו גם אותו.  
+לפי האקדמיה האמריקאית לרפואת ילדים,  
+חזרה קטנה אחורה צפויה אחרי לידה.  
+ככה הוא בודק שהוא עדיין **שלך**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy stands by the sofa with his arms raised to be picked up and a babyish pout, while his mother sits holding the newborn and looks at him kindly. A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 08:00, ארוחת בוקר
+
+**במקום ״די,**  
+**תתנהג כמו גדול״**  
+*מה יעזור לו:*  
+לתת לו את תשומת הלב שהוא מבקש,  
+ולשמוח איתו בקול  
+כשהוא עושה משהו של גדולים.  
+▪ ״מזגת לבד? איזה גדול!״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the kitchen table the boy proudly pours milk into his own cereal bowl, his mother clapping and smiling beside him. A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 11:00, אורחים
+
+**כולם באים לראות**  
+**את התינוק**  
+האורחים רוכנים על העריסה,  
+והוא עומד בצד ומחכה.  
+*מה יעזור לו:*  
+שתבקשי מהם לשחק ולדבר גם איתו,  
+על משהו חוץ מהתינוק.  
+ולתת לו לפתוח את המתנות של התינוק.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* A visiting aunt kneels on the rug building a block tower with the boy, a wrapped gift for the baby open beside them, the mother and the bassinet soft in the background. A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 13:00, בהאכלה
+
+**מקום צמוד אלייך,**  
+**גם בהאכלה**  
+כשאת מאכילה את התינוק,  
+תזמיני אותו לשבת צמוד אלייך.  
+לקרוא לו סיפור, לשיר, או להתכרבל.  
+ככה הוא בפנים, ולא **בצד**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother feeds the newborn on the sofa while the boy snuggles close against her side, looking at a picture book open on his knees. A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 16:00, בהחלפת חיתול
+
+**תפקיד קטן של אח גדול**  
+להצחיק את התינוק בזמן ההחלפה,  
+לדבר אליו, או לעזור לדחוף את העגלה.  
+ואם הוא לא רוצה, לא מכריחים.  
+זה יכול לקחת זמן.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother changes the baby's diaper on a changing mat while the boy leans in making a funny face at the baby, both of them laughing. A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 18:30, ארוחת ערב
+
+**מותר לו להרגיש גם וגם**  
+צפוי שיהיו לו רגשות מעורבים  
+כלפי התינוק.  
+אפשר לשאול אותו מה הוא מרגיש,  
+ולהקשיב עד הסוף.  
+▪ ״מה הכי קשה לך מאז שהוא בא?״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the dinner table the mother leans toward the boy and listens closely as he talks, his chin resting on his hands, the bassinet soft in the corner. A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · 19:30, לפני השינה
+
+**כמה דקות שהן רק שלו**  
+כל יום, רק את והוא.  
+בלי התינוק, ובלי טלפון ביד.  
+הוא בוחר: סיפור, משחק או סתם לדבר.  
+ככה הוא יודע שהמקום שלו **נשאר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother and the boy sit alone on the boy's bed in pyjamas, playing a small card game under a warm reading lamp, the door half closed. A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · פנייה להורים
+
+**הוא לא חוזר אחורה,**  
+**הוא בודק**  
+קול של תינוק אחרי לידה זה מוכר.  
+הוא רק רוצה לדעת  
+שגם בשבילו יש לך **זמן**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother on the sofa in the evening: the mother holding the sleeping baby, the boy snuggled beside her, grinning, her arm around him. A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא פוגש תינוק חדש  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps in his bed hugging a soft toy, his mother in the doorway smiling at him, warm light from the hall. A bright Israeli living room in the first week home with a newborn: a light grey sofa, a white wicker bassinet, a low wooden coffee table with a basket of baby clothes, a window with sheer curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** מה שלא מספרים לך הגדול יכול לחזור לדבר כמו תינוק ← הגדול, בן 4, בקול של תינוק ← במקום ״די, תתנהג כמו גדול״ ← כולם באים לראות את התינוק ← מקום צמוד אלייך, גם בהאכלה ← תפקיד קטן של אח גדול ← מותר לו להרגיש גם וגם ← כמה דקות שהן רק שלו ← הוא לא חוזר אחורה, הוא בודק ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+הגדול חוזר פתאום לדבר כמו תינוק מאז שהתינוק בבית? זה צפוי.  
+לתת לו תשומת לב, ולשמוח כשהוא עושה משהו של גדולים.  
+לבקש מהאורחים לשחק גם איתו, ולהושיב אותו צמוד בהאכלה.  
+וכמה דקות כל יום, רק את והוא.  
+תשמרי את הפוסט לפעם הבאה שהוא פוגש תינוק חדש  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהוא פוגש תינוק חדש
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Preparing Your Older Child for a New Baby: How to Help Siblings Adjust](https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 10 Feb 2026): Honest preparation (the baby cries and takes time) and reassurance of love; regression is normal; praise grown up behaviour; cuddling next to the parent while the baby feeds; visitors spending time with the older child; meeting the sibling at the hospital; holding the baby after asking, taught and praised; time alone each day.
+- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy is common and preparation helps; the first hospital visit soon after the birth, ideally with no other visitors; no forcing interest, it can take time; daily undivided time with one parent; relatives talking to the older child about other things; ways the older child can be with the baby; talking about feelings.
+- [Preparing children for pregnancy and a new baby](https://medlineplus.gov/ency/patientinstructions/000635.htm) · MedlinePlus Medical Encyclopedia, U.S. National Library of Medicine: A first visit when there are few visitors; a small gift from the baby; visitors playing and talking with the older child; letting the child open the baby's gifts; a story or a cuddle with the older child while the baby feeds; mixed feelings are expected.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together about a new baby helps talk about the change before and after the baby comes; the base for suggesting a story at the end. No promise of a result.
+
+**טענות**
+
+- שקופית 2 · חזרה קטנה אחורה צפויה אחרי לידה, ככה הוא בודק שהוא עדיין שלך · sourced_fact · AAP: expect your child to regress a little; this is normal and is the older child's way of making sure they still have your love and attention.
+- שקופית 3 · לתת לו את תשומת הלב שהוא מבקש, ולשמוח כשהוא עושה משהו של גדולים · sourced_fact · AAP: instead of telling them to act their age, let him have the attention they need; praise them when they act more grown up.
+- שקופית 4 · שתבקשי מהאורחים לשחק ולדבר גם איתו, על משהו חוץ מהתינוק, ולפתוח את המתנות של התינוק · sourced_fact · MedlinePlus: ask visitors to play and talk with the older child, let your child open the baby's gifts; KidsHealth: the older child might want to talk about something other than the new baby; AAP: ask family and friends to spend time with your older child.
+- שקופית 5 · לשבת צמוד בזמן ההאכלה, סיפור, שיר או חיבוק · sourced_fact · AAP: have them cuddle next to you when you feed the baby; MedlinePlus: when you feed the baby, read a story, sing, or cuddle with your older child too.
+- שקופית 6 · להצחיק אותו בהחלפת חיתול, לדבר אליו, לדחוף את העגלה, לא להכריח, זה לוקח זמן · sourced_fact · KidsHealth: a big brother or sister may want to entertain the baby during a diaper change, help push the carriage, talk to the baby; if the child expresses no interest, don't force it, it can take time.
+- שקופית 7 · רגשות מעורבים צפויים, לשאול מה הוא מרגיש · sourced_fact · MedlinePlus: your child will have mixed feelings about the new baby; KidsHealth: encourage older kids to talk about their feelings about the new baby.
+- שקופית 8 · כל יום, רק את והוא · sourced_fact · KidsHealth: set aside time each day for older kids to get one parent's undivided attention; AAP: spend some time alone with them each day.
+- שקופית 9 · קול של תינוק אחרי לידה מוכר, הוא רוצה לדעת שיש לך זמן גם בשבילו · sourced_fact · AAP: expect your child to regress a little; this is normal and is your older child's way of making sure they still have your love and attention. The turn slide is no longer a recap.
+- שקופית 10 · ספרים על תינוק חדש עוזרים לדבר על השינוי · sourced_fact · AAP and Reach Out and Read: books about a new baby give a chance to talk about the change before and after the baby comes; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
 
 </details>
 
 ## עובדות מוצר שנבדקו
 
-- Creating the book is free until the preview; parents pay only after they see it and love it · [3. רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-10-31
-- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-10-31
-- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-10-31
-- Catalogue book 13 (ages 4 to 8): real heroism through empathy, generosity and everyday kindness (internal only, never named on slides) · [הספר מלמד את הילדים שגבורה אמיתית מגיעה מתוך אמפתיה, נדיבות וטוב לב](https://lumebook.com/IL/he/books/13) · 2026-10-31
-- Catalogue book 15 (ages 3 to 8): the birthday as a magical day, the child is king or queen for a day (internal only, never named on slides) · [הספר מציג את יום ההולדת כחוויה קסומה שבה הילד הופך למלך/מלכה ליום אחד](https://lumebook.com/IL/he/books/15) · 2026-10-31
+- The child's name is in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים.](https://lumebook.com/IL/he) · 2026-12-01
+- Parents upload a photo and see a free preview before paying · [2. מעלים תמונה.
+3. רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-12-01
 
 </div>

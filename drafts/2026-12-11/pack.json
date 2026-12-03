@@ -1096,7 +1096,7 @@
               "number": 1,
               "role": "hook",
               "headline": "בשיר אני יושב\nבספר אני בורח\nומה שבאמת עוזר",
-              "body": "מה את חושבת, ומה אני עונה"
+              "body": "מה אני עונה"
             },
             {
               "number": 2,
@@ -1111,9 +1111,8 @@
             {
               "number": 3,
               "role": "beat",
-              "label": "את חושבת:",
               "headline": "״הוא פשוט לא מתעניין\nבספרים״",
-              "body": "אני **כן** מתעניין.\nאני רק מתעניין בזמן שאני זז.\n## אני עונה:\nתראי איך אני מציץ מהצד,\nוחוזר לעמוד שאהבתי.",
+              "body": "אני **כן** מתעניין.\nאני רק מתעניין בזמן שאני זז.\nתראי איך אני מציץ מהצד,\nוחוזר לעמוד שאהבתי.",
               "scene": {
                 "action": "The boy plays with a wooden train on the rug while peeking sideways at the picture book his mother is reading aloud next to him.",
                 "setting": "The family's Israeli living room in the afternoon: a soft rug, a beige sofa, a basket of cloth and board books on the floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1122,9 +1121,8 @@
             {
               "number": 4,
               "role": "beat",
-              "label": "את חושבת:",
               "headline": "״צריך להושיב אותו,\nעד הסוף״",
-              "body": "## אני עונה:\nכשמושיבים אותי, אני רוצה לברוח.\nאני אשב יותר, כשלא חייבים לסיים.\n## מה יעזור לי:\nעמוד אחד, ואחר כך **מה שבא לי**.",
+              "body": "כשמושיבים אותי, אני רוצה לברוח.\nאני אשב יותר, כשלא חייבים לסיים.\n## מה יעזור לי:\nעמוד אחד, ואחר כך **מה שבא לי**.",
               "scene": {
                 "action": "The mother puts the book gently aside on the sofa while the boy happily reaches for a toy truck, both relaxed.",
                 "setting": "The family's Israeli living room in the afternoon: a soft rug, a beige sofa, a basket of cloth and board books on the floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1133,9 +1131,8 @@
             {
               "number": 5,
               "role": "beat",
-              "label": "את חושבת:",
               "headline": "״שוב אותו ספר? נמאס לי״",
-              "body": "## אני עונה:\nלי לא נמאס, אני אוהב לדעת מה בא.\n## מה יעזור לי:\nשתקראי אותו שוב, עם קול מצחיק,\nותגידי ״נדב, מה בא אחר כך?״\nואני אמלא את המילה **האחרונה**.",
+              "body": "לי לא נמאס, אני אוהב לדעת מה בא.\n## מה יעזור לי:\nשתקראי אותו שוב, עם קול מצחיק,\nותגידי ״נדב, מה בא אחר כך?״\nואני אמלא את המילה **האחרונה**.",
               "scene": {
                 "action": "The boy points excitedly at a picture of a cat in a familiar picture book while his mother reads it again with a playful face.",
                 "setting": "The family's Israeli living room in the afternoon: a soft rug, a beige sofa, a basket of cloth and board books on the floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1144,9 +1141,8 @@
             {
               "number": 6,
               "role": "beat",
-              "label": "את חושבת:",
               "headline": "״הוא לא יושב אפילו דקה״",
-              "body": "## אני עונה:\nבדקה אחת אני רוצה לגעת בכל דבר.\nתנסי ספר עם דפים לפתוח,\nלהרים ולהרגיש. אז אני **נשאר**.",
+              "body": "בדקה אחת אני רוצה לגעת בכל דבר.\nתנסי ספר עם דפים לפתוח,\nלהרים ולהרגיש. אז אני **נשאר**.",
               "scene": {
                 "action": "The boy lifts a flap in a cloth book with a delighted face, his fingers on a soft textured page, while his mother watches with a smile.",
                 "setting": "The family's Israeli living room in the afternoon: a soft rug, a beige sofa, a basket of cloth and board books on the floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1155,7 +1151,6 @@
             {
               "number": 7,
               "role": "beat",
-              "label": "את חושבת:",
               "headline": "״אולי נקרא רק לפני השינה?״",
               "body": "## מה יעזור לי:\nלפני השינה, ביחד, באותו מקום.\nאני יכול להחזיק דובי בזמן שאת קוראת.\nככה זה נהיה הזמן **שלנו**.",
               "scene": {
@@ -1166,7 +1161,6 @@
             {
               "number": 8,
               "role": "beat",
-              "label": "ואחרונה:",
               "headline": "״מתי הוא כבר ישב עם ספר?״",
               "body": "עוד קצת ואני אשב יותר.\nהקשב שלי יגדל, זה רק בהתחלה.\nבינתיים, תקראי גם לעצמך ספר,\nואני **אסתכל** עליך.",
               "scene": {
@@ -1316,7 +1310,7 @@
           "topic_id": "baby-reading",
           "post_text": {
             "caption": "אמא, בשיר אני יושב ובספר אני בורח, ויש לי מה לענות. 📚\nכשאני זז באמצע, תמשיכי לקרוא, אני שומע.\nתקראי לי את אותו ספר שוב, ואני אשלים את המילה.\nתנסי ספר עם דפים לפתוח, ותשבי איתי לפני השינה.\nובערב אפשר להמשיך עם סיפור שבו אני הגיבור\nאפשר גם לעזור להם עם הקריאה המשותפת בעזרת ספר מותאם אישית.\nתכתבי \"קריאה\" ואשלח לך קישור להכנת הספר 📖",
-            "fb_text": "אני רואה מה את חושבת 📚\nאת מחזיקה ספר פתוח,\nואני כבר בצד השני של החדר.\nאני רואה מה עובר לך בראש.\nאז הנה מה שאני עונה.\n\n״הוא פשוט לא מתעניין\nבספרים״\nאני כן מתעניין.\nאני רק מתעניין בזמן שאני זז.\nאני עונה:\nתראי איך אני מציץ מהצד,\nוחוזר לעמוד שאהבתי.\n\n״צריך להושיב אותו,\nעד הסוף״\nאני עונה:\nכשמושיבים אותי, אני רוצה לברוח.\nאני אשב יותר, כשלא חייבים לסיים.\nמה יעזור לי:\nעמוד אחד, ואחר כך מה שבא לי.\n\n״שוב אותו ספר? נמאס לי״\nאני עונה:\nלי לא נמאס, אני אוהב לדעת מה בא.\nמה יעזור לי:\nשתקראי אותו שוב, עם קול מצחיק,\nותגידי ״נדב, מה בא אחר כך?״\nואני אמלא את המילה האחרונה.\n\n״הוא לא יושב אפילו דקה״\nאני עונה:\nבדקה אחת אני רוצה לגעת בכל דבר.\nתנסי ספר עם דפים לפתוח,\nלהרים ולהרגיש. אז אני נשאר.\n\n״אולי נקרא רק לפני השינה?״\nמה יעזור לי:\nלפני השינה, ביחד, באותו מקום.\nאני יכול להחזיק דובי בזמן שאת קוראת.\nככה זה נהיה הזמן שלנו.\n\n״מתי הוא כבר ישב עם ספר?״\nעוד קצת ואני אשב יותר.\nהקשב שלי יגדל, זה רק בהתחלה.\nבינתיים, תקראי גם לעצמך ספר,\nואני אסתכל עליך.\n\nאפשר גם לעזור להם\nעם הקריאה המשותפת\nבעזרת ספר מותאם אישית.\nתכתבי \"קריאה\"\nואשלח לך קישור להכנת הספר 📖"
+            "fb_text": "אני רואה מה את חושבת 📚\nאת מחזיקה ספר פתוח,\nואני כבר בצד השני של החדר.\nאני רואה מה עובר לך בראש.\nאז הנה מה שאני עונה.\n\n״הוא פשוט לא מתעניין\nבספרים״\nאני כן מתעניין.\nאני רק מתעניין בזמן שאני זז.\nתראי איך אני מציץ מהצד,\nוחוזר לעמוד שאהבתי.\n\n״צריך להושיב אותו,\nעד הסוף״\nכשמושיבים אותי, אני רוצה לברוח.\nאני אשב יותר, כשלא חייבים לסיים.\nמה יעזור לי:\nעמוד אחד, ואחר כך מה שבא לי.\n\n״שוב אותו ספר? נמאס לי״\nלי לא נמאס, אני אוהב לדעת מה בא.\nמה יעזור לי:\nשתקראי אותו שוב, עם קול מצחיק,\nותגידי ״נדב, מה בא אחר כך?״\nואני אמלא את המילה האחרונה.\n\n״הוא לא יושב אפילו דקה״\nבדקה אחת אני רוצה לגעת בכל דבר.\nתנסי ספר עם דפים לפתוח,\nלהרים ולהרגיש. אז אני נשאר.\n\n״אולי נקרא רק לפני השינה?״\nמה יעזור לי:\nלפני השינה, ביחד, באותו מקום.\nאני יכול להחזיק דובי בזמן שאת קוראת.\nככה זה נהיה הזמן שלנו.\n\n״מתי הוא כבר ישב עם ספר?״\nעוד קצת ואני אשב יותר.\nהקשב שלי יגדל, זה רק בהתחלה.\nבינתיים, תקראי גם לעצמך ספר,\nואני אסתכל עליך.\n\nאפשר גם לעזור להם\nעם הקריאה המשותפת\nבעזרת ספר מותאם אישית.\nתכתבי \"קריאה\"\nואשלח לך קישור להכנת הספר 📖"
           },
           "cta_style": "book_link",
           "code_word": "קריאה"

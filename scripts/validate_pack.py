@@ -91,16 +91,44 @@ def schema_issues(value, schema, root, path="pack"):
 # Rules the schema cannot express
 # ---------------------------------------------------------------------------
 
-def person_issues(p, v, direction_id, names, pair=False):
+def cast_issues(p, v, names):
+    """A pack with cast mom_child (Yarin, 02 Dec 2026: "dont use spesific name / mother and boy/girl (randomize)"): no
+    child name, the copy talks to mom only, and no father in any picture brief."""
+    issues = []
+    if v.get("child_name"):
+        issues.append(lib.Issue("ERROR", f"{p}/child_name", "no child names since 02 Dec 2026: leave child_name empty and say בן / בת, הילד / הילדה, or nothing"))
+    if v.get("addressee") != "mom":
+        issues.append(lib.Issue("ERROR", f"{p}/addressee", "the cast is the mother and one child: the copy talks to mom (feminine singular), addressee mom"))
+    slides = v.get("slides") or []
+    copy = "\n".join([v.get("title", ""), v.get("caption", ""), v.get("cta", ""), str(v.get("post_text", ""))]
+                     + [s.get(k, "") or "" for s in slides for k in ("label", "headline", "body")])
+    for nm in sorted({n for ns in names.values() for n in ns} - lib.NAMES_THAT_ARE_WORDS):
+        if re.search(rf"(?<![א-ת])(?:ו|ש|ל|ה|כש)?{re.escape(nm)}(?![א-ת])", copy):
+            issues.append(lib.Issue("WARN", f"{p}", f"«{nm}» is a name in names.md: no child names since 02 Dec 2026 (fine if it is the plain word here)"))
+    img = v.get("image") or {}
+    pics = [("character_anchor", json.dumps(v.get("character_anchor") or {}, ensure_ascii=False)),
+            ("image", json.dumps(img, ensure_ascii=False) if isinstance(img, dict) else str(img))]
+    pics += [(f"slide-{s.get('number')}/scene", json.dumps(s.get("scene") or {}, ensure_ascii=False)) for s in slides]
+    for where, text in pics:
+        m = lib.NO_DAD_IMAGE_RE.search(text)
+        if m:
+            issues.append(lib.Issue("ERROR", f"{p}/{where}", f"the pictures show the mother and the child only (02 Dec 2026): «{m.group(0)}»"))
+    return issues
+
+
+def person_issues(p, v, direction_id, names, pair=False, cast=False):
     """Who the carousel is about (a named Israeli girl or boy) and who it talks to (mom or both parents, never dad).
-    pair: a pack with the save and share CTA (24 Oct 2026), which lib.save_share_cta_issues checks instead."""
+    pair: a pack with the save and share CTA (24 Oct 2026), which lib.save_share_cta_issues checks instead.
+    cast: a pack with cast mom_child (02 Dec 2026): no name, mom only, no father in the pictures (cast_issues)."""
     issues = []
     name, gender, addressee = v.get("child_name", ""), v.get("child_gender"), v.get("addressee")
-    if gender in names and name not in names[gender]:
+    if cast:
+        issues.extend(cast_issues(p, v, names))
+    elif gender in names and name not in names[gender]:
         issues.append(lib.Issue("ERROR", f"{p}/child_name", f"{name!r} is not a {gender} name in names.md (add it there if it is a real Israeli name)"))
     slides = v.get("slides") or []
     before_last = "\n".join(s.get("headline", "") + "\n" + s.get("body", "") for s in slides[:lib.last_slide(v) - 1])
-    if name and not re.search(rf"(?<![\u05D0-\u05EA])(?:ו|ש|ל|ה|כש)?{re.escape(name)}(?![\u05D0-\u05EA])", before_last):
+    if name and not cast and not re.search(rf"(?<![\u05D0-\u05EA])(?:ו|ש|ל|ה|כש)?{re.escape(name)}(?![\u05D0-\u05EA])", before_last):
         issues.append(lib.Issue("ERROR", f"{p}/child_name", f"the carousel is about {name}: use the name at least once before the last slide"))
     every = before_last + "\n" + "\n".join(s.get("headline", "") + "\n" + s.get("body", "") for s in slides[lib.last_slide(v) - 1:]) + "\n" + v.get("caption", "")
     m = lib.DAD_RE.search(lib.PARENT_PAIR_RE.sub(" ", every) if addressee == "parents" else every)
@@ -178,7 +206,7 @@ def version_issues(direction_id, v, pack, product_ids, titles=frozenset(), hook_
     middle = {s.get("role") for s in slides[first - 1:last_insight]}
     if len(lib.INSIGHT_SLIDES) > 1 and not {"recognition", "reframe"} <= middle:
         issues.append(lib.Issue("ERROR", f"{p}/slides[{first}-{last_insight}]", f"slides {first} to {last_insight} must touch the feeling or problem (recognition) and what is behind it (reframe), at least one of each"))
-    issues.extend(person_issues(p, v, direction_id, names, pair=save_share or book))
+    issues.extend(person_issues(p, v, direction_id, names, pair=save_share or book, cast=lib.mom_child_cast(pack)))
     issues.extend(lib.hook_issues(p, v, direction_id, hook_bank, story=story))
     for s in slides[:CTA - 1]:
         if story and "pull" not in s:
@@ -373,6 +401,10 @@ def version_issues(direction_id, v, pack, product_ids, titles=frozenset(), hook_
     if cap_lines and lib.collapse(cap_lines[0]) == lib.collapse(slides[0].get("headline", "")):
         issues.append(lib.Issue("ERROR", f"{p}/caption", "caption line 1 must restate the hook in different words, not copy it"))
     bridge = story_lib.BRIDGE_LINES.get(v.get("child_gender"))
+    if lib.is_mix_pack(pack):   # December 2026: the CTA is the save and nothing else, so no story bridge line either
+        if any(lib.collapse(ln) in story_lib.BRIDGE_LINES.values() for ln in cap_lines):
+            issues.append(lib.Issue("ERROR", f"{p}/caption", "December packs have no story bridge line (Yarin: \"i want the cta to be save and nothing else\"); the line before the CTA is a value line"))
+        bridge = None
     if story and bridge and (len(cap_lines) < 1 + tail or lib.collapse(cap_lines[-1 - tail]) != bridge):
         issues.append(lib.Issue("ERROR", f"{p}/caption", f"the line before the CTA is the bridge line «{bridge}» (story-format.md)",
                                 excerpt=cap_lines[-1 - tail][:80] if len(cap_lines) > tail else None))
@@ -615,13 +647,15 @@ def story_option_issues(p, v, last):
         for k, s in enumerate(thoughts):
             final = k == len(thoughts) - 1
             want = SL.THOUGHT_LAST_LABEL if final else thought
-            if str(s.get("label") or "").strip() != want:
-                issues.append(lib.Issue("ERROR", f"{sp(s)}/label", f"this thought slide is labelled «{want}»" + ("" if final else f" ({'mom' if addressee == 'mom' else 'both parents'})")))
+            have = str(s.get("label") or "").strip()
+            # no את חושבת: / אתם חושבים: label any more (03 Dec 2026, Yarin: "remove אני עונה ... also את חושבת")
+            if have:   # no labels at all since 03 Dec 2026 (ואחרונה: went too, Yarin: "delete ואחרונה: from all of them")
+                issues.append(lib.Issue("ERROR", f"{sp(s)}/label", "this thought slide has no label"))
             head = lib.collapse(SL.strip_markup(s.get("headline", "")))
             if not (head.startswith("״") and head.rstrip(".!?").endswith("״")):
                 issues.append(lib.Issue("ERROR", f"{sp(s)}/headline", "the headline is the parent's thought in ״...״", excerpt=head or None))
             if not final and not SL.has_help(s.get("body", "")):
-                issues.append(lib.Issue("ERROR", f"{sp(s)}/body", "the body is the child's answer under «## אני עונה:» and/or «## מה יעזור לי:»"))
+                issues.append(lib.Issue("ERROR", f"{sp(s)}/body", "the body is the child's answer, then «## מה יעזור לי:»"))
 
     elif structure == "one_minute":
         body_labels = labels[:len(body_slides)]
@@ -704,6 +738,22 @@ def story_pack_issues(pack):
     versions = [v for d in pack.get("directions") or [] for v in d.get("versions") or []]
     assignment = {v.get("id"): v.get("structure") for v in versions}
     lanes = lib.PAIR_LANES if lib.is_pair_pack(pack) else tuple((d.get("id"), tuple(v.get("id") for v in d.get("versions") or [])) for d in pack.get("directions") or [])
+    if lib.is_mix_pack(pack):   # December 2026: five options, five different structures; the informative two never in the child's letter or answers
+        out = []
+        got = [s for s in assignment.values() if s]
+        if len(got) != 6 or len(set(got)) < 5 or got.count("short_list") > 1:
+            out.append(lib.Issue("ERROR", "pack/directions", f"a one_topic_mix pack has six options in at least five different structures, short_list at most once (got {', '.join(map(str, assignment.values()))})"))
+        for d in pack.get("directions") or []:
+            mine = [v.get("structure") for v in d.get("versions") or []]
+            if len(set(mine)) != len(mine):
+                out.append(lib.Issue("ERROR", f"pack/directions/{d.get('id')}", f"the three {d.get('id')} options need three different structures (got {', '.join(map(str, mine))})"))
+        for d in pack.get("directions") or []:
+            for v in d.get("versions") or []:
+                if d.get("id") == "expert" and v.get("structure") not in lib.MIX_EXPERT_STRUCTURES:
+                    out.append(lib.Issue("ERROR", f"expert/{v.get('id')}/structure", f"the informative options use {', '.join(lib.MIX_EXPERT_STRUCTURES)} (the letter and the answers are the child's voice)"))
+                if not v.get("brand_on_cta"):
+                    out.append(lib.Issue("ERROR", f"{d.get('id')}/{v.get('id')}/brand_on_cta", "December packs carry brand_on_cta: true (the brand on the save slide, drawn at export)"))
+        return out
     return [lib.Issue("ERROR", "pack/directions", f"story structures: {problem} (follow structure_per_option from nightly.py start)")
             for problem in SL.distribution_problems(assignment, lanes)]
 
@@ -769,21 +819,26 @@ def candidate_fails(c):
     return why
 
 
-def slate_lanes(pair):
-    """(slate key, candidate id prefix, direction, the options it feeds). Two-topic packs (24 Oct 2026): one lane per topic."""
+def slate_lanes(pair, mix=False, ids=None):
+    """(slate key, candidate id prefix, direction, the options it feeds). Two-topic packs (24 Oct 2026): one lane per topic.
+    one_topic_mix packs (Dec 2026): kid-1 to kid-3 and expert-1, expert-2."""
     if pair:
         return [(lane, lane, "kid", list(ids)) for lane, ids in lib.PAIR_LANES]
+    if mix:
+        have = ids or {}
+        return [(d, "k" if d == "kid" else "e", d, sorted(have.get(d) or want)) for d, want in lib.MIX_OPTION_IDS.items()]
     return [(d, "k" if d == "kid" else "e", d, [f"{d}-{i}" for i in range(1, 4)]) for d in lib.DIRECTIONS]
 
 
-def slate_issues(slate, bank, titles, pair=False, legacy=False, story=False):
+def slate_issues(slate, bank, titles, pair=False, legacy=False, story=False, mix=False, ids=None):
     issues = []
-    for key, prefix, direction, expected in slate_lanes(pair):
+    size = lib.MIX_SLATE_SIZE if mix else lib.SLATE_SIZE
+    for key, prefix, direction, expected in slate_lanes(pair, mix, ids):
         cands = slate.get(key) or []
         p0 = f"hook_slate/{key}"
-        if len(cands) != lib.SLATE_SIZE:
+        if len(cands) != size:
             what = f"topic {'1' if key == 'a' else '2'}" if pair else direction
-            issues.append(lib.Issue("ERROR", p0, f"the slate needs {lib.SLATE_SIZE} candidates for {what} (has {len(cands)})"))
+            issues.append(lib.Issue("ERROR", p0, f"the slate needs {size} candidates for {what} (has {len(cands)})"))
         ids = [c.get("id") for c in cands]
         if len(set(ids)) != len(ids):
             issues.append(lib.Issue("ERROR", p0, "duplicate candidate ids"))
@@ -791,7 +846,7 @@ def slate_issues(slate, bank, titles, pair=False, legacy=False, story=False):
         for c in cands:
             p = f"{p0}/{c.get('id')}"
             if not str(c.get("id", "")).startswith(prefix):
-                issues.append(lib.Issue("ERROR", f"{p}/id", f"{key} candidates are numbered {prefix}1 to {prefix}{lib.SLATE_SIZE}"))
+                issues.append(lib.Issue("ERROR", f"{p}/id", f"{key} candidates are numbered {prefix}1 to {prefix}{size}"))
             f = bank.get(c.get("formula"))
             if not f:
                 issues.append(lib.Issue("ERROR", f"{p}/formula", f"{c.get('formula')!r} is not in hook-bank.md"))
@@ -844,7 +899,8 @@ def hook_strategy_issues(pack, bank, titles, today=None):
     pair = lib.daily_pair_applies(pack)
     options = [(d.get("id"), v) for d in pack.get("directions", []) for v in d.get("versions", [])]
     slate = pack.get("hook_slate") or {}
-    lanes = slate_lanes(pair)
+    mix = lib.is_mix_pack(pack)
+    lanes = slate_lanes(pair, mix, lib.mix_ids(pack) if mix else None)
     by_id = {c.get("id"): (key, c) for key, _, _, _ in lanes for c in (slate.get(key) or [])}
     lane_of = (lambda did, v: lib.pair_lane_of(v.get("id"))) if pair else (lambda did, v: did)  # noqa: E731
     for did, v in options:
@@ -900,7 +956,7 @@ def hook_strategy_issues(pack, bank, titles, today=None):
         what = "6 child-voice candidates per topic, keys a and b" if pair else "6 kid and 6 expert candidates"
         issues.append(lib.Issue("ERROR", "pack/hook_slate", f"schema_version 3 packs need the hook slate ({what})"))
     else:
-        issues.extend(slate_issues(slate, bank, titles, pair=pair, legacy=not lib.punctuation_rule_applies(pack), story=story_lib.is_story(pack)))
+        issues.extend(slate_issues(slate, bank, titles, pair=pair, legacy=not lib.punctuation_rule_applies(pack), story=story_lib.is_story(pack), mix=mix, ids=lib.mix_ids(pack) if mix else None))
     if lib.save_later_applies(pack):
         issues.extend(lib.save_later_topic_issues(pack))
     issues.extend(lib.book_link_topic_issues(pack))
@@ -1081,6 +1137,18 @@ def pack_issues(pack, history=None, bank=None, voice=None, today=None):
     dids = [d.get("id") for d in directions]
     if not pair and sorted(dids) != sorted(lib.DIRECTIONS):  # two-topic packs: pair_pack_issues
         issues.append(lib.Issue("ERROR", "pack/directions", "must be exactly one kid and one expert direction"))
+    if not lib.is_mix_pack(pack):   # the schema allows 2 since the December format; every other pack keeps 3 a direction
+        for i, d in enumerate(directions):
+            if len(d.get("versions") or []) < 3:
+                issues.append(lib.Issue("ERROR", f"pack/directions[{i}]/versions", f"needs at least 3 items (has {len(d.get('versions') or [])})"))
+    if lib.is_mix_pack(pack):   # December 2026: kid-1 to kid-3 and expert-1, expert-2
+        for d in directions:
+            want = list(lib.MIX_OPTION_IDS.get(d.get("id"), ()))
+            got = [v.get("id") for v in d.get("versions", [])]
+            if d.get("id") == "kid" and len(got) == 3 and len(set(got)) == 3 and set(got) <= set(lib.MIX_KID_IDS) and got == sorted(got):
+                continue   # a free kid id where an older pack's run or grade holds kid-N (see lib.MIX_KID_IDS)
+            if got != want:
+                issues.append(lib.Issue("ERROR", f"pack/directions/{d.get('id')}", f"a one_topic_mix pack has {', '.join(want)} in the {d.get('id')} direction (got {', '.join(map(str, got))})"))
     titles = lib.catalogue_titles(bank)
     hook_bank = lib.load_hook_bank()
     names = lib.load_names()
@@ -1124,7 +1192,7 @@ def pack_issues(pack, history=None, bank=None, voice=None, today=None):
                     issues.append(lib.Issue("ERROR", f"{d.get('id')}/{v.get('id')}/code_word", f"{v.get('code_word')} was used in the last {lib.CODE_WORD_COOLDOWN_DAYS} days"))
                 if v.get("hook_family") in ctx["blocked_hook_families"]:
                     issues.append(lib.Issue("ERROR", f"{d.get('id')}/{v.get('id')}/hook_family", f"{v.get('hook_family')} was already published twice in the last {lib.HOOK_FAMILY_WINDOW_DAYS} days"))
-                if v.get("child_name") in ctx["recent_child_names"]:
+                if v.get("child_name") and v.get("child_name") in ctx["recent_child_names"]:
                     issues.append(lib.Issue("WARN", f"{d.get('id')}/{v.get('id')}/child_name", f"{v.get('child_name')} was used in the last {lib.NAME_COOLDOWN_PACKS} packs; pick another name if one fits"))
                 f = (v.get("hook") or {}).get("formula")
                 if f and f in ctx["recent_hook_formulas"]:

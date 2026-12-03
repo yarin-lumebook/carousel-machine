@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-01",
+  "topic": {
+    "id": "first-hanukkah",
+    "title_he": "החנוכה הראשון שהם באמת מבינים",
+    "reason": "יום שלישי 01/12/2026, שלושה ימים לפני הנר הראשון: חנוכה תשפ\"ז מתחיל בשקיעה ביום שישי 04/12/2026 ונגמר ב12/12/2026 (Hebcal, נקרא היום). זה הזמן שבו הורים לילדים בני 3 עד 5 מתכוננים להדלקה הראשונה שהילד באמת מבין. כל אופציה מלמדת מה לעשות ליד הנרות ובמטבח (שירותי כבאות), איך לשמור על שינה וסדר בחג (האקדמיה האמריקאית לרפואת ילדים, הרווארד), ומה לעשות בכוויה קטנה (FDNY)."
+  },
+  "direction": "kid",
+  "option_id": "kid-2",
+  "source_pack": "/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/2026-12-01/pack.json",
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין בעמוד הסקירה (44 דוגמאות). נכתב כמו שורות ה after: משפטים קצרים, משפט להגיד בכרטיס, ובכל שקופית דבר אחד לעשות."
+  },
+  "product_facts": [
+    {
+      "id": "site-star",
+      "fact": "The child's name is in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-preview",
+      "fact": "Creating the book and the preview are free; parents pay only if they love it",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-photo",
+      "fact": "Parents upload a photo of the child and add the name",
+      "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "option": {
+    "id": "kid-2",
+    "title": "לא נוגע בנר כדי לעצבן, לא יודע שזה שורף",
+    "angle": "ילד בן 5 עונה לאמא על מה שהיא חושבת כשהוא נדחק לחנוכייה: הוא רוצה תפקיד, מקום קבוע, שמבוגר יישאר ליד הנרות, שינה בזמן, והסבר קצר למה מדליקים.",
+    "target_parent": "הורים לילד בן 4 עד 6 שלא מתרחק מהחנוכייה ומלחיץ אותם בהדלקה.",
+    "awareness_stage": "problem_aware",
+    "hook_family": "child_pov",
+    "hook": {
+      "formula": "child-not-because",
+      "gap": "If he reaches for the flame because he does not yet know it burns, what can the parents let him do instead?",
+      "payoff_slide": 4,
+      "score": {
+        "specific": 2,
+        "feeling": 2,
+        "honest_gap": 2,
+        "short_spoken": 2,
+        "filters": 2,
+        "not_an_ad": 2
+      },
+      "slate_id": "k2",
+      "mechanism": "reframe",
+      "slide2_move": "other_side"
+    },
+    "structure": "thoughts_answers",
+    "child_gender": "boy",
+    "addressee": "mom",
+    "child_name": "",
+    "character_anchor": {
+      "child": "A 5-year-old Israeli boy with short straight black hair, a few freckles on light tan skin, dark lively eyes and a missing front tooth; about 110 cm tall.",
+      "parent": "His mother, late thirties, tan skin, wavy brown hair to the shoulders, glasses; calm and warm.",
+      "wardrobe": "Boy: red hoodie and navy track pants. Mother: mustard knit cardigan."
+    },
+    "image": {
+      "beat": "caught red-handed but meaning well",
+      "action": "The boy faces the viewer and looks straight into the camera with wide eyes, raised eyebrows and a huge guilty-but-hopeful grin, both hands raised as if to say I didn't touch it; behind him, soft and small, his mother watches an unlit hanukkiah on the table.",
+      "setting": "The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm golden evening light from a floor lamp, the wall above softly lit.",
+      "wardrobe_objects": "An unlit simple metal hanukkiah on a tray in the soft background; a wooden dreidel on the table.",
+      "text_zone": {
+        "edge": "top",
+        "percent": 42,
+        "surface": "plain pale cream wall above the table"
+      }
+    },
+    "slides": [
+      {
+        "role": "hook",
+        "headline": "אני לא נוגע בנר\nכדי לעצבן אותך",
+        "body": "אני פשוט לא יודע שזה שורף",
+        "number": 1
+      },
+      {
+        "role": "beat",
+        "headline": "השנה אני כבר גדול",
+        "body": "אני רואה איך את מסתכלת עליי\nכשאני מתקרב לחנוכייה.\nאת מתוחה, ואני מבין למה.\nאבל השנה אני יודע מה זה חנוכה,\nואני רוצה להיות חלק מזה, באמת.",
+        "scene": {
+          "action": "The boy hovers close to the table where the hanukkiah stands, while his mother watches with a slightly tense look from across the room.",
+          "setting": "The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        },
+        "number": 2
+      },
+      {
+        "role": "beat",
+        "headline": "״הוא קטן מדי בשביל זה״",
+        "body": "לגפרורים אני קטן, זה נכון.\nאבל לא קטן מדי לעזור.\n## מה יעזור לי:\nתני לי לסדר את הנרות לפני ההדלקה,\nוהגפרורים יישארו אצלך, למעלה.",
+        "scene": {
+          "action": "The boy concentrates as he pushes unlit candles into the hanukkiah, his mother beside him holding the match box high.",
+          "setting": "The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        },
+        "number": 3
+      },
+      {
+        "role": "beat",
+        "headline": "״אם הוא קרוב, הוא ייגע״",
+        "body": "אם אני יודע איפה לעמוד, אני לא נוגע.\n## מה יעזור לי:\nמקום קבוע שלי, צעד אחורה מהשולחן.\nוהחנוכייה על משהו יציב,\nרחוק מהווילון ומהקצה.",
+        "scene": {
+          "action": "The boy stands proudly on a small round rug a step back from the table, the hanukkiah set on a solid tray well away from the curtains.",
+          "setting": "The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        },
+        "number": 4
+      },
+      {
+        "role": "beat",
+        "headline": "״למה הוא לא יושב בשקט?״",
+        "body": "כי לחכות ליד נר זה המון זמן בשבילי.\n## מה יעזור לי:\n> ״הנרות דולקים, ואנחנו איתם.״\nובינתיים שרים, או מסובבים סביבון.",
+        "scene": {
+          "action": "The boy and his mother sit on the rug spinning a wooden dreidel together, the lit hanukkiah glowing on the table behind them, the mother glancing at it.",
+          "setting": "The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        },
+        "number": 5
+      },
+      {
+        "role": "beat",
+        "headline": "״הוא יהיה עייף מחר״",
+        "body": "את צודקת. ערב ארוך,\nובבוקר אני על הקצה.\n## מה יעזור לי:\nללכת לישון קרוב לשעה הרגילה,\nלא יותר משעה אחרי.",
+        "scene": {
+          "action": "The boy in pyjamas walks to his bedroom holding his mother's hand, looking back at the glowing candles with a sleepy smile.",
+          "setting": "The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        },
+        "number": 6
+      },
+      {
+        "role": "beat",
+        "headline": "״הוא עוד לא מבין\nמה זה חנוכה״",
+        "body": "אני מבין יותר ממה שנראה.\nתספרי לי בקצרה למה מדליקים,\nומה יקרה בכל ערב, מי בא ומתי.\nככה אני יודע **למה לחכות**.",
+        "scene": {
+          "action": "His mother kneels at his level, telling him something with gentle hand gestures, the boy listening with big curious eyes.",
+          "setting": "The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        },
+        "number": 7
+      },
+      {
+        "role": "turn",
+        "headline": "תני לי מקום ליד האור",
+        "body": "תפקיד קטן לפני ההדלקה, מקום קבוע,\nמבוגר ליד הנרות עד הסוף,\nושינה קרוב לשעה הרגילה.\nככה אני לא ״השובב של החנוכייה״,\nאני **חלק מהחג**.",
+        "scene": {
+          "action": "The boy stands beside his mother on his little rug, both singing, the lit hanukkiah glowing safely on the table.",
+          "setting": "The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        },
+        "number": 8
+      },
+      {
+        "number": 9,
+        "role": "story_cta",
+        "headline": "תשמרי את הפוסט",
+        "body": "לפעם הבאה שמדליקים איתו נרות",
+        "scene": {
+          "action": "The boy sleeps in his bed hugging a wooden dreidel, his mother in the doorway smiling at him, warm light from the hall.",
+          "setting": "The warm Israeli living room on a Hanukkah evening: a wooden dining table by the window with a simple metal hanukkiah on a tray, a low grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      }
+    ],
+    "cta": "תשמרי את הפוסט לפעם הבאה שמדליקים איתו נרות",
+    "caption": "אמא, הנר מושך אותי, ואני לא יודע כמה הוא חם.\nאני רוצה להיות חלק מהחג, באמת.\nתני לי לסדר את הנרות, והגפרורים יישארו אצלך.\nתני לי מקום קבוע, ותישארי ליד הנרות עד הסוף.\nתשמרי את הפוסט לפעם הבאה שמדליקים איתו נרות",
+    "sources": [
+      {
+        "title": "Hanukkah safety advice",
+        "publisher": "London Fire Brigade",
+        "url": "https://www.london-fire.gov.uk/safety/hanukkah-safety-advice/",
+        "accessed": "2026-12-01",
+        "quote": "Place your menorah on a stable surface where it won’t topple over. ... Your matches or lighters need to be kept well away from children. ... When your menorah is lit it shouldn’t be left unattended. ... Once a candle is lit - don’t move it. ... If placing your menorah on a windowsill, make sure you keep the curtains or blinds well out of the way. ... Blow out candles before going to bed. ... Also make sure that any children stay at least 3 feet away from the hob and can’t reach the handles of any pans.",
+        "supports": "Menorah on a stable surface away from curtains, matches kept away from children, never left unattended, a lit candle is not moved, candles out before bed, children at least 3 feet (about a metre) from the hob and away from pan handles.",
+        "id": "src-lfb"
+      },
+      {
+        "title": "Hanukkah Safety Tips",
+        "publisher": "Lancashire Fire and Rescue Service",
+        "url": "https://lancsfirerescue.org.uk/safety/celebrations/hanukkah-safety-tips",
+        "accessed": "2026-12-01",
+        "quote": "it is extremely important to observe good candle safety, particularly around children. ... Never move a lit candle. ... Lit menorahs must be attended at all times. ... Keep matches and lighters out of reach of children. ... Ensure your menorah is on a stable, solid surface. ... Consider creating a 3-foot “safety zone” when frying latkes to protect children.",
+        "supports": "Candle care around children, never moving a lit candle, an adult with the lit menorah at all times, matches out of reach, a stable surface, a safety zone around frying.",
+        "id": "src-lancs"
+      },
+      {
+        "title": "Hanukkah Safety Tips",
+        "publisher": "FDNY Smart (New York City Fire Department)",
+        "url": "https://fdnysmart.org/hanukkah",
+        "accessed": "2026-12-01",
+        "quote": "Keep menorahs out of reach of children and pets. ... If you or someone else gets burned, cool the area immediately with cool, running water for at least 10 minutes. Do not use home remedies, such as ice or butter. After cooling the burn, cover it with a clean, dry, nonstick bandage",
+        "supports": "Menorah out of the child's reach; a burn is cooled under cool running water for at least 10 minutes, no ice or butter, then covered with a clean dry bandage.",
+        "id": "src-fdny"
+      },
+      {
+        "title": "7 ways to prevent holiday stress, for your children",
+        "publisher": "Harvard Health Publishing (Claire McCarthy, MD, pediatrician)",
+        "url": "https://www.health.harvard.edu/blog/7-ways-prevent-holiday-stress-children-2017112812809",
+        "accessed": "2026-12-01",
+        "quote": "Kids do best when routines are predictable — and healthy. This is particularly true for sleep. ... try to stay within an hour of usual times, except for special occasions ... Up front, let kids know what they can and can’t expect. ... you can sit together, look at the calendar ... Keep kids active. ... exercise is a known stress-buster. ... Build some family holiday rituals, if you don’t have them already.",
+        "supports": "Predictable routines, bedtime within about an hour of the usual time, telling the child in advance what to expect and looking at the calendar together, keeping kids active, family rituals done together.",
+        "id": "src-hvd"
+      },
+      {
+        "title": "Comfort & Joy: Tips to Reduce Family Stress & Support Kids’ Mental Health",
+        "publisher": "HealthyChildren.org, American Academy of Pediatrics",
+        "url": "https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Comfort-and-Joy-Family-Tips-for-Enjoying-the-Winter-Holidays.aspx",
+        "accessed": "2026-12-01",
+        "quote": "Make time for exercise, healthy meals and plenty of sleep (including naps, especially for little ones). Small anchors—like reading the same bedtime story ... Toddlers may experience ... meltdowns as missed naps and sugary snacks push them toward overstimulation. ... Consider talking with your kids about the deeper meaning of the season.",
+        "supports": "Sleep and naps over the holiday, the same bedtime story as an anchor, missed naps can bring meltdowns, telling the child what the holiday means.",
+        "id": "src-aapjoy"
+      },
+      {
+        "title": "To grow up healthy, children need to sit less and play more",
+        "publisher": "World Health Organization (guidelines for children under 5, 24 Apr 2019)",
+        "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+        "accessed": "2026-12-01",
+        "quote": "Children 3-4 years of age should: Spend at least 180 minutes in a variety of types of physical activities at any intensity, of which at least 60 minutes is moderate- to vigorous intensity physical activity, spread throughout the day; more is better. ... Sedentary screen time should be no more than 1 hour; less is better. When sedentary, engaging in reading and storytelling with a caregiver is encouraged. ... Quality sedentary time spent in interactive non-screen-based activities with a caregiver, such as reading, storytelling, singing and puzzles, is very important for child development.",
+        "supports": "For ages 3 to 4: at least 180 minutes of activity a day, at least 60 of them vigorous, spread over the day; screen time no more than 1 hour; reading and storytelling with a caregiver.",
+        "id": "src-who"
+      }
+    ],
+    "claims": [
+      {
+        "slide": 3,
+        "wording_he": "לסדר את הנרות לפני ההדלקה, והגפרורים אצלך, למעלה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-lfb",
+          "src-lancs",
+          "src-hvd"
+        ],
+        "supports": "London Fire Brigade and Lancashire FRS: matches kept away from and out of reach of children; Harvard Health: family rituals done together."
+      },
+      {
+        "slide": 4,
+        "wording_he": "מקום קבוע צעד אחורה, החנוכייה יציבה ורחוקה מהווילון",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-lfb",
+          "src-fdny"
+        ],
+        "supports": "London Fire Brigade: menorah on a stable surface, curtains out of the way; FDNY: keep menorahs out of reach of children."
+      },
+      {
+        "slide": 5,
+        "wording_he": "הנרות דולקים, ואנחנו איתם",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-lfb",
+          "src-lancs"
+        ],
+        "supports": "London Fire Brigade: a lit menorah should not be left unattended; Lancashire FRS: lit menorahs must be attended at all times."
+      },
+      {
+        "slide": 6,
+        "wording_he": "לישון קרוב לשעה הרגילה, לא יותר משעה אחרי",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-hvd",
+          "src-aapjoy"
+        ],
+        "supports": "Harvard Health: stay within an hour of usual times; AAP: missed sleep and sugary snacks can push young children toward meltdowns."
+      },
+      {
+        "slide": 7,
+        "wording_he": "תספרי לי בקצרה למה מדליקים ומה יקרה בכל ערב",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aapjoy",
+          "src-hvd"
+        ],
+        "supports": "AAP: talk with kids about the deeper meaning of the season; Harvard Health: let kids know up front what they can expect."
+      },
+      {
+        "slide": 9,
+        "wording_he": "שמירה לערב הבא, וסיפור עם מבוגר שקרוב",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-who"
+        ],
+        "supports": "WHO: reading and storytelling with a caregiver is encouraged for young children. The brand line under the save button rests on the product facts."
+      },
+      {
+        "slide": 9,
+        "wording_he": "השם לומיבוק מתחת לכפתור השמירה (מצויר בייצוא)",
+        "kind": "product_fact",
+        "source_ids": [
+          "site-star",
+          "site-preview",
+          "site-photo"
+        ],
+        "supports": "Live site, 2026-12-01: the child's name in the text and the child in every illustration, a free preview, a photo and a name."
+      }
+    ],
+    "conversion_rationale": "הכריכה הופכת את מה שהורים רואים כשובבות לרצון להיות חלק, וכל תשובה נותנת להורים משהו מעשי להדלקה הראשונה.",
+    "brand_on_cta": true,
+    "post_text": {
+      "caption": "אמא, הנר מושך אותי, ואני לא יודע כמה הוא חם. 🕎\nאני רוצה להיות חלק מהחג, באמת.\nתני לי לסדר את הנרות, והגפרורים יישארו אצלך.\nתני לי מקום קבוע, ותישארי ליד הנרות עד הסוף.\nתשמרי את הפוסט לפעם הבאה שמדליקים איתו נרות 🔖",
+      "fb_text": "השנה אני כבר גדול 🕎\nאני רואה איך את מסתכלת עליי\nכשאני מתקרב לחנוכייה.\nאת מתוחה, ואני מבין למה.\nאבל השנה אני יודע מה זה חנוכה,\nואני רוצה להיות חלק מזה, באמת.\n\n״הוא קטן מדי בשביל זה״\nלגפרורים אני קטן, זה נכון.\nאבל לא קטן מדי לעזור.\nמה יעזור לי:\nתני לי לסדר את הנרות לפני ההדלקה,\nוהגפרורים יישארו אצלך, למעלה.\n\n״אם הוא קרוב, הוא ייגע״\nאם אני יודע איפה לעמוד, אני לא נוגע.\nמה יעזור לי:\nמקום קבוע שלי, צעד אחורה מהשולחן.\nוהחנוכייה על משהו יציב,\nרחוק מהווילון ומהקצה.\n\n״למה הוא לא יושב בשקט?״\nכי לחכות ליד נר זה המון זמן בשבילי.\nמה יעזור לי:\n״הנרות דולקים, ואנחנו איתם.״\nובינתיים שרים, או מסובבים סביבון.\n\n״הוא יהיה עייף מחר״\nאת צודקת. ערב ארוך,\nובבוקר אני על הקצה.\nמה יעזור לי:\nללכת לישון קרוב לשעה הרגילה,\nלא יותר משעה אחרי.\n\n״הוא עוד לא מבין\nמה זה חנוכה״\nאני מבין יותר ממה שנראה.\nתספרי לי בקצרה למה מדליקים,\nומה יקרה בכל ערב, מי בא ומתי.\nככה אני יודע למה לחכות.\n\nתני לי מקום ליד האור\nתפקיד קטן לפני ההדלקה, מקום קבוע,\nמבוגר ליד הנרות עד הסוף,\nושינה קרוב לשעה הרגילה.\nככה אני לא ״השובב של החנוכייה״,\nאני חלק מהחג.\n\nתשמרי את הפוסט\nלפעם הבאה שמדליקים איתו נרות 🔖"
+    }
+  },
+  "copy_style": "story",
+  "frozen_at": "2026-12-03T13:56:36+02:00"
+}

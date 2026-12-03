@@ -1,0 +1,1923 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-01T17:45:00+02:00",
+  "format": "one_topic_mix",
+  "copy_style": "story",
+  "cta_style": "save_for_later",
+  "voice_style": "to_parents",
+  "cast": "mom_child",
+  "topic": {
+    "id": "big-kid-bed",
+    "title_he": "עוברים ממיטת תינוק למיטה של גדולים",
+    "reason": "יום שלישי 08 / 12 / 2026, בלי קשר לתאריך בלוח. נושא מעמודת דצמבר בבנק הנושאים: דבר חדש בחיים של הילד. המעבר למיטה הוא רגע שהורים לפעוטות מתכננים, והבעיה שחוזרת היא יציאה מהמיטה בלילה. המקורות (האקדמיה האמריקאית לרפואת ילדים, Cleveland Clinic) נקראו היום."
+  },
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין: שורות קצרות, בלי שורות מחברות, מילים יומיומיות, משפט להגיד בכרטיס."
+  },
+  "product_facts": [
+    {
+      "id": "site-star",
+      "fact": "The child's name appears in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-photo",
+      "fact": "Parents upload a photo of the child and add the name",
+      "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-preview",
+      "fact": "Parents see a free preview before paying",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "hook_slate": {
+    "kid": [
+      {
+        "id": "k1",
+        "formula": "child-numbered-ask",
+        "family": "child_pov",
+        "hook": "אמא, עברתי למיטה\nשל גדולים\nומסתובב לבד בלילה\n4 דברים שיעזרו לי",
+        "slide2": "ממיטת תינוק\nלמיטה של גדולים\nאין סורגים, אז אני פשוט יורד ממנה.\nזה מרגש, וגם קצת מפחיד.\nבלילה הראשון קמתי המון פעמים.",
+        "slide2_move": "promise",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "With no bars he gets down and walks around the house at night; which four things help him stay in the big bed?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 6 give the four things, one per slide.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-1",
+        "note": "Yarin graded this formula 5 twice; freshness 1 for the repeat."
+      },
+      {
+        "id": "k2",
+        "formula": "child-question",
+        "family": "child_quote",
+        "hook": "״למה נבהלת, אמא?״\nרק טיפסתי החוצה\nממיטת התינוק\nמה עוזר לי עכשיו במיטה של גדולים",
+        "slide2": "פעם ישנתי במיטת תינוק\nעם סורגים מכל הצדדים.\nהייתי רואה אותך דרך המוטות,\nולא יכולתי לצאת ממנה לבד.\nבבוקר רק חיכיתי שתבואי.",
+        "slide2_move": "zoom_in",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "problem_aware",
+        "gap": "She climbed over the crib rail and mom ran in scared; what changed, and what helps her in the big bed now?",
+        "payoff_slide": 4,
+        "answer": "Slide 3 tells the climb, slide 4 the move to a big bed told ahead with her own choices, slides 5 to 7 what helps since.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-2"
+      },
+      {
+        "id": "k3",
+        "formula": "child-letter",
+        "family": "child_pov",
+        "hook": "אמא, רציתי לספר לך\nלמה אני קם בלילה\nמהמיטה של גדולים\nומה עוזר לי להישאר בה עד הבוקר",
+        "slide2": "אמא שלי,\nעברתי למיטה של גדולים.\nהיא נמוכה, ואין לה סורגים בכלל.\nביום היא הכי כיפית בעולם.\nאבל בלילה, כשהאור כבה,\nהיא פתאום נראית לי ענקית.",
+        "slide2_move": "scene_restart",
+        "mechanism": "perspective_shift",
+        "awareness_stage": "problem_aware",
+        "gap": "In the dark the new bed feels huge and he gets up to check his mom is still there; what helps him stay in it?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 says why he gets up and the first thing that helps (a promise to come and check, kept); slides 4 to 7 add the rest.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-3"
+      },
+      {
+        "id": "k4",
+        "formula": "child-body-moment",
+        "family": "moment",
+        "hook": "כשהאור כבה\nבמיטה החדשה\nאני מרגיש את זה בבטן",
+        "slide2": "הדלת נסגרת לאט.\nהמיטה גדולה, ואין סורגים.\nוהבטן שלי מתכווצת, עוד לפני החושך.",
+        "slide2_move": "zoom_in",
+        "mechanism": "recognition",
+        "awareness_stage": "problem_aware",
+        "gap": "What does a 3 year old feel when the light goes off in the new bed?",
+        "payoff_slide": 3,
+        "answer": "The feeling, then what helps.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 1,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 1,
+          "emotional_truth": 2,
+          "swipe_promise": 1,
+          "usefulness": 1,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "No value on the cover; not used."
+      }
+    ],
+    "expert": [
+      {
+        "id": "e1",
+        "formula": "stop-one-thing",
+        "family": "reframe",
+        "hook": "בת 3 במיטה חדשה\nיוצאת 20 פעם בערב?\nתפסיקי להסביר לה\nמה עובד במקום: החזרה קצרה ושקטה",
+        "slide2": "בת 3 עברה למיטה של גדולים\nעשרים דקות אחרי לילה טוב,\nהיא עומדת בפתח הסלון ומחייכת.\nואז כולנו עושות אותו דבר:\nמסבירות, משכנעות, מתמקחות.\nאבל גם תשומת לב כזאת מזמינה אותה שוב.",
+        "slide2_move": "contrast",
+        "mechanism": "reframe",
+        "awareness_stage": "solution_aware",
+        "gap": "She comes out of the new bed again and again, even 20 times an evening; if not talking, what do you do?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 starts the 10 second return in silence, slides 4 and 5 the one sentence and the short praise.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-1"
+      },
+      {
+        "id": "e2",
+        "formula": "milestone-week",
+        "family": "milestone",
+        "hook": "הלילה הראשון שלו\nבמיטה של גדולים\nמתחיל כבר בבוקר\nמה עושים מהבוקר, כשאין סורגים",
+        "slide2": "בבוקר מספרים לו על המיטה\nלא מפתיעים אותו בערב.\n״הלילה ישנים במיטה הגדולה״\nומספרים לו גם מה מצפים ממנו:\nלהישאר במיטה עד שבאים אליו בבוקר.",
+        "slide2_move": "name_trigger",
+        "mechanism": "anticipation",
+        "awareness_stage": "solution_aware",
+        "gap": "Without bars he can get up whenever he likes; what do you check and do from the morning so the first night goes well?",
+        "payoff_slide": 2,
+        "answer": "The day by the clock from slide 2: telling him in the morning, a nap trial, choosing and checking the room, the same evening, returning him quietly.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-2"
+      },
+      {
+        "id": "e3",
+        "formula": "practical-question",
+        "family": "practical_question",
+        "hook": "איך מעבירים בן 3\nממיטת תינוק\nלמיטה של גדולים?",
+        "slide2": "מעבר למיטה הוא שינוי גדול.\nכדאי שהוא לא יבוא באותו שבוע\nעם גמילה או גן חדש.",
+        "slide2_move": "first_answer",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "How do you move a 3 year old from a cot to a big bed?",
+        "payoff_slide": 2,
+        "answer": "Steps from Cleveland Clinic and AAP.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 1,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Close to e2 in content; practical-question was used on 06/12, so left out."
+      },
+      {
+        "id": "e4",
+        "formula": "parent-worry-quote",
+        "family": "objection",
+        "hook": "״ואם היא תיפול\nמהמיטה החדשה\nבלי הסורגים?״\nמה עושים בחדר לפני הלילה הראשון",
+        "slide2": "היא טיפסה מעל המעקה\nבת שנתיים וחצי גילתה איך\nמטפסים החוצה ממיטת התינוק.\nלפי קליבלנד קליניק,\nנפילה מהמעקה העליון של מיטת תינוק\nהיא בערך מטר ושלושים וחמישה.",
+        "slide2_move": "other_side",
+        "mechanism": "reassurance",
+        "awareness_stage": "problem_aware",
+        "gap": "What if she falls out of the new bed with no bars, and what do you check in her room before the first night?",
+        "payoff_slide": 4,
+        "answer": "Slide 4 answers the fall itself (from a low bed it is about 60 cm, from the top crib rail almost 1.5 m), slides 5 to 8 give what to check in the room.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-3"
+      }
+    ]
+  },
+  "directions": [
+    {
+      "id": "kid",
+      "label_he": "הילד מספר לאמא",
+      "versions": [
+        {
+          "id": "kid-1",
+          "title": "אמא, עברתי למיטה של גדולים ומסתובב לבד בלילה: 4 דברים שיעזרו לי",
+          "angle": "הילד, בן 3, עבר למיטה בלי סורגים וקם שוב ושוב. הוא מבקש ארבעה דברים: לדעת מראש, לבחור סדין ומנורה, ערב זהה לאתמול, ולהחזיר אותו בשקט.",
+          "target_parent": "אמהות לילד בן 2 עד 4 שעובר ממיטת תינוק למיטה.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-numbered-ask",
+            "gap": "With no bars he gets down and walks around the house at night; which four things help him stay in the big bed?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k1",
+            "mechanism": "practical_utility",
+            "slide2_move": "promise"
+          },
+          "structure": "short_list",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 3-year-old Israeli boy with messy short dark blond hair, light olive skin, round blue grey eyes and chubby cheeks, about 96 cm tall.",
+            "parent": "His mother, early thirties, olive skin, dark hair in a short bob, warm smile.",
+            "wardrobe": "Boy: soft blue pyjamas with little stars, a stuffed grey rabbit. Mother: a cream hoodie."
+          },
+          "image": {
+            "beat": "thrilled and a bit wild about the new bed, a giant grin",
+            "action": "The boy faces the viewer and looks straight into the camera with a giant open-mouthed grin and huge wide eyes, kneeling on his new low bed and hugging his stuffed rabbit, his old crib folded against the wall behind him; his mother is small and soft in the background at the door.",
+            "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Warm night light glow from the left, lighting the plain wall above the bed.",
+            "wardrobe_objects": "A stuffed grey rabbit, a green dinosaur sheet on the bed.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale warm wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, עברתי למיטה\nשל גדולים\nומסתובב לבד בלילה",
+              "body": "4 דברים שיעזרו לי"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "ממיטת תינוק\nלמיטה של גדולים",
+              "body": "אין סורגים, אז אני פשוט יורד ממנה.\nזה מרגש, וגם קצת מפחיד.\nבלילה הראשון קמתי **המון** פעמים.",
+              "scene": {
+                "action": "The boy stands next to his new low bed in pyjamas, looking at it with big curious eyes, the old crib folded against the wall.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "תספרי לי כמה ימים\nלפני המעבר",
+              "body": "ככה זה לא קורה לי פתאום בערב אחד.\nותגידי לי גם מה קורה בבוקר:\nאת באה להעיר אותי,\nאו שאני בא אלייך?",
+              "label": "1: לספר לי מראש",
+              "scene": {
+                "action": "On the living room sofa the boy sits beside his mother, who shows him a picture of a small wooden bed in a catalogue.",
+                "setting": "A warm Israeli living room in the afternoon: a grey sofa, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "תני לי לבחור מה יהיה במיטה",
+              "body": "את הסדין עם הדינוזאורים,\nמנורת לילה קטנה,\nוהארנב נשאר איתי במיטה.\nואז המיטה הזאת באמת **שלי**.",
+              "label": "2: לבחור בעצמי",
+              "scene": {
+                "action": "The boy proudly holds up a green dinosaur sheet in a shop aisle while his mother holds a small night lamp.",
+                "setting": "A bright home goods shop with shelves of soft folded bedding, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "תשמרי על אותו ערב\nכמו במיטה הישנה",
+              "body": "מקלחת, שיניים, סיפור, ולמיטה.\nואני מבקש שוב את אותו הספר,\nכי כשהערב לא משתנה,\nהמיטה החדשה פחות **זרה** לי.",
+              "label": "3: אותו ערב כמו קודם",
+              "scene": {
+                "action": "The boy brushes his teeth on a small step stool in the bathroom, his mother beside him holding a picture book.",
+                "setting": "A small Israeli bathroom in the evening: white tiles, a sink with a step stool, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "ואם אני יוצא מהמיטה בלילה?",
+              "body": "תחזירי אותי בשקט, בלי שיחה ארוכה.\n> ״אני אבוא לבדוק, ועכשיו נשארים במיטה״\nואם נשארתי במיטה עד הבוקר,\nתגידי לי שאת **גאה** בי.",
+              "label": "4: להחזיר אותי בשקט",
+              "scene": {
+                "action": "The mother calmly walks the boy back down the hallway by the hand toward his room, both in soft night light.",
+                "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "בלילות הראשונים\nאני אקום הרבה",
+              "body": "זה חדש לי, אז אני בודק.\nאולי אפילו 20 פעמים בערב אחד.\n## מה יעזור לי:\nשתישארי רגועה,\nותחזירי אותי כמה פעמים שצריך.",
+              "scene": {
+                "action": "The boy peeks out of his bedroom door into the hallway, smiling mischievously, a stuffed rabbit under his arm.",
+                "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "אמא, אני גדל",
+              "body": "וזה קצת מפחיד גם אותי.\nכשאת רגועה לידי,\nהמיטה החדשה נהיית **המקום שלי**.",
+              "scene": {
+                "action": "The boy lies tucked in his new bed with his stuffed rabbit, his mother kneeling beside the bed smiling.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא יוצא מהמיטה בלילה",
+              "scene": {
+                "action": "The boy sleeps peacefully in his new low bed under the dinosaur sheet, the night light glowing.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, עברתי ממיטת תינוק למיטה של גדולים, ובלילה אני קם ומסתובב לבד.\nתספרי לי כמה ימים לפני, ותגידי לי מה קורה בבוקר.\nתני לי לבחור סדין, מנורה ואת הארנב.\nתשמרי על אותו ערב כמו במיטה הישנה.\nואם אני יוצא, תחזירי אותי בשקט, כמה פעמים שצריך.\nתשמרי את הפוסט לפעם הבאה שהוא יוצא מהמיטה בלילה",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהוא יוצא מהמיטה בלילה",
+          "sources": [
+            {
+              "id": "src-aap-bed",
+              "title": "Big Kid Beds: When to Make the Switch",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org, by Rachel Y. Moon, MD, FAAP (last updated 8/1/2022)",
+              "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Big-Kid-Beds-When-To-Make-the-Switch.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Once your toddler can climb out of their crib, it may be time to transition to a \"big kid\" bed. ... After the switch, try to continue with the same bedtime routine you have used since your child first joined the family. ... If they get out of bed, calmly and quietly lead them back and tell them they must stay in bed. ... When they get back into bed, reward them by briefly telling them what a good sleeper they are being for being there, then leave the room. ... Tell them that you will come and check on them during the night. For some children it provides reassurance. ... Twenty \"farewell appearances\" in one evening is by no means an unusual number. ... Children tend to feel, as many advertisers do, that any attention is better than none. ... The aim is to reward them with praise for staying in bed and not for getting out. ... Avoid rewarding bedroom breakouts, such as by allowing your child to climb into your bed or join the members of the family who are still up. Instead, praise them in the morning for having stayed in bed all night.",
+              "supports": "Climbing out of the crib as the sign; the same bedtime routine; leading the child back calmly and quietly; brief praise in bed; promising to check; many returns in the first nights; no reward for getting out, no parents' bed; praise in the morning."
+            },
+            {
+              "id": "src-cc",
+              "title": "When and How To Transition to a Toddler Bed",
+              "publisher": "Cleveland Clinic Health Essentials, with pediatrician Laura O'Connor, MD (October 1, 2025)",
+              "url": "https://health.clevelandclinic.org/from-crib-to-toddler-bed",
+              "accessed": "2026-12-01",
+              "quote": "To help things run smoothly, let your child know the change is coming rather than springing it on them one night. ... Be sure to discuss their morning routine, too. Will you wake them up in the morning, or should they come get you when they wake up? ... Another way to get your toddler excited about their new bed is by allowing them to have some say in it. ... A night light to help them feel reassured throughout the night ... A comfort item, like a small blanket or stuffed animal, to stay in bed with them ... If your child has a bedtime routine that works, stick to it. ... Reading a story ... Try to make the switch to a toddler bed separate from any other big changes in your child's life. ... “Stick to one big change at a time, if you can.” ... If you can, start by transitioning to a toddler bed for naptime only. ... get down on your knees to make yourself closer to their height",
+              "supports": "Telling the child ahead; agreeing the morning routine; letting the child choose sheets, a night light, a comfort item; keeping the routine (with a story); one big change at a time; starting with naps; checking the room from the child's height."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "לספר לי מראש, ומה קורה בבוקר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: let your child know the change is coming rather than springing it on them one night; discuss their morning routine."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לבחור סדין, מנורת לילה ובובה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: let them have some say: sheets, a night light, a comfort item."
+            },
+            {
+              "slide": 5,
+              "wording_he": "אותו ערב כמו אתמול",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed",
+                "src-cc"
+              ],
+              "supports": "AAP: continue with the same bedtime routine. Cleveland Clinic: if the routine works, stick to it."
+            },
+            {
+              "slide": 6,
+              "wording_he": "להחזיר בשקט עם משפט קצר, הבטחה לבוא לבדוק, וגאווה בבוקר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: calmly and quietly lead them back and tell them they must stay in bed; tell them that you will come and check on them during the night; praise them in the morning for having stayed in bed."
+            },
+            {
+              "slide": 7,
+              "wording_he": "להישאר רגועה ולהחזיר כמה פעמים שצריך, אולי 20 בערב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: be prepared to repeat as many times as you have to for several nights; twenty farewell appearances in one evening is not unusual; stay calm."
+            },
+            {
+              "slide": 8,
+              "wording_he": "סיכום",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "The child's imagined feeling in the turn slide, no fact and no recap."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb",
+                "src-cc"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת בשתי שורות על מה מדובר: מעבר ממיטת תינוק למיטה של גדולים, מהפה של הילד לאמא. ארבעה דברים פשוטים לשבוע הראשון, כל אחד בשקופית משלו, בלי רשימת סיכום בסוף.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "אמא, עברתי ממיטת תינוק למיטה של גדולים, ובלילה אני קם ומסתובב לבד. 🌙\nתספרי לי כמה ימים לפני, ותגידי לי מה קורה בבוקר.\nתני לי לבחור סדין, מנורה ואת הארנב.\nתשמרי על אותו ערב כמו במיטה הישנה.\nואם אני יוצא, תחזירי אותי בשקט, כמה פעמים שצריך.\nתשמרי את הפוסט לפעם הבאה שהוא יוצא מהמיטה בלילה 🔖",
+            "fb_text": "ממיטת תינוק\nלמיטה של גדולים 🌙\nאין סורגים, אז אני פשוט יורד ממנה.\nזה מרגש, וגם קצת מפחיד.\nבלילה הראשון קמתי המון פעמים.\n\nתספרי לי כמה ימים\nלפני המעבר\nככה זה לא קורה לי פתאום בערב אחד.\nותגידי לי גם מה קורה בבוקר:\nאת באה להעיר אותי,\nאו שאני בא אלייך?\n\nתני לי לבחור מה יהיה במיטה\nאת הסדין עם הדינוזאורים,\nמנורת לילה קטנה,\nוהארנב נשאר איתי במיטה.\nואז המיטה הזאת באמת שלי.\n\nתשמרי על אותו ערב\nכמו במיטה הישנה\nמקלחת, שיניים, סיפור, ולמיטה.\nואני מבקש שוב את אותו הספר,\nכי כשהערב לא משתנה,\nהמיטה החדשה פחות זרה לי.\n\nואם אני יוצא מהמיטה בלילה?\nתחזירי אותי בשקט, בלי שיחה ארוכה.\n״אני אבוא לבדוק, ועכשיו נשארים במיטה״\nואם נשארתי במיטה עד הבוקר,\nתגידי לי שאת גאה בי.\n\nבלילות הראשונים\nאני אקום הרבה\nזה חדש לי, אז אני בודק.\nאולי אפילו 20 פעמים בערב אחד.\nמה יעזור לי:\nשתישארי רגועה,\nותחזירי אותי כמה פעמים שצריך.\n\nאמא, אני גדל\nוזה קצת מפחיד גם אותי.\nכשאת רגועה לידי,\nהמיטה החדשה נהיית המקום שלי.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא יוצא מהמיטה בלילה 🔖"
+          }
+        },
+        {
+          "id": "kid-2",
+          "title": "״למה נבהלת, אמא?״ רק טיפסתי החוצה ממיטת התינוק",
+          "angle": "הילדה, בת שנתיים וחצי, מספרת לאמא: פעם סורגים, ואז טיפוס והמיטה הגדולה, ומאז היא קמה ובודקת. מה עוזר: להחזיר בשקט, ערב זהה, שבח בבוקר, ושינוי אחד בכל פעם.",
+          "target_parent": "אמהות לפעוטה בת 2 עד 3 שעברה או עוברת למיטה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_quote",
+          "hook": {
+            "formula": "child-question",
+            "gap": "She climbed over the crib rail and mom ran in scared; what changed, and what helps her in the big bed now?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k2",
+            "mechanism": "honest_curiosity",
+            "slide2_move": "zoom_in"
+          },
+          "structure": "before_after",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 2.5-year-old Israeli girl with short wispy light brown curls, fair olive skin, big brown eyes, about 92 cm tall.",
+            "parent": "Her mother, early thirties, olive skin, long straight black hair, small hoop earrings, gentle smile.",
+            "wardrobe": "Girl: lilac pyjamas with tiny moons, a stuffed white bunny. Mother: a soft beige sweater and grey pants."
+          },
+          "image": {
+            "beat": "amazed by her own big bed, an open-mouthed gasp",
+            "action": "The girl faces the viewer and looks straight into the camera with an open-mouthed gasp, huge wide eyes and raised eyebrows, standing beside her new low bed and hugging her bunny; her mother is small and soft in the background at the door.",
+            "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Warm night light glow from the right, lighting the plain wall above the bed.",
+            "wardrobe_objects": "A stuffed white bunny, a moon print blanket on the bed.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale warm wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "״למה נבהלת, אמא?״\nרק טיפסתי החוצה\nממיטת התינוק",
+              "body": "מה עוזר לי עכשיו במיטה של גדולים"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "פעם ישנתי במיטת תינוק",
+              "body": "עם סורגים מכל הצדדים.\nהייתי רואה אותך דרך המוטות,\nולא יכולתי לצאת ממנה לבד.\nבבוקר רק חיכיתי **שתבואי**.",
+              "label": "פעם",
+              "scene": {
+                "action": "A toddler girl stands in her crib holding the rails, looking toward her mother at the door.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "יום אחד טיפסתי החוצה",
+              "body": "רגל על המעקה, ועוד רגל, ואני בחוץ.\nאת רצת אליי בבהלה,\nואני דווקא הייתי **גאה**.\nואז התחלנו לדבר על מיטה של גדולים.",
+              "label": "פעם",
+              "scene": {
+                "action": "The girl swings one leg over the crib rail with a proud grin while her mother hurries in from the doorway.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "ואז עברתי למיטה של גדולים",
+              "body": "סיפרת לי על המעבר כמה ימים לפני.\nבחרתי סדין עם ירחים ומנורה קטנה,\nוהמיטה עם הסורגים יצאה מהחדר.\nפתאום יש לי מיטה רק **שלי**.",
+              "label": "ואז",
+              "scene": {
+                "action": "The girl spreads a moon print sheet on her new low bed with her mother, a small night lamp waiting on the floor.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "מאז אני קמה בלילה ויוצאת",
+              "body": "בלילות הראשונים יצאתי מהחדר המון.\nלא כי אני רעה, פשוט כי אני יכולה.\n## מה יעזור לי:\nשתחזירי אותי בשקט, בלי לכעוס,\nובלי שיחה ארוכה באמצע הלילה.",
+              "label": "ומאז",
+              "scene": {
+                "action": "The girl tiptoes out of her room into the hallway holding a stuffed bunny, looking back over her shoulder.",
+                "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "הערב שלנו נשאר כמו קודם",
+              "body": "מקלחת, שיניים, סיפור ונשיקה,\nבדיוק כמו במיטה עם הסורגים.\n## מה יעזור לי:\nשנחליף עכשיו רק את המיטה,\nולא את כל הערב.",
+              "label": "ומאז",
+              "scene": {
+                "action": "The mother reads a picture book to the girl sitting on the new bed, both under the moon blanket.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "בבוקר את גאה שנשארתי",
+              "body": "> ״נשארת במיטה כל הלילה, אני גאה בך״\nוכשאני שומעת את זה בבוקר,\nאני רוצה לעשות את זה **שוב** הלילה.",
+              "label": "ומאז",
+              "scene": {
+                "action": "In the morning light the girl sits up in her new bed stretching, her mother sitting on the edge with a proud smile.",
+                "setting": "A small Israeli child's bedroom in the morning: a new low white bed with a moon print blanket, soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "headline": "כשהכול משתנה באותו שבוע",
+              "body": "אם באותו שבוע יש גם גן חדש,\nאו פרידה מהטיטול, או דירה חדשה,\nזה יותר מדי בשבילי בבת אחת.\n## מה יעזור לי:\nשינוי גדול אחד בכל פעם.",
+              "label": "מה מחזיר את פעם",
+              "scene": {
+                "action": "The girl sits on the floor surrounded by moving boxes and a potty, looking toward her old crib folded in the corner.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "אמא, עכשיו אני ישנה בגדולה",
+              "body": "זה ייקח לי כמה לילות ללמוד\nלהישאר בה עד הבוקר.\nאז תהיי סבלנית איתי, **בבקשה**.",
+              "scene": {
+                "action": "The girl lies in her new bed hugging her bunny, her mother kissing her forehead.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+              "scene": {
+                "action": "The girl sleeps peacefully in her new low bed under the moon blanket, the night light glowing.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, טיפסתי החוצה ממיטת התינוק ונבהלת, אז עברתי למיטה של גדולים.\nתספרי לי על המעבר כמה ימים לפני, ותני לי לבחור סדין ומנורה.\nכשאני יוצאת בלילה, תחזירי אותי בשקט, בלי לכעוס.\nובבוקר תגידי לי שאת גאה בי.\nתשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+          "sources": [
+            {
+              "id": "src-aap-bed",
+              "title": "Big Kid Beds: When to Make the Switch",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org, by Rachel Y. Moon, MD, FAAP (last updated 8/1/2022)",
+              "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Big-Kid-Beds-When-To-Make-the-Switch.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Once your toddler can climb out of their crib, it may be time to transition to a \"big kid\" bed. ... After the switch, try to continue with the same bedtime routine you have used since your child first joined the family. ... If they get out of bed, calmly and quietly lead them back and tell them they must stay in bed. ... When they get back into bed, reward them by briefly telling them what a good sleeper they are being for being there, then leave the room. ... Tell them that you will come and check on them during the night. For some children it provides reassurance. ... Twenty \"farewell appearances\" in one evening is by no means an unusual number. ... Children tend to feel, as many advertisers do, that any attention is better than none. ... The aim is to reward them with praise for staying in bed and not for getting out. ... Avoid rewarding bedroom breakouts, such as by allowing your child to climb into your bed or join the members of the family who are still up. Instead, praise them in the morning for having stayed in bed all night.",
+              "supports": "Climbing out of the crib as the sign; the same bedtime routine; leading the child back calmly and quietly; brief praise in bed; promising to check; many returns in the first nights; no reward for getting out, no parents' bed; praise in the morning."
+            },
+            {
+              "id": "src-cc",
+              "title": "When and How To Transition to a Toddler Bed",
+              "publisher": "Cleveland Clinic Health Essentials, with pediatrician Laura O'Connor, MD (October 1, 2025)",
+              "url": "https://health.clevelandclinic.org/from-crib-to-toddler-bed",
+              "accessed": "2026-12-01",
+              "quote": "To help things run smoothly, let your child know the change is coming rather than springing it on them one night. ... Be sure to discuss their morning routine, too. Will you wake them up in the morning, or should they come get you when they wake up? ... Another way to get your toddler excited about their new bed is by allowing them to have some say in it. ... A night light to help them feel reassured throughout the night ... A comfort item, like a small blanket or stuffed animal, to stay in bed with them ... If your child has a bedtime routine that works, stick to it. ... Reading a story ... Try to make the switch to a toddler bed separate from any other big changes in your child's life. ... “Stick to one big change at a time, if you can.” ... If you can, start by transitioning to a toddler bed for naptime only. ... get down on your knees to make yourself closer to their height",
+              "supports": "Telling the child ahead; agreeing the morning routine; letting the child choose sheets, a night light, a comfort item; keeping the routine (with a story); one big change at a time; starting with naps; checking the room from the child's height."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "כשהתחלתי לטפס החוצה, התחלנו לדבר על מיטה של גדולים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: once your toddler can climb out of their crib, it may be time to transition to a \"big kid\" bed."
+            },
+            {
+              "slide": 4,
+              "wording_he": "סיפרת לי על המעבר כמה ימים לפני, ובחרתי סדין ומנורה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: let your child know the change is coming rather than springing it on them one night; allowing them to have some say in it; a night light to help them feel reassured."
+            },
+            {
+              "slide": 5,
+              "wording_he": "להחזיר אותי בשקט, בלי לכעוס ובלי שיחה ארוכה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: if they get out of bed, calmly and quietly lead them back and tell them they must stay in bed."
+            },
+            {
+              "slide": 6,
+              "wording_he": "אותו ערב כמו קודם, רק המיטה משתנה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed",
+                "src-cc"
+              ],
+              "supports": "AAP: try to continue with the same bedtime routine. Cleveland Clinic: if your child has a bedtime routine that works, stick to it."
+            },
+            {
+              "slide": 7,
+              "wording_he": "״נשארת במיטה כל הלילה, אני גאה בך״ בבוקר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: praise them in the morning for having stayed in bed all night."
+            },
+            {
+              "slide": 8,
+              "wording_he": "שינוי גדול אחד בכל פעם",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: make the switch separate from other big changes; stick to one big change at a time."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb",
+                "src-cc"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 10,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי מדברת ומה קרה: הילדה שואלת את אמא למה נבהלה כשהיא טיפסה החוצה ממיטת התינוק, והפס מתחת אומר שמדובר במעבר למיטה של גדולים. כל שקופית אחרי זה נותנת דבר אחד שעוזר לה.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "אמא, טיפסתי החוצה ממיטת התינוק ונבהלת, אז עברתי למיטה של גדולים. 🌙\nתספרי לי על המעבר כמה ימים לפני, ותני לי לבחור סדין ומנורה.\nכשאני יוצאת בלילה, תחזירי אותי בשקט, בלי לכעוס.\nובבוקר תגידי לי שאת גאה בי.\nתשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖",
+            "fb_text": "פעם ישנתי במיטת תינוק 🌙\nעם סורגים מכל הצדדים.\nהייתי רואה אותך דרך המוטות,\nולא יכולתי לצאת ממנה לבד.\nבבוקר רק חיכיתי שתבואי.\n\nיום אחד טיפסתי החוצה\nרגל על המעקה, ועוד רגל, ואני בחוץ.\nאת רצת אליי בבהלה,\nואני דווקא הייתי גאה.\nואז התחלנו לדבר על מיטה של גדולים.\n\nואז עברתי למיטה של גדולים\nסיפרת לי על המעבר כמה ימים לפני.\nבחרתי סדין עם ירחים ומנורה קטנה,\nוהמיטה עם הסורגים יצאה מהחדר.\nפתאום יש לי מיטה רק שלי.\n\nמאז אני קמה בלילה ויוצאת\nבלילות הראשונים יצאתי מהחדר המון.\nלא כי אני רעה, פשוט כי אני יכולה.\nמה יעזור לי:\nשתחזירי אותי בשקט, בלי לכעוס,\nובלי שיחה ארוכה באמצע הלילה.\n\nהערב שלנו נשאר כמו קודם\nמקלחת, שיניים, סיפור ונשיקה,\nבדיוק כמו במיטה עם הסורגים.\nמה יעזור לי:\nשנחליף עכשיו רק את המיטה,\nולא את כל הערב.\n\nבבוקר את גאה שנשארתי\n״נשארת במיטה כל הלילה, אני גאה בך״\nוכשאני שומעת את זה בבוקר,\nאני רוצה לעשות את זה שוב הלילה.\n\nכשהכול משתנה באותו שבוע\nאם באותו שבוע יש גם גן חדש,\nאו פרידה מהטיטול, או דירה חדשה,\nזה יותר מדי בשבילי בבת אחת.\nמה יעזור לי:\nשינוי גדול אחד בכל פעם.\n\nאמא, עכשיו אני ישנה בגדולה\nזה ייקח לי כמה לילות ללמוד\nלהישאר בה עד הבוקר.\nאז תהיי סבלנית איתי, בבקשה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖"
+          }
+        },
+        {
+          "id": "kid-3",
+          "title": "אמא, רציתי לספר לך למה אני קם בלילה מהמיטה של גדולים",
+          "angle": "הילד, בן 3, כותב מכתב לאמא: למה הוא יוצא מהמיטה החדשה, ומה יעזור לו: הבטחה לבוא לבדוק, החזרה שקטה עם משפט אחד, לא למיטה של אמא, לדעת מה עושים בבוקר, ושבח בבוקר.",
+          "target_parent": "אמהות לילד בן 2 עד 4 שיוצא מהמיטה החדשה בערב.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-letter",
+            "gap": "In the dark the new bed feels huge and he gets up to check his mom is still there; what helps him stay in it?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k3",
+            "mechanism": "perspective_shift",
+            "slide2_move": "scene_restart"
+          },
+          "structure": "letter",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 3-year-old Israeli boy with straight black hair and a fringe, warm brown skin, dark almond eyes, about 97 cm tall.",
+            "parent": "His mother, early thirties, brown skin, black hair in a long braid, warm eyes.",
+            "wardrobe": "Boy: red and white striped pyjamas, a stuffed brown bear. Mother: a light grey hoodie."
+          },
+          "image": {
+            "beat": "a big worried pout in the new bed",
+            "action": "The boy faces the viewer and looks straight into the camera with a dramatic pout, puffed cheeks and raised eyebrows, sitting up in his new low bed hugging his bear; his mother is small and soft in the background at the lit doorway.",
+            "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Warm night light glow from the left, lighting the plain wall above the bed.",
+            "wardrobe_objects": "A stuffed brown bear, a star blanket on the bed.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale warm wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, רציתי לספר לך\nלמה אני קם בלילה\nמהמיטה של גדולים",
+              "body": "ומה עוזר לי להישאר בה עד הבוקר"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "אמא שלי,",
+              "body": "עברתי למיטה של גדולים.\nהיא נמוכה, ואין לה סורגים בכלל.\nביום היא הכי כיפית בעולם.\nאבל בלילה, כשהאור כבה,\nהיא פתאום נראית לי **ענקית**.",
+              "scene": {
+                "action": "The boy sits small in the middle of his new bed in the dark, the night light making a soft circle on the floor.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "",
+              "body": "אז אני קם ממנה ובא אלייך לסלון.\nלא כי אני לא עייף,\nאני פשוט בודק שאת עדיין שם.\n## מה יעזור לי:\nשתגידי לי שתבואי לבדוק מה שלומי,\nושתבואי באמת.",
+              "scene": {
+                "action": "The boy stands at the living room doorway in pyjamas, peeking at his mother on the sofa.",
+                "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "",
+              "body": "ואם אני בכל זאת יוצא מהמיטה,\nאל תכעסי, ואל תתחילי לדבר איתי.\n## מה יעזור לי:\nשתחזירי אותי למיטה בשקט,\nעם משפט אחד:\n> ״לילה טוב, נשארים במיטה״",
+              "scene": {
+                "action": "The mother leads the boy back down the dim hallway by the hand, calm and quiet.",
+                "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "",
+              "body": "אני יודע שבא לי לבוא אלייך למיטה.\nאבל אם תיתני לי פעם אחת,\nאני ארצה את זה גם מחר.\n## מה יעזור לי:\nשתחזירי אותי למיטה שלי,\nגם כשאני מבקש **ממש יפה**.",
+              "scene": {
+                "action": "The boy stands with his stuffed bear at the side of his mother's big bed in the dark, as she sits up sleepily.",
+                "setting": "A dim Israeli master bedroom at night: a wide bed with a grey duvet, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "",
+              "body": "ותגידי לי גם מה עושים בבוקר.\nמתי מותר לי לצאת מהחדר?\n## מה יעזור לי:\nלדעת מראש אם את באה להעיר אותי,\nאו שאני בא אלייך כשאני מתעורר.",
+              "scene": {
+                "action": "The boy sits up in his bed in the early morning light, looking at the door and waiting.",
+                "setting": "A small Israeli child's bedroom in the morning: a new low wooden bed with a star blanket, soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "",
+              "body": "ואם בבוקר אני עדיין במיטה,\nתגידי לי שאת **גאה** בי.\nזה הרגע שאני הכי מחכה לו.",
+              "scene": {
+                "action": "The mother comes into the room in the morning and hugs the boy, who is still in his bed, beaming.",
+                "setting": "A small Israeli child's bedroom in the morning: a new low wooden bed with a star blanket, soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "headline": "",
+              "body": "אני עוד לומד לישון במיטה של גדולים,\nוזה ייקח לי כמה לילות.\nתודה שאת מחזירה אותי כל פעם מחדש.\n**אוהב, הבן שלך**",
+              "scene": {
+                "action": "The boy lies in his bed hugging his bear, eyes half closed, a soft smile.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא יוצא מהמיטה בלילה",
+              "scene": {
+                "action": "The boy sleeps peacefully in his new low bed under the star blanket, the night light glowing.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, עברתי למיטה של גדולים, ובלילה אני קם לבדוק שאת עדיין כאן.\nתגידי לי שתבואי לבדוק מה שלומי, ותבואי באמת.\nואם אני יוצא, תחזירי אותי למיטה שלי בשקט, עם משפט אחד.\nותגידי לי מראש מתי מותר לי לצאת מהחדר בבוקר.\nתשמרי את הפוסט לפעם הבאה שהוא יוצא מהמיטה בלילה",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהוא יוצא מהמיטה בלילה",
+          "sources": [
+            {
+              "id": "src-aap-bed",
+              "title": "Big Kid Beds: When to Make the Switch",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org, by Rachel Y. Moon, MD, FAAP (last updated 8/1/2022)",
+              "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Big-Kid-Beds-When-To-Make-the-Switch.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Once your toddler can climb out of their crib, it may be time to transition to a \"big kid\" bed. ... After the switch, try to continue with the same bedtime routine you have used since your child first joined the family. ... If they get out of bed, calmly and quietly lead them back and tell them they must stay in bed. ... When they get back into bed, reward them by briefly telling them what a good sleeper they are being for being there, then leave the room. ... Tell them that you will come and check on them during the night. For some children it provides reassurance. ... Twenty \"farewell appearances\" in one evening is by no means an unusual number. ... Children tend to feel, as many advertisers do, that any attention is better than none. ... The aim is to reward them with praise for staying in bed and not for getting out. ... Avoid rewarding bedroom breakouts, such as by allowing your child to climb into your bed or join the members of the family who are still up. Instead, praise them in the morning for having stayed in bed all night.",
+              "supports": "Climbing out of the crib as the sign; the same bedtime routine; leading the child back calmly and quietly; brief praise in bed; promising to check; many returns in the first nights; no reward for getting out, no parents' bed; praise in the morning."
+            },
+            {
+              "id": "src-cc",
+              "title": "When and How To Transition to a Toddler Bed",
+              "publisher": "Cleveland Clinic Health Essentials, with pediatrician Laura O'Connor, MD (October 1, 2025)",
+              "url": "https://health.clevelandclinic.org/from-crib-to-toddler-bed",
+              "accessed": "2026-12-01",
+              "quote": "To help things run smoothly, let your child know the change is coming rather than springing it on them one night. ... Be sure to discuss their morning routine, too. Will you wake them up in the morning, or should they come get you when they wake up? ... Another way to get your toddler excited about their new bed is by allowing them to have some say in it. ... A night light to help them feel reassured throughout the night ... A comfort item, like a small blanket or stuffed animal, to stay in bed with them ... If your child has a bedtime routine that works, stick to it. ... Reading a story ... Try to make the switch to a toddler bed separate from any other big changes in your child's life. ... “Stick to one big change at a time, if you can.” ... If you can, start by transitioning to a toddler bed for naptime only. ... get down on your knees to make yourself closer to their height",
+              "supports": "Telling the child ahead; agreeing the morning routine; letting the child choose sheets, a night light, a comfort item; keeping the routine (with a story); one big change at a time; starting with naps; checking the room from the child's height."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "להבטיח לבוא לבדוק, ולבוא באמת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: tell them that you will come and check on them during the night. For some children it provides reassurance."
+            },
+            {
+              "slide": 4,
+              "wording_he": "להחזיר בשקט עם משפט אחד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: if they get out of bed, calmly and quietly lead them back and tell them they must stay in bed."
+            },
+            {
+              "slide": 5,
+              "wording_he": "להחזיר אותי למיטה שלי, לא למיטה שלך",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: avoid rewarding bedroom breakouts, such as by allowing your child to climb into your bed."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לדעת מראש מה עושים בבוקר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: discuss their morning routine, too. Will you wake them up in the morning, or should they come get you when they wake up?"
+            },
+            {
+              "slide": 7,
+              "wording_he": "שבח בבוקר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: praise them in the morning for having stayed in bed all night."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb",
+                "src-cc"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי כותב ועל מה: מכתב של הילד לאמא על המיטה של גדולים ולמה הוא קם ממנה בלילה, והפס מבטיח מה יעזור לו להישאר בה עד הבוקר.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "אמא, עברתי למיטה של גדולים, ובלילה אני קם לבדוק שאת עדיין כאן. 💛\nתגידי לי שתבואי לבדוק מה שלומי, ותבואי באמת.\nואם אני יוצא, תחזירי אותי למיטה שלי בשקט, עם משפט אחד.\nותגידי לי מראש מתי מותר לי לצאת מהחדר בבוקר.\nתשמרי את הפוסט לפעם הבאה שהוא יוצא מהמיטה בלילה 🔖",
+            "fb_text": "אמא שלי, 💛\nעברתי למיטה של גדולים.\nהיא נמוכה, ואין לה סורגים בכלל.\nביום היא הכי כיפית בעולם.\nאבל בלילה, כשהאור כבה,\nהיא פתאום נראית לי ענקית.\n\nאז אני קם ממנה ובא אלייך לסלון.\nלא כי אני לא עייף,\nאני פשוט בודק שאת עדיין שם.\nמה יעזור לי:\nשתגידי לי שתבואי לבדוק מה שלומי,\nושתבואי באמת.\n\nואם אני בכל זאת יוצא מהמיטה,\nאל תכעסי, ואל תתחילי לדבר איתי.\nמה יעזור לי:\nשתחזירי אותי למיטה בשקט,\nעם משפט אחד:\n״לילה טוב, נשארים במיטה״\n\nאני יודע שבא לי לבוא אלייך למיטה.\nאבל אם תיתני לי פעם אחת,\nאני ארצה את זה גם מחר.\nמה יעזור לי:\nשתחזירי אותי למיטה שלי,\nגם כשאני מבקש ממש יפה.\n\nותגידי לי גם מה עושים בבוקר.\nמתי מותר לי לצאת מהחדר?\nמה יעזור לי:\nלדעת מראש אם את באה להעיר אותי,\nאו שאני בא אלייך כשאני מתעורר.\n\nואם בבוקר אני עדיין במיטה,\nתגידי לי שאת גאה בי.\nזה הרגע שאני הכי מחכה לו.\n\nאני עוד לומד לישון במיטה של גדולים,\nוזה ייקח לי כמה לילות.\nתודה שאת מחזירה אותי כל פעם מחדש.\nאוהב, הבן שלך\n\nתשמרי את הפוסט\nלפעם הבאה שהוא יוצא מהמיטה בלילה 🔖"
+          }
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "label_he": "גישה מקצועית מבוססת מקורות",
+      "versions": [
+        {
+          "id": "expert-1",
+          "title": "בת 3 במיטה חדשה יוצאת 20 פעם בערב? תפסיקי להסביר לה",
+          "angle": "הדקה שבה ילדה בת 3 יוצאת מהמיטה החדשה, שנייה אחרי שנייה: לקום בשקט, משפט אחד קבוע, שבח קצר במיטה, לחזור על הדקה, ובבוקר שבח ובלי המיטה של אמא.",
+          "target_parent": "אמהות לפעוט בן 2 עד 4 שיוצא שוב ושוב מהמיטה החדשה.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "reframe",
+          "hook": {
+            "formula": "stop-one-thing",
+            "gap": "She comes out of the new bed again and again, even 20 times an evening; if not talking, what do you do?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e1",
+            "mechanism": "reframe",
+            "slide2_move": "contrast"
+          },
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "structure": "one_minute",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 3-year-old Israeli girl with a short dark brown bob and a fringe, light olive skin, big dark eyes, about 95 cm tall.",
+            "parent": "Her mother, mid thirties, olive skin, wavy brown hair to the shoulders, calm smile.",
+            "wardrobe": "Girl: pink pyjamas with white dots, a stuffed white bunny. Mother: a light blue sweatshirt."
+          },
+          "image": {
+            "beat": "caught out of bed, a cheeky open-mouthed gasp",
+            "action": "The girl faces the viewer and looks straight into the camera with an open-mouthed cheeky gasp, huge wide eyes and raised eyebrows, standing in the hallway in pyjamas holding her bunny; her mother is small and soft in the background on the sofa.",
+            "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft warm lamp light spilling from the living room, lighting the plain wall behind her.",
+            "wardrobe_objects": "A stuffed white bunny held by the girl.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale warm hallway wall"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "בת 3 במיטה חדשה\nיוצאת 20 פעם בערב?\nתפסיקי להסביר לה",
+              "body": "מה עובד במקום: החזרה קצרה ושקטה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "בת 3 עברה למיטה של גדולים",
+              "body": "עשרים דקות אחרי לילה טוב,\nהיא עומדת בפתח הסלון ומחייכת.\nואז כולנו עושות אותו דבר:\nמסבירות, משכנעות, מתמקחות.\nאבל גם תשומת לב כזאת מזמינה אותה **שוב**.",
+              "label": "רגע לפני",
+              "scene": {
+                "action": "A little girl in pyjamas stands smiling in the doorway of the living room while her mother looks up from the sofa.",
+                "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "קמים ומחזירים אותה בשקט",
+              "body": "## מה יעזור לה:\nלקום, לתת לה יד,\nוללכת איתה לחדר בשקט.\nבלי הרצאה, ובלי כעס בקול.\nהשקט הוא חלק מההחזרה.",
+              "label": "הדקה מתחילה",
+              "scene": {
+                "action": "The mother silently takes the girl's hand and walks her down the dim hallway.",
+                "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "אומרים לה משפט אחד קבוע",
+              "body": "> ״עכשיו לילה, נשארים במיטה״\nאותן מילים בכל פעם,\nבקול רגוע ושקט.\nלא צריך להסביר שוב למה.",
+              "label": "עשר שניות",
+              "scene": {
+                "action": "The mother tucks the girl back under her blanket, speaking softly with a calm face.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "מילה טובה, ויוצאים מהחדר",
+              "body": "כשהיא חוזרת למיטה,\nאומרים לה במשפט אחד קצר:\n״איזה יופי, את ישנה במיטה שלך״\nויוצאים מהחדר.",
+              "label": "עשרים שניות",
+              "scene": {
+                "action": "The mother leaves the room quietly, glancing back with a small smile at the girl lying in bed.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "ואם היא יוצאת שוב מהמיטה?",
+              "body": "חוזרים על אותה דקה בדיוק.\nבלילות הראשונים זה יכול לקרות\nגם 20 פעם בערב אחד.\nוזה לא נדיר בכלל, זה חלק מהמעבר.",
+              "label": "שלושים שניות",
+              "scene": {
+                "action": "The girl peeks out of her bedroom door again, one eye visible, while the hallway light is dim.",
+                "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "בבוקר את אומרת לה שאת גאה",
+              "body": "## מה יעזור לה:\nלשמוע שהיא נשארה במיטה כל הלילה,\nושזה משמח אותך.\nולא להכניס אותה למיטה שלך\nכשהיא יוצאת באמצע הלילה.",
+              "label": "בבוקר",
+              "scene": {
+                "action": "In the morning the mother sits on the girl's bed, giving her a high five, the girl beaming.",
+                "setting": "A small Israeli child's bedroom in the morning: a new low white bed with a moon print blanket, soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "לא צריך הסבר טוב יותר",
+              "body": "צריך את אותה דקה, **שוב ושוב**,\nבקול רגוע ובלי לכעוס,\nגם בפעם העשרים באותו ערב.",
+              "scene": {
+                "action": "The girl lies in her new bed hugging a stuffed bunny, eyes closing, the door half open with soft light.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+              "scene": {
+                "action": "The girl sleeps peacefully in her new low bed under the moon blanket, the night light glowing.",
+                "setting": "A small Israeli child's bedroom at night: a new low white bed with a moon print blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "היא עברה למיטה של גדולים, ועשרים פעם בערב היא שוב בפתח הסלון.\nמחזירים אותה למיטה בשקט, בלי הסברים ובלי הרצאה.\nמשפט אחד קבוע, ומילה טובה קצרה כשהיא במיטה.\nובבוקר תגידי לה שאת גאה שנשארה במיטה.\nתשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+          "sources": [
+            {
+              "id": "src-aap-bed",
+              "title": "Big Kid Beds: When to Make the Switch",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org, by Rachel Y. Moon, MD, FAAP (last updated 8/1/2022)",
+              "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Big-Kid-Beds-When-To-Make-the-Switch.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Once your toddler can climb out of their crib, it may be time to transition to a \"big kid\" bed. ... After the switch, try to continue with the same bedtime routine you have used since your child first joined the family. ... If they get out of bed, calmly and quietly lead them back and tell them they must stay in bed. ... When they get back into bed, reward them by briefly telling them what a good sleeper they are being for being there, then leave the room. ... Tell them that you will come and check on them during the night. For some children it provides reassurance. ... Twenty \"farewell appearances\" in one evening is by no means an unusual number. ... Children tend to feel, as many advertisers do, that any attention is better than none. ... The aim is to reward them with praise for staying in bed and not for getting out. ... Avoid rewarding bedroom breakouts, such as by allowing your child to climb into your bed or join the members of the family who are still up. Instead, praise them in the morning for having stayed in bed all night.",
+              "supports": "Climbing out of the crib as the sign; the same bedtime routine; leading the child back calmly and quietly; brief praise in bed; promising to check; many returns in the first nights; no reward for getting out, no parents' bed; praise in the morning."
+            },
+            {
+              "id": "src-cc",
+              "title": "When and How To Transition to a Toddler Bed",
+              "publisher": "Cleveland Clinic Health Essentials, with pediatrician Laura O'Connor, MD (October 1, 2025)",
+              "url": "https://health.clevelandclinic.org/from-crib-to-toddler-bed",
+              "accessed": "2026-12-01",
+              "quote": "To help things run smoothly, let your child know the change is coming rather than springing it on them one night. ... Be sure to discuss their morning routine, too. Will you wake them up in the morning, or should they come get you when they wake up? ... Another way to get your toddler excited about their new bed is by allowing them to have some say in it. ... A night light to help them feel reassured throughout the night ... A comfort item, like a small blanket or stuffed animal, to stay in bed with them ... If your child has a bedtime routine that works, stick to it. ... Reading a story ... Try to make the switch to a toddler bed separate from any other big changes in your child's life. ... “Stick to one big change at a time, if you can.” ... If you can, start by transitioning to a toddler bed for naptime only. ... get down on your knees to make yourself closer to their height",
+              "supports": "Telling the child ahead; agreeing the morning routine; letting the child choose sheets, a night light, a comfort item; keeping the routine (with a story); one big change at a time; starting with naps; checking the room from the child's height."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 1,
+              "wording_he": "יוצאת מהמיטה החדשה גם 20 פעם בערב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP (Rachel Y. Moon, MD): twenty \"farewell appearances\" in one evening is by no means an unusual number."
+            },
+            {
+              "slide": 1,
+              "wording_he": "תפסיקי להסביר לה כשהיא יוצאת מהמיטה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: if they get out of bed, calmly and quietly lead them back and tell them they must stay in bed; children tend to feel, as many advertisers do, that any attention is better than none; the aim is to reward them with praise for staying in bed and not for getting out."
+            },
+            {
+              "slide": 2,
+              "wording_he": "גם תשומת לב כזאת מזמינה אותה שוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: children tend to feel, as many advertisers do, that any attention is better than none; the aim is to reward them with praise for staying in bed and not for getting out."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לקום ולהחזיר אותה בשקט, בלי הרצאה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: if they get out of bed, calmly and quietly lead them back."
+            },
+            {
+              "slide": 4,
+              "wording_he": "משפט אחד קבוע, בקול רגוע ושקט",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: calmly and quietly lead them back and tell them they must stay in bed."
+            },
+            {
+              "slide": 5,
+              "wording_he": "מילה טובה קצרה במיטה, ויוצאים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: when they get back into bed, reward them by briefly telling them what a good sleeper they are being for being there, then leave the room."
+            },
+            {
+              "slide": 6,
+              "wording_he": "גם 20 פעם בערב אחד, וזה לא נדיר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: twenty \"farewell appearances\" in one evening is by no means an unusual number."
+            },
+            {
+              "slide": 7,
+              "wording_he": "שבח בבוקר, ולא למיטה של אמא",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: avoid rewarding bedroom breakouts, such as by allowing your child to climb into your bed; instead, praise them in the morning for having stayed in bed all night."
+            },
+            {
+              "slide": 8,
+              "wording_he": "אותה דקה שוב ושוב, בקול רגוע",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "The turn in one line: the same calm minute again, as on slides 3 to 6; no new fact and no promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb",
+                "src-cc"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת על מה מדובר: ילדה בת 3 שעברה למיטה חדשה ויוצאת ממנה שוב ושוב, ומה להפסיק לעשות. הדקה עצמה מפורקת לשניות, עם מה עושים במקום.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "היא עברה למיטה של גדולים, ועשרים פעם בערב היא שוב בפתח הסלון. 🌙\nמחזירים אותה למיטה בשקט, בלי הסברים ובלי הרצאה.\nמשפט אחד קבוע, ומילה טובה קצרה כשהיא במיטה.\nובבוקר תגידי לה שאת גאה שנשארה במיטה.\nתשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖",
+            "fb_text": "בת 3 עברה למיטה של גדולים 🌙\nעשרים דקות אחרי לילה טוב,\nהיא עומדת בפתח הסלון ומחייכת.\nואז כולנו עושות אותו דבר:\nמסבירות, משכנעות, מתמקחות.\nאבל גם תשומת לב כזאת מזמינה אותה שוב.\n\nקמים ומחזירים אותה בשקט\nמה יעזור לה:\nלקום, לתת לה יד,\nוללכת איתה לחדר בשקט.\nבלי הרצאה, ובלי כעס בקול.\nהשקט הוא חלק מההחזרה.\n\nאומרים לה משפט אחד קבוע\n״עכשיו לילה, נשארים במיטה״\nאותן מילים בכל פעם,\nבקול רגוע ושקט.\nלא צריך להסביר שוב למה.\n\nמילה טובה, ויוצאים מהחדר\nכשהיא חוזרת למיטה,\nאומרים לה במשפט אחד קצר:\n״איזה יופי, את ישנה במיטה שלך״\nויוצאים מהחדר.\n\nואם היא יוצאת שוב מהמיטה?\nחוזרים על אותה דקה בדיוק.\nבלילות הראשונים זה יכול לקרות\nגם 20 פעם בערב אחד.\nוזה לא נדיר בכלל, זה חלק מהמעבר.\n\nבבוקר את אומרת לה שאת גאה\nמה יעזור לה:\nלשמוע שהיא נשארה במיטה כל הלילה,\nושזה משמח אותך.\nולא להכניס אותה למיטה שלך\nכשהיא יוצאת באמצע הלילה.\n\nלא צריך הסבר טוב יותר\nצריך את אותה דקה, שוב ושוב,\nבקול רגוע ובלי לכעוס,\nגם בפעם העשרים באותו ערב.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖"
+          }
+        },
+        {
+          "id": "expert-2",
+          "title": "הלילה הראשון שלו במיטה של גדולים מתחיל כבר בבוקר",
+          "angle": "היום של הילד לפי השעון, מהבוקר ועד שהוא מופיע בסלון: לספר מראש, ניסיון בשנת הצהריים, בחירה ובדיקת החדר, אותו ערב, הבטחה לבוא לבדוק, והחזרה בשקט.",
+          "target_parent": "אמהות לילד בן 2 עד 4 לפני הלילה הראשון במיטה.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "milestone",
+          "hook": {
+            "formula": "milestone-week",
+            "gap": "Without bars he can get up whenever he likes; what do you check and do from the morning so the first night goes well?",
+            "payoff_slide": 2,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e2",
+            "mechanism": "anticipation",
+            "slide2_move": "name_trigger"
+          },
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "structure": "one_day",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 3-year-old Israeli boy with wavy chestnut hair, fair skin, brown eyes and a button nose, about 97 cm tall.",
+            "parent": "His mother, late twenties, fair skin, red brown hair in a ponytail, freckles, warm smile.",
+            "wardrobe": "Boy: green pyjamas with little trucks, a stuffed brown dog. Mother: an oversized cream sweater and leggings."
+          },
+          "image": {
+            "beat": "excited about the first night, a giant grin",
+            "action": "The boy faces the viewer and looks straight into the camera with a giant grin, huge wide eyes and raised eyebrows, sitting on the edge of his new low bed hugging his stuffed dog; his mother is small and soft in the background at the door.",
+            "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Warm night light glow from the left, lighting the plain wall above the bed.",
+            "wardrobe_objects": "A stuffed brown dog, a star blanket on the bed.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale warm wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "הלילה הראשון שלו\nבמיטה של גדולים\nמתחיל כבר בבוקר",
+              "body": "מה עושים מהבוקר, כשאין סורגים"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "בבוקר מספרים לו על המיטה",
+              "body": "לא מפתיעים אותו בערב.\n> ״הלילה ישנים במיטה הגדולה״\nומספרים לו גם מה מצפים ממנו:\nלהישאר במיטה עד שבאים אליו בבוקר.",
+              "label": "08:00, בבוקר",
+              "scene": {
+                "action": "At breakfast the mother tells the boy something exciting, the boy's eyes wide over his cereal bowl.",
+                "setting": "A cosy Israeli kitchen in the morning: a wooden table, a bowl of clementines, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "שנת צהריים במיטה החדשה",
+              "body": "אם אפשר, מתחילים בשינה של היום.\nככה הוא מתרגל למיטה בלי סורגים\nכשאת ערה, ולא באמצע הלילה.",
+              "label": "13:30, בצהריים",
+              "scene": {
+                "action": "The boy naps on his new low bed in soft daylight, the curtain half drawn, a toy truck on the floor.",
+                "setting": "A small Israeli child's bedroom at midday: a new low wooden bed with a star blanket, soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "הוא בוחר, את בודקת את החדר",
+              "body": "## מה יעזור לו:\nלבחור בעצמו סדין ומנורת לילה,\nובובה שנשארת איתו במיטה.\nובזמן הזה את יורדת על הברכיים,\nומסתכלת על החדר מהגובה שלו.",
+              "label": "17:00, בחדר",
+              "scene": {
+                "action": "The boy holds up a stuffed dog proudly while his mother kneels on the floor looking around the room at his height.",
+                "setting": "A small Israeli child's bedroom in the afternoon: a new low wooden bed, a toy shelf, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "בערב, אותו סדר כמו אתמול",
+              "body": "מקלחת.\nשיניים.\nסיפור על השטיח.\nלא מוסיפים הערב משהו חדש,\nרק המיטה חדשה.",
+              "label": "19:00, בערב",
+              "scene": {
+                "action": "The mother and the boy sit on the rug reading a picture book together in pyjamas.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "מבטיחים לו לבוא לבדוק",
+              "body": "> ״אני אבוא לבדוק מה שלומך״\nובאמת באים לבדוק, כמו שהבטחת.\nאצל חלק מהילדים,\nההבטחה הזאת מרגיעה.",
+              "label": "19:45, במיטה",
+              "scene": {
+                "action": "The mother peeks into the dark room through the half open door, the boy lying in bed watching her with a small smile.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "ואם הוא שוב מגיע לסלון?",
+              "body": "## מה יעזור לו:\nלהחזיר אותו בשקט, בלי שיחה.\nלא להכניס אותו למיטה שלך,\nולא לתת לו להצטרף למי שעוד ער.\nובבוקר, מילה טובה על הלילה.",
+              "label": "21:00, בסלון",
+              "scene": {
+                "action": "The mother calmly walks the boy back down the dim hallway by the hand, the stuffed dog under his arm.",
+                "setting": "A dim Israeli apartment hallway at night with a doorway into a softly lit living room, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "גם אם הוא קם, זה בסדר",
+              "body": "הלילה הראשון שלו במיטה החדשה\nלא צריך להיות מושלם.\nהוא צריך לדעת מה מחכה לו,\nואת כבר סיפרת לו את זה **בבוקר**.",
+              "scene": {
+                "action": "The boy lies tucked in his new bed with his stuffed dog, his mother sitting on the edge stroking his hair.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא יוצא מהמיטה בלילה",
+              "scene": {
+                "action": "The boy sleeps peacefully in his new low bed under the star blanket, the night light glowing.",
+                "setting": "A small Israeli child's bedroom at night: a new low wooden bed with a star blanket, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "בלי סורגים, הוא יכול לקום ולצאת מהמיטה מתי שבא לו.\nבבוקר מספרים לו על המיטה, ובצהריים מנסים אותה בשנת צהריים.\nאחר הצהריים הוא בוחר סדין ומנורה, והערב נשאר אותו ערב.\nואם הוא קם, מחזירים אותו בשקט, ובבוקר אומרים לו מילה טובה.\nתשמרי את הפוסט לפעם הבאה שהוא יוצא מהמיטה בלילה",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהוא יוצא מהמיטה בלילה",
+          "sources": [
+            {
+              "id": "src-aap-bed",
+              "title": "Big Kid Beds: When to Make the Switch",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org, by Rachel Y. Moon, MD, FAAP (last updated 8/1/2022)",
+              "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Big-Kid-Beds-When-To-Make-the-Switch.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Once your toddler can climb out of their crib, it may be time to transition to a \"big kid\" bed. ... After the switch, try to continue with the same bedtime routine you have used since your child first joined the family. ... If they get out of bed, calmly and quietly lead them back and tell them they must stay in bed. ... When they get back into bed, reward them by briefly telling them what a good sleeper they are being for being there, then leave the room. ... Tell them that you will come and check on them during the night. For some children it provides reassurance. ... Twenty \"farewell appearances\" in one evening is by no means an unusual number. ... Children tend to feel, as many advertisers do, that any attention is better than none. ... The aim is to reward them with praise for staying in bed and not for getting out. ... Avoid rewarding bedroom breakouts, such as by allowing your child to climb into your bed or join the members of the family who are still up. Instead, praise them in the morning for having stayed in bed all night.",
+              "supports": "Climbing out of the crib as the sign; the same bedtime routine; leading the child back calmly and quietly; brief praise in bed; promising to check; many returns in the first nights; no reward for getting out, no parents' bed; praise in the morning."
+            },
+            {
+              "id": "src-cc",
+              "title": "When and How To Transition to a Toddler Bed",
+              "publisher": "Cleveland Clinic Health Essentials, with pediatrician Laura O'Connor, MD (October 1, 2025)",
+              "url": "https://health.clevelandclinic.org/from-crib-to-toddler-bed",
+              "accessed": "2026-12-01",
+              "quote": "To help things run smoothly, let your child know the change is coming rather than springing it on them one night. ... Be sure to discuss their morning routine, too. Will you wake them up in the morning, or should they come get you when they wake up? ... Another way to get your toddler excited about their new bed is by allowing them to have some say in it. ... A night light to help them feel reassured throughout the night ... A comfort item, like a small blanket or stuffed animal, to stay in bed with them ... If your child has a bedtime routine that works, stick to it. ... Reading a story ... Try to make the switch to a toddler bed separate from any other big changes in your child's life. ... “Stick to one big change at a time, if you can.” ... If you can, start by transitioning to a toddler bed for naptime only. ... get down on your knees to make yourself closer to their height",
+              "supports": "Telling the child ahead; agreeing the morning routine; letting the child choose sheets, a night light, a comfort item; keeping the routine (with a story); one big change at a time; starting with naps; checking the room from the child's height."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "לספר לו מראש, ולהגיד לו להישאר במיטה עד שבאים אליו בבוקר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc",
+                "src-aap-bed"
+              ],
+              "supports": "Cleveland Clinic: let your child know the change is coming rather than springing it on them one night; discuss their morning routine, too: will you wake them up, or should they come get you? AAP: tell them they must stay in bed."
+            },
+            {
+              "slide": 3,
+              "wording_he": "להתחיל משנת צהריים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: if you can, start by transitioning to a toddler bed for naptime only."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לבחור סדין, מנורה ובובה, ולהסתכל על החדר מהגובה שלו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: allowing them to have some say in it; a night light to help them feel reassured; a comfort item, like a small blanket or stuffed animal, to stay in bed with them; get down on your knees to make yourself closer to their height."
+            },
+            {
+              "slide": 5,
+              "wording_he": "אותו ערב כמו אתמול, עם סיפור, בלי משהו חדש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed",
+                "src-cc"
+              ],
+              "supports": "AAP: try to continue with the same bedtime routine. Cleveland Clinic: if your child has a bedtime routine that works, stick to it; reading a story."
+            },
+            {
+              "slide": 6,
+              "wording_he": "להבטיח לבוא לבדוק, ולבוא באמת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: tell them that you will come and check on them during the night. For some children it provides reassurance."
+            },
+            {
+              "slide": 7,
+              "wording_he": "להחזיר בשקט, לא למיטה שלך ולא למי שעוד ער, ומילה טובה בבוקר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: calmly and quietly lead them back; avoid rewarding bedroom breakouts, such as by allowing your child to climb into your bed or join the members of the family who are still up; instead, praise them in the morning."
+            },
+            {
+              "slide": 8,
+              "wording_he": "הלילה הראשון לא צריך להיות מושלם",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "The turn in one line, back to mom: the first night does not need to be perfect, the morning talk of slide 2 already told him what to expect. No new fact."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb",
+                "src-cc"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת על מה מדובר במילים פשוטות: הלילה הראשון במיטה של גדולים, ושההכנה מתחילה כבר בבוקר. כל שקופית היא שעה ביום עם דבר אחד לעשות.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "בלי סורגים, הוא יכול לקום ולצאת מהמיטה מתי שבא לו. 🌙\nבבוקר מספרים לו על המיטה, ובצהריים מנסים אותה בשנת צהריים.\nאחר הצהריים הוא בוחר סדין ומנורה, והערב נשאר אותו ערב.\nואם הוא קם, מחזירים אותו בשקט, ובבוקר אומרים לו מילה טובה.\nתשמרי את הפוסט לפעם הבאה שהוא יוצא מהמיטה בלילה 🔖",
+            "fb_text": "בבוקר מספרים לו על המיטה 🌙\nלא מפתיעים אותו בערב.\n״הלילה ישנים במיטה הגדולה״\nומספרים לו גם מה מצפים ממנו:\nלהישאר במיטה עד שבאים אליו בבוקר.\n\nשנת צהריים במיטה החדשה\nאם אפשר, מתחילים בשינה של היום.\nככה הוא מתרגל למיטה בלי סורגים\nכשאת ערה, ולא באמצע הלילה.\n\nהוא בוחר, את בודקת את החדר\nמה יעזור לו:\nלבחור בעצמו סדין ומנורת לילה,\nובובה שנשארת איתו במיטה.\nובזמן הזה את יורדת על הברכיים,\nומסתכלת על החדר מהגובה שלו.\n\nבערב, אותו סדר כמו אתמול\nמקלחת.\nשיניים.\nסיפור על השטיח.\nלא מוסיפים הערב משהו חדש,\nרק המיטה חדשה.\n\nמבטיחים לו לבוא לבדוק\n״אני אבוא לבדוק מה שלומך״\nובאמת באים לבדוק, כמו שהבטחת.\nאצל חלק מהילדים,\nההבטחה הזאת מרגיעה.\n\nואם הוא שוב מגיע לסלון?\nמה יעזור לו:\nלהחזיר אותו בשקט, בלי שיחה.\nלא להכניס אותו למיטה שלך,\nולא לתת לו להצטרף למי שעוד ער.\nובבוקר, מילה טובה על הלילה.\n\nגם אם הוא קם, זה בסדר\nהלילה הראשון שלו במיטה החדשה\nלא צריך להיות מושלם.\nהוא צריך לדעת מה מחכה לו,\nואת כבר סיפרת לו את זה בבוקר.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא יוצא מהמיטה בלילה 🔖"
+          }
+        },
+        {
+          "id": "expert-3",
+          "title": "״ואם היא תיפול מהמיטה החדשה בלי הסורגים?״ מה בודקים בחדר לפני הלילה הראשון",
+          "angle": "לפני ואחרי של פעוטה בת שנתיים וחצי: פעם טיפסה מעל המעקה של מיטת התינוק, ואז מזרן על הרצפה ומיטה נמוכה, ומאז חדר שנבדק מהגובה שלה, רהיטים מחוברים לקיר ושער במדרגות. מה מחזיר את הסכנה של פעם, ומה עושים אז.",
+          "target_parent": "אמהות לפעוטה בת שנתיים עד 3 שעוברת עכשיו למיטה בלי סורגים ופוחדות שתיפול או תסתובב בלילה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "objection",
+          "hook": {
+            "formula": "parent-worry-quote",
+            "gap": "What if she falls out of the new bed with no bars, and what do you check in her room before the first night?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e4",
+            "mechanism": "reassurance",
+            "slide2_move": "other_side"
+          },
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "structure": "before_after",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 2-and-a-half-year-old Israeli girl with fine straight light brown hair in two tiny pigtails, fair skin, round hazel eyes and chubby cheeks; about 92 cm tall.",
+            "parent": "Her mother, mid thirties, light olive skin, dark curly hair in a loose bun, round glasses; calm and warm.",
+            "wardrobe": "Girl: lilac pyjamas with little moons and socks with grips. Mother: a grey hoodie and soft dark trousers."
+          },
+          "image": {
+            "beat": "caught mid-climb, delighted and daring",
+            "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and an open-mouthed gasp of delight, one leg hooked over the top rail of her white crib; behind her, soft and small, her mother appears at the doorway.",
+            "setting": "The girl's small Israeli bedroom at night: a white wooden crib, a small dresser, a night light shaped like a moon, a plain pale wall.",
+            "camera": "Child eye level, close shot of her face and shoulders over the crib rail, the face large in the lower half of the frame.",
+            "lighting": "Warm soft glow of the night light and the hallway light from the door, the wall above calm.",
+            "wardrobe_objects": "A small stuffed rabbit on the crib mattress.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 42,
+              "surface": "plain pale bedroom wall above the crib"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "״ואם היא תיפול\nמהמיטה החדשה\nבלי הסורגים?״",
+              "body": "מה עושים בחדר לפני הלילה הראשון"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "היא טיפסה מעל המעקה",
+              "body": "בת שנתיים וחצי גילתה איך\nמטפסים החוצה ממיטת התינוק.\nלפי קליבלנד קליניק,\nנפילה מהמעקה העליון של מיטת תינוק\nהיא בערך מטר ושלושים וחמישה.",
+              "scene": {
+                "action": "The girl swings one leg over the top rail of her crib, grinning, while her mother rushes in through the doorway with open arms.",
+                "setting": "The girl's small Israeli bedroom at night: a white wooden crib, a small dresser, a night light shaped like a moon, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "ערב אחד, חבטה מהחדר",
+              "body": "רצת לחדר, והיא ישבה על השטיח וצחקה.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשפעוט יודע לטפס החוצה מהמיטה,\nאולי הגיע הזמן **למיטה של גדולים**.",
+              "scene": {
+                "action": "The girl sits on the rug beside the crib laughing, while her mother kneels next to her with a hand on her chest, relieved.",
+                "setting": "The girl's small Israeli bedroom at night: a white wooden crib, a soft rug, a night light shaped like a moon, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "ואז",
+              "headline": "בינתיים, המזרן על הרצפה",
+              "body": "עד שהמיטה החדשה מגיעה,\nהמזרן של מיטת התינוק יורד לרצפה.\nואז מיטה נמוכה, בלי סורגים.\nוגם אם היא מתגלגלת החוצה ממיטה כזאת,\nזה בערך 60 סנטימטר, לא **מטר ושלושים**.",
+              "scene": {
+                "action": "The girl lies happily on the crib mattress placed directly on the floor, hugging her rabbit, while her mother tucks a blanket around her.",
+                "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "בודקים את החדר מהגובה שלה",
+              "body": "יורדים על הברכיים באמצע החדר,\nומסתכלים מה היא רואה מלמטה.\n## מה בודקים:\nשקעים פתוחים,\nוילונות וחוטים שהיא יכולה להסתבך בהם,\nוחלון שלא נעול.",
+              "scene": {
+                "action": "The mother kneels in the middle of the room at the girl's height, looking around toward the window and the socket, the girl copying her on her knees.",
+                "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "ומה עם השידה והארון?",
+              "body": "מחברים לקיר את השידה והארון,\nושמים נעילת ילדים על המגירות,\nכדי שלא תטפס עליהן כמו על מדרגות.\n## ועוד דבר:\nמפנים רהיטים וצעצועים גדולים\nשהיא יכולה ליפול עליהם.",
+              "scene": {
+                "action": "The mother fixes a small dresser to the wall with a strap while the girl hands her the screwdriver handle, both focused.",
+                "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "שער בראש המדרגות",
+              "body": "אם היא קמה בלילה ויוצאת מהחדר,\nצריך שער בראש המדרגות.\nויש משפחות ששמות שער גם בדלת החדר.\n> ״בלילה נשארים בחדר שלך״",
+              "scene": {
+                "action": "In the hallway at night the girl stands in her pyjamas behind a closed white safety gate at the top of the stairs, her mother crouching on the other side smiling.",
+                "setting": "The hallway of an Israeli home at night: the top of a short staircase with a white safety gate, a soft hallway light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "מה מחזיר את פעם",
+              "headline": "כל מה שאפשר לטפס עליו",
+              "body": "כיסא קטן ליד החלון, ארגז צעצועים,\nערימת כריות.\nכל אחד מהם הוא כמו המעקה של פעם.\n## מה עוזר:\nבכל פעם שמשהו זז בחדר,\nלרדת שוב על הברכיים ולבדוק.",
+              "scene": {
+                "action": "The girl stands on a small chair by the window reaching for the curtain, and her mother gently lifts her down.",
+                "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "בלי סורגים\nהשמירה עוברת לחדר",
+              "body": "מה שהמעקה עשה פעם,\nעושים עכשיו מיטה נמוכה\nוחדר שבדקת מהגובה **שלה**.",
+              "scene": {
+                "action": "The girl sleeps peacefully in the low toddler bed hugging her rabbit, the mother watching from the doorway with a calm smile.",
+                "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+              "scene": {
+                "action": "The mother reads a picture book to the girl tucked in the low bed, the moon night light glowing.",
+                "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "את חוששת שהיא תיפול מהמיטה, עכשיו כשאין לה סורגים?\nבינתיים המזרן על הרצפה, ואז מיטה נמוכה.\nשידה וארון מחוברים לקיר, ושער בראש המדרגות.\nולבדוק את החדר מהגובה שלה, על הברכיים.\nתשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+          "sources": [
+            {
+              "id": "src-cc",
+              "title": "When and How To Transition to a Toddler Bed",
+              "publisher": "Cleveland Clinic Health Essentials, with pediatrician Laura O'Connor, MD (October 1, 2025)",
+              "url": "https://health.clevelandclinic.org/from-crib-to-toddler-bed",
+              "accessed": "2026-12-01",
+              "quote": "Falling from the top of a crib rail can mean a drop of about 4.5 feet. ... Rolling out of a toddler bed, on the other hand, is more like 2 feet. ... Most toddlers switch from a crib to a bed between 18 months and 3 years old. ... It might sound silly, but get down on your knees to make yourself closer to their height ... Open electrical sockets ... Drapes or cords they could get wrapped up in ... Furniture that's not attached to a wall ... Unlocked windows ... Anything they can climb on top of that could pose a safety risk ... It's also a good time to put a gate at the top of the stairs, if you don't already have one there. ... Dr. O'Connor notes that some families prefer a gate right at their toddler's door for extra protection against sneaking out.",
+              "supports": "A fall from the top crib rail is about 4.5 feet (about 1.4 m), rolling out of a toddler bed about 2 feet (about 60 cm); the switch usually comes between 18 months and 3 years; check the room on your knees from the child's height for sockets, cords, furniture not attached to the wall, unlocked windows and things to climb on; a gate at the top of the stairs, some families one at the child's door."
+            },
+            {
+              "id": "src-aap-bed",
+              "title": "Big Kid Beds: When to Make the Switch",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org, by Rachel Y. Moon, MD, FAAP (last updated 8/1/2022)",
+              "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Big-Kid-Beds-When-To-Make-the-Switch.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Once your toddler can climb out of their crib, it may be time to transition to a \"big kid\" bed. ... While you are waiting to get a new bed, place the crib mattress on the floor. ... Clear away furniture and large toys, like rocking horses, that could injure your child if they fell against them. ... You will also need a gate at the top of the stairs to prevent possible injury when your toddler gets out of bed. ... Also, take steps to prevent dressers and other furniture from tipping over and injuring your child. ... Install childproof latches on chests of drawers or tape drawers shut so they can't be pulled out and used as steps.",
+              "supports": "Climbing out of the crib as the sign; the crib mattress on the floor while waiting; clearing furniture and large toys she could fall against; a gate at the top of the stairs; dressers secured against tipping; drawer latches so drawers are not used as steps."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "נפילה מהמעקה העליון של מיטת תינוק היא בערך מטר ושלושים וחמישה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: falling from the top of a crib rail can mean a drop of about 4.5 feet (about 137 cm)."
+            },
+            {
+              "slide": 3,
+              "wording_he": "כשפעוט יודע לטפס החוצה מהמיטה, אולי הגיע הזמן למיטה של גדולים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed"
+              ],
+              "supports": "AAP: once your toddler can climb out of their crib, it may be time to transition to a big kid bed."
+            },
+            {
+              "slide": 4,
+              "wording_he": "בינתיים המזרן על הרצפה, וגלגול ממיטה נמוכה הוא בערך 60 סנטימטר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed",
+                "src-cc"
+              ],
+              "supports": "AAP: while you are waiting to get a new bed, place the crib mattress on the floor. Cleveland Clinic: rolling out of a toddler bed, on the other hand, is more like 2 feet (about 60 cm)."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לרדת על הברכיים ולבדוק שקעים, וילונות וחוטים וחלון לא נעול",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: get down on your knees to make yourself closer to their height; open electrical sockets; drapes or cords they could get wrapped up in; unlocked windows."
+            },
+            {
+              "slide": 6,
+              "wording_he": "שידה וארון מחוברים לקיר, נעילה למגירות, ולפנות רהיטים וצעצועים גדולים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed",
+                "src-cc"
+              ],
+              "supports": "AAP: take steps to prevent dressers and other furniture from tipping over; install childproof latches on chests of drawers so they can't be pulled out and used as steps; clear away furniture and large toys that could injure your child if they fell against them. Cleveland Clinic: furniture that's not attached to a wall."
+            },
+            {
+              "slide": 7,
+              "wording_he": "שער בראש המדרגות, ויש ששמים שער בדלת החדר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed",
+                "src-cc"
+              ],
+              "supports": "AAP: you will also need a gate at the top of the stairs. Cleveland Clinic: some families prefer a gate right at their toddler's door for extra protection against sneaking out."
+            },
+            {
+              "slide": 8,
+              "wording_he": "כל דבר שאפשר לטפס עליו, ולבדוק שוב מהגובה שלה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-cc"
+              ],
+              "supports": "Cleveland Clinic: anything they can climb on top of that could pose a safety risk; get down on your knees to make yourself closer to their height."
+            },
+            {
+              "slide": 9,
+              "wording_he": "מיטה נמוכה וחדר שנבדק מהגובה שלה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bed",
+                "src-cc"
+              ],
+              "supports": "The turn in one line, from slides 4 and 5: a low bed (AAP: crib mattress on the floor; Cleveland Clinic: rolling out of a toddler bed is more like 2 feet) and a room checked from her height (Cleveland Clinic: get down on your knees)."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 10,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה היא החשש של אמא במילים שלה: נפילה מהמיטה החדשה בלי הסורגים, והפס אומר מה מקבלים: מה בודקים בחדר לפני הלילה הראשון, עם המספרים האמיתיים של הנפילה.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "את חוששת שהיא תיפול מהמיטה, עכשיו כשאין לה סורגים? 🌙\nבינתיים המזרן על הרצפה, ואז מיטה נמוכה.\nשידה וארון מחוברים לקיר, ושער בראש המדרגות.\nולבדוק את החדר מהגובה שלה, על הברכיים.\nתשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖",
+            "fb_text": "היא טיפסה מעל המעקה 🌙\nבת שנתיים וחצי גילתה איך\nמטפסים החוצה ממיטת התינוק.\nלפי קליבלנד קליניק,\nנפילה מהמעקה העליון של מיטת תינוק\nהיא בערך מטר ושלושים וחמישה.\n\nערב אחד, חבטה מהחדר\nרצת לחדר, והיא ישבה על השטיח וצחקה.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשפעוט יודע לטפס החוצה מהמיטה,\nאולי הגיע הזמן למיטה של גדולים.\n\nבינתיים, המזרן על הרצפה\nעד שהמיטה החדשה מגיעה,\nהמזרן של מיטת התינוק יורד לרצפה.\nואז מיטה נמוכה, בלי סורגים.\nוגם אם היא מתגלגלת החוצה ממיטה כזאת,\nזה בערך 60 סנטימטר, לא מטר ושלושים.\n\nבודקים את החדר מהגובה שלה\nיורדים על הברכיים באמצע החדר,\nומסתכלים מה היא רואה מלמטה.\nמה בודקים:\nשקעים פתוחים,\nוילונות וחוטים שהיא יכולה להסתבך בהם,\nוחלון שלא נעול.\n\nומה עם השידה והארון?\nמחברים לקיר את השידה והארון,\nושמים נעילת ילדים על המגירות,\nכדי שלא תטפס עליהן כמו על מדרגות.\nועוד דבר:\nמפנים רהיטים וצעצועים גדולים\nשהיא יכולה ליפול עליהם.\n\nשער בראש המדרגות\nאם היא קמה בלילה ויוצאת מהחדר,\nצריך שער בראש המדרגות.\nויש משפחות ששמות שער גם בדלת החדר.\n״בלילה נשארים בחדר שלך״\n\nכל מה שאפשר לטפס עליו\nכיסא קטן ליד החלון, ארגז צעצועים,\nערימת כריות.\nכל אחד מהם הוא כמו המעקה של פעם.\nמה עוזר:\nבכל פעם שמשהו זז בחדר,\nלרדת שוב על הברכיים ולבדוק.\n\nבלי סורגים\nהשמירה עוברת לחדר\nמה שהמעקה עשה פעם,\nעושים עכשיו מיטה נמוכה\nוחדר שבדקת מהגובה שלה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖"
+          }
+        }
+      ]
+    }
+  ]
+}

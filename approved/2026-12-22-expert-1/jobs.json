@@ -1,0 +1,157 @@
+{
+  "order": [
+    "slide-01",
+    "slide-02",
+    "slide-03",
+    "slide-04",
+    "slide-05",
+    "slide-06",
+    "slide-07",
+    "slide-08",
+    "slide-09"
+  ],
+  "story": true,
+  "reference_job": "slide-01",
+  "backend": "openai",
+  "max_replacements_per_job": 2,
+  "jobs": {
+    "slide-01": {
+      "mode": "generate",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Characters, identical on every slide: A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall. Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her grandmother, about seventy, short white hair, round glasses; her grandpa, about seventy, grey hair and a cardigan. Wardrobe: Girl: pink pajamas with stars. Mother: oatmeal sweater. Grandmother: green cardigan. Grandpa: brown cardigan.\n\nScene: The girl faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and an open-mouthed gasp, hugging a small overnight bag with a plush star peeking out; behind her, small and soft, her grandparents open their front door with big smiles and her mother stands beside her. Setting: The landing outside the grandparents' Israeli apartment in the early evening: an open wooden door, a doormat, a plant pot.\n\nCover image, composed like an animated film poster: the child is the subject and FACES THE VIEWER, head and shoulders or waist up, the face large in the frame, eyes looking straight into the camera. One big, exaggerated, instantly readable expression that fits the emotional beat (for example huge wide eyes with raised eyebrows, a dramatic pout with puffed cheeks, an open-mouthed gasp, a jaw-dropped stare, a giant grin). The whole face is visible: never from behind, never in profile, never hidden by hair, hands or objects. A parent may appear only small or soft in the background. This cover framing overrides any wider framing asked for elsewhere in this prompt.\n\nEmotional beat: amazed, the big night has arrived\n\nCamera: Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame. Lighting: Warm light spilling from the open door, lighting the plain stairwell wall above.\n\nWardrobe and objects in this scene: A small overnight bag with a plush star peeking out; a night light in a side pocket.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, staged stock-photo poses and any uncanny or distorted hands or faces. The exaggeration is in the expression, the way an animated film exaggerates, never in broken anatomy.\n\nComposition: vertical 4:5. Reserve the top 45% of the frame as clean, quiet negative space (plain pale stairwell wall above the door) for editable Hebrew typography, and keep every face, hand and important object out of that zone. That zone is light and warm (cream, soft beige or a pale sky), never dark, blue, grey or saturated, so dark type reads at high contrast; in an evening or night scene a warm lamp lights that wall.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge."
+      },
+      "refs": [],
+      "purpose": "slide 1 · cover · amazed, the big night has arrived",
+      "text_zone": {
+        "edge": "top",
+        "percent": 45,
+        "surface": "plain pale stairwell wall above the door"
+      },
+      "estimated_cost_usd": 0.0168
+    },
+    "slide-02": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall. Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her grandmother, about seventy, short white hair, round glasses; her grandpa, about seventy, grey hair and a cardigan. Wardrobe: Girl: pink pajamas with stars. Mother: oatmeal sweater. Grandmother: green cardigan. Grandpa: brown cardigan.\n\nScene: The girl sits on the grandparents' sofa between her grandmother and grandpa, looking a little unsure, holding her plush star. Setting: The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 2 · beat · The girl sits on the grandparents' sofa between her grandmother and grandpa, looking a lit",
+      "estimated_cost_usd": 0.0275
+    },
+    "slide-03": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall. Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her grandmother, about seventy, short white hair, round glasses; her grandpa, about seventy, grey hair and a cardigan. Wardrobe: Girl: pink pajamas with stars. Mother: oatmeal sweater. Grandmother: green cardigan. Grandpa: brown cardigan.\n\nScene: The girl naps on the grandparents' sofa in the afternoon under a knitted throw while her grandpa reads a newspaper nearby. Setting: The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 3 · beat · The girl naps on the grandparents' sofa in the afternoon under a knitted throw while her g",
+      "estimated_cost_usd": 0.0275
+    },
+    "slide-04": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall. Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her grandmother, about seventy, short white hair, round glasses; her grandpa, about seventy, grey hair and a cardigan. Wardrobe: Girl: pink pajamas with stars. Mother: oatmeal sweater. Grandmother: green cardigan. Grandpa: brown cardigan.\n\nScene: The girl packs her own blanket, plush star and a small night light into an overnight bag on her bed at home, her mother watching. Setting: The girl's Israeli bedroom at home: a low bed with a star blanket, an open overnight bag, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 4 · beat · The girl packs her own blanket, plush star and a small night light into an overnight bag o",
+      "estimated_cost_usd": 0.0275
+    },
+    "slide-05": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall. Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her grandmother, about seventy, short white hair, round glasses; her grandpa, about seventy, grey hair and a cardigan. Wardrobe: Girl: pink pajamas with stars. Mother: oatmeal sweater. Grandmother: green cardigan. Grandpa: brown cardigan.\n\nScene: The grandmother reads the girl's own picture book to her in the guest bed, the girl in star pajamas snuggled under her own blanket. Setting: The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 5 · beat · The grandmother reads the girl's own picture book to her in the guest bed, the girl in sta",
+      "estimated_cost_usd": 0.0275
+    },
+    "slide-06": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall. Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her grandmother, about seventy, short white hair, round glasses; her grandpa, about seventy, grey hair and a cardigan. Wardrobe: Girl: pink pajamas with stars. Mother: oatmeal sweater. Grandmother: green cardigan. Grandpa: brown cardigan.\n\nScene: The mother kneels in front of the girl at the grandparents' door, mimicking sleep with her hands on her cheek, the girl giggling. Setting: The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 6 · beat · The mother kneels in front of the girl at the grandparents' door, mimicking sleep with her",
+      "estimated_cost_usd": 0.0275
+    },
+    "slide-07": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall. Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her grandmother, about seventy, short white hair, round glasses; her grandpa, about seventy, grey hair and a cardigan. Wardrobe: Girl: pink pajamas with stars. Mother: oatmeal sweater. Grandmother: green cardigan. Grandpa: brown cardigan.\n\nScene: The grandmother holds the girl's hand and waves at the closing door, the girl's eyes wet but already looking at a puzzle on the table. Setting: The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 7 · beat · The grandmother holds the girl's hand and waves at the closing door, the girl's eyes wet b",
+      "estimated_cost_usd": 0.0275
+    },
+    "slide-08": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall. Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her grandmother, about seventy, short white hair, round glasses; her grandpa, about seventy, grey hair and a cardigan. Wardrobe: Girl: pink pajamas with stars. Mother: oatmeal sweater. Grandmother: green cardigan. Grandpa: brown cardigan.\n\nScene: The girl jumps into her mother's arms at the grandparents' door in the morning, her grandparents waving behind her. Setting: The entrance of the grandparents' Israeli apartment in bright morning light: a wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 8 · turn · The girl jumps into her mother's arms at the grandparents' door in the morning, her grandp",
+      "estimated_cost_usd": 0.0275
+    },
+    "slide-09": {
+      "mode": "edit",
+      "model": "gpt-image-2.5-flare",
+      "input": {
+        "size": "1024x1536",
+        "quality": "low",
+        "n": 1,
+        "prompt": "Use the reference image as the exact character and style reference. Keep the same child and parent: same faces, ages, hair, skin tone, body proportions, clothing and the same feature-film 3D animated style, lighting and textures. Create a new scene and camera angle; do not copy the reference layout.\n\nCharacters, identical on every slide: A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall. Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her grandmother, about seventy, short white hair, round glasses; her grandpa, about seventy, grey hair and a cardigan. Wardrobe: Girl: pink pajamas with stars. Mother: oatmeal sweater. Grandmother: green cardigan. Grandpa: brown cardigan.\n\nScene: The girl sleeps peacefully in the guest bed at her grandparents' home with her plush star, a small night light glowing. Setting: The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.\n\nFeature-film 3D animated style: smooth soft-shaded stylised characters with large expressive eyes, rounded features, gentle subsurface skin glow, detailed knit and linen fabric textures, warm cinematic lighting, soft depth of field, rich but tender colour. Cute faces: large round eyes with soft sparkly catch-lights, chubby rosy cheeks, small soft noses and chins; the child has a slightly bigger head relative to the body. Clearly an animated film still, never a photograph. Lived-in Israeli apartment details.\n\nPalette: warm cream (#F8F0E1) walls and textiles, plum and violet accents (#5B2BD6, #291852), muted gold highlights (#C9954A). Low saturation, warm white balance.\n\nAvoid photorealism, glossy advertising smiles, exaggerated sadness or tears, staged stock-photo poses and any uncanny or distorted hands or faces.\n\nComposition: vertical 4:5. Keep the upper third of the frame calm: a plain wall or soft background with no faces, hands or important objects in it, because words are set over it later. No words, letters or numbers anywhere in the image.\n\nThe picture is cropped to a centred 4:5 afterwards: keep every face and important object well inside the middle, and nothing important at the very top or bottom edge.\n\nNo generated words, letters, numbers, logos, watermarks, signatures, frames, borders or user interface anywhere in the image, including on books, screens, clothing, toys and signs."
+      },
+      "refs": [
+        "slide-01"
+      ],
+      "purpose": "slide 9 · story_cta · The girl sleeps peacefully in the guest bed at her grandparents' home with her plush star,",
+      "estimated_cost_usd": 0.0275
+    }
+  }
+}

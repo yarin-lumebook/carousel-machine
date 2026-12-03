@@ -1,0 +1,1913 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-13",
+  "generated_at": "2026-12-01T17:30:00+02:00",
+  "format": "one_topic_mix",
+  "copy_style": "story",
+  "cta_style": "save_for_later",
+  "voice_style": "to_parents",
+  "cast": "mom_child",
+  "topic": {
+    "id": "back-after-break",
+    "title_he": "חוזרים לגן אחרי החופש",
+    "reason": "יום ראשון 13 / 12 / 2026 הוא הבוקר הראשון בגן ובבית הספר אחרי חופשת חנוכה (חנוכה מסתיים ב 12 / 12 / 2026, וחופשת חנוכה בגנים ובבתי הספר היא 06 עד 12 / 12 לפי חוזר מנכ״ל משרד החינוך, לוח החופשות תשפ״ז, כפי שנקרא ב 27 / 11 / 2026 ונשמר בלוח ה RTM). אחרי שבוע בבית, ילד שכבר נכנס לבד יכול שוב להיצמד בשער. העצות נשענות על HealthyChildren.org של האקדמיה האמריקאית לרפואת ילדים ועל Nationwide Children's Hospital, שנקראו היום; הם כותבים על פרידה בכניסה לגן ולבית הספר, לא על חזרה מחופש דווקא, וזה כתוב בכל טענה."
+  },
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין בעמוד הסקירה: שורות קצרות, משפט להגיד במירכאות, ובקשה ישירה מההורים."
+  },
+  "product_facts": [
+    {
+      "id": "site-preview",
+      "fact": "Parents see a free preview before paying",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-star",
+      "fact": "The child's name appears in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "hook_slate": {
+    "kid": [
+      {
+        "id": "k1",
+        "formula": "child-not-because",
+        "family": "child_pov",
+        "hook": "אמא, אחרי חנוכה\nאני לא בוכה בגן\nכי רע לי שם\nרק שכחתי איך נפרדים. מה יעזור לי",
+        "slide2": "הבוקר הראשון אחרי חנוכה\nשבוע שלם היינו ביחד בבית.\nסופגניות, פיג׳מות, בלי למהר לשום מקום.\nוהיום, ליד השער של הגן,\nאני נצמדת לך לרגל.\nאני רואה איך את מסתכלת עליי,\nואני יודעת מה את חושבת.",
+        "slide2_move": "other_side",
+        "mechanism": "perspective_shift",
+        "awareness_stage": "problem_aware",
+        "gap": "If she is not crying because something is wrong at gan but because a week at home made her forget how to part, what helps her go in again?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 answers (a week together) and gives the first help; slides 4 to 7 the rest.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-1",
+        "note": "The reason is framed as this child's feeling after a week together, never as the mother's fault."
+      },
+      {
+        "id": "k2",
+        "formula": "moment-time",
+        "family": "moment",
+        "hook": "07:40, אחרי חנוכה\nואני שוכב על הרצפה\nולא רוצה לגן\nאמא, מה עוזר לי ביום הזה, שעה שעה",
+        "slide2": "בחנוכה ישנתי עד מאוחר\nקמנו מתי שרצינו.\nהיום השעון מצלצל, ואני עוד בחלום.\nהעיניים שלי לא רוצות להיפתח,\nוהבטן שלי כבר יודעת: היום גן.",
+        "slide2_move": "name_trigger",
+        "mechanism": "recognition",
+        "awareness_stage": "problem_aware",
+        "gap": "On the first morning back he lies on the floor by the door at 07:40: what helps him at each hour of that day?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 7 give one thing that helps at each hour.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-2"
+      },
+      {
+        "id": "k3",
+        "formula": "child-dont",
+        "family": "child_pov",
+        "hook": "אמא, אל תשאלי\nאם בא לי לגן\nאחרי החופש\nכי אני אגיד לא. תגידי את זה במקום",
+        "slide2": "אמא שלי,\nשבוע שלם היינו ביחד בחנוכה.\nובבוקר הראשון את שואלת ״בא לך לגן?״\nואני כמובן עונה לא.\nאז כתבתי לך מה עוזר לי לחזור,\nבלי לשאול אותי.",
+        "slide2_move": "first_answer",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "solution_aware",
+        "gap": "If the question gets a no and the first morning gets stuck at the door, what should mom say instead?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 gives the sentence to say instead, slides 4 to 8 five more small things.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-3",
+        "note": "The child asks, never accuses."
+      },
+      {
+        "id": "k4",
+        "formula": "child-question",
+        "family": "child_quote",
+        "hook": "״מחר יש גן?״\nאני שואל כל ערב\nומה עוזר לי לחזור",
+        "slide2": "כל ערב של החופש\nאני שואל אם מחר יש גן\nואני לא בטוח מה אני רוצה לשמוע",
+        "slide2_move": "name_trigger",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "problem_aware",
+        "gap": "Why does he keep asking, and what helps him go back?",
+        "payoff_slide": 3,
+        "answer": "Would close with the evening talk and the goodbye ritual.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 1,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 1,
+          "emotional_truth": 2,
+          "swipe_promise": 1,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Not used: weaker stop than k1 to k3."
+      }
+    ],
+    "expert": [
+      {
+        "id": "e1",
+        "formula": "numbered-small-things",
+        "family": "gentle_outcome",
+        "hook": "אחרי שבוע בבית\nמחר חוזרים לגן\nושוב בכי בשער?\n4 דברים קטנים לעשות כבר הערב",
+        "slide2": "הוא כבר נכנס לבד, עד החופש\nבן 4 נכנס לגן לבד כבר חודשים.\nאחרי שבוע בבית, הוא שוב נצמד בשער.\nזה מוכר, ולרוב זה עובר מהר.\nיש 4 דברים קטנים שעוזרים,\nוהראשון מתחיל כבר הערב.",
+        "slide2_move": "promise",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "After a week at home, will the crying at the gate come back tomorrow, and which four small things help, starting tonight?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 6 give the four things, each sourced.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-1"
+      },
+      {
+        "id": "e2",
+        "formula": "stop-one-thing",
+        "family": "reframe",
+        "hook": "תפסיקי לחזור\nלחיבוק אחרון\nהוא נפרד פעמיים\nומה עובד במקום בשער של הגן",
+        "slide2": "כולנו עושות את זה בשער\nנפרדות, יוצאות,\nושומעות בכי מאחורה.\nאז חוזרות לעוד חיבוק אחד.\nככה נראית הדקה הזאת אצלו.",
+        "slide2_move": "first_answer",
+        "mechanism": "reframe",
+        "awareness_stage": "problem_aware",
+        "gap": "Going back for one more hug makes him part a second time: which goodbye works instead at the gan gate?",
+        "payoff_slide": 6,
+        "answer": "Slides 4 and 5 show why going back makes it longer (AAP), slide 6 gives the short ritual and the sentence.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-2",
+        "note": "One action, never the parent; slide 2 says כולנו."
+      },
+      {
+        "id": "e3",
+        "formula": "milestone-week",
+        "family": "milestone",
+        "hook": "השבוע הראשון\nאחרי חנוכה\nבשער הגן",
+        "slide2": "אחרי שבוע בבית\nהבוקר הראשון מרגיש כמו התחלה מחדש",
+        "slide2_move": "name_trigger",
+        "mechanism": "anticipation",
+        "awareness_stage": "problem_aware",
+        "gap": "What waits in that first week back, and how do you prepare?",
+        "payoff_slide": 3,
+        "answer": "Would close with the evening talk and the bedtime.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 1,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 1,
+          "emotional_truth": 2,
+          "swipe_promise": 1,
+          "usefulness": 1,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Not used: names the week but promises little to do."
+      },
+      {
+        "id": "e4",
+        "formula": "parent-identity",
+        "family": "parent_identity",
+        "hook": "לאמא של ילדה\nשבוכה בשער הגן\nכבר בוקר שלישי\nאחרי החופש. מה עוזר, ומתי לבדוק",
+        "slide2": "שלושה בקרים של בכי בשער\nבת 4 חזרה לגן אחרי חנוכה.\nבכל בוקר היא נצמדת ומתחננת\nבדיוק כשמגיעים לשער.\nלפי בית חולים לילדים בארצות הברית,\nזה נפוץ ממש לפני הפרידה.",
+        "slide2_move": "zoom_in",
+        "mechanism": "identity_filter",
+        "awareness_stage": "problem_aware",
+        "gap": "She has cried at the gate for three mornings: what helps her, and when is it worth asking the pediatrician?",
+        "payoff_slide": 4,
+        "answer": "Slides 2 and 3 say clinging just before the goodbye is common and usually ends quickly (NCH), slide 4 gives the supportive yet firm sentence, slides 5 to 8 the ritual, the time in her words, the teacher and what brings the crying back, slide 9 when to ask the pediatrician.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-3",
+        "note": "The worry is the child's (three mornings of crying), never the mother's failing."
+      }
+    ]
+  },
+  "directions": [
+    {
+      "id": "kid",
+      "label_he": "הילד מספר לאמא",
+      "versions": [
+        {
+          "id": "kid-1",
+          "title": "אמא, אחרי חנוכה אני לא בוכה בגן כי רע לי שם",
+          "angle": "הילדה, בת 4, נצמדת לאמא בשער בבוקר הראשון אחרי חנוכה. היא עונה על מה שאמא חושבת ומבקשת: לדבר בערב על מה שמחכה בגן, חיבוק אחד קצר, לא לחזור להציץ, להגיד מתי באים במילים שלה, ולספר לגננת.",
+          "target_parent": "אמהות לילדת גן בת 3 עד 6 שחוזרת לבכות בשער אחרי שבוע בבית.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-not-because",
+            "gap": "If she is not crying because something is wrong at gan but because a week at home made her forget how to part, what helps her go in again?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k1",
+            "mechanism": "perspective_shift",
+            "slide2_move": "other_side"
+          },
+          "structure": "thoughts_answers",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "topic_id": "back-after-break",
+          "brand_on_cta": true,
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with a curly dark brown ponytail, warm olive skin, big brown eyes and dimples; about 103 cm tall.",
+            "parent": "Her mother, early thirties, light olive skin, straight black hair to the shoulders, kind dark eyes, dressed for work.",
+            "wardrobe": "Girl: red puffer jacket over a grey dress and pink sneakers, a small yellow backpack. Mother: long beige coat and a soft blue scarf."
+          },
+          "image": {
+            "beat": "a dramatic pout at the kindergarten gate",
+            "action": "The girl clings to her mother's leg at the gate, faces the viewer and looks straight into the camera with a dramatic pout, puffed cheeks and huge wet eyes; her mother is soft in the background, one hand on the girl's head.",
+            "setting": "The gate of the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers.",
+            "camera": "Close waist-up shot at the girl's eye level, the face large in the lower half of the frame.",
+            "lighting": "Bright soft winter morning light on the plain wall behind.",
+            "wardrobe_objects": "A small yellow backpack on her shoulders.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale yellow kindergarten wall above the gate"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, אחרי חנוכה\nאני לא בוכה בגן\nכי רע לי שם",
+              "body": "רק שכחתי איך נפרדים. מה יעזור לי"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "הבוקר הראשון אחרי חנוכה",
+              "body": "שבוע שלם היינו ביחד בבית.\nסופגניות, פיג׳מות, בלי למהר לשום מקום.\nוהיום, ליד השער של הגן,\nאני נצמדת לך לרגל.\nאני רואה איך את מסתכלת עליי,\nואני יודעת מה את **חושבת**.",
+              "scene": {
+                "action": "The girl clings to her mother's leg at the kindergarten gate while other children run inside behind them.",
+                "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "את חושבת:",
+              "headline": "״היא כבר הייתה רגילה לגן״",
+              "body": "## אני עונה:\nהייתי. ואז היה לי שבוע שלם איתך.\n## מה יעזור לי:\nשנדבר בערב על הבוקר של מחר,\nמי מחכה לי בגן, ובמה אני **אשחק**.",
+              "scene": {
+                "action": "The evening before, the mother and girl sit on the sofa looking at a few photos of the girl's kindergarten friends on the mother's phone, the girl smiling.",
+                "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "את חושבת:",
+              "headline": "״עוד חיבוק אחד, ואז אלך״",
+              "body": "## אני עונה:\nבכל חיבוק נוסף, הפרידה מתחילה לי מחדש.\n## מה יעזור לי:\nחיבוק אחד, נשיקה, ״ביי״,\nואז את **הולכת**.",
+              "scene": {
+                "action": "At the gate the mother gives the girl one warm hug and a kiss on the forehead, already standing to leave.",
+                "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "את חושבת:",
+              "headline": "״אולי אחזור להציץ בה״",
+              "body": "## אני עונה:\nכשאת חוזרת, אני מתחילה לבכות שוב.\n## מה יעזור לי:\nשתלכי כשאמרת שאת הולכת,\nושתחזרי בדיוק **כשהבטחת**.",
+              "scene": {
+                "action": "The mother walks away down the path without looking back, while inside the yard the girl holds the teacher's hand.",
+                "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "את חושבת:",
+              "headline": "״אני אבוא בשלוש וחצי״",
+              "body": "## אני עונה:\nאני לא יודעת מתי זה שלוש וחצי.\n## מה יעזור לי:\nמשפט שאני מבינה:\n> ״אני באה אחרי המנוחה, לפני הגינה.״",
+              "scene": {
+                "action": "Kneeling at the girl's eye level at the gate, the mother counts on her fingers as she explains when she will come back.",
+                "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "ואחרונה:",
+              "headline": "״אולי היא לא מוכנה לחזור״",
+              "body": "## אני עונה:\nאני רק צריכה כמה בקרים.\nאל תוותרי לי על הגן בגלל הבכי,\nותספרי לגננת שקשה לי הבוקר,\nככה היא תדע לעזור לי **להיכנס**.",
+              "scene": {
+                "action": "The mother speaks quietly with the kind kindergarten teacher at the gate while the girl peeks out from behind her coat.",
+                "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "אמא, אני אוהבת את הגן שלי",
+              "body": "אחרי שבוע שלם איתך, קשה לי להתחיל שוב.\nאני רק צריכה כמה בקרים\nלזכור איך **נפרדים**.",
+              "scene": {
+                "action": "At pickup the girl runs out of the gate into her mother's open arms, both laughing.",
+                "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא חוזרת לגן מחופש",
+              "scene": {
+                "action": "Mother and girl walk home hand in hand along a sunny street, the yellow backpack bouncing on the girl's back.",
+                "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, אחרי חנוכה אני בוכה בשער, ולא כי רע לי בגן.\nפשוט שכחתי איך נפרדים.\nתדברי איתי בערב על מי מחכה לי מחר בגן.\nבבוקר תני לי חיבוק אחד, ואז תלכי.\nותגידי לי מתי את באה, במילים שאני מבינה.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא חוזרת לגן מחופש",
+          "sources": [
+            {
+              "id": "src-aap-sep",
+              "title": "How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson)",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be consistent; don’t return to the room based on a child’s plea, and certainly don’t cancel plans based on separation anxiety. Your ongoing consistency, explanations and diligence to return when you say you will are key. ... 1. Create quick goodbye rituals. ... keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. 2. Be consistent. Try to do the same drop-off with the same ritual at the same time each day you separate ... 4. Keep your promise. You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. The biggest mistake I ever made in this regard was returning to class to \"visit\" my son about an hour after a terrible transition. ... I not only extended the separation anxiety, we started all over again in the process. ... 5. Be specific, child style. When you discuss your return, provide specifics that your child understands. ... say, \"I’ll be back after nap time and before afternoon snack.\" Define time they can understand.",
+              "supports": "Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday."
+            },
+            {
+              "id": "src-aap-bts",
+              "title": "Back-to-School Tips for Families",
+              "publisher": "American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Many children get nervous about new situations, including changing to a new school, classroom or teacher. It can be helpful to rehearse heading into the new situation. ... If your child seems nervous, ask them what they are worried about and help them problem-solve ways to master the new situation. Point out the fun aspects of school starting to help your child look forward to the first day of class. Talk about how they will see old friends and meet new ones, for example. ... Help your child adjust to earlier bedtimes a week or two before the new school year starts, just to help them ease into new routines. Set a consistent bedtime for your child and stick with it every night. ... Create a bedtime routine that is consistent to help your child settle down and fall asleep. For example, a calming pre-bedtime routine may involve a bath/shower, reading with them, tucking them in and saying goodnight.",
+              "supports": "Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off."
+            },
+            {
+              "id": "src-nch",
+              "title": "Your Child's Separation Anxiety and School",
+              "publisher": "Nationwide Children's Hospital",
+              "url": "https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school",
+              "accessed": "2026-12-01",
+              "quote": "Separation anxiety is a normal part of development for all children. ... clingy behavior, pleading, and tantrums are common just before the separation. ... The best way to deal with fears is to be supportive, yet firm. For example, you might say, “I think you’re feeling nervous, but you do have to go to school. Tell me what you’re worried about.” ... Tell the teacher about your child’s worries. Most teachers are experts at handling separation anxiety. Most important, reward your children with praise every time they go to school and stay at school without much difficulty. It is also important to be consistent and create quick goodbye rituals. Always tell your child in a way they can understand specifically when you will return. And keep your promises. Most of the time, school separation anxiety ends quickly. ... Contact your child’s healthcare provider if the behavior lasts for more than a few days, if the symptoms seem severe, or the symptoms extend into elementary school years.",
+              "supports": "Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "אני נצמדת בשער",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's: separation worries are a normal part of development and clingy behavior is common just before the separation. Here this child's imagined morning after the break."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לדבר בערב על מי מחכה בגן ובמה אשחק",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: point out the fun aspects and talk about seeing old friends, so the child looks forward to the day (written for the first day of a school year)."
+            },
+            {
+              "slide": 4,
+              "wording_he": "חיבוק אחד, ״ביי״, והולכים, כי כל חיבוק נוסף מתחיל את הפרידה מחדש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep",
+                "src-nch"
+              ],
+              "supports": "AAP: create quick goodbye rituals; keep the goodbye short and sweet; if you linger, the transition time does too, so will the anxiety. Nationwide Children's: create quick goodbye rituals."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לא לחזור להציץ, ולחזור כשהבטחת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep"
+              ],
+              "supports": "AAP: don't return to the room based on a plea; returning to visit extended the separation and started it all over again; keep your promise of return."
+            },
+            {
+              "slide": 6,
+              "wording_he": "״אני באה אחרי המנוחה, לפני הגינה״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep",
+                "src-nch"
+              ],
+              "supports": "AAP: give the return time in the child's terms, \"I'll be back after nap time and before afternoon snack\"; Nationwide: tell when you will return in a way the child understands."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לא לוותר על הגן בגלל הבכי, ולספר לגננת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep",
+                "src-nch"
+              ],
+              "supports": "AAP: don't cancel plans based on separation anxiety; Nationwide: tell the teacher about the child's worries, most teachers are experts at handling separation anxiety."
+            },
+            {
+              "slide": 8,
+              "wording_he": "כמה בקרים לזכור איך נפרדים",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "The child's imagined line in the turn; no recap and no new fact."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: ספר כאחד הכלים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, ומתחתיה המותג שהייצוא מצייר",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי מדברת, על מה ומתי: הילדה לאמא, בגן אחרי חנוכה, ולמה היא בוכה בשער. כל שקופית עונה על מחשבה של אמא עם דבר אחד לעשות מחר בבוקר.",
+          "post_text": {
+            "caption": "אמא, אחרי חנוכה אני בוכה בשער, ולא כי רע לי בגן. 🎒\nפשוט שכחתי איך נפרדים.\nתדברי איתי בערב על מי מחכה לי מחר בגן.\nבבוקר תני לי חיבוק אחד, ואז תלכי.\nותגידי לי מתי את באה, במילים שאני מבינה.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש 🔖",
+            "fb_text": "הבוקר הראשון אחרי חנוכה 🎒\nשבוע שלם היינו ביחד בבית.\nסופגניות, פיג׳מות, בלי למהר לשום מקום.\nוהיום, ליד השער של הגן,\nאני נצמדת לך לרגל.\nאני רואה איך את מסתכלת עליי,\nואני יודעת מה את חושבת.\n\n״היא כבר הייתה רגילה לגן״\nאני עונה:\nהייתי. ואז היה לי שבוע שלם איתך.\nמה יעזור לי:\nשנדבר בערב על הבוקר של מחר,\nמי מחכה לי בגן, ובמה אני אשחק.\n\n״עוד חיבוק אחד, ואז אלך״\nאני עונה:\nבכל חיבוק נוסף, הפרידה מתחילה לי מחדש.\nמה יעזור לי:\nחיבוק אחד, נשיקה, ״ביי״,\nואז את הולכת.\n\n״אולי אחזור להציץ בה״\nאני עונה:\nכשאת חוזרת, אני מתחילה לבכות שוב.\nמה יעזור לי:\nשתלכי כשאמרת שאת הולכת,\nושתחזרי בדיוק כשהבטחת.\n\n״אני אבוא בשלוש וחצי״\nאני עונה:\nאני לא יודעת מתי זה שלוש וחצי.\nמה יעזור לי:\nמשפט שאני מבינה:\n״אני באה אחרי המנוחה, לפני הגינה.״\n\n״אולי היא לא מוכנה לחזור״\nאני עונה:\nאני רק צריכה כמה בקרים.\nאל תוותרי לי על הגן בגלל הבכי,\nותספרי לגננת שקשה לי הבוקר,\nככה היא תדע לעזור לי להיכנס.\n\nאמא, אני אוהבת את הגן שלי\nאחרי שבוע שלם איתך, קשה לי להתחיל שוב.\nאני רק צריכה כמה בקרים\nלזכור איך נפרדים.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא חוזרת לגן מחופש 🔖"
+          }
+        },
+        {
+          "id": "kid-2",
+          "title": "07:40, אחרי חנוכה, ואני שוכב על הרצפה ולא רוצה לגן",
+          "angle": "הילד, בן 4, מספר לאמא את היום הראשון בגן אחרי חנוכה לפי השעון: הקימה הקשה, מה מחכה לו בגן, טקס פרידה קבוע, האיסוף בזמן עם מילה טובה, וחזרה לשעת השינה.",
+          "target_parent": "אמהות לילד גן בן 3 עד 6 ביום הראשון אחרי חופשת חנוכה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "moment",
+          "hook": {
+            "formula": "moment-time",
+            "gap": "On the first morning back he lies on the floor by the door at 07:40: what helps him at each hour of that day?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k2",
+            "mechanism": "recognition",
+            "slide2_move": "name_trigger"
+          },
+          "structure": "one_day",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "topic_id": "back-after-break",
+          "brand_on_cta": true,
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with messy light brown hair, fair skin with rosy cheeks, blue grey eyes and a gap tooth smile; about 105 cm tall.",
+            "parent": "His mother, mid thirties, olive skin, dark wavy hair in a clip, warm brown eyes.",
+            "wardrobe": "Boy: dinosaur pyjamas in the morning, later a green hoodie, jeans and a red backpack. Mother: mustard sweater."
+          },
+          "image": {
+            "beat": "a dramatic sleepy pout on the first morning back",
+            "action": "The boy sits up in bed in dinosaur pyjamas, faces the viewer and looks straight into the camera with a dramatic pout, puffed cheeks and scrunched sleepy eyes, hugging his pillow; his mother is small and soft in the doorway behind him.",
+            "setting": "A boy's bedroom on a winter morning with a blue bed and a soft curtain.",
+            "camera": "Close head-and-shoulders shot at the boy's eye level, the face large in the lower half of the frame.",
+            "lighting": "Pale early morning light from the window on the plain wall.",
+            "wardrobe_objects": "A fluffy white pillow hugged by the boy.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain light blue bedroom wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "07:40, אחרי חנוכה\nואני שוכב על הרצפה\nולא רוצה לגן",
+              "body": "אמא, מה עוזר לי ביום הזה, שעה שעה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "07:00, במיטה",
+              "headline": "בחנוכה ישנתי עד מאוחר",
+              "body": "קמנו מתי שרצינו.\nהיום השעון מצלצל, ואני עוד בחלום.\nהעיניים שלי לא רוצות להיפתח,\nוהבטן שלי כבר יודעת: היום **גן**.",
+              "scene": {
+                "action": "The boy buries his face in his pillow as his mother gently opens the curtain to the pale morning.",
+                "setting": "An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "07:40, בדלת",
+              "headline": "אני לא מוכן לצאת לגן",
+              "body": "אני נשכב על הרצפה בכניסה.\n## מה יעזור לי:\nשתזכירי לי מה מחכה לי בגן,\nהחברים, הקוביות, השיר של הבוקר.\nשתהיה לי סיבה **לרוץ** לשם.",
+              "scene": {
+                "action": "The boy lies flat on the hallway floor in his hoodie while his mother crouches beside him, smiling and pointing toward the door.",
+                "setting": "An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "08:00, בשער",
+              "headline": "בשער, חיבוק ואת הולכת",
+              "body": "יש לנו טקס קבוע של פרידה:\nחיבוק, כיף, ונשיקה על המצח.\n> ״ביי. נתראה אחרי המנוחה.״\nואז את הולכת, בלי לחזור.",
+              "scene": {
+                "action": "At the kindergarten gate the boy and his mother do a high five, then she kisses his forehead.",
+                "setting": "An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "08:05, בגן",
+              "headline": "מה שקורה אחרי שהלכת",
+              "body": "## מה את רואה:\nילד עצוב בשער, עם הגב אלייך.\n## מה קורה לי בפנים:\nאני כבר מחפש את החבר שלי מהקוביות,\nוהגננת מחזיקה לי את **היד**.",
+              "scene": {
+                "action": "Inside the kindergarten yard the boy holds the teacher's hand and looks toward a friend building with blocks.",
+                "setting": "An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "13:30, באיסוף",
+              "headline": "באת בדיוק כשהבטחת",
+              "body": "אני רואה אותך ורץ אלייך.\nבאת אחרי המנוחה, כמו שאמרת.\n## מה יעזור לי:\nשתגידי לי שאת גאה שנשארתי,\nומחר אני **סומך** עלייך קצת יותר.",
+              "scene": {
+                "action": "At pickup the boy runs through the gate into his mother's open arms.",
+                "setting": "An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "19:30, במיטה",
+              "headline": "בערב חוזרים לשעת השינה",
+              "body": "מקלחת, סיפור, ולישון מוקדם,\nכמו לפני החופש.\n## מה יעזור לי:\nלחזור לשעת השינה הרגילה שלי,\nכל ערב באותה שעה, גם **מחר**.",
+              "scene": {
+                "action": "The mother reads a picture book to the boy in bed under a warm night lamp, the blanket tucked around him.",
+                "setting": "An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "אמא, אני חוזר לאט לאט",
+              "body": "שבוע שלם הייתי בבית איתך,\nאז לוקח לי כמה ימים לחזור לקצב של הגן.\nובכל בוקר זה נהיה לי קצת **יותר קל**.",
+              "scene": {
+                "action": "The next morning the boy walks to kindergarten with his mother, holding her hand and smiling.",
+                "setting": "An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא חוזר לגן מחופש",
+              "scene": {
+                "action": "The boy sleeps peacefully in his blue bed, his red backpack ready by the door, soft night light in the room.",
+                "setting": "An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, בבוקר הראשון אחרי חנוכה אני נשכב בכניסה ולא זז.\nתזכירי לי מה מחכה לי בגן: החברים, הקוביות והשיר של הבוקר.\nבשער תני לי חיבוק קבוע, ״נתראה אחרי המנוחה״, ותלכי.\nובערב תחזירי אותי לשעת השינה של ימי הגן.\nתשמרי את הפוסט לפעם הבאה שהוא חוזר לגן מחופש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא חוזר לגן מחופש",
+          "sources": [
+            {
+              "id": "src-aap-sep",
+              "title": "How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson)",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be consistent; don’t return to the room based on a child’s plea, and certainly don’t cancel plans based on separation anxiety. Your ongoing consistency, explanations and diligence to return when you say you will are key. ... 1. Create quick goodbye rituals. ... keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. 2. Be consistent. Try to do the same drop-off with the same ritual at the same time each day you separate ... 4. Keep your promise. You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. The biggest mistake I ever made in this regard was returning to class to \"visit\" my son about an hour after a terrible transition. ... I not only extended the separation anxiety, we started all over again in the process. ... 5. Be specific, child style. When you discuss your return, provide specifics that your child understands. ... say, \"I’ll be back after nap time and before afternoon snack.\" Define time they can understand.",
+              "supports": "Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday."
+            },
+            {
+              "id": "src-aap-bts",
+              "title": "Back-to-School Tips for Families",
+              "publisher": "American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Many children get nervous about new situations, including changing to a new school, classroom or teacher. It can be helpful to rehearse heading into the new situation. ... If your child seems nervous, ask them what they are worried about and help them problem-solve ways to master the new situation. Point out the fun aspects of school starting to help your child look forward to the first day of class. Talk about how they will see old friends and meet new ones, for example. ... Help your child adjust to earlier bedtimes a week or two before the new school year starts, just to help them ease into new routines. Set a consistent bedtime for your child and stick with it every night. ... Create a bedtime routine that is consistent to help your child settle down and fall asleep. For example, a calming pre-bedtime routine may involve a bath/shower, reading with them, tucking them in and saying goodnight.",
+              "supports": "Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off."
+            },
+            {
+              "id": "src-nch",
+              "title": "Your Child's Separation Anxiety and School",
+              "publisher": "Nationwide Children's Hospital",
+              "url": "https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school",
+              "accessed": "2026-12-01",
+              "quote": "Separation anxiety is a normal part of development for all children. ... clingy behavior, pleading, and tantrums are common just before the separation. ... The best way to deal with fears is to be supportive, yet firm. For example, you might say, “I think you’re feeling nervous, but you do have to go to school. Tell me what you’re worried about.” ... Tell the teacher about your child’s worries. Most teachers are experts at handling separation anxiety. Most important, reward your children with praise every time they go to school and stay at school without much difficulty. It is also important to be consistent and create quick goodbye rituals. Always tell your child in a way they can understand specifically when you will return. And keep your promises. Most of the time, school separation anxiety ends quickly. ... Contact your child’s healthcare provider if the behavior lasts for more than a few days, if the symptoms seem severe, or the symptoms extend into elementary school years.",
+              "supports": "Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "להזכיר מה מחכה בגן, החברים והקוביות",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: point out the fun aspects and talk about seeing old friends so the child looks forward to the day (written for the first day of a school year)."
+            },
+            {
+              "slide": 4,
+              "wording_he": "טקס פרידה קבוע וקצר, ״נתראה אחרי המנוחה״, בלי לחזור",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep",
+                "src-nch"
+              ],
+              "supports": "AAP: quick and consistent goodbye rituals, the same ritual each day, return time in the child's terms (after nap time), don't return on a plea; Nationwide: quick goodbye rituals."
+            },
+            {
+              "slide": 5,
+              "wording_he": "הגננת לידי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's: most teachers are experts at handling separation anxiety. The rest of the slide is this child's imagined inner voice."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לבוא בזמן ולהגיד שאת גאה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep",
+                "src-nch"
+              ],
+              "supports": "AAP: keeping the promise of return builds trust; Nationwide: reward with praise every time they go to school and stay, keep your promises."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לחזור לשעת השינה הרגילה, כל ערב באותה שעה, עם מקלחת וסיפור",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: adjust to earlier bedtimes ahead of time, a consistent bedtime every night, a calming routine with a bath and reading."
+            },
+            {
+              "slide": 8,
+              "wording_he": "לוקח לי כמה ימים לחזור לקצב של הגן",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "The child's imagined line in the turn, no recap; Nationwide Children's: most of the time, school separation anxiety ends quickly (written about school separation in general)."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: ספר כאחד הכלים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, ומתחתיה המותג שהייצוא מצייר",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מתי ועל מה: 07:40, הבוקר הראשון אחרי חנוכה, והילד שוכב על הרצפה ולא רוצה לגן, ובפס הוא פונה לאמא. כל שקופית היא שעה ביום עם דבר אחד שעוזר לו.",
+          "post_text": {
+            "caption": "אמא, בבוקר הראשון אחרי חנוכה אני נשכב בכניסה ולא זז. 🎒\nתזכירי לי מה מחכה לי בגן: החברים, הקוביות והשיר של הבוקר.\nבשער תני לי חיבוק קבוע, ״נתראה אחרי המנוחה״, ותלכי.\nובערב תחזירי אותי לשעת השינה של ימי הגן.\nתשמרי את הפוסט לפעם הבאה שהוא חוזר לגן מחופש 🔖",
+            "fb_text": "בחנוכה ישנתי עד מאוחר 🎒\nקמנו מתי שרצינו.\nהיום השעון מצלצל, ואני עוד בחלום.\nהעיניים שלי לא רוצות להיפתח,\nוהבטן שלי כבר יודעת: היום גן.\n\nאני לא מוכן לצאת לגן\nאני נשכב על הרצפה בכניסה.\nמה יעזור לי:\nשתזכירי לי מה מחכה לי בגן,\nהחברים, הקוביות, השיר של הבוקר.\nשתהיה לי סיבה לרוץ לשם.\n\nבשער, חיבוק ואת הולכת\nיש לנו טקס קבוע של פרידה:\nחיבוק, כיף, ונשיקה על המצח.\n״ביי. נתראה אחרי המנוחה.״\nואז את הולכת, בלי לחזור.\n\nמה שקורה אחרי שהלכת\nמה את רואה:\nילד עצוב בשער, עם הגב אלייך.\nמה קורה לי בפנים:\nאני כבר מחפש את החבר שלי מהקוביות,\nוהגננת מחזיקה לי את היד.\n\nבאת בדיוק כשהבטחת\nאני רואה אותך ורץ אלייך.\nבאת אחרי המנוחה, כמו שאמרת.\nמה יעזור לי:\nשתגידי לי שאת גאה שנשארתי,\nומחר אני סומך עלייך קצת יותר.\n\nבערב חוזרים לשעת השינה\nמקלחת, סיפור, ולישון מוקדם,\nכמו לפני החופש.\nמה יעזור לי:\nלחזור לשעת השינה הרגילה שלי,\nכל ערב באותה שעה, גם מחר.\n\nאמא, אני חוזר לאט לאט\nשבוע שלם הייתי בבית איתך,\nאז לוקח לי כמה ימים לחזור לקצב של הגן.\nובכל בוקר זה נהיה לי קצת יותר קל.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא חוזר לגן מחופש 🔖"
+          }
+        },
+        {
+          "id": "kid-3",
+          "title": "אמא, אל תשאלי אם בא לי לגן אחרי החופש",
+          "angle": "הילדה, בת 5, כותבת לאמא מכתב לפני הבוקר הראשון בגן אחרי חנוכה: לא לשאול אם בא לה, להגיד שקשה לה ושחוזרים, לספר לגננת, לדבר בערב על מה שמחכה, לחזור לשעת השינה, פרידה קצרה, ומילה טובה בצהריים.",
+          "target_parent": "אמהות לילדת גן בת 4 עד 6 לפני החזרה לגן אחרי חופש.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-dont",
+            "gap": "If the question gets a no and the first morning gets stuck at the door, what should mom say instead?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k3",
+            "mechanism": "honest_curiosity",
+            "slide2_move": "first_answer"
+          },
+          "structure": "letter",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "topic_id": "back-after-break",
+          "brand_on_cta": true,
+          "character_anchor": {
+            "child": "A 5-year-old Israeli girl with straight auburn hair and a fringe, fair skin, green eyes and freckles on her nose; about 110 cm tall.",
+            "parent": "Her mother, late thirties, olive skin, short dark pixie haircut, warm brown eyes.",
+            "wardrobe": "Girl: purple knit sweater, black leggings and a teal backpack. Mother: white blouse and a navy cardigan."
+          },
+          "image": {
+            "beat": "an exaggerated huge no, arms crossed",
+            "action": "The girl stands with her arms crossed, faces the viewer and looks straight into the camera with raised eyebrows, puffed cheeks and a dramatic pout; her mother is small and soft in the background on the sofa, smiling.",
+            "setting": "A cosy Israeli living room in the evening with a beige sofa and warm lamp light.",
+            "camera": "Close waist-up shot at the girl's eye level, the face large in the lower half of the frame.",
+            "lighting": "Warm evening lamp light on her face and on the plain wall.",
+            "wardrobe_objects": "A teal backpack on the floor beside her.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain warm cream living room wall"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, אל תשאלי\nאם בא לי לגן\nאחרי החופש",
+              "body": "כי אני אגיד לא. תגידי את זה במקום"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "אמא שלי,",
+              "body": "שבוע שלם היינו ביחד בחנוכה.\nובבוקר הראשון את שואלת ״בא לך לגן?״\nואני כמובן עונה **לא**.\nאז כתבתי לך מה עוזר לי לחזור,\nבלי לשאול אותי.",
+              "scene": {
+                "action": "The girl sits at a small table drawing with crayons on a big sheet of paper, her tongue sticking out in concentration.",
+                "setting": "A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "",
+              "body": "תגידי לי בשקט, אבל ברור:\n> ״קשה לך. היום חוזרים לגן.״\nותשאלי אותי מה מטריד אותי.\nכשאת מקשיבה לי ואני יודעת מה קורה,\nקל לי יותר **לצאת מהדלת**.",
+              "scene": {
+                "action": "The mother kneels in front of the girl by the front door, holding both her hands and speaking softly.",
+                "setting": "A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "",
+              "body": "בערב שלפני, תספרי לי מה מחכה לי.\nהחברה שלי מהנדנדה, השיר של הבוקר,\nהבובות בפינת הבית.\nכשאני נזכרת במה שאני אוהבת שם,\nהבוקר כבר פחות **מפחיד** אותי.",
+              "scene": {
+                "action": "On the sofa in the evening the mother and girl look at a kindergarten photo of the girl on a swing, both laughing.",
+                "setting": "A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "",
+              "body": "ובערבים האחרונים של החופש,\nתחזירי אותי לשעת השינה של הגן.\nבחנוכה הלכתי לישון מאוחר,\nאבל עכשיו אני צריכה מקלחת,\nסיפור, ולישון **בזמן**.",
+              "scene": {
+                "action": "The mother reads a picture book to the girl in bed under a warm night lamp, the girl already sleepy.",
+                "setting": "A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "",
+              "body": "ותספרי לגננת שקשה לי הבוקר.\nהגננת שלי מכירה בקרים כאלה,\nוהיא תדע לעזור לי להיכנס.\nאני לא צריכה להסביר לה **לבד**.",
+              "scene": {
+                "action": "At the kindergarten gate the mother talks with the smiling teacher while the girl holds her hand.",
+                "setting": "A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "",
+              "body": "בשער, פרידה אחת קצרה.\nחיבוק, נשיקה, ״ביי״, ואת הולכת.\nאם תחזרי להציץ בי מהחלון,\nאני אצטרך להיפרד **שוב**.",
+              "scene": {
+                "action": "The girl waves goodbye at the gate as her mother walks away, the teacher's hand on her shoulder.",
+                "setting": "A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "headline": "",
+              "body": "ובצהריים, כשאת באה לקחת אותי,\nתגידי לי שאת גאה שנשארתי.\nזה עוזר לי לחזור גם מחר.\n\n**אוהבת, הבת שלך**",
+              "scene": {
+                "action": "At pickup the girl jumps into her mother's arms, both beaming.",
+                "setting": "A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא חוזרת לגן מחופש",
+              "scene": {
+                "action": "The girl and her mother walk home together in the soft afternoon light, hand in hand, the girl skipping.",
+                "setting": "A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, אם תשאלי אם בא לי לגן אחרי החופש, ברור שאגיד לא.\nאז אל תשאלי. תגידי לי שקשה לי, ושהיום חוזרים לגן.\nתספרי לי בערב מה מחכה לי שם, ותחזירי אותי לשעת השינה.\nבשער תני לי חיבוק אחד קצר, ובצהריים תגידי שאת גאה בי.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא חוזרת לגן מחופש",
+          "sources": [
+            {
+              "id": "src-aap-sep",
+              "title": "How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson)",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be consistent; don’t return to the room based on a child’s plea, and certainly don’t cancel plans based on separation anxiety. Your ongoing consistency, explanations and diligence to return when you say you will are key. ... 1. Create quick goodbye rituals. ... keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. 2. Be consistent. Try to do the same drop-off with the same ritual at the same time each day you separate ... 4. Keep your promise. You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. The biggest mistake I ever made in this regard was returning to class to \"visit\" my son about an hour after a terrible transition. ... I not only extended the separation anxiety, we started all over again in the process. ... 5. Be specific, child style. When you discuss your return, provide specifics that your child understands. ... say, \"I’ll be back after nap time and before afternoon snack.\" Define time they can understand.",
+              "supports": "Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday."
+            },
+            {
+              "id": "src-aap-bts",
+              "title": "Back-to-School Tips for Families",
+              "publisher": "American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Many children get nervous about new situations, including changing to a new school, classroom or teacher. It can be helpful to rehearse heading into the new situation. ... If your child seems nervous, ask them what they are worried about and help them problem-solve ways to master the new situation. Point out the fun aspects of school starting to help your child look forward to the first day of class. Talk about how they will see old friends and meet new ones, for example. ... Help your child adjust to earlier bedtimes a week or two before the new school year starts, just to help them ease into new routines. Set a consistent bedtime for your child and stick with it every night. ... Create a bedtime routine that is consistent to help your child settle down and fall asleep. For example, a calming pre-bedtime routine may involve a bath/shower, reading with them, tucking them in and saying goodnight.",
+              "supports": "Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off."
+            },
+            {
+              "id": "src-nch",
+              "title": "Your Child's Separation Anxiety and School",
+              "publisher": "Nationwide Children's Hospital",
+              "url": "https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school",
+              "accessed": "2026-12-01",
+              "quote": "Separation anxiety is a normal part of development for all children. ... clingy behavior, pleading, and tantrums are common just before the separation. ... The best way to deal with fears is to be supportive, yet firm. For example, you might say, “I think you’re feeling nervous, but you do have to go to school. Tell me what you’re worried about.” ... Tell the teacher about your child’s worries. Most teachers are experts at handling separation anxiety. Most important, reward your children with praise every time they go to school and stay at school without much difficulty. It is also important to be consistent and create quick goodbye rituals. Always tell your child in a way they can understand specifically when you will return. And keep your promises. Most of the time, school separation anxiety ends quickly. ... Contact your child’s healthcare provider if the behavior lasts for more than a few days, if the symptoms seem severe, or the symptoms extend into elementary school years.",
+              "supports": "Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "״קשה לך. היום חוזרים לגן״, בשקט וברור, ולשאול מה מטריד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch",
+                "src-aap-bts"
+              ],
+              "supports": "Nationwide Children's: be supportive, yet firm, \"I think you're feeling nervous, but you do have to go to school. Tell me what you're worried about.\" AAP: if your child seems nervous, ask them what they are worried about."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לספר בערב מה מחכה בגן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: point out the fun aspects and the friends so the child looks forward to the day."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לחזור לשעת השינה בערבים האחרונים של החופש, מקלחת וסיפור",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: adjust to earlier bedtimes ahead of time, a consistent bedtime, a calming routine with a bath and reading."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לספר לגננת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's: tell the teacher about your child's worries; most teachers are experts at handling separation anxiety."
+            },
+            {
+              "slide": 7,
+              "wording_he": "פרידה אחת קצרה, בלי לחזור להציץ",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep"
+              ],
+              "supports": "AAP: keep the goodbye short and sweet; returning to visit extended the separation and started it over again."
+            },
+            {
+              "slide": 8,
+              "wording_he": "מילה טובה בצהריים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's: reward your children with praise every time they go to school and stay at school."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: ספר כאחד הכלים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, ומתחתיה המותג שהייצוא מצייר",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי מדברת ועל מה: הילדה לאמא, על השאלה ״בא לך לגן?״ אחרי החופש, והפס מבטיח משפט להגיד במקום.",
+          "post_text": {
+            "caption": "אמא, אם תשאלי אם בא לי לגן אחרי החופש, ברור שאגיד לא. 🎒\nאז אל תשאלי. תגידי לי שקשה לי, ושהיום חוזרים לגן.\nתספרי לי בערב מה מחכה לי שם, ותחזירי אותי לשעת השינה.\nבשער תני לי חיבוק אחד קצר, ובצהריים תגידי שאת גאה בי.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש 🔖",
+            "fb_text": "אמא שלי, 🎒\nשבוע שלם היינו ביחד בחנוכה.\nובבוקר הראשון את שואלת ״בא לך לגן?״\nואני כמובן עונה לא.\nאז כתבתי לך מה עוזר לי לחזור,\nבלי לשאול אותי.\n\nתגידי לי בשקט, אבל ברור:\n״קשה לך. היום חוזרים לגן.״\nותשאלי אותי מה מטריד אותי.\nכשאת מקשיבה לי ואני יודעת מה קורה,\nקל לי יותר לצאת מהדלת.\n\nבערב שלפני, תספרי לי מה מחכה לי.\nהחברה שלי מהנדנדה, השיר של הבוקר,\nהבובות בפינת הבית.\nכשאני נזכרת במה שאני אוהבת שם,\nהבוקר כבר פחות מפחיד אותי.\n\nובערבים האחרונים של החופש,\nתחזירי אותי לשעת השינה של הגן.\nבחנוכה הלכתי לישון מאוחר,\nאבל עכשיו אני צריכה מקלחת,\nסיפור, ולישון בזמן.\n\nותספרי לגננת שקשה לי הבוקר.\nהגננת שלי מכירה בקרים כאלה,\nוהיא תדע לעזור לי להיכנס.\nאני לא צריכה להסביר לה לבד.\n\nבשער, פרידה אחת קצרה.\nחיבוק, נשיקה, ״ביי״, ואת הולכת.\nאם תחזרי להציץ בי מהחלון,\nאני אצטרך להיפרד שוב.\n\nובצהריים, כשאת באה לקחת אותי,\nתגידי לי שאת גאה שנשארתי.\nזה עוזר לי לחזור גם מחר.\nאוהבת, הבת שלך\n\nתשמרי את הפוסט\nלפעם הבאה שהיא חוזרת לגן מחופש 🔖"
+          }
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "label_he": "גישה מקצועית מבוססת מקורות",
+      "versions": [
+        {
+          "id": "expert-1",
+          "title": "אחרי שבוע בבית, מחר חוזרים לגן ושוב בכי בשער? 4 דברים קטנים לעשות כבר הערב",
+          "angle": "הילד, בן 4, נכנס לגן לבד כבר חודשים, ואחרי שבוע בבית נצמד שוב. ארבעה דברים מבוססי מקורות: לדבר ערב לפני על מה שכיף ולשאול מה מדאיג, לחזור לשעת השינה, פרידה קצרה וקבועה, ולספר לגננת עם מילה טובה בצהריים. ומתי להתייעץ.",
+          "target_parent": "אמהות לילד גן בן 3 עד 6 לקראת הבוקר הראשון אחרי חופשת חנוכה.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "gentle_outcome",
+          "hook": {
+            "formula": "numbered-small-things",
+            "gap": "After a week at home, will the crying at the gate come back tomorrow, and which four small things help, starting tonight?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 1,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e1",
+            "mechanism": "practical_utility",
+            "slide2_move": "promise"
+          },
+          "structure": "short_list",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "topic_id": "back-after-break",
+          "brand_on_cta": true,
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short straight black hair, warm brown skin, big dark eyes and chubby cheeks; about 104 cm tall.",
+            "parent": "His mother, early thirties, brown skin, long black braids tied back, a warm wide smile.",
+            "wardrobe": "Boy: orange fleece jacket, navy trousers and a blue backpack with a rocket patch. Mother: emerald green sweater."
+          },
+          "image": {
+            "beat": "a giant stunned look at the kindergarten gate",
+            "action": "The boy stands at the kindergarten gate holding the straps of his backpack, faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and an open-mouthed gasp; his mother is small and soft in the background.",
+            "setting": "The gate of the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers.",
+            "camera": "Close waist-up shot at the boy's eye level, the face large in the lower half of the frame.",
+            "lighting": "Bright soft winter morning light on the plain wall.",
+            "wardrobe_objects": "A blue backpack with a rocket patch.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale yellow kindergarten wall above the gate"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אחרי שבוע בבית\nמחר חוזרים לגן\nושוב בכי בשער?",
+              "body": "4 דברים קטנים לעשות כבר הערב"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "הוא כבר נכנס לבד, עד החופש",
+              "body": "בן 4 נכנס לגן לבד כבר חודשים.\nאחרי שבוע בבית, הוא שוב נצמד בשער.\nזה מוכר, ולרוב זה עובר מהר.\nיש 4 דברים קטנים שעוזרים,\nוהראשון מתחיל כבר **הערב**.",
+              "scene": {
+                "action": "The boy clings to his mother's coat at the kindergarten gate while the teacher waves at him from inside.",
+                "setting": "An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "1: מדברים על הגן מראש",
+              "headline": "ערב לפני, מדברים על הגן",
+              "body": "ספרי לו מה מחכה לו בבוקר:\nהחברים, הגננת, הפינה שהוא אוהב.\nואם הוא נראה לחוץ,\nתשאלי אותו מה **מדאיג** אותו.",
+              "scene": {
+                "action": "At the kitchen table in the evening the mother and boy talk over a cup of cocoa, the boy listing friends on his fingers.",
+                "setting": "An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "2: חוזרים לשעת השינה",
+              "headline": "חוזרים לשעת השינה של הגן",
+              "body": "מקלחת.\nסיפור.\nחיבוק.\nמכבים את האור.\nבאותה שעה בכל ערב,\nכבר בערבים האחרונים של **החופש**.",
+              "scene": {
+                "action": "The mother tucks the boy into his green bed after a story, the night lamp glowing softly.",
+                "setting": "An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "3: פרידה קצרה וקבועה",
+              "headline": "בשער, אותה פרידה כל בוקר",
+              "body": "חיבוק, כיף, נשיקה, והולכים.\nבלי עוד חיבוק אחרון, ובלי לחזור לשער.\nכשהפרידה מתארכת, גם הקושי מתארך.\n> ״ביי. נתראה אחרי המנוחה.״",
+              "scene": {
+                "action": "At the gate the boy and his mother do a high five, then the mother turns to leave while the boy walks in.",
+                "setting": "An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "4: מספרים לגננת",
+              "headline": "למה לספר לגננת?",
+              "body": "ספרי לה בשקט שהבוקר קשה לו.\nרוב הגננות יודעות לעזור בפרידות כאלה.\nובצהריים, תגידי לו שאת גאה\nשהוא נשאר בגן כל **הבוקר**.",
+              "scene": {
+                "action": "The mother speaks quietly with the kindergarten teacher at the gate while the boy looks up at them.",
+                "setting": "An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "ואם זה לא עובר?",
+              "body": "לרוב הקושי בבוקר עובר מהר.\nאבל אם הוא נמשך יותר מכמה ימים,\nאו שהוא נראה לך קשה במיוחד,\nכדאי להתייעץ עם **רופא הילדים**.",
+              "scene": {
+                "action": "The mother sits on the sofa in the evening, calm and thoughtful, the boy playing with blocks on the rug nearby.",
+                "setting": "An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "הוא לא שכח את הגן",
+              "body": "הוא רק צריך כמה בקרים\nלחזור לקצב שהיה לו לפני החופש,\nואת יכולה להתחיל לעזור לו כבר **הערב**.",
+              "scene": {
+                "action": "The boy runs happily into the kindergarten yard toward his friends, his mother waving from the gate.",
+                "setting": "An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא חוזר לגן מחופש",
+              "scene": {
+                "action": "At pickup the boy hugs his mother at the gate, both smiling in the warm afternoon light.",
+                "setting": "An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "הוא נכנס לגן לבד כבר חודשים, ואחרי שבוע בבית הבכי בשער חזר.\nערב לפני, מדברים על מה שכיף בגן ושואלים מה מדאיג אותו.\nחוזרים לשעת השינה כבר בערבים האחרונים של החופש.\nבבוקר פרידה קצרה וקבועה, ובצהריים מילה טובה.\nתשמרי את הפוסט לפעם הבאה שהוא חוזר לגן מחופש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא חוזר לגן מחופש",
+          "sources": [
+            {
+              "id": "src-aap-sep",
+              "title": "How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson)",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be consistent; don’t return to the room based on a child’s plea, and certainly don’t cancel plans based on separation anxiety. Your ongoing consistency, explanations and diligence to return when you say you will are key. ... 1. Create quick goodbye rituals. ... keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. 2. Be consistent. Try to do the same drop-off with the same ritual at the same time each day you separate ... 4. Keep your promise. You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. The biggest mistake I ever made in this regard was returning to class to \"visit\" my son about an hour after a terrible transition. ... I not only extended the separation anxiety, we started all over again in the process. ... 5. Be specific, child style. When you discuss your return, provide specifics that your child understands. ... say, \"I’ll be back after nap time and before afternoon snack.\" Define time they can understand.",
+              "supports": "Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday."
+            },
+            {
+              "id": "src-aap-bts",
+              "title": "Back-to-School Tips for Families",
+              "publisher": "American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Many children get nervous about new situations, including changing to a new school, classroom or teacher. It can be helpful to rehearse heading into the new situation. ... If your child seems nervous, ask them what they are worried about and help them problem-solve ways to master the new situation. Point out the fun aspects of school starting to help your child look forward to the first day of class. Talk about how they will see old friends and meet new ones, for example. ... Help your child adjust to earlier bedtimes a week or two before the new school year starts, just to help them ease into new routines. Set a consistent bedtime for your child and stick with it every night. ... Create a bedtime routine that is consistent to help your child settle down and fall asleep. For example, a calming pre-bedtime routine may involve a bath/shower, reading with them, tucking them in and saying goodnight.",
+              "supports": "Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off."
+            },
+            {
+              "id": "src-nch",
+              "title": "Your Child's Separation Anxiety and School",
+              "publisher": "Nationwide Children's Hospital",
+              "url": "https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school",
+              "accessed": "2026-12-01",
+              "quote": "Separation anxiety is a normal part of development for all children. ... clingy behavior, pleading, and tantrums are common just before the separation. ... The best way to deal with fears is to be supportive, yet firm. For example, you might say, “I think you’re feeling nervous, but you do have to go to school. Tell me what you’re worried about.” ... Tell the teacher about your child’s worries. Most teachers are experts at handling separation anxiety. Most important, reward your children with praise every time they go to school and stay at school without much difficulty. It is also important to be consistent and create quick goodbye rituals. Always tell your child in a way they can understand specifically when you will return. And keep your promises. Most of the time, school separation anxiety ends quickly. ... Contact your child’s healthcare provider if the behavior lasts for more than a few days, if the symptoms seem severe, or the symptoms extend into elementary school years.",
+              "supports": "Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "זה מוכר, ולרוב זה עובר מהר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's: separation anxiety is a normal part of development; most of the time, school separation anxiety ends quickly. Not specific to returning after a break."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לספר מה מחכה בגן, ולשאול מה מדאיג אותו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: point out the fun aspects of school starting; talk about how they will see old friends; if your child seems nervous, ask them what they are worried about."
+            },
+            {
+              "slide": 4,
+              "wording_he": "שעת שינה קבועה עם מקלחת וסיפור, כבר לפני שחוזרים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: adjust to earlier bedtimes ahead of time, a consistent bedtime every night, a calming routine with a bath and reading."
+            },
+            {
+              "slide": 5,
+              "wording_he": "אותה פרידה קצרה כל בוקר, כשהפרידה מתארכת גם הקושי מתארך, ״נתראה אחרי המנוחה״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep"
+              ],
+              "supports": "AAP: create quick goodbye rituals; if you linger, the transition time does too, so will the anxiety; the same drop-off with the same ritual at the same time each day; \"I'll be back after nap time\"."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לספר לגננת ולהגיד בצהריים שאת גאה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's: tell the teacher about your child's worries, most teachers are experts at handling separation anxiety; reward with praise every time they go to school and stay."
+            },
+            {
+              "slide": 7,
+              "wording_he": "אם זה נמשך יותר מכמה ימים או נראה קשה במיוחד, להתייעץ עם רופא הילדים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's: most of the time it ends quickly; contact your child's healthcare provider if the behavior lasts for more than a few days or the symptoms seem severe."
+            },
+            {
+              "slide": 8,
+              "wording_he": "הוא לא שכח את הגן, הוא צריך כמה בקרים",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "The turn in one line, back to mom; no recap. Nationwide Children's: most of the time, school separation anxiety ends quickly."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: ספר כאחד הכלים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, ומתחתיה המותג שהייצוא מצייר",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת על מה מדובר: החזרה לגן אחרי שבוע בבית והחשש מבכי בשער, ומבטיחה 4 דברים קטנים שאפשר להתחיל כבר בערב. כל אחד בשקופית משלו, והאחרון אומר גם מתי להתייעץ.",
+          "post_text": {
+            "caption": "הוא נכנס לגן לבד כבר חודשים, ואחרי שבוע בבית הבכי בשער חזר. 🎒\nערב לפני, מדברים על מה שכיף בגן ושואלים מה מדאיג אותו.\nחוזרים לשעת השינה כבר בערבים האחרונים של החופש.\nבבוקר פרידה קצרה וקבועה, ובצהריים מילה טובה.\nתשמרי את הפוסט לפעם הבאה שהוא חוזר לגן מחופש 🔖",
+            "fb_text": "הוא כבר נכנס לבד, עד החופש 🎒\nבן 4 נכנס לגן לבד כבר חודשים.\nאחרי שבוע בבית, הוא שוב נצמד בשער.\nזה מוכר, ולרוב זה עובר מהר.\nיש 4 דברים קטנים שעוזרים,\nוהראשון מתחיל כבר הערב.\n\nערב לפני, מדברים על הגן\nספרי לו מה מחכה לו בבוקר:\nהחברים, הגננת, הפינה שהוא אוהב.\nואם הוא נראה לחוץ,\nתשאלי אותו מה מדאיג אותו.\n\nחוזרים לשעת השינה של הגן\nמקלחת.\nסיפור.\nחיבוק.\nמכבים את האור.\nבאותה שעה בכל ערב,\nכבר בערבים האחרונים של החופש.\n\nבשער, אותה פרידה כל בוקר\nחיבוק, כיף, נשיקה, והולכים.\nבלי עוד חיבוק אחרון, ובלי לחזור לשער.\nכשהפרידה מתארכת, גם הקושי מתארך.\n״ביי. נתראה אחרי המנוחה.״\n\nלמה לספר לגננת?\nספרי לה בשקט שהבוקר קשה לו.\nרוב הגננות יודעות לעזור בפרידות כאלה.\nובצהריים, תגידי לו שאת גאה\nשהוא נשאר בגן כל הבוקר.\n\nואם זה לא עובר?\nלרוב הקושי בבוקר עובר מהר.\nאבל אם הוא נמשך יותר מכמה ימים,\nאו שהוא נראה לך קשה במיוחד,\nכדאי להתייעץ עם רופא הילדים.\n\nהוא לא שכח את הגן\nהוא רק צריך כמה בקרים\nלחזור לקצב שהיה לו לפני החופש,\nואת יכולה להתחיל לעזור לו כבר הערב.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא חוזר לגן מחופש 🔖"
+          }
+        },
+        {
+          "id": "expert-2",
+          "title": "תפסיקי לחזור לחיבוק אחרון בשער של הגן, הוא נפרד פעמיים",
+          "angle": "הילד, בן 3 וחצי, בוכה בשער בבוקר הראשון אחרי חנוכה, ואמא חוזרת לחיבוק אחרון. דקה אחת לאט: מה קורה כשחוזרים, למה הפרידה השנייה קשה יותר, ומה עובד במקום: טקס קצר וקבוע, משפט אחד, ולבוא כשהבטחת.",
+          "target_parent": "אמהות לילד גן בן 3 עד 5 שבוכה בשער אחרי חופש.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "reframe",
+          "hook": {
+            "formula": "stop-one-thing",
+            "gap": "Going back for one more hug makes him part a second time: which goodbye works instead at the gan gate?",
+            "payoff_slide": 6,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 1,
+              "not_an_ad": 2
+            },
+            "slate_id": "e2",
+            "mechanism": "reframe",
+            "slide2_move": "first_answer"
+          },
+          "structure": "one_minute",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "topic_id": "back-after-break",
+          "brand_on_cta": true,
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "character_anchor": {
+            "child": "A 3 and a half year old Israeli boy with soft blond curls, fair skin, big blue eyes and a round face; about 98 cm tall.",
+            "parent": "His mother, early thirties, light olive skin, long dark hair under a knitted beanie, warm brown eyes, a gentle face.",
+            "wardrobe": "Boy: yellow raincoat over a striped sweater, small green boots. Mother: charcoal wool coat and a mustard scarf."
+          },
+          "image": {
+            "beat": "a huge open-mouthed wail at the gate",
+            "action": "The boy stands just inside the kindergarten gate, faces the viewer and looks straight into the camera with an open-mouthed dramatic wail, huge wet eyes and raised eyebrows, one arm reaching out; his mother is small and soft in the background outside the gate.",
+            "setting": "The gate of the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers.",
+            "camera": "Close head-and-shoulders shot at the boy's eye level, the face large in the lower half of the frame.",
+            "lighting": "Bright soft winter morning light on the plain wall.",
+            "wardrobe_objects": "A yellow raincoat and small green boots.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale yellow kindergarten wall above the gate"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "תפסיקי לחזור\nלחיבוק אחרון\nהוא נפרד פעמיים",
+              "body": "ומה עובד במקום בשער של הגן"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "הדקה מתחילה",
+              "headline": "כולנו עושות את זה בשער",
+              "body": "נפרדות, יוצאות,\nושומעות בכי מאחורה.\nאז חוזרות לעוד חיבוק אחד.\nככה נראית הדקה הזאת **אצלו**.",
+              "scene": {
+                "action": "The mother stops on the path outside the gate and looks back over her shoulder toward the crying boy, her hand on the latch.",
+                "setting": "An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "עשר שניות",
+              "headline": "הוא בוכה ליד הגננת",
+              "body": "את כבר מחוץ לשער, בדרך לאוטו.\nהוא בוכה, אבל הגננת יושבת לידו\nומראה לו מגדל של קוביות.\nוהבכי מתחיל להיות **שקט** יותר.",
+              "scene": {
+                "action": "Inside the yard the teacher kneels beside the boy and shows him a tower of building blocks; his tears slow down.",
+                "setting": "An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "עשרים שניות",
+              "headline": "את חוזרת לחיבוק אחרון",
+              "body": "## מה הוא רואה:\nאמא חזרה. אולי היא נשארת?\n## מה קורה לו:\nהפרידה מתחילה אצלו מחדש,\nוהבכי **חוזר**.",
+              "scene": {
+                "action": "The mother comes back through the gate and hugs the boy, who clings to her coat and cries harder.",
+                "setting": "An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "ארבעים שניות",
+              "headline": "הפרידה השנייה ארוכה יותר",
+              "body": "עכשיו צריך להיפרד שוב.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשהפרידה מתארכת, גם הקושי מתארך.\nלכן כדאי ללכת **כשאמרת** שאת הולכת.",
+              "scene": {
+                "action": "The mother gently unwraps the boy's arms from her coat while the teacher reaches out a hand to him.",
+                "setting": "An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "דקה שלמה",
+              "headline": "מה עובד יותר טוב בשער",
+              "body": "## מה יעזור לו:\nטקס קצר וקבוע, אותו דבר בכל בוקר.\nחיבוק, נשיקה, ומשפט אחד:\n> ״אני באה אחרי המנוחה.״",
+              "scene": {
+                "action": "Another morning at the gate: the mother gives the boy one hug and a kiss, then he takes the teacher's hand calmly.",
+                "setting": "An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "בצהריים",
+              "headline": "את באה בדיוק כשהבטחת",
+              "body": "## מה יעזור לו מחר:\nשתבואי כמו שאמרת, אחרי המנוחה,\nושתגידי לו שאת גאה שנשאר.\nככה הוא לומד **לסמוך** עלייך.",
+              "scene": {
+                "action": "At pickup the boy runs to his mother at the gate and she lifts him up with a proud smile.",
+                "setting": "An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "פרידה קצרה\nהיא לא פרידה קרה",
+              "body": "חיבוק אמיתי, ואז הולכים בלי לחזור.\nואם הבכי בבקרים נמשך יותר מכמה ימים,\nכדאי להתייעץ עם **רופא הילדים**.",
+              "scene": {
+                "action": "The mother and boy walk home hand in hand in the afternoon, the boy jumping in a small puddle in his green boots.",
+                "setting": "An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא חוזר לגן מחופש",
+              "scene": {
+                "action": "The boy naps peacefully on a soft mat at kindergarten, hugging a small plush toy, warm light through the window.",
+                "setting": "An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "כולנו חוזרות לעוד חיבוק בשער, ואצלו הפרידה מתחילה מחדש.\nפרידה קצרה וקבועה: חיבוק, משפט אחד, ויוצאים.\nתגידי לו מתי את באה במילים שלו: אחרי המנוחה.\nובצהריים תבואי בזמן, ותגידי לו שאת גאה בו.\nתשמרי את הפוסט לפעם הבאה שהוא חוזר לגן מחופש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא חוזר לגן מחופש",
+          "sources": [
+            {
+              "id": "src-aap-sep",
+              "title": "How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson)",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be consistent; don’t return to the room based on a child’s plea, and certainly don’t cancel plans based on separation anxiety. Your ongoing consistency, explanations and diligence to return when you say you will are key. ... 1. Create quick goodbye rituals. ... keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. 2. Be consistent. Try to do the same drop-off with the same ritual at the same time each day you separate ... 4. Keep your promise. You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. The biggest mistake I ever made in this regard was returning to class to \"visit\" my son about an hour after a terrible transition. ... I not only extended the separation anxiety, we started all over again in the process. ... 5. Be specific, child style. When you discuss your return, provide specifics that your child understands. ... say, \"I’ll be back after nap time and before afternoon snack.\" Define time they can understand.",
+              "supports": "Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday."
+            },
+            {
+              "id": "src-aap-bts",
+              "title": "Back-to-School Tips for Families",
+              "publisher": "American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Many children get nervous about new situations, including changing to a new school, classroom or teacher. It can be helpful to rehearse heading into the new situation. ... If your child seems nervous, ask them what they are worried about and help them problem-solve ways to master the new situation. Point out the fun aspects of school starting to help your child look forward to the first day of class. Talk about how they will see old friends and meet new ones, for example. ... Help your child adjust to earlier bedtimes a week or two before the new school year starts, just to help them ease into new routines. Set a consistent bedtime for your child and stick with it every night. ... Create a bedtime routine that is consistent to help your child settle down and fall asleep. For example, a calming pre-bedtime routine may involve a bath/shower, reading with them, tucking them in and saying goodnight.",
+              "supports": "Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off."
+            },
+            {
+              "id": "src-nch",
+              "title": "Your Child's Separation Anxiety and School",
+              "publisher": "Nationwide Children's Hospital",
+              "url": "https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school",
+              "accessed": "2026-12-01",
+              "quote": "Separation anxiety is a normal part of development for all children. ... clingy behavior, pleading, and tantrums are common just before the separation. ... The best way to deal with fears is to be supportive, yet firm. For example, you might say, “I think you’re feeling nervous, but you do have to go to school. Tell me what you’re worried about.” ... Tell the teacher about your child’s worries. Most teachers are experts at handling separation anxiety. Most important, reward your children with praise every time they go to school and stay at school without much difficulty. It is also important to be consistent and create quick goodbye rituals. Always tell your child in a way they can understand specifically when you will return. And keep your promises. Most of the time, school separation anxiety ends quickly. ... Contact your child’s healthcare provider if the behavior lasts for more than a few days, if the symptoms seem severe, or the symptoms extend into elementary school years.",
+              "supports": "Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 1,
+              "wording_he": "חיבוק אחרון אחרי שיצאת, והוא נפרד פעמיים, ויש פרידה שעובדת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep"
+              ],
+              "supports": "AAP: returning to class to \"visit\" my son after a terrible transition: I not only extended the separation anxiety, we started all over again; if you linger, the transition time does too; create quick goodbye rituals."
+            },
+            {
+              "slide": 2,
+              "wording_he": "כולנו חוזרות לעוד חיבוק אחד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep"
+              ],
+              "supports": "AAP: a pediatrician describes returning to visit her son after a hard drop off and how it started the separation over again."
+            },
+            {
+              "slide": 3,
+              "wording_he": "הגננת לידו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's: most teachers are experts at handling separation anxiety. The quieting down is this child's imagined minute."
+            },
+            {
+              "slide": 4,
+              "wording_he": "כשחוזרים, הפרידה מתחילה אצלו מחדש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep"
+              ],
+              "supports": "AAP: returning to visit, \"I not only extended the separation anxiety, we started all over again in the process\"; don't return to the room based on a child's plea."
+            },
+            {
+              "slide": 5,
+              "wording_he": "כשהפרידה מתארכת גם הקושי מתארך, ולכן ללכת כשאמרת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep"
+              ],
+              "supports": "AAP: if you linger, the transition time does too. So will the anxiety. Be consistent; don't return to the room based on a child's plea."
+            },
+            {
+              "slide": 6,
+              "wording_he": "טקס קצר וקבוע, ״אני באה אחרי המנוחה״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep",
+                "src-nch"
+              ],
+              "supports": "AAP: quick goodbye rituals, the same ritual each day, return time in the child's terms (after nap time); Nationwide: quick goodbye rituals, tell when you return in a way the child understands."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לבוא כשהבטחת ולהגיד שאת גאה, ככה הוא לומד לסמוך עלייך",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep",
+                "src-nch"
+              ],
+              "supports": "AAP: keep your promise; you'll build trust and independence when you stick to your promise of return. Nationwide Children's: keep your promises; reward your children with praise every time they go to school and stay."
+            },
+            {
+              "slide": 8,
+              "wording_he": "אם זה נמשך יותר מכמה ימים, להתייעץ",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's: contact your child's healthcare provider if the behavior lasts for more than a few days or seems severe."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: ספר כאחד הכלים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, ומתחתיה המותג שהייצוא מצייר",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת על מה מדובר ומה הבעיה: לחזור לעוד חיבוק בשער של הגן, ושבשבילו זו פרידה שנייה. הדקה עצמה מפורקת לשניות, עם מה שעובד במקום, בלי אשמה.",
+          "post_text": {
+            "caption": "כולנו חוזרות לעוד חיבוק בשער, ואצלו הפרידה מתחילה מחדש. 🎒\nפרידה קצרה וקבועה: חיבוק, משפט אחד, ויוצאים.\nתגידי לו מתי את באה במילים שלו: אחרי המנוחה.\nובצהריים תבואי בזמן, ותגידי לו שאת גאה בו.\nתשמרי את הפוסט לפעם הבאה שהוא חוזר לגן מחופש 🔖",
+            "fb_text": "כולנו עושות את זה בשער 🎒\nנפרדות, יוצאות,\nושומעות בכי מאחורה.\nאז חוזרות לעוד חיבוק אחד.\nככה נראית הדקה הזאת אצלו.\n\nהוא בוכה ליד הגננת\nאת כבר מחוץ לשער, בדרך לאוטו.\nהוא בוכה, אבל הגננת יושבת לידו\nומראה לו מגדל של קוביות.\nוהבכי מתחיל להיות שקט יותר.\n\nאת חוזרת לחיבוק אחרון\nמה הוא רואה:\nאמא חזרה. אולי היא נשארת?\nמה קורה לו:\nהפרידה מתחילה אצלו מחדש,\nוהבכי חוזר.\n\nהפרידה השנייה ארוכה יותר\nעכשיו צריך להיפרד שוב.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשהפרידה מתארכת, גם הקושי מתארך.\nלכן כדאי ללכת כשאמרת שאת הולכת.\n\nמה עובד יותר טוב בשער\nמה יעזור לו:\nטקס קצר וקבוע, אותו דבר בכל בוקר.\nחיבוק, נשיקה, ומשפט אחד:\n״אני באה אחרי המנוחה.״\n\nאת באה בדיוק כשהבטחת\nמה יעזור לו מחר:\nשתבואי כמו שאמרת, אחרי המנוחה,\nושתגידי לו שאת גאה שנשאר.\nככה הוא לומד לסמוך עלייך.\n\nפרידה קצרה\nהיא לא פרידה קרה\nחיבוק אמיתי, ואז הולכים בלי לחזור.\nואם הבכי בבקרים נמשך יותר מכמה ימים,\nכדאי להתייעץ עם רופא הילדים.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא חוזר לגן מחופש 🔖"
+          }
+        },
+        {
+          "id": "expert-3",
+          "title": "לאמא של ילדה שבוכה בשער הגן כבר בוקר שלישי אחרי החופש",
+          "angle": "הילדה, בת 4, בוכה בשער שלושה בקרים אחרי חנוכה. פעם: נצמדת ומתחננת, ואמא תוהה אם היא לא מוכנה. ואז: משפט אחד, תומך וברור. ומאז: פרידה קצרה וקבועה, זמן חזרה במילים שלה, הגננת ומילה טובה בצהריים. מה מחזיר את הבכי, ומתי כדאי להתייעץ.",
+          "target_parent": "אמהות לילדת גן בת 3 עד 5 שבוכה בשער כמה בקרים אחרי חופש.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "parent_identity",
+          "hook": {
+            "formula": "parent-identity",
+            "gap": "She has cried at the gate for three mornings: what helps her, and when is it worth asking the pediatrician?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e4",
+            "mechanism": "identity_filter",
+            "slide2_move": "zoom_in"
+          },
+          "structure": "before_after",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "topic_id": "back-after-break",
+          "brand_on_cta": true,
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with long light brown hair in a high ponytail, fair olive skin, hazel eyes and a few freckles; about 102 cm tall.",
+            "parent": "Her mother, mid thirties, olive skin, short dark wavy hair, warm brown eyes, a steady gentle face.",
+            "wardrobe": "Girl: red puffer jacket over a white knit sweater, denim leggings and a small purple backpack. Mother: long beige coat and a green scarf."
+          },
+          "image": {
+            "beat": "a big trembling pout at the kindergarten gate",
+            "action": "The girl stands at the kindergarten gate, faces the viewer and looks straight into the camera with a dramatic trembling pout, huge wet eyes and raised eyebrows, both hands gripping the straps of her backpack; her mother is small and soft in the background outside the gate.",
+            "setting": "The gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers.",
+            "camera": "Close head-and-shoulders shot at the girl's eye level, the face large in the lower half of the frame.",
+            "lighting": "Bright soft winter morning light on the plain wall.",
+            "wardrobe_objects": "A red puffer jacket and a small purple backpack.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale yellow kindergarten wall above the gate"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "לאמא של ילדה\nשבוכה בשער הגן\nכבר בוקר שלישי",
+              "body": "אחרי החופש. מה עוזר, ומתי לבדוק"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "שלושה בקרים של בכי בשער",
+              "body": "בת 4 חזרה לגן אחרי חנוכה.\nבכל בוקר היא נצמדת ומתחננת\nבדיוק כשמגיעים לשער.\nלפי בית חולים לילדים בארצות הברית,\nזה **נפוץ** ממש לפני הפרידה.",
+              "scene": {
+                "action": "At the kindergarten gate the girl clings to her mother's coat with both hands, tears on her cheeks, the teacher waiting kindly inside.",
+                "setting": "An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "״אולי היא לא מוכנה לגן?״",
+              "body": "זאת המחשבה שעולה בבוקר השלישי.\nאבל קושי בפרידה הוא חלק רגיל\nמההתפתחות של ילדים,\nולרוב הוא עובר **מהר**.",
+              "scene": {
+                "action": "The mother walks away from the gate along the path, looking back thoughtfully over her shoulder, her hand on her scarf.",
+                "setting": "An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "ואז",
+              "headline": "משפט אחד, תומך וברור",
+              "body": "תגידי לה בשקט, בלי להתווכח:\n> ״את לחוצה, ובכל זאת הולכים לגן.״\nואחר כך תשאלי אותה\nמה הכי מדאיג אותה **בבוקר**.",
+              "scene": {
+                "action": "At home before leaving, the mother crouches to the girl's eye level by the front door and speaks softly, the girl listening with her backpack on.",
+                "setting": "An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "פרידה קצרה וקבועה",
+              "body": "חיבוק אחד.\nנשיקה על המצח.\n״ביי, נתראה.״\nאותו טקס, באותה שעה.\nוהולכים, בלי **להתעכב**.",
+              "scene": {
+                "action": "At the gate the mother gives the girl one warm hug and a kiss on the forehead, the teacher holding out a hand to the girl.",
+                "setting": "An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "מתי את באה, במילים שלה",
+              "body": "״אחרי הצהריים״ לא אומר לה הרבה.\nתגידי לה זמן שהיא מבינה:\n> ״אחרי המנוחה, לפני הפרי, אני פה.״\nותגיעי **בדיוק** כשאמרת.",
+              "scene": {
+                "action": "After nap time the mother arrives at the gate as promised and the girl runs to her with open arms across the sandy yard.",
+                "setting": "An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "מספרים לגננת\nובצהריים מפרגנים",
+              "body": "ספרי לגננת בשקט שהבקרים קשים לה.\nרוב הגננות מכירות היטב בקרים כאלה.\nובצהריים, תגידי לה:\n״נשארת בגן כל הבוקר, אני גאה בך.״",
+              "scene": {
+                "action": "Inside the kindergarten the teacher sits with the girl at a low table of crayons, the girl smiling as she draws.",
+                "setting": "An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "מה מחזיר את הבכי",
+              "headline": "עוד הצצה אחת מהחלון",
+              "body": "כשחוזרים לעוד חיבוק או הצצה,\nהפרידה מתחילה אצלה מההתחלה.\n## ועוד דבר:\nלא לוותר על הגן בגלל **הבכי**,\nגם בבוקר קשה במיוחד.",
+              "scene": {
+                "action": "Outside the kindergarten fence the mother pauses and turns toward the window, then keeps walking down the path.",
+                "setting": "An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "מתי כדאי להתייעץ",
+              "body": "אם הבכי בבקרים נמשך יותר מכמה ימים,\nאו שהוא נראה לך קשה במיוחד,\nכדאי לדבר על זה עם **רופא הילדים**.",
+              "scene": {
+                "action": "A calm morning a few days later: the girl waves goodbye at the gate with a small smile, her mother waving back.",
+                "setting": "An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא חוזרת לגן מחופש",
+              "scene": {
+                "action": "The girl sits happily in the kindergarten reading corner with a picture book, warm light through the window.",
+                "setting": "An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "מאז החופש היא בוכה בשער כל בוקר, ואת תוהה אם זה יעבור.\nתגידי לה שהיא לחוצה, ובכל זאת הולכים, ותשאלי מה מדאיג אותה.\nפרידה קצרה וקבועה, ותגידי לה מתי את באה במילים שהיא מבינה.\nואם זה נמשך יותר מכמה ימים, כדאי להתייעץ עם רופא הילדים.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש",
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא חוזרת לגן מחופש",
+          "sources": [
+            {
+              "id": "src-aap-sep",
+              "title": "How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson)",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Be consistent; don’t return to the room based on a child’s plea, and certainly don’t cancel plans based on separation anxiety. Your ongoing consistency, explanations and diligence to return when you say you will are key. ... 1. Create quick goodbye rituals. ... keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. 2. Be consistent. Try to do the same drop-off with the same ritual at the same time each day you separate ... 4. Keep your promise. You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. The biggest mistake I ever made in this regard was returning to class to \"visit\" my son about an hour after a terrible transition. ... I not only extended the separation anxiety, we started all over again in the process. ... 5. Be specific, child style. When you discuss your return, provide specifics that your child understands. ... say, \"I’ll be back after nap time and before afternoon snack.\" Define time they can understand.",
+              "supports": "Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday."
+            },
+            {
+              "id": "src-aap-bts",
+              "title": "Back-to-School Tips for Families",
+              "publisher": "American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026)",
+              "url": "https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Many children get nervous about new situations, including changing to a new school, classroom or teacher. It can be helpful to rehearse heading into the new situation. ... If your child seems nervous, ask them what they are worried about and help them problem-solve ways to master the new situation. Point out the fun aspects of school starting to help your child look forward to the first day of class. Talk about how they will see old friends and meet new ones, for example. ... Help your child adjust to earlier bedtimes a week or two before the new school year starts, just to help them ease into new routines. Set a consistent bedtime for your child and stick with it every night. ... Create a bedtime routine that is consistent to help your child settle down and fall asleep. For example, a calming pre-bedtime routine may involve a bath/shower, reading with them, tucking them in and saying goodnight.",
+              "supports": "Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off."
+            },
+            {
+              "id": "src-nch",
+              "title": "Your Child's Separation Anxiety and School",
+              "publisher": "Nationwide Children's Hospital",
+              "url": "https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school",
+              "accessed": "2026-12-01",
+              "quote": "Separation anxiety is a normal part of development for all children. ... clingy behavior, pleading, and tantrums are common just before the separation. ... The best way to deal with fears is to be supportive, yet firm. For example, you might say, “I think you’re feeling nervous, but you do have to go to school. Tell me what you’re worried about.” ... Tell the teacher about your child’s worries. Most teachers are experts at handling separation anxiety. Most important, reward your children with praise every time they go to school and stay at school without much difficulty. It is also important to be consistent and create quick goodbye rituals. Always tell your child in a way they can understand specifically when you will return. And keep your promises. Most of the time, school separation anxiety ends quickly. ... Contact your child’s healthcare provider if the behavior lasts for more than a few days, if the symptoms seem severe, or the symptoms extend into elementary school years.",
+              "supports": "Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "היצמדות ותחינה נפוצות ממש לפני הפרידה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's Hospital: clingy behavior, pleading, and tantrums are common just before the separation. Written about school separation in general, not about the return after a holiday."
+            },
+            {
+              "slide": 3,
+              "wording_he": "קושי בפרידה הוא חלק רגיל מההתפתחות, ולרוב עובר מהר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's Hospital: separation anxiety is a normal part of development; most of the time, school separation anxiety ends quickly."
+            },
+            {
+              "slide": 4,
+              "wording_he": "״את לחוצה, ובכל זאת הולכים לגן״, ולשאול מה מדאיג",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch",
+                "src-aap-bts"
+              ],
+              "supports": "Nationwide Children's Hospital: be supportive, yet firm: \"I think you're feeling nervous, but you do have to go to school. Tell me what you're worried about.\" AAP: ask them what they are worried about."
+            },
+            {
+              "slide": 5,
+              "wording_he": "טקס פרידה קצר וקבוע, באותה שעה, בלי להתעכב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep"
+              ],
+              "supports": "AAP: create quick goodbye rituals, keep the goodbye short and sweet, if you linger the transition time does too; the same drop-off with the same ritual at the same time each day."
+            },
+            {
+              "slide": 6,
+              "wording_he": "להגיד מתי באים במילים שהיא מבינה, ולבוא כשאמרת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep",
+                "src-nch"
+              ],
+              "supports": "AAP: be specific, child style, \"I'll be back after nap time and before afternoon snack\"; keep your promise. NCH: tell when you will return in a way they understand, and keep your promises."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לספר לגננת, ובצהריים ״נשארת בגן כל הבוקר, אני גאה בך״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's Hospital: tell the teacher about your child's worries; most teachers are experts at handling separation anxiety; reward your children with praise every time they go to school and stay at school without much difficulty."
+            },
+            {
+              "slide": 8,
+              "wording_he": "לחזור לעוד חיבוק או הצצה מתחיל את הפרידה מחדש, ולא לוותר על הגן בגלל הבכי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-sep"
+              ],
+              "supports": "AAP: returning to visit, \"I not only extended the separation anxiety, we started all over again\"; don't return to the room based on a child's plea, and certainly don't cancel plans based on separation anxiety."
+            },
+            {
+              "slide": 9,
+              "wording_he": "אם זה נמשך יותר מכמה ימים או נראה קשה במיוחד, לדבר עם רופא הילדים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nch"
+              ],
+              "supports": "Nationwide Children's Hospital: contact your child's healthcare provider if the behavior lasts for more than a few days or the symptoms seem severe."
+            },
+            {
+              "slide": 10,
+              "wording_he": "המותג מתחת לכפתור השמירה: ספר כאחד הכלים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bts"
+              ],
+              "supports": "AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text."
+            },
+            {
+              "slide": 10,
+              "wording_he": "השמירה, ומתחתיה המותג שהייצוא מצייר",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-preview"
+              ],
+              "supports": "The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview."
+            }
+          ],
+          "conversion_rationale": "הכריכה פונה בדיוק לאמא שנמצאת בבוקר השלישי של בכי בשער הגן אחרי החופש, ואומרת מה מקבלים: מה עוזר, ומתי כדאי לבדוק. כל צעד נשען על AAP ועל Nationwide Children's Hospital.",
+          "post_text": {
+            "caption": "מאז החופש היא בוכה בשער כל בוקר, ואת תוהה אם זה יעבור. 🎒\nתגידי לה שהיא לחוצה, ובכל זאת הולכים, ותשאלי מה מדאיג אותה.\nפרידה קצרה וקבועה, ותגידי לה מתי את באה במילים שהיא מבינה.\nואם זה נמשך יותר מכמה ימים, כדאי להתייעץ עם רופא הילדים.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש 🔖",
+            "fb_text": "שלושה בקרים של בכי בשער 🎒\nבת 4 חזרה לגן אחרי חנוכה.\nבכל בוקר היא נצמדת ומתחננת\nבדיוק כשמגיעים לשער.\nלפי בית חולים לילדים בארצות הברית,\nזה נפוץ ממש לפני הפרידה.\n\n״אולי היא לא מוכנה לגן?״\nזאת המחשבה שעולה בבוקר השלישי.\nאבל קושי בפרידה הוא חלק רגיל\nמההתפתחות של ילדים,\nולרוב הוא עובר מהר.\n\nמשפט אחד, תומך וברור\nתגידי לה בשקט, בלי להתווכח:\n״את לחוצה, ובכל זאת הולכים לגן.״\nואחר כך תשאלי אותה\nמה הכי מדאיג אותה בבוקר.\n\nפרידה קצרה וקבועה\nחיבוק אחד.\nנשיקה על המצח.\n״ביי, נתראה.״\nאותו טקס, באותה שעה.\nוהולכים, בלי להתעכב.\n\nמתי את באה, במילים שלה\n״אחרי הצהריים״ לא אומר לה הרבה.\nתגידי לה זמן שהיא מבינה:\n״אחרי המנוחה, לפני הפרי, אני פה.״\nותגיעי בדיוק כשאמרת.\n\nמספרים לגננת\nובצהריים מפרגנים\nספרי לגננת בשקט שהבקרים קשים לה.\nרוב הגננות מכירות היטב בקרים כאלה.\nובצהריים, תגידי לה:\n״נשארת בגן כל הבוקר, אני גאה בך.״\n\nעוד הצצה אחת מהחלון\nכשחוזרים לעוד חיבוק או הצצה,\nהפרידה מתחילה אצלה מההתחלה.\nועוד דבר:\nלא לוותר על הגן בגלל הבכי,\nגם בבוקר קשה במיוחד.\n\nמתי כדאי להתייעץ\nאם הבכי בבקרים נמשך יותר מכמה ימים,\nאו שהוא נראה לך קשה במיוחד,\nכדאי לדבר על זה עם רופא הילדים.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא חוזרת לגן מחופש 🔖"
+          }
+        }
+      ]
+    }
+  ]
+}

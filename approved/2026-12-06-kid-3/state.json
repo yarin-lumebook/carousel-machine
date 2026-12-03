@@ -1,0 +1,112 @@
+{
+  "jobs": {
+    "slide-01": {
+      "status": "done",
+      "attempts": 2,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [
+        "approved by Yarin in chat 03 Dec 2026 (ChatGPT cover)"
+      ],
+      "source": "chatgpt",
+      "ingested_at": "2026-12-03T01:07:21+02:00",
+      "original": "generated-assets/chatgpt-originals/slide-01-attempt2.png"
+    },
+    "slide-02": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [
+        "checked by Claude on the contact sheet (ChatGPT)"
+      ],
+      "source": "chatgpt",
+      "ingested_at": "2026-12-03T01:22:42+02:00",
+      "original": "generated-assets/chatgpt-originals/slide-02-attempt1.png"
+    },
+    "slide-03": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [
+        "checked by Claude on the contact sheet (ChatGPT)"
+      ],
+      "source": "chatgpt",
+      "ingested_at": "2026-12-03T01:24:18+02:00",
+      "original": "generated-assets/chatgpt-originals/slide-03-attempt1.png"
+    },
+    "slide-04": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [
+        "checked by Claude on the contact sheet (ChatGPT)"
+      ],
+      "source": "chatgpt",
+      "ingested_at": "2026-12-03T01:25:54+02:00",
+      "original": "generated-assets/chatgpt-originals/slide-04-attempt1.png"
+    },
+    "slide-05": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [
+        "checked by Claude on the contact sheet (ChatGPT)"
+      ],
+      "source": "chatgpt",
+      "ingested_at": "2026-12-03T01:27:18+02:00",
+      "original": "generated-assets/chatgpt-originals/slide-05-attempt1.png"
+    },
+    "slide-06": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [
+        "checked by Claude on the contact sheet (ChatGPT)"
+      ],
+      "source": "chatgpt",
+      "ingested_at": "2026-12-03T01:28:30+02:00",
+      "original": "generated-assets/chatgpt-originals/slide-06-attempt1.png"
+    },
+    "slide-07": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [
+        "checked by Claude on the contact sheet (ChatGPT)"
+      ],
+      "source": "chatgpt",
+      "ingested_at": "2026-12-03T01:29:33+02:00",
+      "original": "generated-assets/chatgpt-originals/slide-07-attempt1.png"
+    },
+    "slide-08": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [
+        "checked by Claude on the contact sheet (ChatGPT)"
+      ],
+      "source": "chatgpt",
+      "ingested_at": "2026-12-03T01:30:46+02:00",
+      "original": "generated-assets/chatgpt-originals/slide-08-attempt1.png"
+    },
+    "slide-09": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [
+        "checked by Claude on the contact sheet (ChatGPT)"
+      ],
+      "source": "chatgpt",
+      "ingested_at": "2026-12-03T01:32:10+02:00",
+      "original": "generated-assets/chatgpt-originals/slide-09-attempt1.png"
+    }
+  }
+}

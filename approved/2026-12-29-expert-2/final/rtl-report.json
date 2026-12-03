@@ -1,0 +1,559 @@
+[
+  {
+    "n": 1,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 100,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 12,
+    "height": 379,
+    "maxH": 391,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "בת 4, לבד אצל חברה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "בבית שעוד לא הכרת?",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה עושים ביום הזה, מהבוקר",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 267,
+    "height": 633,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "08:30, בבוקר",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "בבוקר, מספרים לה מה יהיה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "בארוחת הבוקר, במשפט אחד פשוט:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "״אחרי הגן את הולכת לחברה.״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ותגידי לה מתי תבואי, במילים שלה:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לפני ארוחת ערב, ולא בשעה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 206,
+    "height": 694,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "10:00, בטלפון",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "שיחה קצרה עם אמא של החברה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה לשאול:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מי יהיה בבית? יש כלב? ומה עם מסכים?",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה לספר:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אלרגיה, פחד מכלבים, ומה מרגיע אותה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "וזה בסדר אם השיחה קצת מביכה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 319,
+    "height": 581,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "12:30, בבית",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "מה החברה אוהבת לשחק?",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לבנות? לצייר? בצק משחק?",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כדאי לשאול גם את זה מראש.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כי כשיודעים מה החברה אוהבת,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "יש לה משהו להתחיל איתו,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "גם כשהיא עוד ביישנית בדלת.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 367,
+    "height": 533,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "16:00, בדלת",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "ביי אחד, ויוצאים",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "חיבוק, ואותו משפט כמו בבוקר:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "״אני באה לפני ארוחת ערב.״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ואז יוצאים, בלי להציץ שוב,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "כי חזרה להציץ רק מקשה עליה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 382,
+    "height": 518,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "16:20, אצל החברה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "עשר דקות לפני הסוף",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "תבקשי מאמא של החברה להגיד לבנות",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "עשר דקות לפני שאת מגיעה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ביקור קצר וטוב, אפילו חצי שעה,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "עדיף על ביקור ארוך ולא נעים.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 369,
+    "height": 531,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "16:40, בדרך הביתה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "שאלה אחת בדרך הביתה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה לשאול:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "״מה הכי אהבת שם?״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ותני לה לספר בקצב שלה,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "גם אם היא עונה רק ״הכול״.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 219,
+    "height": 681,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "19:30, במיטה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": true,
+        "overflow": false
+      },
+      {
+        "text": "לפני השינה, מספרות על היום",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "במיטה, אפשר לספר יחד",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה היה אצל החברה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לפי האקדמיה האמריקאית לרפואת ילדים,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ביקורים כאלה עוזרים לילדים להתחבר,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "וללמוד כישורים חברתיים.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 56,
+    "splits": 0,
+    "clearance": 145,
+    "height": 375,
+    "maxH": 520,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "תשמרי את הפוסט",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לפעם הבאה שהיא הולכת לשחק אצל חברה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  }
+]

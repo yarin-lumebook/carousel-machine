@@ -55,7 +55,10 @@ import test_batch  # noqa: E402
 import validate_pack  # noqa: E402
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-FIELDS = {"headline", "body", "highlight", "caption", "cta", "title", "booklet_page"}   # booklet_page: the text inside the book (30 Oct 2026)
+# a batch plan's id: its first date, or a named batch such as 2026-12-mix (02 Dec 2026: the date-only check refused
+# every grade and pick of the December batch, so "+ להפקה" did nothing); letters, digits and single hyphens, no paths
+BATCH_RE = re.compile(r"^[0-9a-z]+(?:-[0-9a-z]+){0,5}$")
+FIELDS ={"headline", "body", "highlight", "caption", "cta", "title", "booklet_page"}   # booklet_page: the text inside the book (30 Oct 2026)
 STORY_FIELDS = {"label", "scene_action", "scene_setting"}   # story packs only (story-format.md, 29 Oct 2026)
 DAY_PAGE_RE = re.compile(r"^/drafts/\d{4}-\d{2}-\d{2}/[\w-]+\.html$")
 DAYS_RE = re.compile(r'<span class="rv-days" aria-label="תאריכים">.*?</span>', re.S)
@@ -465,7 +468,7 @@ Handler.save_reco = _save_reco
 
 def wanted_batch(wanted):
     """A batch id the page may open: a monthly or weekly plan, or the test batch (test_batch.ID)."""
-    return wanted == test_batch.ID or bool(DATE_RE.match(wanted) and batch.load(wanted))
+    return wanted == test_batch.ID or bool(BATCH_RE.match(wanted) and batch.load(wanted))
 
 
 def _save_test(self):
@@ -488,7 +491,7 @@ def _grade_api(self):
     """The grading page (grade_page.py): save one carousel's grade, or send the picked ones to produce-queue.json."""
     payload = self.read_payload()
     test = isinstance(payload, dict) and payload.get("batch") == test_batch.ID
-    plan = {"id": test_batch.ID} if test else (batch.load(payload.get("batch", "")) if isinstance(payload, dict) and DATE_RE.match(str(payload.get("batch", ""))) else None)
+    plan = {"id": test_batch.ID} if test else (batch.load(payload.get("batch", "")) if isinstance(payload, dict) and BATCH_RE.match(str(payload.get("batch", ""))) else None)
     if not plan:
         return self.send_json({"error": "unknown batch"}, 400)
     all_items = test_batch.items() if test else grades.items(plan)
@@ -597,9 +600,17 @@ def _production_api(self):
             rec = producer.get(key) or {}
             if rec.get("status") != "done" or not rec.get("run_dir"):
                 return self.send_json({"error": "הקרוסלה עוד לא מוכנה"}, 400)
+            run_dir = lib.PIPELINE / rec["run_dir"].lstrip("/")
             try:
-                sent = postiz_export.send(lib.PIPELINE / rec["run_dir"].lstrip("/"), when=payload.get("when") or None,
-                                          draft=bool(payload.get("draft")))
+                already = (lib.read_json(run_dir / "postiz.json") or {}).get("result") if (run_dir / "postiz.json").exists() else None
+                if already:
+                    # in Postiz already: a new time or text means the post is sent again and the old one deleted (Postiz cannot edit a post),
+                    # the same action from the content calendar (03 Dec 2026: "everything there is updated on the other and vice versa")
+                    if not payload.get("when"):
+                        return self.send_json({"error": "בחרו תאריך ושעה חדשים"}, 400)
+                    sent = postiz_export.replace(run_dir, when=payload["when"], draft=bool(payload.get("draft")))
+                else:
+                    sent = postiz_export.send(run_dir, when=payload.get("when") or None, draft=bool(payload.get("draft")))
             except RuntimeError as exc:
                 return self.send_json({"error": str(exc)}, 502)
             producer._update(key, postiz={"sent_at": sent["sent_at"], "date": sent["date"], "status": sent["status"]})
@@ -621,7 +632,7 @@ def _production_api(self):
     except ValueError as exc:
         return self.send_json({"error": str(exc)}, 400)
     print(f"production {action}: {key}", flush=True)
-    return self.send_json({"run": producer.get(key)})
+    return self.send_json({"run": producer.with_postiz(producer.get(key))})
 
 
 Handler.production_api = _production_api

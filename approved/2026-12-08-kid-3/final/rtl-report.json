@@ -1,0 +1,503 @@
+[
+  {
+    "n": 1,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 42,
+    "splits": 0,
+    "clearance": 7,
+    "height": 415,
+    "maxH": 422,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "אמא, רציתי לספר לך",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "למה אני קם בלילה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מהמיטה של גדולים",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ומה עוזר לי להישאר בה עד הבוקר",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 450,
+    "height": 450,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "אמא שלי,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "עברתי למיטה של גדולים.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "היא נמוכה, ואין לה סורגים בכלל.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ביום היא הכי כיפית בעולם.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אבל בלילה, כשהאור כבה,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "היא פתאום נראית לי ענקית.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 458,
+    "height": 442,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "אז אני קם ממנה ובא אלייך לסלון.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לא כי אני לא עייף,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אני פשוט בודק שאת עדיין שם.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה יעזור לי:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "שתגידי לי שתבואי לבדוק מה שלומי,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "ושתבואי באמת.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 444,
+    "height": 456,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "ואם אני בכל זאת יוצא מהמיטה,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אל תכעסי, ואל תתחילי לדבר איתי.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה יעזור לי:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "שתחזירי אותי למיטה בשקט,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "עם משפט אחד:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "״לילה טוב, נשארים במיטה״",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 456,
+    "height": 444,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "אני יודע שבא לי לבוא אלייך למיטה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אבל אם תיתני לי פעם אחת,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אני ארצה את זה גם מחר.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה יעזור לי:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "שתחזירי אותי למיטה שלי,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "גם כשאני מבקש ממש יפה.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 524,
+    "height": 376,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "ותגידי לי גם מה עושים בבוקר.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מתי מותר לי לצאת מהחדר?",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "מה יעזור לי:",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לדעת מראש אם את באה להעיר אותי,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "או שאני בא אלייך כשאני מתעורר.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 672,
+    "height": 228,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "ואם בבוקר אני עדיין במיטה,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "תגידי לי שאת גאה בי.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "זה הרגע שאני הכי מחכה לו.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 50,
+    "splits": 0,
+    "clearance": 605,
+    "height": 295,
+    "maxH": 900,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "אני עוד לומד לישון במיטה של גדולים,",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "וזה ייקח לי כמה לילות.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "תודה שאת מחזירה אותי כל פעם מחדש.",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "אוהב, הבן שלך",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "lang": "he",
+    "htmlDir": "rtl",
+    "direction": "rtl",
+    "textAlign": "center",
+    "fit": "ok",
+    "push": 0,
+    "clear": "ok",
+    "dark": true,
+    "headSize": 84,
+    "bodySize": 56,
+    "splits": 0,
+    "clearance": 145,
+    "height": 375,
+    "maxH": 520,
+    "contrast": 0,
+    "contrastAfter": 0,
+    "contrastFix": "veil",
+    "font": true,
+    "blocks": [
+      {
+        "text": "תשמרי את הפוסט",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "לפעם הבאה שהוא יוצא מהמיטה בלילה",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      }
+    ]
+  }
+]

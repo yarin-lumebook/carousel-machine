@@ -84,6 +84,8 @@ def items(plan, drafts=None):
                     t = lib.option_topic(pack, v)
                     base = {**base, "topic_id": t.get("id", ""), "topic_he": t.get("title_he", ""),
                             "lane": lib.pair_lane_of(v.get("id")), "day_topics": [x.get("title_he", "") for x in lib.pack_topics(pack)]}
+                elif lib.is_mix_pack(pack):   # December 2026: one topic, five versions in one lane, planned by Yarin
+                    base = {**base, "lane": "a", "planned": True}
                 slides = [{"n": s["number"], "role": s.get("role", ""), "headline": s.get("headline", ""), "body": s.get("body", ""),
                            **({"highlight": s["highlight"]} if "highlight" in s else {})} for s in v.get("slides", [])]
                 cap = lib.lines_of(v.get("caption", ""))
@@ -91,7 +93,7 @@ def items(plan, drafts=None):
                 tail = lib.cta_tail_lines(v)   # a book link CTA is the caption's last two lines (30 Oct 2026)
                 cap_body = cap[:-tail] if cap and lib.collapse(" ".join(cap[-tail:])) == lib.collapse(cta) else cap
                 out.append({**base, "key": f'{slot["date"]}/{v["id"]}', "kind": d["id"], "id": v["id"], "title": v.get("title", ""),
-                            "child_name": v.get("child_name", ""), "addressee": v.get("addressee", ""),
+                            "child_name": v.get("child_name", ""), "child_gender": v.get("child_gender", ""), "addressee": v.get("addressee", ""),
                             "hook_formula": hook.get("formula", ""), "hook_family": v.get("hook_family", ""),
                             "mechanism": hook.get("mechanism", ""), "slide2_move": hook.get("slide2_move", ""),
                             "examples_target": v.get("examples_target"),

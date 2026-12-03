@@ -95,6 +95,68 @@ def load(path=None):
     return data
 
 
+_TEXT_KEYS = ("headline", "body", "highlight", "label")
+
+
+def _find_option(node, oid):
+    """The option dict with this id inside a pack (directions > options), wherever the pack keeps it."""
+    if isinstance(node, dict):
+        if node.get("id") == oid and isinstance(node.get("slides"), list):
+            return node
+        for v in node.values():
+            r = _find_option(v, oid)
+            if r:
+                return r
+    elif isinstance(node, list):
+        for v in node:
+            r = _find_option(v, oid)
+            if r:
+                return r
+    return None
+
+
+def _text_of(opt):
+    def norm(v):
+        return " ".join(str(v or "").split())
+    return ([[norm(sl.get(k)) for k in _TEXT_KEYS] for sl in opt.get("slides") or []],
+            [norm(opt.get(k)) for k in ("caption", "caption_body", "cta", "post_text", "fb_text")])
+
+
+def export_stale(rec):
+    """True when the text in the pack was edited after the finished slides were made (03 Dec 2026): the run's approved.json holds the
+    text frozen at the last export, the pack holds what Yarin sees and edits. A reschedule sends the slides in final/, so an edit that
+    was saved but not exported again would go out as the old slides."""
+    try:
+        run_dir = lib.PIPELINE / str(rec["run_dir"]).lstrip("/")
+        frozen = (lib.read_json(run_dir / "approved.json") or {}).get("option")
+        date, oid = str(rec["key"]).split("/", 1)
+        pack = lib.read_json(lib.DRAFTS / date / "pack.json")
+        cur = _find_option(pack, oid)
+        return bool(frozen and cur and _text_of(frozen) != _text_of(cur))
+    except Exception:  # noqa: BLE001 - unknown is not stale
+        return False
+
+
+def with_postiz(rec):
+    """The run's own postiz.json is the one record of what is in Postiz (the content calendar reads it too, 03 Dec 2026): a send
+    from the calendar, the command line or this page all show here. productions.json's older stamp is only the fallback."""
+    if not rec or not rec.get("run_dir"):
+        return rec
+    if rec.get("status") == "done" and export_stale(rec):
+        rec = dict(rec, export_stale=True)
+    try:
+        j = lib.read_json(lib.PIPELINE / str(rec["run_dir"]).lstrip("/") / "postiz.json")
+    except Exception:  # noqa: BLE001
+        j = None
+    if j and j.get("date") and j.get("result"):
+        rec = dict(rec, postiz={"sent_at": j.get("sent_at"), "date": j["date"], "status": j.get("status"),
+                                "ids": [r.get("postId") for r in j["result"] if isinstance(r, dict) and r.get("postId")]})
+        if rec.get("status") == "done":   # the card's chip says where the carousel stands, as the content calendar does
+            d = j["date"]
+            rec["status_he"] = ("מתוזמן ל" if j.get("status") == "schedule" else "טיוטה בפוסטיז · ") + f"{int(d[8:10])}.{int(d[5:7])} {d[11:16]}"
+    return rec
+
+
 def get(key, path=None):
     return load(path)["runs"].get(key)
 

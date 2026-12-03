@@ -63,9 +63,10 @@
     },
     "format": {
       "enum": [
-        "two_topics"
+        "two_topics",
+        "one_topic_mix"
       ],
-      "description": "two_topics since 24 Oct 2026 (Yarin: \"2 topics that have a best-selling book ... 3 options for each\"): `topics` holds the day's two topics and one kid direction holds kid-1 to kid-6. Absent in older packs."
+      "description": "two_topics since 24 Oct 2026 (Yarin: \"2 topics that have a best-selling book ... 3 options for each\"): `topics` holds the day's two topics and one kid direction holds kid-1 to kid-6. Absent in older packs. one_topic_mix since 1 Dec 2026 (Yarin, 30 Nov 2026: \"a months worth of content for december, 3 times a week, 5 different versions for each ... i want the cta to be save and nothing else, educational, informative\"): one topic a day, a kid direction with kid-1 to kid-3 (the child tells the parents) and an expert direction with expert-1 and expert-2 (informative, to the parents), five different structures, the save for later CTA and the brand name on the last slide only (brand_on_cta)."
     },
     "copy_style": {
       "enum": [
@@ -86,6 +87,12 @@
         "to_parents"
       ],
       "description": "An older pack moved to the child telling the parents (Yarin, 28 Oct 2026): every kid option is the child talking to mom or both parents, slides 1 to 9 and the caption in first person, no narrator. Packs generated from 2026-10-28 12:00 have it without this field."
+    },
+    "cast": {
+      "enum": [
+        "mom_child"
+      ],
+      "description": "mom_child (Yarin, 02 Dec 2026: \"dont use spesific name / mother and boy/girl (randomize)\"): no child name, the copy talks to mom only, the pictures show the mother and one child, each option a boy or a girl at random."
     },
     "topics": {
       "type": "array",
@@ -193,7 +200,7 @@
         },
         "versions": {
           "type": "array",
-          "minItems": 3,
+          "minItems": 2,
           "maxItems": 6,
           "items": {
             "$ref": "#/$defs/version"
@@ -521,8 +528,8 @@
         },
         "child_name": {
           "type": "string",
-          "pattern": "^[א-ת]{2,8}$",
-          "description": "An Israeli first name from names.md, matching child_gender."
+          "pattern": "^(?:[א-ת]{2,8})?$",
+          "description": "An Israeli first name from names.md, matching child_gender. Empty in packs with cast mom_child (no child names since 02 Dec 2026)."
         },
         "addressee": {
           "enum": [
@@ -556,6 +563,10 @@
             "short_list"
           ],
           "description": "Story packs only (story-format.md section 1): how the option reads. before_after, letter, thoughts_answers, one_minute, one_day or short_list (3 to 5 points)."
+        },
+        "brand_on_cta": {
+          "type": "boolean",
+          "description": "one_topic_mix packs (1 Dec 2026, Yarin: brand on the save slide only): the export draws לומיבוק under the save button; never written in the slide text."
         }
       }
     },
@@ -807,7 +818,7 @@
       "properties": {
         "kid": {
           "type": "array",
-          "minItems": 6,
+          "minItems": 4,
           "maxItems": 6,
           "items": {
             "$ref": "#/$defs/slate_candidate"
@@ -815,7 +826,7 @@
         },
         "expert": {
           "type": "array",
-          "minItems": 6,
+          "minItems": 4,
           "maxItems": 6,
           "items": {
             "$ref": "#/$defs/slate_candidate"

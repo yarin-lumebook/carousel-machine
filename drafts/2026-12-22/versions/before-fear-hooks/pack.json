@@ -1,0 +1,1665 @@
+{
+ "schema_version": 3,
+ "date": "2026-12-22",
+ "generated_at": "2026-12-01T21:30:00+02:00",
+ "format": "one_topic_mix",
+ "copy_style": "story",
+ "cta_style": "save_for_later",
+ "voice_style": "to_parents",
+ "topic": {
+  "id": "first-night-grandparents",
+  "title_he": "הלילה הראשון אצל סבא וסבתא",
+  "reason": "יום שלישי 22 / 12 / 2026, נושא מתוכנית דצמבר (story-format.md סעיף 9): דבר חדש בחיים של הילד. אין צורך בקשר ללוח השנה ביום הזה. לילה ראשון אצל סבא וסבתא הוא רגע שמתכוננים אליו מראש, ויש לו עצות פשוטות ממקורות שקראתי היום (KidsHealth, האקדמיה האמריקאית לרפואת ילדים). הפנייה לאמא או לשני ההורים, וסבא וסבתא בתוך הסיפור."
+ },
+ "voice": {
+  "status": "calibrated",
+  "approved_samples": 44,
+  "note": "מכויל על העריכות של ירין בעמוד הסקירה (44 דוגמאות). נכתב כמו השורות אחרי העריכה: משפט להגיד עם השם של הילד, פעולה קטנה ליד כל רגע, ושורות קצרות שנשמעות בקול."
+ },
+ "product_facts": [
+  {
+   "id": "site-preview",
+   "fact": "Parents see a free preview before paying",
+   "quote": "רואים תצוגה מקדימה בחינם.",
+   "url": "https://lumebook.com/IL/he",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "site-star",
+   "fact": "The child's name appears in the text and the child stars in every illustration",
+   "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+   "url": "https://lumebook.com/IL/he",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "site-photo",
+   "fact": "Parents upload a photo of the child and add the name",
+   "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+   "url": "https://lumebook.com/IL/he",
+   "checked_at": "2026-12-01"
+  }
+ ],
+ "hook_slate": {
+  "kid": [
+   {
+    "id": "k1",
+    "formula": "child-body-moment",
+    "family": "moment",
+    "hook": "כשהדלת נסגרת\nאצל סבתא\nזה מתחיל בבטן\nהדקה הזאת בערב, ומה עוזר לי",
+    "slide2": "את מתכופפת אליי בדלת\nהתיק שלי כבר אצל סבתא בסלון.\nאת מחבקת אותי חזק, ואומרת:\n״עידו, אני חוזרת אחרי שתישן.״\nואני יודע בדיוק מתי זה.",
+    "slide2_move": "zoom_in",
+    "mechanism": "recognition",
+    "awareness_stage": "problem_aware",
+    "gap": "What happens to him in the minute mom leaves grandma's door, and what helps in that minute?",
+    "payoff_slide": 3,
+    "answer": "Slides 2 to 6 slow the minute down; slide 3 gives the short goodbye, slides 7 and 8 what helps at night and in the morning.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "kid-1"
+   },
+   {
+    "id": "k2",
+    "formula": "child-dont",
+    "family": "child_pov",
+    "hook": "אמא ואבא, אל\nתתגנבו כשאתם\nהולכים מסבתא\nמה עוזר לי לישון שם בלילה",
+    "slide2": "אמא ואבא שלי,\nבקרוב אני ישנה אצל סבא וסבתא.\nבפעם הראשונה, לבד, בלי אתכם.\nאני אוהבת אותם מאוד.\nאבל לילה זה לא כמו צהריים.\nאז כתבתי לכם מה יעזור לי.",
+    "slide2_move": "other_side",
+    "mechanism": "perspective_shift",
+    "awareness_stage": "solution_aware",
+    "gap": "Why does she ask her parents not to sneak away, and what does she ask for instead?",
+    "payoff_slide": 3,
+    "answer": "The letter: what to do before the night, at the door and in the morning; slide 6 says how to leave instead of sneaking away.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "kid-2"
+   },
+   {
+    "id": "k3",
+    "formula": "sentence-we-all-say",
+    "family": "sentences_we_say",
+    "hook": "״זה רק סבתא,\nהוא יהיה בסדר״\nמה אני עונה, ומה יעזור לי",
+    "slide2": "אני רואה איך את אורזת\nאת מכניסה לתיק פיג׳מה ומברשת,\nואומרת לכולם ״זה רק סבתא״.\nואני? אני אוהב את סבתא.\nאבל לישון שם בלי אמא, זה חדש.\nאז הנה מה שאני רוצה להגיד לך.",
+    "slide2_move": "contrast",
+    "mechanism": "reframe",
+    "awareness_stage": "unaware",
+    "gap": "If it is only grandma, why is the first night still new for him, and what helps?",
+    "payoff_slide": 3,
+    "answer": "Slide 3 on: he knows her by day, not by night, and each answer ends with what helps.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "kid-3"
+   },
+   {
+    "id": "k4",
+    "formula": "child-question",
+    "family": "child_quote",
+    "hook": "״מתי אמא באה?״\nאני שואלת את סבתא\nושוב, ושוב",
+    "slide2": "אצל סבתא הכול טעים וכיף,\nאבל כשמחשיך אני נזכרת\nשאמא לא פה.\nואני לא יודעת מתי היא באה.",
+    "slide2_move": "name_trigger",
+    "mechanism": "honest_curiosity",
+    "awareness_stage": "problem_aware",
+    "gap": "Why does she keep asking when mom comes, and what answer helps?",
+    "payoff_slide": 3,
+    "answer": "Slide 3: a time she understands, after you sleep.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 1,
+     "usefulness": 1,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "",
+    "note": "Not used: the cover does not say what the viewer gets."
+   }
+  ],
+  "expert": [
+   {
+    "id": "e1",
+    "formula": "numbered-small-things",
+    "family": "gentle_outcome",
+    "hook": "4 דברים קטנים\nללילה הראשון\nאצל סבתא\nלפני שהיא ישנה שם בפעם הראשונה",
+    "slide2": "לילה ראשון בלי אמא ואבא\nבמיטה אחרת, בבית אחר, בחושך.\nגם כשהיא אוהבת את סבא וסבתא מאוד,\nהלילה הוא החלק החדש.\nהנה ארבעה דברים קטנים\nשאפשר לעשות כבר השבוע.",
+    "slide2_move": "promise",
+    "mechanism": "practical_utility",
+    "awareness_stage": "solution_aware",
+    "gap": "Which four small things make the first night at the grandparents' easier?",
+    "payoff_slide": 3,
+    "answer": "Slides 3 to 6 give the four things, one per slide, each sourced.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "expert-1"
+   },
+   {
+    "id": "e2",
+    "formula": "parent-identity",
+    "family": "parent_identity",
+    "hook": "לאמא שהבת שלה\nישנה אצל סבתא\nבפעם הראשונה\nמה עושים, שעה אחרי שעה",
+    "slide2": "אורזות ביחד תיק לילה\nרוני בוחרת בעצמה מה נכנס:\nפיג׳מה, מברשת שיניים, הכלבלב, השמיכה.\nואם היא ישנה עם אור לילה,\nגם הוא נכנס לתיק.",
+    "slide2_move": "name_trigger",
+    "mechanism": "identity_filter",
+    "awareness_stage": "problem_aware",
+    "gap": "What does the day of the first night at grandma's look like hour by hour, and what does mom do at each hour?",
+    "payoff_slide": 3,
+    "answer": "Slides 2 to 8 walk through the day by the clock, one action per hour.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "expert-2"
+   },
+   {
+    "id": "e3",
+    "formula": "instead-of-say",
+    "family": "sentences_we_say",
+    "hook": "במקום ״אני חוזרת מחר״\nנסו ״אחרי שתישני״",
+    "slide2": "״מחר״ זה מושג רחוק לילדה קטנה.\nזמן שהיא מכירה, כמו שינה אחת,\nעוזר לה לדעת מתי אתם באים.",
+    "slide2_move": "first_answer",
+    "mechanism": "practical_utility",
+    "awareness_stage": "solution_aware",
+    "gap": "Why does after you sleep work better than tomorrow?",
+    "payoff_slide": 3,
+    "answer": "Slide 3 with the AAP source and more sentences.",
+    "factual_claim": true,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 1,
+     "freshness": 1
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "",
+    "note": "Not used: one sentence only, and sentences_we_say is already used by kid-3."
+   },
+   {
+    "id": "e4",
+    "formula": "just-so-you-know",
+    "family": "normalising",
+    "hook": "רק שתדעי\nבכי בדלת של סבתא\nלא אומר שהיא לא מוכנה",
+    "slide2": "פרידה עם דמעות קורית הרבה.\nמה שקובע הוא מה שקורה אחרי:\nמשחק, משפט פשוט, ואמא שחוזרת בזמן.",
+    "slide2_move": "same_template",
+    "mechanism": "reassurance",
+    "awareness_stage": "problem_aware",
+    "gap": "What does crying at the door mean, and what matters after it?",
+    "payoff_slide": 3,
+    "answer": "Slide 3 with the KidsHealth source.",
+    "factual_claim": true,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 1,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "",
+    "note": "Not used: the cover reassures but does not say what the viewer gets."
+   }
+  ]
+ },
+ "directions": [
+  {
+   "id": "kid",
+   "label_he": "הילד מספר להורים",
+   "versions": [
+    {
+     "id": "kid-1",
+     "title": "כשהדלת נסגרת אצל סבתא",
+     "angle": "עידו, בן 4, הדקה שבה אמא יוצאת מסבתא בלילה הראשון שלו שם, שנייה אחרי שנייה, ומה עוזר: משפט שהוא מבין, פרידה קצרה, סבתא שמשחקת, הדברים שלו מהבית ואמא שחוזרת בזמן.",
+     "target_parent": "אמהות לילד בן 3 עד 6 לפני הלילה הראשון אצל סבא וסבתא.",
+     "awareness_stage": "problem_aware",
+     "hook_family": "moment",
+     "hook": {
+      "formula": "child-body-moment",
+      "gap": "What happens to him in the minute mom leaves grandma's door, and what helps in that minute?",
+      "payoff_slide": 3,
+      "score": {
+       "specific": 2,
+       "feeling": 2,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 2,
+       "not_an_ad": 2
+      },
+      "slate_id": "k1",
+      "mechanism": "recognition",
+      "slide2_move": "zoom_in"
+     },
+     "structure": "one_minute",
+     "child_gender": "boy",
+     "addressee": "mom",
+     "child_name": "עידו",
+     "brand_on_cta": true,
+     "character_anchor": {
+      "child": "A 4-year-old Israeli boy with short dark brown hair sticking up at the back, light olive skin, big brown eyes; about 104 cm tall.",
+      "parent": "His mother, early thirties, olive skin, long wavy brown hair, kind brown eyes, warm and a little tired in a real way; his grandmother, late sixties, short silver hair, round glasses, a soft smile.",
+      "wardrobe": "Boy: green dinosaur pajamas. Mother: camel coat over a white sweater. Grandmother: soft blue cardigan."
+     },
+     "image": {
+      "beat": "the door is closing and his stomach drops",
+      "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and a dramatic wobbly pout, clutching a plush teddy bear to his chest; behind him, small and soft, his mother waves from the half open front door and his grandmother stands close by.",
+      "setting": "The entrance of the grandparents' Israeli apartment in the evening: a wooden front door, a coat rack, a small backpack on the floor.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm hallway lamp light from above, lighting the plain wall behind him.",
+      "wardrobe_objects": "A plush teddy bear in the boy's arms; a small backpack by the door.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain warm cream hallway wall above the door"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "כשהדלת נסגרת\nאצל סבתא\nזה מתחיל בבטן",
+       "body": "הדקה הזאת בערב, ומה עוזר לי"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "label": "הדקה מתחילה",
+       "headline": "את מתכופפת אליי בדלת",
+       "body": "התיק שלי כבר אצל סבתא בסלון.\nאת מחבקת אותי חזק, ואומרת:\n> ״עידו, אני חוזרת אחרי שתישן.״\nואני יודע בדיוק **מתי** זה.",
+       "scene": {
+        "action": "The mother kneels at the grandparents' front door and hugs the boy tightly, his teddy bear squeezed between them.",
+        "setting": "The entrance of the grandparents' Israeli apartment in the evening: a wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "label": "עשר שניות",
+       "headline": "נשיקה, ואת יוצאת",
+       "body": "את לא נשארת עוד ועוד בדלת.\nנשיקה אחת, ״להתראות״, ויוצאת.\n## מה יעזור לי:\nפרידה קצרה, ושלא תחזרי **לעוד אחת**.",
+       "scene": {
+        "action": "The mother kisses the boy's forehead and steps out of the door with a calm smile, the grandmother's hand on his shoulder.",
+        "setting": "The entrance of the grandparents' Israeli apartment in the evening: a wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "label": "עשרים שניות",
+       "headline": "הדלת נסגרת",
+       "body": "הבטן שלי מתכווצת.\nאני בוכה.\nמחכה שתחזרי.\nואת לא חוזרת.\nעכשיו זה **קשה** לי.",
+       "scene": {
+        "action": "The boy stands alone facing the closed front door, hugging his teddy bear, his lower lip trembling.",
+        "setting": "The entrance of the grandparents' Israeli apartment in the evening: a closed wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "label": "שלושים שניות",
+       "headline": "סבתא יורדת אליי לרצפה",
+       "body": "היא לא אומרת לי ״אל תבכה״.\nהיא אומרת ״מותר להתגעגע לאמא״,\nומוציאה את הקוביות שלי מהתיק.\nואני כבר בונה **מגדל**.",
+       "scene": {
+        "action": "The grandmother sits on the rug next to the boy and pulls a box of wooden blocks out of his backpack, smiling at him.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "label": "דקה",
+       "headline": "המגדל כבר גבוה",
+       "body": "אני עוד קצת עצוב,\nאבל סבתא מוחאת כפיים בשבילי.\nואני חושב על מה שאמרת:\nאחרי שאישן, **את באה**.",
+       "scene": {
+        "action": "The boy places a block on top of a tall wooden tower while his grandmother claps, his cheeks still a little wet.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "label": "בערב",
+       "headline": "המיטה אצל סבתא",
+       "body": "## מה יעזור לי:\nהשמיכה שלי מהבית, הדובי, אור קטן,\nואותו ספר שאת קוראת לי.\nאז גם מיטה אחרת\nמרגישה קצת **שלי**.",
+       "scene": {
+        "action": "The grandmother reads a picture book to the boy tucked into the guest bed under his own blanket, a small night light glowing.",
+        "setting": "The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "beat",
+       "label": "בבוקר",
+       "headline": "את באה, כמו שאמרת",
+       "body": "בארוחת בוקר, בדיוק כמו שאמרת,\nאת בדלת.\n## מה יעזור לי:\nשתבואי בזמן שהבטחת.\nככה בפעם הבאה אני **יודע**.",
+       "scene": {
+        "action": "The boy runs into his mother's arms at the grandparents' front door in bright morning light, his grandmother smiling behind him.",
+        "setting": "The entrance of the grandparents' Israeli apartment in the morning: a wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "turn",
+       "headline": "אני יכול לישון אצל סבתא",
+       "body": "משפט אחד שאני מבין, נשיקה קצרה,\nסבתא שמותר להתגעגע אצלה,\nהשמיכה שלי, ואת בבוקר.\nככה אני מצליח **לישון שם**.",
+       "scene": {
+        "action": "The boy sits between his mother and grandmother at the breakfast table, laughing, his teddy bear on the chair.",
+        "setting": "The grandparents' Israeli kitchen in the morning: a small round table, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 10,
+       "role": "story_cta",
+       "headline": "תשמרי את הפוסט",
+       "body": "לפעם הבאה שהוא ישן אצל סבא וסבתא",
+       "scene": {
+        "action": "The boy sleeps peacefully in the guest bed at his grandparents' home hugging his teddy bear, a small night light glowing.",
+        "setting": "The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "אמא, בדקה שאת יוצאת מסבתא, זה מתחיל אצלי בבטן.\nתגידי לי מתי את חוזרת במילים שאני מבין, אחרי שאישן.\nתני לי נשיקה אחת ותצאי, וסבתא כבר תשחק איתי.\nותשימי לי בתיק את השמיכה שלי ואת הדובי.\nתשמרי את הפוסט לפעם הבאה שהוא ישן אצל סבא וסבתא",
+     "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא ישן אצל סבא וסבתא",
+     "sources": [
+      {
+       "id": "src-khsep",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... Practice being apart from each other, and introduce new people and places slowly. If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back ... explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. ... have confidence that the caregiver can handle it. ... try to distract the child with an activity or toy, or with songs, games, or anything else that's fun. ... do answer the child's questions in a simple and straightforward way to reassure them. ... OK to miss them, but let's play with some toys!",
+       "supports": "Leaving after meals and rest, practising short separations and time with the relative while the parent is there, a loving firm goodbye, saying when you return in words a child understands, not coming back, returning when promised, trusting the caregiver, and what the caregiver does: distract with play and answer simply that it is OK to miss the parents."
+      },
+      {
+       "id": "src-aapsep",
+       "title": "How to Ease Your Child’s Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 5/11/2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. ... say goodbye quickly despite their antics or cries for you to stay. ... You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. Talk about your return from a business trip in terms of \"sleeps.\" ... Ship the children off to grandma’s home, schedule playdates, allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A special blanket or toy, a short goodbye without lingering, keeping the promise of return, saying when you come back in time the child understands (sleeps), and practising time at grandma's home, even for an hour."
+      },
+      {
+       "id": "src-khsleep",
+       "title": "Sleep and Your Preschooler",
+       "publisher": "Nemours KidsHealth (medically reviewed by Mary L. Gavin, MD)",
+       "url": "https://kidshealth.org/en/parents/sleep-preschool.html",
+       "accessed": "2026-12-01",
+       "quote": "Having a regular bedtime routine and a quiet, comfortable bedroom can help your child sleep well. A relaxing routine may include going to the bathroom, changing into pajamas, brushing teeth, and reading a book. ... Let your child choose a special toy or blanket to sleep with. Turn on a nightlight if your child is afraid of the dark. ... Having a nightlight and choosing a favorite stuffed animal and blanket to sleep with can help kids feel safe. ... If your child gets out of bed, calmly take them back to bed.",
+       "supports": "A regular bedtime routine with pajamas, teeth and a book, a special toy or blanket and a nightlight, and calmly taking the child back to bed."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 2,
+       "wording_he": "אני חוזרת אחרי שתישן",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aapsep",
+        "src-khsep"
+       ],
+       "supports": "AAP HealthyChildren: provide specifics the child understands, talk about the return in terms of sleeps; KidsHealth: explain when you'll return using concepts kids understand."
+      },
+      {
+       "slide": 3,
+       "wording_he": "פרידה קצרה, בלי לחזור לעוד אחת",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: a pleasant, loving and firm goodbye, and when you say you're leaving, mean it; AAP: keep the goodbye short and sweet, if you linger the transition does too."
+      },
+      {
+       "slide": 5,
+       "wording_he": "מותר להתגעגע, ומשחק עם הקוביות",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep"
+       ],
+       "supports": "KidsHealth, for the caregiver: distract the child with an activity or toy, and answer simply that it is OK to miss them."
+      },
+      {
+       "slide": 7,
+       "wording_he": "השמיכה מהבית, הדובי, אור קטן, אותו ספר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: a special toy or blanket and a nightlight can help kids feel safe; a bedtime routine with a book; AAP: provide a special blanket or toy as you leave."
+      },
+      {
+       "slide": 8,
+       "wording_he": "לבוא בזמן שהבטחת",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: make sure that you return when you have promised to; AAP: the child builds confidence when you stick to your promise of return."
+      },
+      {
+       "slide": 4,
+       "wording_he": "הבטן מתכווצת, אני בוכה",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "The imagined voice of this one child; an ordinary feeling, not a symptom, and no fact about children in general."
+      },
+      {
+       "slide": 9,
+       "wording_he": "סיכום הדקה",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "Our recap of slides 2 to 8 in the child's imagined voice; no new fact."
+      },
+      {
+       "slide": 10,
+       "wording_he": "ספר מוכר בשגרת השינה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a relaxing bedtime routine may include reading a book. No promise of a result."
+      },
+      {
+       "slide": 10,
+       "wording_he": "סיפור אישי שבו הילד הוא הגיבור",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview."
+      }
+     ],
+     "conversion_rationale": "הדקה הכי קשה של הלילה הראשון, מהעיניים של הילד, ואחריה מה עושים בדלת, בערב ובבוקר. אמא שומרת את זה לפני הפעם הראשונה.",
+     "post_text": {
+      "caption": "אמא, בדקה שאת יוצאת מסבתא, זה מתחיל אצלי בבטן. 🌙\nתגידי לי מתי את חוזרת במילים שאני מבין, אחרי שאישן.\nתני לי נשיקה אחת ותצאי, וסבתא כבר תשחק איתי.\nותשימי לי בתיק את השמיכה שלי ואת הדובי.\nתשמרי את הפוסט לפעם הבאה שהוא ישן אצל סבא וסבתא 🔖",
+      "fb_text": "את מתכופפת אליי בדלת 🌙\nהתיק שלי כבר אצל סבתא בסלון.\nאת מחבקת אותי חזק, ואומרת:\n״עידו, אני חוזרת אחרי שתישן.״\nואני יודע בדיוק מתי זה.\n\nנשיקה, ואת יוצאת\nאת לא נשארת עוד ועוד בדלת.\nנשיקה אחת, ״להתראות״, ויוצאת.\nמה יעזור לי:\nפרידה קצרה, ושלא תחזרי לעוד אחת.\n\nהדלת נסגרת\nהבטן שלי מתכווצת.\nאני בוכה.\nמחכה שתחזרי.\nואת לא חוזרת.\nעכשיו זה קשה לי.\n\nסבתא יורדת אליי לרצפה\nהיא לא אומרת לי ״אל תבכה״.\nהיא אומרת ״מותר להתגעגע לאמא״,\nומוציאה את הקוביות שלי מהתיק.\nואני כבר בונה מגדל.\n\nהמגדל כבר גבוה\nאני עוד קצת עצוב,\nאבל סבתא מוחאת כפיים בשבילי.\nואני חושב על מה שאמרת:\nאחרי שאישן, את באה.\n\nהמיטה אצל סבתא\nמה יעזור לי:\nהשמיכה שלי מהבית, הדובי, אור קטן,\nואותו ספר שאת קוראת לי.\nאז גם מיטה אחרת\nמרגישה קצת שלי.\n\nאת באה, כמו שאמרת\nבארוחת בוקר, בדיוק כמו שאמרת,\nאת בדלת.\nמה יעזור לי:\nשתבואי בזמן שהבטחת.\nככה בפעם הבאה אני יודע.\n\nאני יכול לישון אצל סבתא\nמשפט אחד שאני מבין, נשיקה קצרה,\nסבתא שמותר להתגעגע אצלה,\nהשמיכה שלי, ואת בבוקר.\nככה אני מצליח לישון שם.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא ישן אצל סבא וסבתא 🔖"
+     }
+    },
+    {
+     "id": "kid-2",
+     "title": "אמא ואבא, אל תתגנבו כשאתם הולכים מסבתא",
+     "angle": "הדר, בת 5, כותבת מכתב לפני הלילה הראשון אצל סבא וסבתא: צהריים קצרים לפני, תיק עם הבית, הסדר שלנו לסבתא, להיפרד ולא להתגנב, סבתא שמותר להתגעגע אצלה, ולבוא בזמן.",
+     "target_parent": "הורים לילדה בת 4 עד 6 לפני שינה ראשונה אצל סבא וסבתא.",
+     "awareness_stage": "solution_aware",
+     "hook_family": "child_pov",
+     "hook": {
+      "formula": "child-dont",
+      "gap": "Why does she ask her parents not to sneak away, and what does she ask for instead?",
+      "payoff_slide": 3,
+      "score": {
+       "specific": 2,
+       "feeling": 2,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 2,
+       "not_an_ad": 2
+      },
+      "slate_id": "k2",
+      "mechanism": "perspective_shift",
+      "slide2_move": "other_side"
+     },
+     "structure": "letter",
+     "child_gender": "girl",
+     "addressee": "parents",
+     "child_name": "הדר",
+     "brand_on_cta": true,
+     "character_anchor": {
+      "child": "A 5-year-old Israeli girl with long dark curly hair in a high ponytail, warm brown skin, big dark eyes with long lashes; about 109 cm tall.",
+      "parent": "Her mother, mid thirties, warm brown skin, dark hair in a bun, gentle eyes; her father, mid thirties, short black hair, a neat beard, calm smile; her grandmother, about seventy, grey hair in a low bun, warm smile, and her grandfather, about seventy, bald with a white moustache.",
+      "wardrobe": "Girl: lavender pajamas with clouds. Mother: cream knit sweater. Father: dark green jacket. Grandmother: floral blouse. Grandfather: beige cardigan."
+     },
+     "image": {
+      "beat": "half pleading, half warning her parents",
+      "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and a big dramatic pout, holding a plush bunny in one arm and lifting a finger as if to say wait; behind her, small and soft, her parents put on their coats by the door and her grandparents smile from the sofa.",
+      "setting": "The grandparents' cosy Israeli living room in the evening: a patterned rug, an armchair, a small overnight bag on the floor.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm lamp light from the right, lighting the plain wall above the sofa.",
+      "wardrobe_objects": "A plush bunny in the girl's arm; a small overnight bag with a cloud blanket peeking out.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain warm cream living room wall above the sofa"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "אמא ואבא, אל\nתתגנבו כשאתם\nהולכים מסבתא",
+       "body": "מה עוזר לי לישון שם בלילה"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "headline": "אמא ואבא שלי,",
+       "body": "בקרוב אני ישנה אצל סבא וסבתא.\nבפעם הראשונה, לבד, בלי אתכם.\nאני אוהבת אותם **מאוד**.\nאבל לילה זה לא כמו צהריים.\nאז כתבתי לכם מה יעזור לי.",
+       "scene": {
+        "action": "The girl sits on her bed at home hugging her plush bunny, looking up thoughtfully at her parents who sit beside her.",
+        "setting": "The girl's Israeli bedroom at home: a low bed with a cloud blanket, a small night light, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "headline": "",
+       "body": "לפני הלילה, תביאו אותי אליהם\nלכמה צהריים קצרים, לבד.\nשעה, ואחר כך יותר.\nככה אני לומדת שאתם הולכים,\n**וחוזרים**.",
+       "scene": {
+        "action": "The girl bakes cookies with her grandmother in the grandparents' kitchen in the afternoon, flour on her nose.",
+        "setting": "The grandparents' Israeli kitchen in the afternoon: a small round table, a baking tray, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "headline": "",
+       "body": "תנו לי לארוז בעצמי תיק לילה.\nהשמיכה עם העננים, הארנבת,\nוהאור הקטן מהחדר שלי.\nככה יש לי חתיכה **מהבית** שם.",
+       "scene": {
+        "action": "The girl carefully packs her cloud blanket, plush bunny and a small night light into an overnight bag while her mother holds it open.",
+        "setting": "The girl's Israeli bedroom at home: a low bed with a cloud blanket, an open overnight bag, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "headline": "",
+       "body": "ותספרו לסבתא איך הערב שלנו הולך:\nאמבטיה, פיג׳מה, שיניים, ספר.\nאותו סדר, ואם אפשר אותו ספר.\nכשהסדר מוכר, המיטה פחות **זרה**.",
+       "scene": {
+        "action": "The mother hands the grandmother a familiar picture book at the grandparents' door, both smiling, the girl peeking between them.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "headline": "",
+       "body": "וכשאתם הולכים, אל תתגנבו.\nתגידו לי להתראות, עם חיבוק.\n> ״הדר, אנחנו באים אחרי שתישני.״\nגם אם אבכה קצת, תצאו.\nסבתא **איתי**.",
+       "scene": {
+        "action": "Both parents hug the girl goodbye by the grandparents' front door while her grandmother waits beside her with an open hand.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "headline": "",
+       "body": "ואם בלילה אני מתגעגעת,\nתגידו לסבתא שמותר לי.\nשתגיד ״מותר להתגעגע״,\nותשחק איתי עוד קצת,\nעד שאני **נרגעת**.",
+       "scene": {
+        "action": "The grandmother and the girl play a card game on the rug in the evening, the girl smiling again.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "beat",
+       "headline": "",
+       "body": "ובבוקר, תבואו כמו שאמרתם.\nלא מאוחר, לא ״עוד קצת״.\nכשאתם באים בזמן,\nבפעם הבאה אני כבר **יודעת**.\n\n**אוהבת, הדר**",
+       "scene": {
+        "action": "The girl runs to her parents at the grandparents' front door in the morning, arms wide open, her grandparents waving behind her.",
+        "setting": "The entrance of the grandparents' Israeli apartment in bright morning light: a wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "story_cta",
+       "headline": "תשמרו את הפוסט",
+       "body": "לפעם הבאה שהיא ישנה אצל סבא וסבתא",
+       "scene": {
+        "action": "The girl sleeps peacefully in the guest bed at her grandparents' home under her cloud blanket, the plush bunny beside her.",
+        "setting": "The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "אמא ואבא, כתבתי לכם לפני הלילה הראשון שלי אצל סבא וסבתא.\nתביאו אותי קודם לצהריים קצרים, ותנו לי לארוז את הבית בתיק.\nתספרו לסבתא את הסדר שלנו, ותגידו לי להתראות בלי להתגנב.\nובבוקר, תבואו בדיוק כמו שאמרתם.\nתשמרו את הפוסט לפעם הבאה שהיא ישנה אצל סבא וסבתא",
+     "cta": "תשמרו את הפוסט\nלפעם הבאה שהיא ישנה אצל סבא וסבתא",
+     "sources": [
+      {
+       "id": "src-khsep",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... Practice being apart from each other, and introduce new people and places slowly. If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back ... explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. ... have confidence that the caregiver can handle it. ... try to distract the child with an activity or toy, or with songs, games, or anything else that's fun. ... do answer the child's questions in a simple and straightforward way to reassure them. ... OK to miss them, but let's play with some toys!",
+       "supports": "Leaving after meals and rest, practising short separations and time with the relative while the parent is there, a loving firm goodbye, saying when you return in words a child understands, not coming back, returning when promised, trusting the caregiver, and what the caregiver does: distract with play and answer simply that it is OK to miss the parents."
+      },
+      {
+       "id": "src-aapsep",
+       "title": "How to Ease Your Child’s Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 5/11/2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. ... say goodbye quickly despite their antics or cries for you to stay. ... You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. Talk about your return from a business trip in terms of \"sleeps.\" ... Ship the children off to grandma’s home, schedule playdates, allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A special blanket or toy, a short goodbye without lingering, keeping the promise of return, saying when you come back in time the child understands (sleeps), and practising time at grandma's home, even for an hour."
+      },
+      {
+       "id": "src-khsleep",
+       "title": "Sleep and Your Preschooler",
+       "publisher": "Nemours KidsHealth (medically reviewed by Mary L. Gavin, MD)",
+       "url": "https://kidshealth.org/en/parents/sleep-preschool.html",
+       "accessed": "2026-12-01",
+       "quote": "Having a regular bedtime routine and a quiet, comfortable bedroom can help your child sleep well. A relaxing routine may include going to the bathroom, changing into pajamas, brushing teeth, and reading a book. ... Let your child choose a special toy or blanket to sleep with. Turn on a nightlight if your child is afraid of the dark. ... Having a nightlight and choosing a favorite stuffed animal and blanket to sleep with can help kids feel safe. ... If your child gets out of bed, calmly take them back to bed.",
+       "supports": "A regular bedtime routine with pajamas, teeth and a book, a special toy or blanket and a nightlight, and calmly taking the child back to bed."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 3,
+       "wording_he": "צהריים קצרים לבד לפני הלילה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: practice leaving your child with a caregiver for short periods; AAP: ship the children off to grandma's home, even for an hour."
+      },
+      {
+       "slide": 4,
+       "wording_he": "תיק עם השמיכה, הארנבת והאור הקטן",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: a special toy or blanket and a nightlight can help kids feel safe; AAP: provide a special blanket or toy as you leave."
+      },
+      {
+       "slide": 5,
+       "wording_he": "אותו סדר ערב ואותו ספר אצל סבתא",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a regular bedtime routine may include pajamas, brushing teeth and reading a book."
+      },
+      {
+       "slide": 6,
+       "wording_he": "להגיד להתראות ולא להתגנב, אחרי שתישני, ולצאת",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: a pleasant, loving and firm goodbye, explain when you'll return in concepts kids understand, and when you say you're leaving, mean it; AAP: say goodbye quickly despite cries, return in terms of sleeps."
+      },
+      {
+       "slide": 7,
+       "wording_he": "סבתא אומרת שמותר להתגעגע ומשחקת",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep"
+       ],
+       "supports": "KidsHealth, for the caregiver: answer simply that it is OK to miss them, and distract with an activity or game."
+      },
+      {
+       "slide": 8,
+       "wording_he": "לבוא בבוקר כמו שאמרתם",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: make sure that you return when you have promised to; AAP: confidence grows when you stick to your promise of return."
+      },
+      {
+       "slide": 2,
+       "wording_he": "אני אוהבת אותם, אבל לילה זה לא כמו צהריים",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "The imagined voice of this one child; no fact about children in general."
+      },
+      {
+       "slide": 9,
+       "wording_he": "ספר מוכר בשגרת השינה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a relaxing bedtime routine may include reading a book. No promise of a result."
+      },
+      {
+       "slide": 9,
+       "wording_he": "סיפור אישי שבו הילדה היא הגיבורה",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview."
+      }
+     ],
+     "conversion_rationale": "בקשה חדה מהילדה (אל תתגנבו) שהורים מזהים, ומכתב עם שישה דברים לעשות לפני הלילה, בדלת ובבוקר.",
+     "post_text": {
+      "caption": "אמא ואבא, כתבתי לכם לפני הלילה הראשון שלי אצל סבא וסבתא. 🌙\nתביאו אותי קודם לצהריים קצרים, ותנו לי לארוז את הבית בתיק.\nתספרו לסבתא את הסדר שלנו, ותגידו לי להתראות בלי להתגנב.\nובבוקר, תבואו בדיוק כמו שאמרתם.\nתשמרו את הפוסט לפעם הבאה שהיא ישנה אצל סבא וסבתא 🔖",
+      "fb_text": "אמא ואבא שלי, 🌙\nבקרוב אני ישנה אצל סבא וסבתא.\nבפעם הראשונה, לבד, בלי אתכם.\nאני אוהבת אותם מאוד.\nאבל לילה זה לא כמו צהריים.\nאז כתבתי לכם מה יעזור לי.\n\nלפני הלילה, תביאו אותי אליהם\nלכמה צהריים קצרים, לבד.\nשעה, ואחר כך יותר.\nככה אני לומדת שאתם הולכים,\nוחוזרים.\n\nתנו לי לארוז בעצמי תיק לילה.\nהשמיכה עם העננים, הארנבת,\nוהאור הקטן מהחדר שלי.\nככה יש לי חתיכה מהבית שם.\n\nותספרו לסבתא איך הערב שלנו הולך:\nאמבטיה, פיג׳מה, שיניים, ספר.\nאותו סדר, ואם אפשר אותו ספר.\nכשהסדר מוכר, המיטה פחות זרה.\n\nוכשאתם הולכים, אל תתגנבו.\nתגידו לי להתראות, עם חיבוק.\n״הדר, אנחנו באים אחרי שתישני.״\nגם אם אבכה קצת, תצאו.\nסבתא איתי.\n\nואם בלילה אני מתגעגעת,\nתגידו לסבתא שמותר לי.\nשתגיד ״מותר להתגעגע״,\nותשחק איתי עוד קצת,\nעד שאני נרגעת.\n\nובבוקר, תבואו כמו שאמרתם.\nלא מאוחר, לא ״עוד קצת״.\nכשאתם באים בזמן,\nבפעם הבאה אני כבר יודעת.\nאוהבת, הדר\n\nתשמרו את הפוסט\nלפעם הבאה שהיא ישנה אצל סבא וסבתא 🔖"
+     }
+    },
+    {
+     "id": "kid-3",
+     "title": "״זה רק סבתא, הוא יהיה בסדר״",
+     "angle": "נדב, בן 4, עונה למחשבות של אמא לפני הלילה הראשון אצל סבתא: הוא מכיר אותה ביום, לא בלילה. צהריים קודם, הדובי בתיק, הסדר שלנו, ״אחרי שתישן״, ולצאת באמת.",
+     "target_parent": "אמהות לילד בן 3 עד 6 שבטוחות שאצל סבתא זה יעבור חלק.",
+     "awareness_stage": "unaware",
+     "hook_family": "sentences_we_say",
+     "hook": {
+      "formula": "sentence-we-all-say",
+      "gap": "If it is only grandma, why is the first night still new for him, and what helps?",
+      "payoff_slide": 3,
+      "score": {
+       "specific": 2,
+       "feeling": 2,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 2,
+       "not_an_ad": 2
+      },
+      "slate_id": "k3",
+      "mechanism": "reframe",
+      "slide2_move": "contrast"
+     },
+     "structure": "thoughts_answers",
+     "child_gender": "boy",
+     "addressee": "mom",
+     "child_name": "נדב",
+     "brand_on_cta": true,
+     "character_anchor": {
+      "child": "A 4-year-old Israeli boy with a mop of light brown curls, fair olive skin, big blue grey eyes; about 103 cm tall.",
+      "parent": "His mother, early thirties, olive skin, straight black hair to the shoulders, warm eyes, a little tired in a real way; his grandmother, late sixties, curly grey hair, reading glasses on a chain, a warm smile.",
+      "wardrobe": "Boy: orange hoodie and grey sweatpants. Mother: denim jacket over a striped top. Grandmother: lilac cardigan."
+     },
+     "image": {
+      "beat": "eyebrows up, not so sure it is only grandma",
+      "action": "The boy faces the viewer and looks straight into the camera with one eyebrow raised high, huge wide eyes and a dramatic sideways pout, holding a worn plush teddy bear by one paw; behind him, small and soft, his mother zips a small overnight bag.",
+      "setting": "The boy's Israeli bedroom at home in the late afternoon: a low bed, a small overnight bag on the floor, a toy shelf.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Soft late afternoon light from a window on the left, lighting the plain wall above the bed.",
+      "wardrobe_objects": "A worn plush teddy bear in the boy's hand; a small overnight bag being zipped.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain pale cream bedroom wall above the bed"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "״זה רק סבתא,\nהוא יהיה בסדר״",
+       "body": "מה אני עונה, ומה יעזור לי"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "headline": "אני רואה איך את אורזת",
+       "body": "את מכניסה לתיק פיג׳מה ומברשת,\nואומרת לכולם ״זה רק סבתא״.\nואני? אני אוהב את סבתא.\nאבל לישון שם בלי אמא, **זה חדש**.\nאז הנה מה שאני רוצה להגיד לך.",
+       "scene": {
+        "action": "The mother folds pajamas into a small overnight bag on the bed while the boy watches her from the floor, hugging his teddy bear.",
+        "setting": "The boy's Israeli bedroom at home: a low bed, a toy shelf, a small overnight bag, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "label": "את חושבת:",
+       "headline": "״הוא מכיר אותה טוב״",
+       "body": "## אני עונה:\nאני מכיר אותה ביום, לא בלילה.\n## מה יעזור לי:\nלנסות קודם צהריים אצלה, בלעדייך,\nאחר כך ערב, ורק אז **לילה**.",
+       "scene": {
+        "action": "The boy and his grandmother water plants together on her balcony in the afternoon, both laughing.",
+        "setting": "The grandparents' Israeli balcony in the afternoon: potted plants, a small watering can, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "label": "את חושבת:",
+       "headline": "״שם יש לו צעצועים אחרים״",
+       "body": "## אני עונה:\nאבל אין שם את הדובי שלי.\n## מה יעזור לי:\nשאני אארוז בתיק את הדובי והשמיכה,\nואת האור הקטן, **כמו בבית**.",
+       "scene": {
+        "action": "The boy stuffs his teddy bear and a folded blanket into the overnight bag while his mother holds a small night light out to him.",
+        "setting": "The boy's Israeli bedroom at home: a low bed, a toy shelf, a small overnight bag, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "label": "את חושבת:",
+       "headline": "״סבתא תשכיב אותו בדרך שלה״",
+       "body": "## אני עונה:\nהדרך שלה טובה, אבל הסדר שלנו.\n## מה יעזור לי:\nשתגידי לה איך זה הולך אצלנו:\nאמבטיה, פיג׳מה, שיניים, ספר.\nבדיוק **ככה**, כמו בבית.",
+       "scene": {
+        "action": "The grandmother brushes teeth side by side with the boy in pajamas at her bathroom sink, both making foamy faces in the mirror.",
+        "setting": "The grandparents' Israeli bathroom in the evening: a small sink, a step stool, soft towels, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "label": "את חושבת:",
+       "headline": "״אגיד לו שאני חוזרת מחר״",
+       "body": "## אני עונה:\n״מחר״ זה רחוק, ואני לא יודע מתי.\n## מה יעזור לי לשמוע:\n> ״נדב, אני באה אחרי שתישן, בבוקר.״\nואז אני יודע בדיוק **מתי**.",
+       "scene": {
+        "action": "The mother kneels in front of the boy at the grandparents' door, holding up a finger and smiling as she explains.",
+        "setting": "The entrance of the grandparents' Israeli apartment in the evening: a wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "label": "ואחרונה:",
+       "headline": "״אם הוא יבכה, אחזור אליו״",
+       "body": "## אני עונה:\nאם תחזרי, אני אחכה שתחזרי שוב.\nחיבוק אחד, ״להתראות״, ותצאי.\nסבתא תחבק אותי,\nואני אתחיל **לשחק** איתה.",
+       "scene": {
+        "action": "The grandmother hugs the boy on the sofa and offers him a toy car, his tears drying.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "turn",
+       "headline": "אני אוהב את סבתא, וזה חדש",
+       "body": "צהריים לפני, הדובי בתיק,\nהסדר שלנו, ו״אחרי שתישן״.\nוכשאת יוצאת, תצאי באמת.\nבבוקר אני מחכה לך **בדלת**.",
+       "scene": {
+        "action": "The boy waits by the grandparents' front door in the morning holding his teddy bear, grinning as the door opens.",
+        "setting": "The entrance of the grandparents' Israeli apartment in bright morning light: a wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "story_cta",
+       "headline": "תשמרי את הפוסט",
+       "body": "לפעם הבאה שהוא ישן אצל סבא וסבתא",
+       "scene": {
+        "action": "The boy sleeps peacefully in the guest bed at his grandmother's home hugging his teddy bear, a small night light glowing.",
+        "setting": "The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "אמא, את אומרת ״זה רק סבתא״, ואני אוהב אותה, אבל זה חדש.\nתני לי קודם צהריים אצלה, ותני לי לארוז את הדובי.\nתגידי לסבתא את הסדר שלנו, ותגידי לי ״אחרי שתישן״.\nוכשאת יוצאת, תצאי באמת, ובבוקר תבואי.\nתשמרי את הפוסט לפעם הבאה שהוא ישן אצל סבא וסבתא",
+     "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא ישן אצל סבא וסבתא",
+     "sources": [
+      {
+       "id": "src-khsep",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... Practice being apart from each other, and introduce new people and places slowly. If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back ... explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. ... have confidence that the caregiver can handle it. ... try to distract the child with an activity or toy, or with songs, games, or anything else that's fun. ... do answer the child's questions in a simple and straightforward way to reassure them. ... OK to miss them, but let's play with some toys!",
+       "supports": "Leaving after meals and rest, practising short separations and time with the relative while the parent is there, a loving firm goodbye, saying when you return in words a child understands, not coming back, returning when promised, trusting the caregiver, and what the caregiver does: distract with play and answer simply that it is OK to miss the parents."
+      },
+      {
+       "id": "src-aapsep",
+       "title": "How to Ease Your Child’s Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 5/11/2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. ... say goodbye quickly despite their antics or cries for you to stay. ... You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. Talk about your return from a business trip in terms of \"sleeps.\" ... Ship the children off to grandma’s home, schedule playdates, allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A special blanket or toy, a short goodbye without lingering, keeping the promise of return, saying when you come back in time the child understands (sleeps), and practising time at grandma's home, even for an hour."
+      },
+      {
+       "id": "src-khsleep",
+       "title": "Sleep and Your Preschooler",
+       "publisher": "Nemours KidsHealth (medically reviewed by Mary L. Gavin, MD)",
+       "url": "https://kidshealth.org/en/parents/sleep-preschool.html",
+       "accessed": "2026-12-01",
+       "quote": "Having a regular bedtime routine and a quiet, comfortable bedroom can help your child sleep well. A relaxing routine may include going to the bathroom, changing into pajamas, brushing teeth, and reading a book. ... Let your child choose a special toy or blanket to sleep with. Turn on a nightlight if your child is afraid of the dark. ... Having a nightlight and choosing a favorite stuffed animal and blanket to sleep with can help kids feel safe. ... If your child gets out of bed, calmly take them back to bed.",
+       "supports": "A regular bedtime routine with pajamas, teeth and a book, a special toy or blanket and a nightlight, and calmly taking the child back to bed."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 3,
+       "wording_he": "קודם צהריים, אחר כך ערב, ורק אז לילה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: practice being apart and leave your child with a caregiver for short periods; AAP: time at grandma's home, even for an hour."
+      },
+      {
+       "slide": 4,
+       "wording_he": "הדובי, השמיכה והאור הקטן בתיק",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: a favorite stuffed animal, blanket and nightlight can help kids feel safe; AAP: provide a special blanket or toy as you leave."
+      },
+      {
+       "slide": 5,
+       "wording_he": "הסדר שלנו: אמבטיה, פיג׳מה, שיניים, ספר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a regular bedtime routine may include pajamas, brushing teeth and reading a book."
+      },
+      {
+       "slide": 6,
+       "wording_he": "אני באה אחרי שתישן, בבוקר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aapsep",
+        "src-khsep"
+       ],
+       "supports": "AAP: define time the child can understand, in terms of sleeps; KidsHealth: explain when you'll return using concepts kids understand."
+      },
+      {
+       "slide": 7,
+       "wording_he": "חיבוק אחד, להתראות, ותצאי",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: when you say you're leaving, mean it, coming back will only make things worse, and have confidence the caregiver can handle it; AAP: keep the goodbye short."
+      },
+      {
+       "slide": 2,
+       "wording_he": "אני אוהב את סבתא, אבל לישון שם בלי אמא זה חדש",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "The imagined voice of this one child; no fact about children in general."
+      },
+      {
+       "slide": 9,
+       "wording_he": "ספר מוכר בשגרת השינה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a relaxing bedtime routine may include reading a book. No promise of a result."
+      },
+      {
+       "slide": 9,
+       "wording_he": "סיפור אישי שבו הילד הוא הגיבור",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview."
+      }
+     ],
+     "conversion_rationale": "המשפט שכל אמא אומרת לפני הלילה אצל סבתא, והילד עונה עליו. כל תשובה נגמרת בפעולה אחת.",
+     "post_text": {
+      "caption": "אמא, את אומרת ״זה רק סבתא״, ואני אוהב אותה, אבל זה חדש. 🌙\nתני לי קודם צהריים אצלה, ותני לי לארוז את הדובי.\nתגידי לסבתא את הסדר שלנו, ותגידי לי ״אחרי שתישן״.\nוכשאת יוצאת, תצאי באמת, ובבוקר תבואי.\nתשמרי את הפוסט לפעם הבאה שהוא ישן אצל סבא וסבתא 🔖",
+      "fb_text": "אני רואה איך את אורזת 🌙\nאת מכניסה לתיק פיג׳מה ומברשת,\nואומרת לכולם ״זה רק סבתא״.\nואני? אני אוהב את סבתא.\nאבל לישון שם בלי אמא, זה חדש.\nאז הנה מה שאני רוצה להגיד לך.\n\n״הוא מכיר אותה טוב״\nאני עונה:\nאני מכיר אותה ביום, לא בלילה.\nמה יעזור לי:\nלנסות קודם צהריים אצלה, בלעדייך,\nאחר כך ערב, ורק אז לילה.\n\n״שם יש לו צעצועים אחרים״\nאני עונה:\nאבל אין שם את הדובי שלי.\nמה יעזור לי:\nשאני אארוז בתיק את הדובי והשמיכה,\nואת האור הקטן, כמו בבית.\n\n״סבתא תשכיב אותו בדרך שלה״\nאני עונה:\nהדרך שלה טובה, אבל הסדר שלנו.\nמה יעזור לי:\nשתגידי לה איך זה הולך אצלנו:\nאמבטיה, פיג׳מה, שיניים, ספר.\nבדיוק ככה, כמו בבית.\n\n״אגיד לו שאני חוזרת מחר״\nאני עונה:\n״מחר״ זה רחוק, ואני לא יודע מתי.\nמה יעזור לי לשמוע:\n״נדב, אני באה אחרי שתישן, בבוקר.״\nואז אני יודע בדיוק מתי.\n\n״אם הוא יבכה, אחזור אליו״\nאני עונה:\nאם תחזרי, אני אחכה שתחזרי שוב.\nחיבוק אחד, ״להתראות״, ותצאי.\nסבתא תחבק אותי,\nואני אתחיל לשחק איתה.\n\nאני אוהב את סבתא, וזה חדש\nצהריים לפני, הדובי בתיק,\nהסדר שלנו, ו״אחרי שתישן״.\nוכשאת יוצאת, תצאי באמת.\nבבוקר אני מחכה לך בדלת.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא ישן אצל סבא וסבתא 🔖"
+     }
+    }
+   ]
+  },
+  {
+   "id": "expert",
+   "label_he": "גישה מקצועית מבוססת מקורות",
+   "versions": [
+    {
+     "id": "expert-1",
+     "title": "4 דברים קטנים ללילה הראשון אצל סבתא",
+     "angle": "ארבעה דברים מבוססי מקורות לפני הלילה הראשון אצל סבא וסבתא: ביקורים קצרים קודם, הבית בתיק, אותו סדר ערב, ולהגיד מתי חוזרים בשפה שלה. ואחריהם פרידה קצרה. הדוגמה: טליה.",
+     "target_parent": "הורים לילדה בת 3 עד 6 שמתכננים לילה ראשון אצל סבא וסבתא.",
+     "awareness_stage": "solution_aware",
+     "hook_family": "gentle_outcome",
+     "hook": {
+      "formula": "numbered-small-things",
+      "gap": "Which four small things make the first night at the grandparents' easier?",
+      "payoff_slide": 3,
+      "score": {
+       "specific": 2,
+       "feeling": 2,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 2,
+       "not_an_ad": 2
+      },
+      "slate_id": "e1",
+      "mechanism": "practical_utility",
+      "slide2_move": "promise"
+     },
+     "structure": "short_list",
+     "child_gender": "girl",
+     "addressee": "parents",
+     "child_name": "טליה",
+     "brand_on_cta": true,
+     "character_anchor": {
+      "child": "A 4-year-old Israeli girl with a short dark bob and a fringe, light olive skin, big brown eyes, a dimple; about 102 cm tall.",
+      "parent": "Her mother, early thirties, olive skin, long dark hair in a braid, kind eyes; her father, early thirties, short brown hair, glasses, friendly face; her grandmother, about seventy, short white hair, round glasses; her grandfather, about seventy, grey hair and a cardigan.",
+      "wardrobe": "Girl: pink pajamas with stars. Mother: oatmeal sweater. Father: navy hoodie. Grandmother: green cardigan. Grandfather: brown cardigan."
+     },
+     "image": {
+      "beat": "amazed, the big night has arrived",
+      "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and an open-mouthed gasp, hugging a small overnight bag with a plush star peeking out; behind her, small and soft, her grandparents open their front door with big smiles and her parents stand beside her.",
+      "setting": "The landing outside the grandparents' Israeli apartment in the early evening: an open wooden door, a doormat, a plant pot.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm light spilling from the open door, lighting the plain stairwell wall above.",
+      "wardrobe_objects": "A small overnight bag with a plush star peeking out; a night light in a side pocket.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain pale stairwell wall above the door"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "4 דברים קטנים\nללילה הראשון\nאצל סבתא",
+       "body": "לפני שהיא ישנה שם בפעם הראשונה"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "headline": "לילה ראשון בלי אמא ואבא",
+       "body": "במיטה אחרת, בבית אחר, בחושך.\nגם כשהיא אוהבת את סבא וסבתא מאוד,\nהלילה הוא **החלק החדש**.\nהנה ארבעה דברים קטנים\nשאפשר לעשות כבר השבוע.",
+       "scene": {
+        "action": "The girl sits on the grandparents' sofa between her grandmother and grandfather, looking a little unsure, holding her plush star.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "label": "1: קודם צהריים",
+       "headline": "קודם צהריים, ואז לילה",
+       "body": "לפני הלילה, כמה ביקורים קצרים לבד.\nשעה אחת, אחר כך אחר צהריים שלם,\nאולי מנוחת צהריים אצלם.\nכל פרידה קצרה מתרגלת את **הארוכה**.",
+       "scene": {
+        "action": "The girl naps on the grandparents' sofa in the afternoon under a knitted throw while her grandfather reads a newspaper nearby.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "label": "2: הבית בתיק",
+       "headline": "מה נכנס לתיק שלה?",
+       "body": "השמיכה שלה, הבובה שהיא ישנה איתה,\nואם היא רגילה, גם אור לילה קטן.\nתנו לטליה לארוז אותם **בעצמה**.",
+       "scene": {
+        "action": "The girl packs her own blanket, plush star and a small night light into an overnight bag on her bed at home, her father watching.",
+        "setting": "The girl's Israeli bedroom at home: a low bed with a star blanket, an open overnight bag, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "label": "3: אותו ערב",
+       "headline": "אותו ערב, גם אצל סבתא",
+       "body": "אמבטיה.\nפיג׳מה.\nצחצוח שיניים.\nאותו ספר מהבית.\nתשלחו לסבא וסבתא **את הסדר**.",
+       "scene": {
+        "action": "The grandmother reads the girl's own picture book to her in the guest bed, the girl in star pajamas snuggled under her own blanket.",
+        "setting": "The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "label": "4: מתי חוזרים",
+       "headline": "להגיד מתי חוזרים, בשפה שלה",
+       "body": "״מחר״ זה רחוק לילדה קטנה.\nעדיף זמן שהיא מבינה:\n> ״טליה, אנחנו באים אחרי שתישני.״\nולבוא בדיוק **כמו שאמרתם**.",
+       "scene": {
+        "action": "The father kneels in front of the girl at the grandparents' door, mimicking sleep with his hands on his cheek, the girl giggling.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "headline": "פרידה קצרה, בלי לחזור",
+       "body": "חיבוק, נשיקה, ״להתראות״, ויוצאים.\nגם אם היא בוכה בדלת,\nלחזור לעוד חיבוק מאריך את הפרידה.\nסבא וסבתא יכולים להחזיק את **הרגע**.",
+       "scene": {
+        "action": "The grandmother holds the girl's hand and waves at the closing door, the girl's eyes wet but already looking at a puzzle on the table.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "turn",
+       "headline": "לפני הלילה הראשון",
+       "body": "ביקורים קצרים, הבית בתיק,\nאותו ערב, ומתי חוזרים.\nוכשאתם באים בבוקר כמו שאמרתם,\nהיא כבר יודעת שאתם **חוזרים**.",
+       "scene": {
+        "action": "The girl jumps into her parents' arms at the grandparents' door in the morning, her grandparents waving behind her.",
+        "setting": "The entrance of the grandparents' Israeli apartment in bright morning light: a wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "story_cta",
+       "headline": "תשמרו את הפוסט",
+       "body": "לפעם הבאה שהיא ישנה אצל סבא וסבתא",
+       "scene": {
+        "action": "The girl sleeps peacefully in the guest bed at her grandparents' home with her plush star, a small night light glowing.",
+        "setting": "The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "הלילה הראשון אצל סבא וסבתא: ארבעה דברים קטנים שאפשר לעשות לפני.\nקודם ביקורים קצרים, ורק אחר כך לילה.\nהשמיכה, הבובה ואור הלילה נכנסים לתיק.\nאותו סדר ערב, והיא יודעת בדיוק מתי אתם חוזרים.\nתשמרו את הפוסט לפעם הבאה שהיא ישנה אצל סבא וסבתא",
+     "cta": "תשמרו את הפוסט\nלפעם הבאה שהיא ישנה אצל סבא וסבתא",
+     "sources": [
+      {
+       "id": "src-khsep",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... Practice being apart from each other, and introduce new people and places slowly. If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back ... explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. ... have confidence that the caregiver can handle it. ... try to distract the child with an activity or toy, or with songs, games, or anything else that's fun. ... do answer the child's questions in a simple and straightforward way to reassure them. ... OK to miss them, but let's play with some toys!",
+       "supports": "Leaving after meals and rest, practising short separations and time with the relative while the parent is there, a loving firm goodbye, saying when you return in words a child understands, not coming back, returning when promised, trusting the caregiver, and what the caregiver does: distract with play and answer simply that it is OK to miss the parents."
+      },
+      {
+       "id": "src-aapsep",
+       "title": "How to Ease Your Child’s Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 5/11/2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. ... say goodbye quickly despite their antics or cries for you to stay. ... You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. Talk about your return from a business trip in terms of \"sleeps.\" ... Ship the children off to grandma’s home, schedule playdates, allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A special blanket or toy, a short goodbye without lingering, keeping the promise of return, saying when you come back in time the child understands (sleeps), and practising time at grandma's home, even for an hour."
+      },
+      {
+       "id": "src-khsleep",
+       "title": "Sleep and Your Preschooler",
+       "publisher": "Nemours KidsHealth (medically reviewed by Mary L. Gavin, MD)",
+       "url": "https://kidshealth.org/en/parents/sleep-preschool.html",
+       "accessed": "2026-12-01",
+       "quote": "Having a regular bedtime routine and a quiet, comfortable bedroom can help your child sleep well. A relaxing routine may include going to the bathroom, changing into pajamas, brushing teeth, and reading a book. ... Let your child choose a special toy or blanket to sleep with. Turn on a nightlight if your child is afraid of the dark. ... Having a nightlight and choosing a favorite stuffed animal and blanket to sleep with can help kids feel safe. ... If your child gets out of bed, calmly take them back to bed.",
+       "supports": "A regular bedtime routine with pajamas, teeth and a book, a special toy or blanket and a nightlight, and calmly taking the child back to bed."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 3,
+       "wording_he": "ביקורים קצרים לבד לפני הלילה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: practice leaving your child with a caregiver for short periods; AAP: ship the children off to grandma's home, even for an hour."
+      },
+      {
+       "slide": 4,
+       "wording_he": "השמיכה, הבובה ואור לילה בתיק",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: let your child choose a special toy or blanket, a nightlight can help kids feel safe; AAP: provide a special blanket or toy as you leave."
+      },
+      {
+       "slide": 5,
+       "wording_he": "אותו סדר ערב ואותו ספר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a regular bedtime routine may include pajamas, brushing teeth and reading a book."
+      },
+      {
+       "slide": 6,
+       "wording_he": "אחרי שתישני, ולבוא כמו שאמרתם",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aapsep",
+        "src-khsep"
+       ],
+       "supports": "AAP: define time they can understand, in terms of sleeps, and keep your promise of return; KidsHealth: explain when you'll return in concepts kids understand, return when promised."
+      },
+      {
+       "slide": 7,
+       "wording_he": "פרידה קצרה, לא לחזור לעוד חיבוק",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aapsep",
+        "src-khsep"
+       ],
+       "supports": "AAP: keep the goodbye short, if you linger the transition time does too; KidsHealth: mean it when you leave, and have confidence the caregiver can handle it."
+      },
+      {
+       "slide": 2,
+       "wording_he": "הלילה הוא החלק החדש",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "Our framing for this one child; no fact about children in general."
+      },
+      {
+       "slide": 8,
+       "wording_he": "סיכום ארבעת הדברים",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "Our recap of slides 3 to 7; no new fact."
+      },
+      {
+       "slide": 9,
+       "wording_he": "ספר מוכר בשגרת השינה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a relaxing bedtime routine may include reading a book. No promise of a result."
+      },
+      {
+       "slide": 9,
+       "wording_he": "סיפור אישי שבו הילדה היא הגיבורה",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview."
+      }
+     ],
+     "conversion_rationale": "ארבעה דברים קצרים ומעשיים לפני לילה שהורים מתכננים מראש, עם מספר על הכריכה. נשמר כרשימה לשבוע שלפני.",
+     "expert_frame": {
+      "type": "evidence_based_take"
+     },
+     "post_text": {
+      "caption": "הלילה הראשון אצל סבא וסבתא: ארבעה דברים קטנים שאפשר לעשות לפני. 🌙\nקודם ביקורים קצרים, ורק אחר כך לילה.\nהשמיכה, הבובה ואור הלילה נכנסים לתיק.\nאותו סדר ערב, והיא יודעת בדיוק מתי אתם חוזרים.\nתשמרו את הפוסט לפעם הבאה שהיא ישנה אצל סבא וסבתא 🔖",
+      "fb_text": "לילה ראשון בלי אמא ואבא 🌙\nבמיטה אחרת, בבית אחר, בחושך.\nגם כשהיא אוהבת את סבא וסבתא מאוד,\nהלילה הוא החלק החדש.\nהנה ארבעה דברים קטנים\nשאפשר לעשות כבר השבוע.\n\nקודם צהריים, ואז לילה\nלפני הלילה, כמה ביקורים קצרים לבד.\nשעה אחת, אחר כך אחר צהריים שלם,\nאולי מנוחת צהריים אצלם.\nכל פרידה קצרה מתרגלת את הארוכה.\n\nמה נכנס לתיק שלה?\nהשמיכה שלה, הבובה שהיא ישנה איתה,\nואם היא רגילה, גם אור לילה קטן.\nתנו לטליה לארוז אותם בעצמה.\n\nאותו ערב, גם אצל סבתא\nאמבטיה.\nפיג׳מה.\nצחצוח שיניים.\nאותו ספר מהבית.\nתשלחו לסבא וסבתא את הסדר.\n\nלהגיד מתי חוזרים, בשפה שלה\n״מחר״ זה רחוק לילדה קטנה.\nעדיף זמן שהיא מבינה:\n״טליה, אנחנו באים אחרי שתישני.״\nולבוא בדיוק כמו שאמרתם.\n\nפרידה קצרה, בלי לחזור\nחיבוק, נשיקה, ״להתראות״, ויוצאים.\nגם אם היא בוכה בדלת,\nלחזור לעוד חיבוק מאריך את הפרידה.\nסבא וסבתא יכולים להחזיק את הרגע.\n\nלפני הלילה הראשון\nביקורים קצרים, הבית בתיק,\nאותו ערב, ומתי חוזרים.\nוכשאתם באים בבוקר כמו שאמרתם,\nהיא כבר יודעת שאתם חוזרים.\n\nתשמרו את הפוסט\nלפעם הבאה שהיא ישנה אצל סבא וסבתא 🔖"
+     }
+    },
+    {
+     "id": "expert-2",
+     "title": "לאמא שהבת שלה ישנה אצל סבתא בפעם הראשונה",
+     "angle": "היום של הלילה הראשון אצל סבתא, לפי השעון, לאמא של רוני, בת 4: אורזות ביחד, נפרדים אחרי אוכל ומנוחה, זמן משותף לפני היציאה, פרידה קצרה, מה סבתא אומרת, אותו סדר, אור קטן.",
+     "target_parent": "אמהות לילדה בת 3 עד 6 ביום שהיא ישנה לראשונה אצל סבתא.",
+     "awareness_stage": "problem_aware",
+     "hook_family": "parent_identity",
+     "hook": {
+      "formula": "parent-identity",
+      "gap": "What does the day of the first night at grandma's look like hour by hour, and what does mom do at each hour?",
+      "payoff_slide": 3,
+      "score": {
+       "specific": 2,
+       "feeling": 2,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 2,
+       "not_an_ad": 2
+      },
+      "slate_id": "e2",
+      "mechanism": "identity_filter",
+      "slide2_move": "name_trigger"
+     },
+     "structure": "one_day",
+     "child_gender": "girl",
+     "addressee": "mom",
+     "child_name": "רוני",
+     "brand_on_cta": true,
+     "character_anchor": {
+      "child": "A 4-year-old Israeli girl with long straight black hair with two small clips, light brown skin, big dark eyes; about 101 cm tall.",
+      "parent": "Her mother, early thirties, light brown skin, curly dark hair to the shoulders, kind eyes, a little tired in a real way; her grandmother, late sixties, short dyed auburn hair, a warm wide smile.",
+      "wardrobe": "Girl: yellow sweatshirt with a rainbow and blue leggings. Mother: grey wool coat. Grandmother: red cardigan."
+     },
+     "image": {
+      "beat": "excited and a little scared, all at once",
+      "action": "The girl faces the viewer and looks straight into the camera with a giant grin and huge wide eyes, hugging a plush puppy and a rolled blanket; behind her, small and soft, her mother and grandmother chat at the door.",
+      "setting": "The grandparents' cosy Israeli living room in the late afternoon: a patterned rug, an armchair, a small overnight bag on the floor.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm late afternoon window light from the left, lighting the plain wall above the armchair.",
+      "wardrobe_objects": "A plush puppy and a rolled blanket in the girl's arms; a small overnight bag on the rug.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain warm cream living room wall above the armchair"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "לאמא שהבת שלה\nישנה אצל סבתא\nבפעם הראשונה",
+       "body": "מה עושים, שעה אחרי שעה"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "label": "10:00, בבית",
+       "headline": "אורזות ביחד תיק לילה",
+       "body": "רוני בוחרת בעצמה מה נכנס:\nפיג׳מה, מברשת שיניים, הכלבלב, השמיכה.\nואם היא ישנה עם אור לילה,\nגם הוא נכנס **לתיק**.",
+       "scene": {
+        "action": "The girl and her mother pack pajamas, a plush puppy and a small night light into an overnight bag on the girl's bed.",
+        "setting": "The girl's Israeli bedroom at home in the morning: a low bed, an open overnight bag, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "label": "13:00, אחרי האוכל",
+       "headline": "לא נפרדים רעבות או עייפות",
+       "body": "את הפרידה עדיף לתזמן\nאחרי ארוחה ואחרי מנוחה,\nולא כשהיא רעבה או עייפה.\nככה יש לה יותר **כוח** לרגע הזה.",
+       "scene": {
+        "action": "The girl naps on her bed at home after lunch hugging her plush puppy, her mother quietly closing the curtain.",
+        "setting": "The girl's Israeli bedroom at home in the early afternoon: a low bed, a closed curtain, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "label": "16:00, אצל סבתא",
+       "headline": "שעה ביחד, לפני שיוצאים",
+       "body": "לא מניחים תיק ויוצאים מיד.\nמשחקים קצת שלושתכן בסלון,\nכשאת עוד שם.\nככה סבתא היא **חלק** מהיום,\nולא מי שנשארים איתה כשאמא הולכת.",
+       "scene": {
+        "action": "The girl, her mother and her grandmother play a board game together on the grandparents' rug, all three laughing.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "label": "17:00, בדלת",
+       "headline": "פרידה קצרה, ויוצאים",
+       "body": "חיבוק, נשיקה, משפט אחד:\n> ״רוני, אני חוזרת אחרי שתישני.״\nויוצאים. בלי לחזור לעוד חיבוק,\nגם אם היא **בוכה** קצת.",
+       "scene": {
+        "action": "The mother hugs the girl at the grandparents' front door, the grandmother's hand resting gently on the girl's back.",
+        "setting": "The entrance of the grandparents' Israeli apartment in the evening: a wooden front door, a coat rack, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "label": "18:00, אצל סבתא",
+       "headline": "מה סבתא אומרת אחרי",
+       "body": "אם רוני שואלת איפה את,\nסבתא עונה בפשטות ובחום:\n״אמא באה בבוקר. מותר להתגעגע.״\nואז מיד משחק שהיא אוהבת,\n**שיר**, או עוגייה ביחד.",
+       "scene": {
+        "action": "The grandmother sings and claps with the girl on the rug, the girl smiling again with her plush puppy on her lap.",
+        "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "label": "19:30, באמבטיה",
+       "headline": "אותו סדר, גם אצל סבתא",
+       "body": "אמבטיה, פיג׳מה, צחצוח, ספר.\nתשלחי לסבתא את הסדר של הערב,\nואם אפשר, את אותו ספר מהבית.\nכשהערב מוכר, **המיטה** פחות זרה.",
+       "scene": {
+        "action": "The grandmother wraps the girl in a big soft towel after her bath, both smiling at each other.",
+        "setting": "The grandparents' Israeli bathroom in the evening: a small bathtub, soft towels, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "beat",
+       "label": "20:00, במיטה",
+       "headline": "השמיכה, הכלבלב, אור קטן",
+       "body": "השמיכה מהבית.\nהכלבלב ליד הכרית.\nאור לילה קטן.\nואם היא קמה, סבתא מחזירה אותה\n**בשקט** למיטה.",
+       "scene": {
+        "action": "The girl lies in the guest bed under her own blanket with her plush puppy, a small night light glowing, her grandmother tucking her in.",
+        "setting": "The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "turn",
+       "headline": "ובבוקר, לחזור בזמן",
+       "body": "תחזרי כמו שהבטחת, בארוחת בוקר.\nככה בפעם הבאה היא כבר יודעת:\nאמא נפרדת, ואמא **חוזרת**.",
+       "scene": {
+        "action": "The mother arrives at the grandparents' breakfast table in the morning and the girl jumps up to hug her, the grandmother pouring tea.",
+        "setting": "The grandparents' Israeli kitchen in the morning: a small round table, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 10,
+       "role": "story_cta",
+       "headline": "תשמרי את הפוסט",
+       "body": "לפעם הבאה שהיא ישנה אצל סבא וסבתא",
+       "scene": {
+        "action": "The girl sleeps peacefully in the guest bed at her grandmother's home hugging her plush puppy, a small night light glowing.",
+        "setting": "The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "משאירה אותה לישון אצל סבתא בפעם הראשונה? הנה היום, שעה אחרי שעה.\nבבוקר אורזות ביחד, ובצהריים לא נפרדים כשהיא רעבה או עייפה.\nבדלת, פרידה קצרה ומשפט אחד: ״אני חוזרת אחרי שתישני״.\nובערב, אותו סדר ואותו ספר, גם אצל סבתא.\nתשמרי את הפוסט לפעם הבאה שהיא ישנה אצל סבא וסבתא",
+     "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא ישנה אצל סבא וסבתא",
+     "sources": [
+      {
+       "id": "src-khsep",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... Practice being apart from each other, and introduce new people and places slowly. If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back ... explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. ... have confidence that the caregiver can handle it. ... try to distract the child with an activity or toy, or with songs, games, or anything else that's fun. ... do answer the child's questions in a simple and straightforward way to reassure them. ... OK to miss them, but let's play with some toys!",
+       "supports": "Leaving after meals and rest, practising short separations and time with the relative while the parent is there, a loving firm goodbye, saying when you return in words a child understands, not coming back, returning when promised, trusting the caregiver, and what the caregiver does: distract with play and answer simply that it is OK to miss the parents."
+      },
+      {
+       "id": "src-aapsep",
+       "title": "How to Ease Your Child’s Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 5/11/2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. ... say goodbye quickly despite their antics or cries for you to stay. ... You’ll build trust and independence as your child becomes confident in her ability to be without you when you stick to your promise of return. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. Talk about your return from a business trip in terms of \"sleeps.\" ... Ship the children off to grandma’s home, schedule playdates, allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A special blanket or toy, a short goodbye without lingering, keeping the promise of return, saying when you come back in time the child understands (sleeps), and practising time at grandma's home, even for an hour."
+      },
+      {
+       "id": "src-khsleep",
+       "title": "Sleep and Your Preschooler",
+       "publisher": "Nemours KidsHealth (medically reviewed by Mary L. Gavin, MD)",
+       "url": "https://kidshealth.org/en/parents/sleep-preschool.html",
+       "accessed": "2026-12-01",
+       "quote": "Having a regular bedtime routine and a quiet, comfortable bedroom can help your child sleep well. A relaxing routine may include going to the bathroom, changing into pajamas, brushing teeth, and reading a book. ... Let your child choose a special toy or blanket to sleep with. Turn on a nightlight if your child is afraid of the dark. ... Having a nightlight and choosing a favorite stuffed animal and blanket to sleep with can help kids feel safe. ... If your child gets out of bed, calmly take them back to bed.",
+       "supports": "A regular bedtime routine with pajamas, teeth and a book, a special toy or blanket and a nightlight, and calmly taking the child back to bed."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 2,
+       "wording_he": "אורזות ביחד: פיג׳מה, הכלבלב, השמיכה, אור לילה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: let your child choose a special toy or blanket, and a nightlight can help kids feel safe; AAP: provide a special blanket or toy as you leave."
+      },
+      {
+       "slide": 3,
+       "wording_he": "לא נפרדים כשהיא רעבה או עייפה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep"
+       ],
+       "supports": "KidsHealth: try not to leave when your child is tired, hungry, or restless; schedule departures for after naps and mealtimes."
+      },
+      {
+       "slide": 4,
+       "wording_he": "זמן ביחד עם סבתא כשאת עוד שם",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep"
+       ],
+       "supports": "KidsHealth: if you leave your child with a relative, spend time together with that person while you're in the room."
+      },
+      {
+       "slide": 5,
+       "wording_he": "פרידה קצרה, אחרי שתישני, ויוצאים",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: a pleasant, loving and firm goodbye, explain when you'll return in concepts kids understand, and mean it when you leave; AAP: keep the goodbye short, talk about return in terms of sleeps."
+      },
+      {
+       "slide": 6,
+       "wording_he": "סבתא עונה בפשטות ומשחקת",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep"
+       ],
+       "supports": "KidsHealth, for the caregiver: answer the child's questions simply, it's OK to miss them, and distract with an activity, songs or games."
+      },
+      {
+       "slide": 7,
+       "wording_he": "אותו סדר ערב ואותו ספר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a regular bedtime routine may include pajamas, brushing teeth and reading a book."
+      },
+      {
+       "slide": 8,
+       "wording_he": "אור קטן, ולהחזיר בשקט למיטה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a nightlight and a favourite stuffed animal and blanket can help kids feel safe; if your child gets out of bed, calmly take them back to bed."
+      },
+      {
+       "slide": 9,
+       "wording_he": "לחזור כמו שהבטחת",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsep",
+        "src-aapsep"
+       ],
+       "supports": "KidsHealth: make sure that you return when you have promised to; AAP: confidence grows when you stick to your promise of return."
+      },
+      {
+       "slide": 10,
+       "wording_he": "ספר מוכר בשגרת השינה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-khsleep"
+       ],
+       "supports": "KidsHealth: a relaxing bedtime routine may include reading a book. No promise of a result."
+      },
+      {
+       "slide": 10,
+       "wording_he": "סיפור אישי שבו הילדה היא הגיבורה",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview."
+      }
+     ],
+     "conversion_rationale": "פונה ישר לאמא שעומדת לפני הלילה הזה, ונותנת לה את היום כולו לפי השעון. נשמר לבוקר של אותו יום.",
+     "expert_frame": {
+      "type": "evidence_based_take"
+     },
+     "post_text": {
+      "caption": "משאירה אותה לישון אצל סבתא בפעם הראשונה? הנה היום, שעה אחרי שעה. 🌙\nבבוקר אורזות ביחד, ובצהריים לא נפרדים כשהיא רעבה או עייפה.\nבדלת, פרידה קצרה ומשפט אחד: ״אני חוזרת אחרי שתישני״.\nובערב, אותו סדר ואותו ספר, גם אצל סבתא.\nתשמרי את הפוסט לפעם הבאה שהיא ישנה אצל סבא וסבתא 🔖",
+      "fb_text": "אורזות ביחד תיק לילה 🌙\nרוני בוחרת בעצמה מה נכנס:\nפיג׳מה, מברשת שיניים, הכלבלב, השמיכה.\nואם היא ישנה עם אור לילה,\nגם הוא נכנס לתיק.\n\nלא נפרדים רעבות או עייפות\nאת הפרידה עדיף לתזמן\nאחרי ארוחה ואחרי מנוחה,\nולא כשהיא רעבה או עייפה.\nככה יש לה יותר כוח לרגע הזה.\n\nשעה ביחד, לפני שיוצאים\nלא מניחים תיק ויוצאים מיד.\nמשחקים קצת שלושתכן בסלון,\nכשאת עוד שם.\nככה סבתא היא חלק מהיום,\nולא מי שנשארים איתה כשאמא הולכת.\n\nפרידה קצרה, ויוצאים\nחיבוק, נשיקה, משפט אחד:\n״רוני, אני חוזרת אחרי שתישני.״\nויוצאים. בלי לחזור לעוד חיבוק,\nגם אם היא בוכה קצת.\n\nמה סבתא אומרת אחרי\nאם רוני שואלת איפה את,\nסבתא עונה בפשטות ובחום:\n״אמא באה בבוקר. מותר להתגעגע.״\nואז מיד משחק שהיא אוהבת,\nשיר, או עוגייה ביחד.\n\nאותו סדר, גם אצל סבתא\nאמבטיה, פיג׳מה, צחצוח, ספר.\nתשלחי לסבתא את הסדר של הערב,\nואם אפשר, את אותו ספר מהבית.\nכשהערב מוכר, המיטה פחות זרה.\n\nהשמיכה, הכלבלב, אור קטן\nהשמיכה מהבית.\nהכלבלב ליד הכרית.\nאור לילה קטן.\nואם היא קמה, סבתא מחזירה אותה\nבשקט למיטה.\n\nובבוקר, לחזור בזמן\nתחזרי כמו שהבטחת, בארוחת בוקר.\nככה בפעם הבאה היא כבר יודעת:\nאמא נפרדת, ואמא חוזרת.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא ישנה אצל סבא וסבתא 🔖"
+     }
+    }
+   ]
+  }
+ ]
+}

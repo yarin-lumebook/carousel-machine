@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-27",
+  "topic": {
+    "id": "first-loose-tooth",
+    "title_he": "השן הראשונה שמתנדנדת",
+    "reason": "ראשון 27 / 12 / 2026 בסדרת דצמבר (דבר חדש בחיים של הילד). אין לו חיבור ללוח השנה ולא צריך. השן הראשונה זזה בדרך כלל סביב גיל 6 (Sheffield Children's NHS, נקרא היום), והמקורות לשאר הצעדים נקראו היום: איגוד רופאי השיניים האמריקאי (ADA), Delta Dental ו KidsHealth."
+  },
+  "direction": "expert",
+  "option_id": "expert-2",
+  "source_pack": "/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/2026-12-27/pack.json",
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין. שלוש אופציות בקול הילד לאמא או להורים, ושתיים מידעיות עם מקור לכל צעד."
+  },
+  "product_facts": [
+    {
+      "id": "site-star",
+      "fact": "The child's name is in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-preview",
+      "fact": "Parents upload a photo and see a free preview before paying",
+      "quote": "2. מעלים תמונה.\n3. רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "option": {
+    "id": "expert-2",
+    "title": "תפסיקי למשוך לו את השן שמתנדנדת: 3 דברים שעובדים יותר טוב",
+    "angle": "במקום למשוך את השן של ילד בן 6: שלושה דברים שעובדים יותר טוב: לנדנד ולתת לה ליפול לבד, להכין אותו לטיפת דם עם מים ומגבת קרה, ולדעת מתי לבדוק אצל רופא השיניים. ואחרי: לשמוח, לצחצח, ולא לדאוג אם נבלעה.",
+    "target_parent": "אמהות לבן 5 עד 7 שחושבות לעזור לשן לצאת.",
+    "awareness_stage": "solution_aware",
+    "hook_family": "reframe",
+    "expert_frame": {
+      "type": "evidence_based_take"
+    },
+    "hook": {
+      "formula": "stop-one-thing",
+      "gap": "Pulling a wobbly tooth can lead to infection: why let it fall on its own, and which three things work better?",
+      "payoff_slide": 3,
+      "score": {
+        "specific": 2,
+        "feeling": 2,
+        "honest_gap": 2,
+        "short_spoken": 2,
+        "filters": 2,
+        "not_an_ad": 2
+      },
+      "slate_id": "e2",
+      "mechanism": "reframe",
+      "slide2_move": "first_answer"
+    },
+    "structure": "short_list",
+    "child_gender": "boy",
+    "addressee": "mom",
+    "child_name": "",
+    "character_anchor": {
+      "child": "A 6-year-old Israeli boy with messy dark blond hair, fair skin, big blue eyes and a very wobbly upper front tooth; about 117 cm tall.",
+      "parent": "His mother, late thirties, fair skin, long straight red hair.",
+      "wardrobe": "Boy: green long sleeve shirt with no print and black joggers. Mother: navy sweater."
+    },
+    "image": {
+      "beat": "mom wants to pull the wobbly tooth",
+      "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes and an open-mouthed shocked gasp, both hands covering his chin; his mother is small and soft in the background.",
+      "setting": "The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Soft daylight from a window on the right, the plain wall evenly lit.",
+      "wardrobe_objects": "None besides the clothes.",
+      "text_zone": {
+        "edge": "top",
+        "percent": 45,
+        "surface": "plain pale wall above the sofa"
+      }
+    },
+    "slides": [
+      {
+        "number": 1,
+        "role": "hook",
+        "headline": "תפסיקי למשוך לו\nאת השן שמתנדנדת\nיש סיכון לזיהום",
+        "body": "3 דברים שעובדים יותר טוב"
+      },
+      {
+        "number": 2,
+        "role": "beat",
+        "headline": "בן 6, והשן הראשונה שלו\nמתחילה לזוז",
+        "body": "בא לך לגמור עם זה מהר, נכון?\nחוט, משיכה קטנה, וזהו.\nאבל הכי טוב שהשן תיפול לבד,\nכשהשן הקבועה מתחת דוחפת אותה.\nהנה מה שכן **עוזר**.",
+        "scene": {
+          "action": "The mother holds a piece of dental floss with a hopeful grin while the boy leans away on the sofa.",
+          "setting": "The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 3,
+        "role": "beat",
+        "label": "1: לנדנד, לא למשוך",
+        "headline": "לתת לשן ליפול לבד",
+        "body": "מותר לו לנדנד אותה עם הלשון.\nמשיכה יכולה לגרום לזיהום.\nזה יכול לקחת עד כמה שבועות,\nוזה בסדר גמור.",
+        "scene": {
+          "action": "The boy wiggles his tooth with his tongue while drawing at the kitchen table, his mother beside him.",
+          "setting": "The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 4,
+        "role": "beat",
+        "label": "2: להכין אותו לטיפת דם",
+        "headline": "להגיד לו את האמת מראש",
+        "body": "אולי דגדוג, אולי טיפה דם,\nוזה נגמר מהר.\nוכשהיא נופלת: מים לשטוף את הפה,\nומגבת קרה על המקום, בעדינות.\n> ״זה נגמר עוד רגע, אני פה״",
+        "scene": {
+          "action": "The boy rinses at the sink while his mother holds a small folded washcloth ready beside him.",
+          "setting": "The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 5,
+        "role": "beat",
+        "label": "3: לדעת מתי לבדוק",
+        "headline": "מתי הולכים לרופא השיניים?",
+        "body": "חניכיים אדומות או נפוחות מסביב.\nשן שנפלה אחרי מכה או נפילה.\nשן מאחור שזזה לפני הקדמיות.\nדם או כאב שלא נעצרים אחרי בערך שעה.",
+        "scene": {
+          "action": "The boy and his mother sit calmly in a bright dental clinic waiting area, the boy holding a toy car.",
+          "setting": "A bright Israeli dental clinic waiting area: a few chairs, a plant, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 6,
+        "role": "beat",
+        "label": "ואחרי שהיא נופלת",
+        "headline": "לשמוח איתו בגדול",
+        "body": "השן הראשונה היא רגע מרגש,\nגם לו וגם לך.\nתגידי לו שזה חלק מלגדול.\nוהוא ממשיך לצחצח כרגיל,\nפעמיים ביום, שתי דקות.",
+        "scene": {
+          "action": "The boy grins with a gap in his smile while his mother cheers and hugs him on the sofa.",
+          "setting": "The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 7,
+        "role": "beat",
+        "label": "ואם הוא בלע אותה",
+        "headline": "שן שנבלעה זה לא נורא",
+        "body": "השן פשוט עוברת בגוף.\nוהשן הקבועה תתחיל להופיע\nתוך כמה שבועות,\nותגדל עד הסוף רק בעוד כמה חודשים.",
+        "scene": {
+          "action": "At the dinner table the boy looks surprised with his hand on his tummy while his mother smiles and pats his shoulder.",
+          "setting": "The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 8,
+        "role": "turn",
+        "headline": "פחות למשוך, יותר להכין",
+        "body": "הוא לא צריך שמישהו יוציא לו את השן.\nהוא צריך לדעת מה הולך לקרות,\nושאת **לידו** כשזה קורה.",
+        "scene": {
+          "action": "The boy sits next to his mother on the sofa, both smiling, the boy touching his wobbly tooth calmly.",
+          "setting": "The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 9,
+        "role": "story_cta",
+        "headline": "תשמרי את הפוסט",
+        "body": "לפעם הבאה שיש לו שן מתנדנדת",
+        "scene": {
+          "action": "The boy sleeps in his bed with a little box on the nightstand, his mother at the door in warm lamp light.",
+          "setting": "The child's Israeli bedroom at night: a low bed with a striped blanket, a soft warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      }
+    ],
+    "caption": "משיכה של שן שמתנדנדת יכולה לגרום לזיהום.\nיש 3 דברים שעובדים יותר טוב.\nלנדנד כן, למשוך לא, ולתת לה ליפול לבד.\nלהגיד לו מראש שאולי תהיה טיפה דם, ושזה נגמר מהר.\nולדעת מתי הולכים לרופא השיניים.\nתשמרי את הפוסט לפעם הבאה שיש לו שן מתנדנדת",
+    "cta": "תשמרי את הפוסט\nלפעם הבאה שיש לו שן מתנדנדת",
+    "sources": [
+      {
+        "id": "src-ada",
+        "title": "Baby Teeth",
+        "publisher": "MouthHealthy, American Dental Association (ADA)",
+        "url": "https://www.mouthhealthy.org/all-topics-a-z/baby-teeth",
+        "accessed": "2026-12-01",
+        "quote": "Losing a tooth is an exciting milestone for your child, and for you too! ... If your child feels worried, reassure them that losing baby teeth is a natural part of growing up. ... Just like adults, kids should brush twice daily for at least two minutes each time, using a pea-sized amount of fluoride toothpaste.",
+        "supports": "Losing a tooth is an exciting milestone; reassure a worried child that it is a natural part of growing up; brush twice a day for two minutes with a pea sized amount of fluoride toothpaste."
+      },
+      {
+        "id": "src-delta",
+        "title": "What to do when your child has a loose baby tooth",
+        "publisher": "Delta Dental of California, Healthy Living Hub (last updated 3 Feb 2022)",
+        "url": "https://www1.deltadentalins.com/wellness/kids/articles/loose-baby-tooth.html",
+        "accessed": "2026-12-01",
+        "quote": "Typically, the first teeth to fall out are the ones that came in first, so the lower front teeth and then the upper front teeth will become loose first. A baby tooth usually doesn’t loosen until the permanent tooth under it has started to push the baby tooth out of the socket. After it starts to loosen, the tooth can take up to a few weeks to fall out. As long as you don’t see any redness or swelling around the gums of the tooth, it’s best to let the tooth fall out on its own. ... If your child has a tooth that becomes loose “out of order” (a back tooth loosening before any front teeth have come out), or it seems too early for your child to be losing a tooth, play it safe by taking your child to the dentist. A quick exam can determine whether there’s any reason to worry. ... The best thing to do with a loose tooth is to let nature take its course and wait for it to fall out on its own. It can be wiggled (we all did it as kids, remember?), but generally, it shouldn’t be pulled out because this can lead to infection. Let your child know that when the tooth comes out, there might be a little tingling and some bleeding (this will vary from child to child). Reassure your child that everything is OK and any pain or blood should cease quickly. Make sure your child rinses with water. If your child complains of pain, moisten a washcloth with cold water and gently apply pressure to the area where the tooth fell out. This will also help stop the bleeding. ... If the pain and bleeding don’t stop after about an hour, talk to your child’s dentist. My child swallowed a loose tooth. Will that make her sick? Nope. A loose tooth will pass through the body like everything else. ... Permanent teeth should start showing within a few weeks, but they won’t fully grow in for a few more months.",
+        "supports": "Front teeth loosen first; the permanent tooth pushes the baby tooth; it can take a few weeks; let it fall out on its own unless the gums are red or swollen; a back tooth first or a very early loose tooth gets a dentist check; wiggling is fine, pulling can lead to infection; tell the child about a little tingling and bleeding that stops quickly; rinse with water and press a cold wet washcloth gently; call the dentist if pain and bleeding last about an hour; a swallowed tooth passes; the new tooth shows within weeks and grows in over months."
+      },
+      {
+        "id": "src-kh-teeth",
+        "title": "Keeping Your Child's Teeth Healthy",
+        "publisher": "Nemours KidsHealth (medically reviewed by Amy W. Anzilotti, MD)",
+        "url": "https://kidshealth.org/en/parents/healthy.html",
+        "accessed": "2026-12-01",
+        "quote": "Call your doctor or dentist if your child has tooth or gum pain, a broken tooth, dark or light spots on their teeth, or if a tooth falls out from a fall or injury.",
+        "supports": "Call the dentist for tooth or gum pain or a tooth that comes out after a fall or injury."
+      },
+      {
+        "id": "src-aap-books",
+        "title": "Recommended Reading: Books to Teach Kids About Feelings & Resilience",
+        "publisher": "HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025)",
+        "url": "https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx",
+        "accessed": "2026-12-01",
+        "quote": "As children grow, they face new experiences, relationships with peers and expectations from adults. ... Reading books together about common feelings can help children recognize their own emotions. ... As children get older, books can also help start conversations about how to handle big emotions.",
+        "supports": "Reading books together around a new experience helps children name their feelings and start a conversation; the base for suggesting a story at the end. No promise of a result."
+      }
+    ],
+    "claims": [
+      {
+        "slide": 1,
+        "wording_he": "משיכה של שן שמתנדנדת: יש סיכון לזיהום",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-delta"
+        ],
+        "supports": "Delta Dental: a loose tooth can be wiggled, but generally it shouldn't be pulled out because this can lead to infection."
+      },
+      {
+        "slide": 2,
+        "wording_he": "השן יוצאת הכי טוב לבד, השן הקבועה דוחפת",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-delta"
+        ],
+        "supports": "Delta Dental: the best thing is to let it fall out on its own; the permanent tooth pushes the baby tooth out."
+      },
+      {
+        "slide": 3,
+        "wording_he": "לנדנד כן, משיכה יכולה לגרום לזיהום, כמה שבועות",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-delta"
+        ],
+        "supports": "Delta Dental: it can be wiggled but shouldn't be pulled out because this can lead to infection; it can take up to a few weeks."
+      },
+      {
+        "slide": 4,
+        "wording_he": "דגדוג וטיפה דם, מים ומגבת קרה בעדינות",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-delta"
+        ],
+        "supports": "Delta Dental: let your child know about a little tingling and some bleeding that stops quickly; rinse with water; a cold wet washcloth with gentle pressure."
+      },
+      {
+        "slide": 5,
+        "wording_he": "חניכיים אדומות, שן שנפלה אחרי מכה, שן מאחור לפני הקדמיות, דם או כאב אחרי שעה: לרופא השיניים",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-delta",
+          "src-kh-teeth"
+        ],
+        "supports": "Delta Dental: let it fall out on its own as long as there is no redness or swelling; a back tooth loose out of order gets a dentist check; if the pain and bleeding don't stop after about an hour, talk to the dentist. KidsHealth: call for tooth or gum pain, or if a tooth falls out from a fall or injury."
+      },
+      {
+        "slide": 6,
+        "wording_he": "רגע מרגש לו ולך, חלק מלגדול, והוא ממשיך לצחצח פעמיים ביום שתי דקות",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-ada"
+        ],
+        "supports": "ADA: an exciting milestone for your child and for you; a natural part of growing up; brush twice daily for at least two minutes."
+      },
+      {
+        "slide": 7,
+        "wording_he": "שן שנבלעה עוברת, שן קבועה תוך שבועות וחודשים",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-delta"
+        ],
+        "supports": "Delta Dental: a swallowed tooth passes through the body; permanent teeth start showing within a few weeks and fully grow in over a few months."
+      },
+      {
+        "slide": 9,
+        "wording_he": "לקרוא יחד ספרים על רגעים חדשים ועל רגשות",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap-books"
+        ],
+        "supports": "AAP and Reach Out and Read: as children face new experiences, reading books together helps them recognise feelings and start conversations; the save slide carries the brand under the button, which rests on this and the product facts."
+      },
+      {
+        "slide": 9,
+        "wording_he": "סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה)",
+        "kind": "product_fact",
+        "source_ids": [
+          "site-star",
+          "site-preview"
+        ],
+        "supports": "Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview."
+      }
+    ],
+    "conversion_rationale": "הכריכה אומרת בפשטות על איזו שן מדובר, מה לא לעשות ולמה (זיהום), ומה מקבלים: שלושה דברים, כל אחד בשקופית משלו.",
+    "post_text": {
+      "caption": "משיכה של שן שמתנדנדת יכולה לגרום לזיהום. 🦷\nיש 3 דברים שעובדים יותר טוב.\nלנדנד כן, למשוך לא, ולתת לה ליפול לבד.\nלהגיד לו מראש שאולי תהיה טיפה דם, ושזה נגמר מהר.\nולדעת מתי הולכים לרופא השיניים.\nתשמרי את הפוסט לפעם הבאה שיש לו שן מתנדנדת 🔖",
+      "fb_text": "בן 6, והשן הראשונה שלו\nמתחילה לזוז 🦷\nבא לך לגמור עם זה מהר, נכון?\nחוט, משיכה קטנה, וזהו.\nאבל הכי טוב שהשן תיפול לבד,\nכשהשן הקבועה מתחת דוחפת אותה.\nהנה מה שכן עוזר.\n\nלתת לשן ליפול לבד\nמותר לו לנדנד אותה עם הלשון.\nמשיכה יכולה לגרום לזיהום.\nזה יכול לקחת עד כמה שבועות,\nוזה בסדר גמור.\n\nלהגיד לו את האמת מראש\nאולי דגדוג, אולי טיפה דם,\nוזה נגמר מהר.\nוכשהיא נופלת: מים לשטוף את הפה,\nומגבת קרה על המקום, בעדינות.\n״זה נגמר עוד רגע, אני פה״\n\nמתי הולכים לרופא השיניים?\nחניכיים אדומות או נפוחות מסביב.\nשן שנפלה אחרי מכה או נפילה.\nשן מאחור שזזה לפני הקדמיות.\nדם או כאב שלא נעצרים אחרי בערך שעה.\n\nלשמוח איתו בגדול\nהשן הראשונה היא רגע מרגש,\nגם לו וגם לך.\nתגידי לו שזה חלק מלגדול.\nוהוא ממשיך לצחצח כרגיל,\nפעמיים ביום, שתי דקות.\n\nשן שנבלעה זה לא נורא\nהשן פשוט עוברת בגוף.\nוהשן הקבועה תתחיל להופיע\nתוך כמה שבועות,\nותגדל עד הסוף רק בעוד כמה חודשים.\n\nפחות למשוך, יותר להכין\nהוא לא צריך שמישהו יוציא לו את השן.\nהוא צריך לדעת מה הולך לקרות,\nושאת לידו כשזה קורה.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לו שן מתנדנדת 🔖"
+    },
+    "brand_on_cta": true
+  },
+  "copy_style": "story",
+  "frozen_at": "2026-12-03T00:41:19+02:00"
+}

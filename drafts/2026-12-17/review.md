@@ -1,1132 +1,1011 @@
-# קרוסלות לבוקר 2026-12-17 · מתחילים להיפרד מהטיטול · בוקר לחוץ לפני בית הספר
+# קרוסלות לבוקר 2026-12-17 · ערב ראשון עם בייביסיטר
 
 <div dir="rtl" lang="he" style="direction:rtl;text-align:right">
 
-**למה הנושא הזה:** הנושא נקבע בתוכנית השבועית של האצווה (חריץ 6 מתוך 12) ולכן נבחר בלי קשר לתאריך. יש בו חומר מעשי ברור מארבעה עמודים שקראתי היום (האקדמיה האמריקאית לרפואת ילדים ו KidsHealth של Nemours): לא מכריחים לשבת, מראים ומסבירים, סיר שהרגליים מגיעות בו לרצפה, זמן קבוע של כמה דקות, ומילה מדויקת במקום פרסים. בקטלוג יש ספר על פרידה מטיטולים לגילאי 2 עד 4 (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה. / הנושא נקבע בתוכנית השבועית של האצווה (חריץ 6 מתוך 12) ולכן נבחר בלי קשר לתאריך. יש בו חומר מעשי ברור משלושה עמודים שקראתי היום (Understood, KidsHealth של Nemours על שינה ועל חזרה לבית הספר): להכין הכל בערב, שעון שרואים, שיר במקום צלצול, אותו סדר, שינה בזמן ומשחק קטן אם נשאר זמן. בקטלוג יש ספר למעבר מהגן לכיתה א׳ לגילאי 5 עד 7 (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה.
+**למה הנושא הזה:** חודש דצמבר מוקדש לדבר חדש בחיים של הילד, יום חמישי 17 / 12 / 2026 בתוכנית. ערב ראשון עם בייביסיטר הוא רגע מוכר להורים לילדים קטנים, ויש עליו הנחיות ברורות מבית החולים נמורס (KidsHealth) ומהאקדמיה האמריקאית לרפואת ילדים (HealthyChildren), קראתי היום. אין צורך בחיבור לאירוע RTM ביום הזה.
 
-**סטטוס קול:** קול מכויל. קול מכויל: 40 דוגמאות מאושרות מתוך העריכות של ירין. הכתיבה לפי העריכות האחרונות: משפט קצר במירכאות, גוף קצר, והילד מבקש מההורים ישירות.
+**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין בעמוד הסקירה: שורות קצרות ומדוברות, משפט להגיד במירכאות, ופעולה אחת ברורה בכל שקופית.
 
 בוחרים אפשרות ואומרים לקלוד למשל `produce kid-2`. אין יצירת תמונות בתשלום לפני בחירה ואישור.
 
-## הילד מספר להורים
+## הילד מספר לאמא
 
-### kid-1 · ״תשב כבר״ אני שומע כל יום, ויש משפט שעוזר לי
+### kid-1 · אמא, אני נשארת עם בייביסיטר חדשה שאני לא מכירה
 
-- **על מי:** רון (בן), לשני ההורים
-- **זווית:** רון, בן שנתיים וחצי, מראה להורים דקה אחת מול הסיר: ״תשב כבר״ מרגיש לו כמו מירוץ, והמשפט שעוזר הוא ״הסיר מחכה לך, מתי שתרצה״. אחרי הדקה: ללחוץ על ההדחה בעצמו ושמישהו יגיד בדיוק על מה גאים בו.
-- **למי:** הורים לילד בן 2 עד 3 שהתחילו להציע לו את הסיר ומרגישים שהוא נתקע או בורח.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** sentence-we-all-say
-- **מילת קוד:** טיטול
-- **למה זה עשוי להמיר:** הדקה האחת מאטה רגע שכל הורה מכיר, ובמקום רשימה היא נותנת משפט אחד לומר. הכריכה לא מבטיחה מספר, רק משפט, והמשפט מגיע בשקופית 6.
-
-- **מבנה:** דקה אחת · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**״תשב כבר״**  
-**אני שומע כל יום**  
-**ויש משפט שעוזר לי**  
-אמא ואבא, זו הדקה שלי על הסיר  
-
-#### שקופית 2 · סיפור · לפני הדקה
-
-**הסיר כבר שלושה ימים בבית**  
-אני מסתובב סביבו, מסתכל ובורח.  
-אתם מחכים שאשב עליו.  
-
-אז הנה **דקה** אחת שלי,  
-מהצד שאתם לא רואים.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy circles around a small potty chair on the floor, looking at it and then running away, while his parents wait nearby with patient smiles. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · הדקה מתחילה
-
-**אתם אומרים ״תשב כבר״**  
-אני עומד מול הסיר.  
-הרגליים שלי נשארות במקום, ואני לא זז.  
-
-בתוך ״כבר״ יש משהו  
-שמרגיש לי כמו **מירוץ**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands still in front of the small potty chair with his arms at his sides and wide uncertain eyes, his father a step behind him, waiting patiently. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · עשר שניות
-
-**אני מסתכל על הסיר**  
-הסיר קטן, אבל נראה לי גדול.  
-אני חושב מה יקרה אם אשב.  
-ואני לא יודע להסביר לכם את זה.  
-אני רק מזיז רגל **צעד אחד**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* Close on the boy looking down at the small potty chair, one foot lifted a little as if to step closer, his plush giraffe under his arm. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · עשרים שניות
-
-**אתם רואים ילד שלא יושב**  
-*מה אתם רואים:*  
-אני עומד ולא זז.  
-*מה קורה לי בפנים:*  
-אני רוצה, וגם פוחד.  
-
-אם תדחפו, אני **אברח**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands frozen with his plush giraffe pressed to his chest while his mother crouches a few steps away, relaxed, giving him space. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · שלושים שניות
-
-**המשפט שמשנה לי את הדקה**  
-אני צריך לשמוע משהו אחר.  
-▪ ״רון, הסיר מחכה לך, מתי שתרצה.״  
-ואז אני מרגיש שזה **שלי**,  
-ושאני מחליט.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother crouches to the boy's eye level and speaks gently to him, and he listens with his head tilted and a small curious look. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ארבעים שניות
-
-**אני מתיישב ולא קורה כלום**  
-אני יושב רגע, והכל שקט.  
-לא קורה כלום, וזה בסדר.  
-אל תשאלו אותי כל כמה שניות אם יצא.  
-
-כמה דקות אני יושב,  
-ואז אני **קם** כשבא לי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits on the small potty chair fully dressed in his long T-shirt with his plush giraffe on his lap, looking calm, while his parents sit on the floor beside him reading a picture book quietly. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · בערב
-
-**מה שיעזור לי אחרי**  
-*מה יעזור לי:*  
-שתגידו ״אני גאה שישבת לבד״.  
-ושאלחץ על ההדחה בעצמי,  
-כי אז זה **שלי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy proudly presses the big flush button on a wall toilet in a bright bathroom while his father holds a small step stool steady beside him and smiles. A bright Israeli family bathroom in the morning: pale cream tiles, a low sink, a small step stool, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**אני לומד, אני לא מתנגד**  
-אני לא מתנגד, אני לומד.  
-כשאתם מחכים בשקט, יותר קל לי להגיע.  
-
-זה קורה בקצב שלי,  
-צעד אחרי צעד,  
-ועם משפט **אחד** נכון.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands between his parents in the hallway holding both their hands, smiling shyly, his plush giraffe tucked under his arm. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הגמילה מהטיטול**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "טיטול"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The family sits together on the sofa in the evening, the boy relaxed between his parents hugging his plush giraffe, a warm lamp glowing softly. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, a warm lamp. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** ״תשב כבר״ אני שומע כל יום ויש משפט שעוזר לי ← הסיר כבר שלושה ימים בבית ← אתם אומרים ״תשב כבר״ ← אני מסתכל על הסיר ← אתם רואים ילד שלא יושב ← המשפט שמשנה לי את הדקה ← אני מתיישב ולא קורה כלום ← מה שיעזור לי אחרי ← אני לומד, אני לא מתנגד ← אפשר גם לעזור להם עם הגמילה מהטיטול בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, ״תשב כבר״ אני שומע כל יום. ויש משפט שעוזר לי.  
-תגידו ״הסיר מחכה לך, מתי שתרצה״, ותנו לי להחליט.  
-שבו לידי כמה דקות, ותנו לי לקום כשבא לי.  
-ותגידו לי בדיוק על מה אתם גאים, ותנו לי ללחוץ על ההדחה.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הגמילה מהטיטול בעזרת ספר מותאם אישית.  
-תכתבו "טיטול" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הגמילה מהטיטול בעזרת ספר מותאם אישית.
-תכתבו "טיטול" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Potty Training](https://kidshealth.org/en/parents/toilet-teaching.html) · Nemours KidsHealth (reviewed March 2019): No forcing, a few minutes a couple of times a day, sitting after meals and after waking dry, clothes that are easy to take off, the same words and routine for every caregiver, and support instead of disappointment after an accident.
-- [The Right Age to Potty Train](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx) · HealthyChildren.org, American Academy of Pediatrics: Readiness signs, role model, a potty chair where the feet reach the floor, a morning routine, hand washing, specific praise instead of treats, and no power struggle. An AAP page (Adapted from Toilet Training, AAP 2022), applied to Israeli families as general child health advice.
-- [Potty Training: 12 Tips to Keep the Process Positive](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Praise-and-Reward-Your-Childs-Success.aspx) · HealthyChildren.org, American Academy of Pediatrics: Invite the child to take over, avoid power struggles, let the child flush, and be specific about why you are proud. An AAP page (updated 11/6/2023).
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-
-**טענות**
-
-- שקופית 2 · הסיר בבית, ולא מכריחים לשבת · sourced_fact · KidsHealth: don't make your child sit on the toilet against their will; AAP: children succeed in their own time. The child's own description of the moment is imagined, no claim about children in general.
-- שקופית 5 · אם תדחפו, אני אברח · sourced_fact · AAP: avoid a power struggle, power struggles and begging keep children from managing their own toileting; KidsHealth: don't make your child sit on the toilet against their will.
-- שקופית 6 · הסיר מחכה לך, מתי שתרצה · sourced_fact · AAP: invite your child to take over their toileting, parents in charge leave less room for the child to take charge; avoid begging and pleading.
-- שקופית 7 · יושב כמה דקות וקם כשבא לי · sourced_fact · KidsHealth: only put your child on the potty for a few minutes a couple of times a day, and let your child get up if he or she wants to.
-- שקופית 8 · אני גאה שישבת לבד, ללחוץ על ההדחה בעצמי · sourced_fact · AAP: be specific about why you are proud; to give children a feeling of control, let them flush the toilet.
-- שקופית 9 · בקצב שלי, צעד אחרי צעד · lumebook_wording · Our recap of slides 3 to 8 in the child's imagined voice; no new fact and no promise of a result.
-- שקופית 10 · סיפורים על רגשות יכולים לעזור · sourced_fact · Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-2 · אמא, 4 דברים שאני צריכה ממך לפני הסיר הראשון
-
-- **על מי:** ליה (בת), לאמא
-- **זווית:** ליה, בת 3, מבקשת מאמא ארבעה דברים לפני הסיר הראשון: לראות איך אמא עושה, סיר שהרגליים מגיעות בו לרצפה, זמן קבוע של כמה דקות, ומילה מדויקת במקום ״יופי״. ואם יש פספוס, ננקה ביחד.
-- **למי:** אמהות לילדה בת 2 עד 3 שמתחילות להיפרד מהטיטול ורוצות לדעת מה בדיוק לעשות מחר בבוקר.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-numbered-ask
-- **מילת קוד:** טיטול
-- **למה זה עשוי להמיר:** הרשימה הקצרה היחידה בחבילה: ארבע נקודות, כל אחת בצורה אחרת (כרטיס עם משפט, מה את רואה ומה קורה לי בפנים, שאלה בכותרת, שורות קצרות), והמספר על הכריכה זהה למספר הנקודות.
-
-- **מבנה:** רשימה קצרה · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא, 4 דברים**  
-**שאני צריכה ממך**  
-**לפני הסיר הראשון**  
-קטנים, ואפשר להתחיל מחר  
-
-#### שקופית 2 · סיפור
-
-**אני כבר מתחילה, אמא**  
-יש לי תחתונים של גדולה בארון,  
-ואני מסתכלת עליהם וחולמת.  
-אבל הטיטול עוד שם,  
-ואני צריכה **עזרה** קטנה ממך.  
-הנה ארבעה דברים.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the rug in the living room hugging her plush bunny and looks up at her mother with a hopeful smile, a small potty chair beside the sofa. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, a warm lamp. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 1: לראות אותך
-
-**תראי לי איך את עושה**  
-אני לומדת מהעיניים.  
-אם את מראה לי ומסבירה,  
-אני מבינה מה עושים שם.  
-▪ ״ליה, ככה אני עושה, תסתכלי.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother stands at an open bathroom doorway and gestures calmly toward the bathroom as if explaining, while the girl watches from the hallway with curious eyes. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 2: סיר שמתאים לי
-
-**סיר שהרגליים שלי מגיעות**  
-*מה את רואה:*  
-אני מתנדנדת על המושב הגדול.  
-*מה קורה לי בפנים:*  
-הרגליים באוויר, ואני מפחדת ליפול.  
-תני לי סיר קטן, או שרפרף,  
-שהרגליים שלי יגיעו **לרצפה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits fully dressed on the edge of a small potty chair with both feet flat on the floor, smiling, while her mother kneels beside her holding a small wooden step stool. A bright Israeli family bathroom in the morning: pale cream tiles, a low sink, a small step stool, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 3: זמן קבוע
-
-**מתי אנחנו יושבות על הסיר?**  
-אחרי שאני קמה יבשה.  
-ואחרי הארוחה, כמה דקות.  
-לא יותר, ותני לי לקום כשבא לי.  
-אני לא רוצה לשבת **בכוח**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and her mother sit side by side on the hallway floor with a small picture book open between them, the potty chair nearby, relaxed and unhurried. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 4: מילה מדויקת
-
-**תגידי לי על מה את גאה**  
-ישבתי לבד.  
-שטפתי ידיים.  
-לחצתי על ההדחה.  
-
-תגידי לי **בדיוק** מה עשיתי טוב,  
-ולא סתם ״יופי״.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl washes her hands at a low sink standing on a small step stool while her mother beams at her from the side, soap bubbles on the girl's fingers. A bright Israeli family bathroom in the morning: pale cream tiles, a low sink, a small step stool, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור
-
-**ואם נרטבתי, אמא?**  
-אל תכעסי, ואל תעשי פרצוף.  
-תגידי לי ״זה היה פספוס״.  
-ואז ננקה ביחד, אני ואת.  
-
-זה לא סוף הדרך.  
-זה רק **עוד צעד**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother and the girl wipe a small spot on the hallway floor together with a cloth, the mother smiling gently and the girl helping with a serious little face. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · פנייה להורים
-
-**ארבעה דברים, ואני מתחילה**  
-לראות איך את עושה, סיר שמתאים לי,  
-שעה קבועה, ומילה מדויקת.  
-זה מה שאני צריכה.  
-ואני **מבטיחה** לנסות.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl stands in front of her mother in the living room with her plush bunny under one arm, nodding bravely, her mother smiling down at her. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, a warm lamp. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הגמילה מהטיטול**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "טיטול"  
-ואשלח לך קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl cuddles on the sofa in her mother's arms in the evening, hugging her plush bunny, a warm lamp glowing softly nearby. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, a warm lamp. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא, 4 דברים שאני צריכה ממך לפני הסיר הראשון ← אני כבר מתחילה, אמא ← תראי לי איך את עושה ← סיר שהרגליים שלי מגיעות ← מתי אנחנו יושבות על הסיר? ← תגידי לי על מה את גאה ← ואם נרטבתי, אמא? ← ארבעה דברים, ואני מתחילה ← אפשר גם לעזור להם עם הגמילה מהטיטול בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא, יש ארבעה דברים שאני צריכה ממך לפני הסיר הראשון.  
-תראי לי איך את עושה, ותני לי סיר שמתאים לי.  
-תשבי איתי אחרי שאני קמה ואחרי האוכל, כמה דקות.  
-ותגידי לי בדיוק על מה את גאה בי.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם הגמילה מהטיטול בעזרת ספר מותאם אישית.  
-תכתבי "טיטול" ואשלח לך קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הגמילה מהטיטול בעזרת ספר מותאם אישית.
-תכתבי "טיטול" ואשלח לך קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [The Right Age to Potty Train](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx) · HealthyChildren.org, American Academy of Pediatrics: Readiness signs, role model, a potty chair where the feet reach the floor, a morning routine, hand washing, specific praise instead of treats, and no power struggle. An AAP page (Adapted from Toilet Training, AAP 2022), applied to Israeli families as general child health advice.
-- [Potty Training: 12 Tips to Keep the Process Positive](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Praise-and-Reward-Your-Childs-Success.aspx) · HealthyChildren.org, American Academy of Pediatrics: Invite the child to take over, avoid power struggles, let the child flush, and be specific about why you are proud. An AAP page (updated 11/6/2023).
-- [Potty Training](https://kidshealth.org/en/parents/toilet-teaching.html) · Nemours KidsHealth (reviewed March 2019): No forcing, a few minutes a couple of times a day, sitting after meals and after waking dry, clothes that are easy to take off, the same words and routine for every caregiver, and support instead of disappointment after an accident.
-- [Create a Potty Training Plan for Your Child](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/creating-a-toilet-training-plan.aspx) · HealthyChildren.org, American Academy of Pediatrics: After an accident, reassure the child and ask the child to help clean up; keep the routine consistent. Adapted from the AAP Guide to Toilet Training, 2nd edition (page updated 5/25/2022).
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-
-**טענות**
-
-- שקופית 1 · ארבעה דברים שיעזרו לי להתחיל להיפרד מהטיטול · sourced_fact · Our grouping of advice from the AAP and Nemours KidsHealth pages: role model, a child-sized potty chair with feet on the floor, a routine, precise praise. No promise of a result.
-- שקופית 2 · מבקשת תחתונים של גדולה · sourced_fact · AAP: signs a child may be ready include that the child asks to wear big-kid underwear. The girl's wish is imagined, no claim about children in general.
-- שקופית 3 · תראי לי איך את עושה · sourced_fact · AAP: be a role model, let your children see you use the toilet; KidsHealth: show your child how you sit on the toilet and explain what you're doing.
-- שקופית 4 · סיר קטן, שרפרף, והרגליים לרצפה · sourced_fact · AAP: children's feet should be able to reach the floor; KidsHealth: get a stepping stool so your child can reach the seat comfortably and feel supported.
-- שקופית 5 · אחרי שקמה יבשה ואחרי הארוחה, כמה דקות, ולקום כשבא לי · sourced_fact · KidsHealth: sit after waking with a dry diaper, within 15 to 30 minutes after meals, only for a few minutes, and let your child get up if she wants to; AAP: seat children on the potty first thing in the morning.
-- שקופית 6 · בדיוק על מה גאים, ולא סתם ״יופי״ · sourced_fact · AAP: be specific about why you are proud; mastery is the best reward.
-- שקופית 7 · זה היה פספוס, ננקה ביחד · sourced_fact · KidsHealth: it's important not to punish or show disappointment, tell your child that it was an accident and offer your support; AAP: ask them to help you clean up.
-- שקופית 8 · ארבעה דברים בקצרה · lumebook_wording · Our recap of slides 3 to 7 in the child's imagined voice; no new fact.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-3 · אמא ואבא, השבוע הראשון בלי טיטול: יום אחד שלי
-
-- **על מי:** איתן (בן), לשני ההורים
-- **זווית:** איתן, בן 3, מראה להורים יום אחד בשבוע הראשון בלי טיטול, לפי השעון: סיר אחרי שקמים יבשים, בגדים שקל להוריד, אותן מילים בגן, אחרי הארוחה, פספוס בחצר, כיור, ומילה מדויקת במיטה.
-- **למי:** הורים לילד בן 2 עד 4 בשבוע הראשון בלי טיטול, שרוצים לדעת מה עוזר בכל שעה של היום.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** milestone-week
-- **מילת קוד:** טיטול
-- **למה זה עשוי להמיר:** יום אחד לפי השעון נותן שבע נקודות מגע בלי רשימה: בבית, בדלת הגן, בגן, אחרי האוכל, בחצר, בכיור ובמיטה. הכריכה מבטיחה יום ומה שעוזר, לא מספר.
-
-- **מבנה:** יום אחד · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא ואבא, השבוע**  
-**הראשון בלי טיטול**  
-**יום אחד שלי**  
-ומה עוזר לי בכל שעה  
-
-#### שקופית 2 · סיפור · 07:15, בחדר
-
-**אני קם עם תחתונים יבשים**  
-אני מתעורר, והתחתונים יבשים.  
-אני רץ אליכם כדי לספר.  
-*מה יעזור לי:*  
-שתושיבו אותי על הסיר  
-מיד אחרי שאני קם יבש.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits up in his bed in the morning with a big proud smile and the covers pushed back, his parents in the doorway smiling at him. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 08:20, בדלת הגן
-
-**אני לובש בגדים שקל להוריד**  
-מכנסיים עם גומי, בלי כפתורים,  
-שאני יכול להוריד לבד, בלי עזרה, ומהר.  
-סרבל עם כפתורים עוצר אותי.  
-
-בגדים פשוטים, ואני **מסתדר**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy pulls up his own soft elastic trousers at the entrance of a gan, concentrating, while his father holds his small backpack and waits. The entrance of an Israeli gan in the morning with a low painted fence and a plain soft cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 10:30, בגן
-
-**שגם בגן יגידו כמו בבית**  
-בבית אנחנו אומרים ״פיפי״ ו״סיר״.  
-אם בגן יגידו מילים אחרות,  
-אני **מתבלבל**.  
-
-תספרו להם איך מדברים אצלנו,  
-ואיך נראה הסדר שלי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* A kind gan teacher crouches beside the boy in the classroom while his mother talks with her nearby, the boy holding his red toy bus. A sunny Israeli gan classroom with low shelves of soft toys and a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 13:15, אחרי האוכל
-
-**אחרי האוכל, רגע על הסיר**  
-*מה יעזור לי:*  
-בין רבע לחצי שעה אחרי האוכל,  
-▪ ״איתן, ננסה רגע על הסיר?״  
-כמה דקות, ואם לא בא לי, אני קם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits fully dressed on a small potty chair in the hallway swinging his legs and flipping through a picture book, his father sitting on the floor beside him, relaxed. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 16:40, בחצר
-
-**נרטבתי באמצע משחק**  
-החול, הנדנדה, ופתאום רטוב לי.  
-אני עומד בשקט ומחכה לפרצוף שלכם.  
-*מה יעזור לי:*  
-שתגידו ״זה היה פספוס״,  
-ושננקה ביחד, בלי כעס.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In a sunny playground yard the boy stands by the sandbox looking down shyly while his mother kneels beside him with a calm kind smile and a small towel. A sunny Israeli neighbourhood playground in the afternoon: a sandbox, a low swing frame in the distance, a plain soft pale sky. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 19:00, בכיור
-
-**אני שוטף ידיים כמו גדול**  
-אחרי הסיר אני ניגש לכיור.  
-אתם שוטפים איתי, כדי שאראה איך.  
-באותו סדר, כל פעם.  
-ככה אני לומד את **כל הדרך**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands on a small step stool at a bathroom sink washing his hands with foamy soap, his father washing his own hands beside him so the boy can copy. A bright Israeli family bathroom in the morning: pale cream tiles, a low sink, a small step stool, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · 20:00, במיטה
-
-**תגידו לי על מה אתם גאים**  
-*מה יעזור לי:*  
-לא פרסים, ולא ממתקים.  
-רק לשמוע מה בדיוק הצלחתי:  
-▪ ״איתן, שטפת ידיים לבד.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy lies tucked in bed holding his red toy bus while his mother sits on the edge of the bed smiling at him and his father stands in the doorway. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**זה יום אחד, ואני לומד**  
-בכל שעה אני לומד משהו קטן.  
-לא הכל יוצא, וזה בסדר.  
-עם סדר קבוע ועם מילה טובה,  
-אני **ממשיך** לנסות מחר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands between his parents in the hallway in his pyjamas, holding both their hands and smiling sleepily. The family's bright Israeli hallway outside the bathroom in the morning: a small potty chair on the tiled floor, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הגמילה מהטיטול**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "טיטול"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sleeps peacefully in his bed hugging his red toy bus, his parents smiling quietly from the doorway, a soft night light glowing. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא ואבא, השבוע הראשון בלי טיטול יום אחד שלי ← אני קם עם תחתונים יבשים ← אני לובש בגדים שקל להוריד ← שגם בגן יגידו כמו בבית ← אחרי האוכל, רגע על הסיר ← נרטבתי באמצע משחק ← אני שוטף ידיים כמו גדול ← תגידו לי על מה אתם גאים ← זה יום אחד, ואני לומד ← אפשר גם לעזור להם עם הגמילה מהטיטול בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, ככה נראה יום אחד שלי בשבוע הראשון בלי טיטול.  
-תושיבו אותי על הסיר אחרי שאני קם ואחרי האוכל.  
-תנו לי בגדים שקל להוריד, ותגידו לגננת איך אומרים אצלנו.  
-ואם נרטבתי, תגידו ״זה היה פספוס״ ותנקו איתי.  
-ותגידו לי בערב על מה אתם גאים.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הגמילה מהטיטול בעזרת ספר מותאם אישית.  
-תכתבו "טיטול" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הגמילה מהטיטול בעזרת ספר מותאם אישית.
-תכתבו "טיטול" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Potty Training](https://kidshealth.org/en/parents/toilet-teaching.html) · Nemours KidsHealth (reviewed March 2019): No forcing, a few minutes a couple of times a day, sitting after meals and after waking dry, clothes that are easy to take off, the same words and routine for every caregiver, and support instead of disappointment after an accident.
-- [The Right Age to Potty Train](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx) · HealthyChildren.org, American Academy of Pediatrics: Readiness signs, role model, a potty chair where the feet reach the floor, a morning routine, hand washing, specific praise instead of treats, and no power struggle. An AAP page (Adapted from Toilet Training, AAP 2022), applied to Israeli families as general child health advice.
-- [Create a Potty Training Plan for Your Child](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/creating-a-toilet-training-plan.aspx) · HealthyChildren.org, American Academy of Pediatrics: After an accident, reassure the child and ask the child to help clean up; keep the routine consistent. Adapted from the AAP Guide to Toilet Training, 2nd edition (page updated 5/25/2022).
-- [Potty Training: 12 Tips to Keep the Process Positive](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Praise-and-Reward-Your-Childs-Success.aspx) · HealthyChildren.org, American Academy of Pediatrics: Invite the child to take over, avoid power struggles, let the child flush, and be specific about why you are proud. An AAP page (updated 11/6/2023).
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-
-**טענות**
-
-- שקופית 2 · מושיבים על הסיר מיד אחרי שקמים יבשים · sourced_fact · KidsHealth: begin by having your child sit on the potty after waking with a dry diaper; AAP: seat children on the potty first thing in the morning; dry after naps is a sign of readiness.
-- שקופית 3 · בגדים שקל להוריד · sourced_fact · KidsHealth: avoid clothes that are hard to take off, such as overalls and shirts that snap in the crotch; kids who are potty training need to be able to undress themselves.
-- שקופית 4 · אותן מילים ואותו סדר בבית ובגן · sourced_fact · KidsHealth: make sure all caregivers follow the same routine and use the same names for body parts and bathroom acts so your child won't be confused.
-- שקופית 5 · בין רבע לחצי שעה אחרי הארוחה, כמה דקות · sourced_fact · KidsHealth: have your child sit on the potty within 15 to 30 minutes after meals; only for a few minutes, and let your child get up if he wants to.
-- שקופית 6 · זה היה פספוס, ננקה ביחד, בלי כעס · sourced_fact · KidsHealth: do not punish or show disappointment when they wet themselves, tell your child that it was an accident and offer support; AAP: ask them to help you clean up.
-- שקופית 7 · שוטפים ידיים באותו סדר כל פעם · sourced_fact · AAP: make sure both boys and girls learn to wash their hands well after using the toilet; keep the sequence of actions the same every time.
-- שקופית 8 · בלי פרסים, מילה מדויקת על מה גאים · sourced_fact · AAP: avoid treats and punishments; when your children succeed, be specific about why you are proud.
-- שקופית 9 · בכל שעה אני לומד משהו קטן · lumebook_wording · Our recap of the day in the child's imagined voice; no new fact.
-- שקופית 10 · סיפורים על רגשות יכולים לעזור · sourced_fact · Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-4 · אמא, רציתי להגיד לך משהו על הבקרים
-
-- **על מי:** עלמה (בת), לאמא
-- **זווית:** עלמה, בת 6 בכיתה א׳, כותבת לאמא מכתב על הבקרים: ערב לפני, שעון שרואים, סדר קבוע, שיר במקום צעקה, בדיקה אחרונה, שינה בזמן, ומשחק קטן אם נשאר זמן.
-- **למי:** אמהות לילדה בכיתה א׳ שהבקרים בבית מתפוצצים והן רוצות לדעת מה היא צריכה מהן.
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 4 כותבת לאמא מכתב ערב הבייביסיטר הראשונה: להכיר אותה כשאמא בבית, לתרגל יציאה קצרה, לצאת אחרי ארוחת ערב, ביי אמיתי עם משפט ברור, ולהיות שם בבוקר.
+- **למי:** אמא לילדה בת 2 עד 5 שמשאירה אותה עם בייביסיטר בפעם הראשונה.
 - **שלב מודעות:** מכיר את הבעיה
 - **פתיח:** child-letter
-- **מילת קוד:** כיתה
-- **למה זה עשוי להמיר:** מכתב הוא מבנה שקט מול שני המבנים האחרים של הנושא. כל שקופית מבקשת מאמא דבר אחד, והמכתב נחתם בשם של עלמה.
+- **נושא:** ערב ראשון עם בייביסיטר (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדבר ועל מה: הילדה לאמא, ערב ראשון עם בייביסיטר שהיא לא מכירה. אחר כך מכתב עם דבר אחד בכל שקופית, בלי רשימת סיכום.
 
-- **מבנה:** מכתב · 10 שקופיות
+- **מבנה:** מכתב · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא,**  
-**רציתי להגיד לך**  
-**משהו על הבקרים**  
-מכתב וכמה דברים שיעזרו לי  
+**אמא, אני נשארת**  
+**עם בייביסיטר חדשה**  
+**שאני לא מכירה**  
+מה עוזר לי כשאת יוצאת בערב  
 
 #### שקופית 2 · סיפור
 
 **אמא שלי,**  
-אני רוצה להגיד לך משהו על הבקרים.  
-אני לא מתעכבת כדי להרגיז אותך.  
-פשוט הכל מרגיש לי מהר, ובכיתה א׳  
-יש שעה שצריך להגיע בה.  
-אז כתבתי לך מה **יעזור** לי.  
+הערב את יוצאת, ואני נשארת  
+עם בייביסיטר חדשה, **בפעם הראשונה**.  
+ואם אני בוכה, זה לא בגללה.  
+אני פשוט עוד לא מכירה אותה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits at the kitchen table in the evening with a pencil and a sheet of paper, concentrating, while her mother watches kindly from the counter. A bright Israeli family kitchen: a wooden table, a pale counter, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl in pyjamas clings to her mother's leg in the hallway while her mother, dressed to go out, bends down to her. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור
 
-בערב, כשכולם עוד רגועים,  
-בואי נבחר ביחד בגדים,  
-ונשים את התיק ליד הדלת.  
-אז בבוקר לא צריך **לחפש** כלום.  
-זה מוריד ממני הרבה לחץ.  
+אז קודם, תזמיני אותה אלינו לפני,  
+ביום שאת בבית איתנו.  
+*מה יעזור לי:*  
+שנשחק שלושתנו על השטיח,  
+ואני אראה **שאת שם** כל הזמן.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother put a teal school backpack by the front door and lay folded clothes on a chair in the evening, relaxed and smiling. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl, her mother and a smiling young babysitter build a block tower together on the rug in the afternoon. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור
 
-ובבוקר, תעירי אותי לאט.  
-שיר שאני אוהבת, חיבוק,  
-או ארוחה שאני **אוהבת**.  
-זה לא לוקח יותר זמן.  
-זה רק עושה לי בוקר טוב.  
+ואם אפשר, תצאי קודם לזמן קצר.  
+רק לשעה, לקניות או לגינה,  
+ואז תחזרי.  
+ככה אני לומדת **שאת באמת חוזרת**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother sits on the edge of the girl's bed in the morning and gives her a gentle hug while soft sunlight comes through the curtains, the girl waking up with a smile. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, soft curtains, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl waves from the window as her mother walks out for a short errand, the babysitter kneeling beside her. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור
 
-תשימי שעון במקום שאני רואה.  
-ותגידי לי מה קורה ומתי:  
-▪ ״בשעה 7:25 נועלים נעליים.״  
-ככה אני יודעת **כמה זמן** יש לי.  
+ותצאי אחרי ארוחת ערב,  
+לא כשאני עייפה ורעבה.  
+כי כשאני עייפה, כל דבר קטן  
+נהיה אצלי **ענק**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits on the hallway bench putting on her shoe, looking up at her mother who points calmly toward the door, a round wall clock on the far side of the hall. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl eats a bowl of pasta at the kitchen table in her pyjamas, calm and sleepy eyed, her mother sitting next to her. A small Israeli home kitchen in the early evening with a wooden table and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור
 
-ותעשי איתי כל יום אותו סדר:  
-קמים, שוטפים פנים, אוכלים,  
-מתלבשים, מצחצחים שיניים ויוצאים.  
-כשאני יודעת מה בא אחרי מה,  
-אני **מתעכבת** פחות.  
+וכשאת יוצאת, אל תתגנבי.  
+תגידי לי ביי, תחבקי אותי ותלכי,  
+גם אם אני בוכה.  
+*מה יעזור לי לשמוע:*  
+▪ ״כשתתעוררי בבוקר, אני פה.״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl brushes her teeth at the bathroom sink with a toothbrush while her mother stands behind her smiling, fresh morning light on the cream tiles. A bright Israeli family bathroom in the morning: pale cream tiles, a low sink, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother kneels at the front door hugging the girl tightly, the babysitter standing close by with a picture book. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-ולפני שיוצאים, בואי נבדוק ביחד:  
-תיק, בקבוק, כריך.  
-אפשר לעשות מזה שיר קטן,  
-שאני **אזכור** אותו.  
-וככה אני שוכחת פחות.  
+ובבוקר, כשאני פותחת עיניים,  
+את פה. בדיוק כמו שאמרת.  
+ככה בפעם הבאה שאת יוצאת,  
+**אני כבר יודעת** שאת חוזרת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother stand at the front door and check the open teal backpack together, the girl counting on her fingers with a cheerful face. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* In the soft morning light the girl wakes up in her bed and finds her mother sitting on the edge, smiling at her. A cosy Israeli child's bedroom with a small bed, a plush rabbit and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · סיפור
 
-ובערב, תעזרי לי ללכת לישון בזמן.  
-בלי מסכים שעה לפני.  
-כשאני עייפה, הכל בבוקר **קשה** יותר.  
-וגם את, תקומי קצת לפניי,  
-כדי שלא תרוצי איתי.  
+ותגידי לה מה אני הכי אוהבת לשחק:  
+פאזל, שירים, הבובה שלי.  
+ככה אחרי שהדלת נסגרת,  
+יש לנו **משהו לעשות** ביחד.  
+**אוהבת, הבת שלך**  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* In the evening the girl lies in bed while her mother reads her a picture book sitting beside her, a warm bedside lamp glowing, no screens in the room. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, soft curtains, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · סיפור
-
-ואם נשאר לנו זמן לפני היציאה,  
-בואי נשחק משחק קטן או נקרא עמוד.  
-זה הבוקר שאני **רוצה**, אמא.  
-
-אני עוד לומדת איך זה עובד.  
-
-**אוהבת, עלמה**  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and her mother sit on the hallway floor by the front door playing a small card game for a moment, both laughing, the backpack ready beside them. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הבקרים הלחוצים**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "כיתה"  
-ואשלח לך קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and her mother walk out together hand in hand through a sunny doorway toward the street in calm morning light, the girl wearing her teal backpack. The sunny entrance of an Israeli apartment building in the morning with a pale plain stone wall and a soft pale sky, calm bright light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא, רציתי להגיד לך משהו על הבקרים ← אמא שלי, ← אפשר גם לעזור להם עם הבקרים הלחוצים בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא, כתבתי לך מכתב על הבקרים שלנו.  
-תכיני איתי בערב בגדים ותיק ליד הדלת.  
-תשימי שעון שאני רואה, ותגידי לי מה קורה ומתי.  
-תעירי אותי בשיר שאני אוהבת, ובלי לרוץ.  
-ואם נשאר זמן, נשחק יחד לפני היציאה.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם הבקרים הלחוצים בעזרת ספר מותאם אישית.  
-תכתבי "כיתה" ואשלח לך קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הבקרים הלחוצים בעזרת ספר מותאם אישית.
-תכתבי "כיתה" ואשלח לך קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [8 ways to make school morning routines easier](https://www.understood.org/articles/school-morning-routines-tips) · Understood (The Understood Team, expert review Donna Volpitta, EdD): Prepare the night before, parents wake a little earlier, a favorite song or snuggles instead of a jarring alarm, one routine, visible clocks with manageable countdowns, a double check, and a quick game if there is time to spare. A US page for families, applied as general advice.
-- [Back to School (for Parents)](https://kidshealth.org/NemoursEMR/en/parents/back-school.html) · Nemours KidsHealth (reviewed August 2022): Set out clothes and the backpack by the door the night before; a consistent bedtime routine.
-- [Sleep and Your School-Aged Child](https://kidshealth.org/en/parents/sleep-school-age.html) · Nemours KidsHealth (reviewed January 2021): School-age children need 9 to 12 hours of sleep, count back from the wake-up time, and screens go off an hour before bed.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-
-**טענות**
-
-- שקופית 2 · אני לא מתעכבת כדי להרגיז, הכל מרגיש מהר · lumebook_wording · The child's imagined voice; a statement about this one girl, not about children in general, and no source claim.
-- שקופית 3 · בערב בוחרים בגדים ושמים את התיק ליד הדלת · sourced_fact · Understood: start the night before, ask your child to pick out an outfit and check that books and changes of clothing are packed up and by the door; KidsHealth: organize and set out what they need the night before.
-- שקופית 4 · מעירים לאט, בשיר או בחיבוק, וזה לא לוקח יותר זמן · sourced_fact · Understood: set your child's alarm to play a favorite song, wake your child up with lots of snuggles or a favorite breakfast; a more pleasant wake-up doesn't mean it has to be longer.
-- שקופית 5 · שעון שרואים ומשפט עם שעה · sourced_fact · Understood: make sure there are clocks around the house and give manageable countdowns, like At 7:25, it'll be time to put your shoes on.
-- שקופית 6 · אותו סדר כל יום · sourced_fact · Understood: follow the same routine before and after school: wake up, wash face, eat breakfast, get dressed, brush teeth, go over the day's schedule, leave for school.
-- שקופית 7 · בדיקה אחרונה ביחד ושיר קטן · sourced_fact · Understood: have your child check and re-check that everything is packed; younger kids can come up with a silly phrase or song to help remember.
-- שקופית 8 · ללכת לישון בזמן, בלי מסכים שעה לפני, ולקום קצת לפני הילדה · sourced_fact · KidsHealth: turn off all screens at least 1 hour before bedtime, school-age kids need 9 to 12 hours of sleep; Understood: wake up a little earlier than your child and try not to be racing around.
-- שקופית 9 · משחק קטן או עמוד בספר אם נשאר זמן · sourced_fact · Understood: if your child gets ready for school and still has time to spare, play a quick game together or read a book.
-- שקופית 10 · סיפורים על רגשות יכולים לעזור · sourced_fact · Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-5 · ״למה אתם תמיד מסתכלים בשעון?״ אני לא עושה דווקא
-
-- **על מי:** אלון (בן), לשני ההורים
-- **זווית:** אלון, בן 6 בכיתה א׳, עונה להורים על מה שהם חושבים בבוקר: מתעכב בכוונה, לא מוכן, צריך להעיר בכוח, שוכח, עייף, ומתי זה כבר ייגמר. כל תשובה נותנת דבר אחד שיעזור.
-- **למי:** הורים לילד בכיתה א׳ שמרגישים שהוא מתעכב בכוונה בבוקר ורוצים להבין מה קורה אצלו.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** child-question
-- **מילת קוד:** כיתה
-- **למה זה עשוי להמיר:** במקום רשימה, כל שקופית עונה על מחשבה אחת של ההורים, כך שההורה שמתעצבן בבוקר רואה את עצמו. הכריכה לא מבטיחה מספר.
-
-- **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**״למה אתם מסתכלים**  
-**כל הזמן בשעון?״**  
-**אני לא עושה דווקא**  
-והנה מה שיעזור לי בבוקר  
-
-#### שקופית 2 · סיפור
-
-**אני רואה איך אתם**  
-**מסתכלים בשעון**  
-אני אלון, ובשבע וחצי הבית כבר רועש.  
-אני מחפש נעל, ואתם מסתכלים בשעון.  
-אני לא יודע לקרוא מחשבות,  
-אבל אני **מרגיש** אותן.  
-אז הנה מה שאני רוצה לענות.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits on the hallway floor with one shoe on, looking up at his parents who stand with raised eyebrows and glance at the wall, the boy's face thoughtful. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · אתם חושבים:
-
-**״הוא מתעכב בכוונה״**  
-*אני עונה:*  
-אני לא מרגיש איך הזמן עובר.  
-*מה יעזור לי:*  
-שעון שאני רואה, ומשפט כמו  
-▪ ״בשעה 7:20 לוקחים את התיק.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands in the hallway looking up at a round wall clock on the far side while his father points at it with a friendly smile, the boy holding his backpack. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · אתם חושבים:
-
-**״למה הוא לא מוכן כבר?״**  
-*אני עונה:*  
-כי הכל נשאר לבוקר.  
-*מה יעזור לי:*  
-שבערב נשים בגדים ותיק ליד הדלת,  
-ואז בבוקר אין מה לחפש.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In the evening the boy and his father put the green backpack by the front door and lay clothes on a chair, the boy proudly arranging his sneakers. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · אתם חושבים:
-
-**״צריך להעיר אותו בכוח״**  
-*מה אתם רואים:*  
-ילד שנשאר במיטה.  
-*מה קורה לי בפנים:*  
-הצלצול חזק, ואני עוד עייף.  
-*מה יעזור לי:*  
-שיר שאני אוהב, או חיבוק.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother sits on the edge of the boy's bed in the morning and hugs him gently while he stretches and smiles sleepily, soft sunlight through the curtains. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, soft curtains, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · אתם חושבים:
-
-**״הוא שוכח משהו כל בוקר״**  
-*אני עונה:*  
-יש לי הרבה דברים בראש.  
-*מה יעזור לי:*  
-בדיקה אחרונה: תיק, בקבוק, כריך.  
-ואולי שיר קטן שיזכיר לי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his father kneel by the open backpack at the front door and check it together, the boy counting on his fingers with a determined face. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · אתם חושבים:
-
-**״הוא פשוט עייף, זה יעבור״**  
-*אני עונה:*  
-אני באמת צריך לישון מספיק.  
-*מה יעזור לי:*  
-לספור אחורה מהשעה שאני קם,  
-ולכבות מסכים שעה לפני השינה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In the evening the boy lies in bed while his father reads him a picture book sitting on the bed's edge, a warm bedside lamp glowing and no screens in the room. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, soft curtains, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · ואחרונה:
-
-**״מתי זה כבר יהיה רגוע?״**  
-זה לא יקרה ביום אחד.  
-אבל כשיש סדר קבוע,  
-וגם אתם קמים קצת לפניי,  
-יש פחות ריצה בבוקר.  
-
-ואם נשאר זמן, נשחק משחק **קטן**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and both parents sit on the hallway floor for a moment playing a small game with cards, all three smiling, the packed backpack ready beside the door. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sits on the sofa next to the babysitter, both laughing over a puzzle, while the front door stays quietly closed. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם הבקרים הלחוצים**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "כיתה"  
-ואשלח לכם קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לה בייביסיטר  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy walks out of the front door between his parents holding both their hands, wearing his green backpack, in calm bright morning light. The sunny entrance of an Israeli apartment building in the morning with a pale plain stone wall and a soft pale sky, calm bright light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sleeps peacefully in her bed hugging a plush rabbit, a warm night light glowing beside her. A cosy Israeli child's bedroom with a small bed, a plush rabbit and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** ״למה אתם מסתכלים כל הזמן בשעון?״ אני לא עושה דווקא ← אני רואה איך אתם מסתכלים בשעון ← ״הוא מתעכב בכוונה״ ← ״למה הוא לא מוכן כבר?״ ← ״צריך להעיר אותו בכוח״ ← ״הוא שוכח משהו כל בוקר״ ← ״הוא פשוט עייף, זה יעבור״ ← ״מתי זה כבר יהיה רגוע?״ ← אפשר גם לעזור להם עם הבקרים הלחוצים בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** אמא, אני נשארת עם בייביסיטר חדשה שאני לא מכירה ← אמא שלי, ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, למה אתם מסתכלים כל הזמן בשעון? אני לא עושה דווקא.  
-תנו לי שעון שאני רואה, ותכינו איתי תיק ובגדים בערב.  
-העירו אותי בשיר שאני אוהב, ושבו איתי לבדיקה אחרונה.  
-ותעזרו לי ללכת לישון בזמן, בלי מסכים בשעה האחרונה.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הבקרים הלחוצים בעזרת ספר מותאם אישית.  
-תכתבו "כיתה" ואשלח לכם קישור להכנת הספר  
+אמא, הערב באה בייביסיטר חדשה, ואני עוד לא מכירה אותה בכלל.  
+תזמיני אותה אלינו לפני, ביום שאת בבית איתי.  
+תצאי אחרי ארוחת ערב, לא כשאני עייפה.  
+תגידי לי ביי, גם אם אני בוכה, ותהיי פה כשאני מתעוררת.  
+ותגידי לה מה אני אוהבת לשחק, שיהיה לנו מה לעשות.  
+תשמרי את הפוסט לפעם הבאה שיש לה בייביסיטר  
 
-**CTA:** אפשר גם לעזור להם עם הבקרים הלחוצים בעזרת ספר מותאם אישית.
-תכתבו "כיתה" ואשלח לכם קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לה בייביסיטר
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [8 ways to make school morning routines easier](https://www.understood.org/articles/school-morning-routines-tips) · Understood (The Understood Team, expert review Donna Volpitta, EdD): Prepare the night before, parents wake a little earlier, a favorite song or snuggles instead of a jarring alarm, one routine, visible clocks with manageable countdowns, a double check, and a quick game if there is time to spare. A US page for families, applied as general advice.
-- [Back to School (for Parents)](https://kidshealth.org/NemoursEMR/en/parents/back-school.html) · Nemours KidsHealth (reviewed August 2022): Set out clothes and the backpack by the door the night before; a consistent bedtime routine.
-- [Sleep and Your School-Aged Child](https://kidshealth.org/en/parents/sleep-school-age.html) · Nemours KidsHealth (reviewed January 2021): School-age children need 9 to 12 hours of sleep, count back from the wake-up time, and screens go off an hour before bed.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
+- [Separation Anxiety](https://kidshealth.org/en/parents/sep-anxiety.html) · Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD): Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games.
+- [How to Ease Your Child's Separation Anxiety](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026): A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour.
+- [Books About Feelings for Babies and Toddlers](https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/) · ZERO TO THREE (1 Feb 2016): Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result.
 
 **טענות**
 
-- שקופית 3 · שעון שרואים ומשפט עם שעה · sourced_fact · Understood: make sure there are clocks around the house, make time more visible, and give manageable countdowns like At 7:25, it'll be time to put your shoes on.
-- שקופית 4 · ערב לפני: בגדים ותיק ליד הדלת · sourced_fact · Understood: start the night before, check that books and changes of clothing are packed up and by the door; KidsHealth: organize and set out what they need the night before.
-- שקופית 5 · שיר שאוהבים או חיבוק במקום צלצול חזק · sourced_fact · Understood: loud alarms can be jarring; set the alarm to play a favorite song or wake your child up with lots of snuggles.
-- שקופית 6 · בדיקה אחרונה ושיר קטן · sourced_fact · Understood: have your child check and re-check that everything is packed; younger kids can come up with a silly phrase or song.
-- שקופית 7 · לישון מספיק, לספור אחורה, מסכים כבויים שעה לפני · sourced_fact · KidsHealth: school-age kids need 9 to 12 hours of sleep; decide when your child needs to get up and count back 9 to 12 hours; turn off all screens at least 1 hour before bedtime.
-- שקופית 8 · סדר קבוע, הורים שקמים קצת לפני, משחק קטן אם נשאר זמן · sourced_fact · Understood: follow a routine; wake up a little earlier than your child; if there is time to spare, play a quick game together or read a book.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 2 · אני עוד לא מכירה אותה · sourced_fact · KidsHealth: a new childcare situation or caregiver can trigger worries about being separated from a parent. Said as this girl's feeling.
+- שקופית 3 · להזמין את הבייביסיטר לפני, כשאמא בבית · sourced_fact · KidsHealth: invite a new babysitter over in advance so they can spend time together while you're in the room.
+- שקופית 4 · לתרגל יציאה קצרה, לשעה · sourced_fact · KidsHealth: practice leaving your child with a caregiver for short periods; AAP: allow others to provide child care (even for an hour).
+- שקופית 5 · לצאת אחרי ארוחת ערב, לא כשאני עייפה ורעבה · sourced_fact · KidsHealth: try not to leave when your child is tired, hungry, or restless; schedule departures for after naps and mealtimes.
+- שקופית 6 · ביי אמיתי, ומשפט על מתי חוזרים · sourced_fact · KidsHealth: an exit ritual with a pleasant, loving, and firm goodbye, and explain when you'll return using concepts kids will understand; AAP: say goodbye quickly despite cries for you to stay.
+- שקופית 7 · להיות פה בבוקר, כמו שאמרת · sourced_fact · KidsHealth: return when you have promised to; this is how the child develops the confidence to make it through the time apart.
+- שקופית 8 · לספר לבייביסיטר מה אני אוהבת לשחק · sourced_fact · KidsHealth: if you're caring for another person's child who's having separation anxiety, try to distract the child with an activity or toy, or with songs, games, or anything else that's fun. Replaces the recap of slides 3 to 7.
+- שקופית 9 · סיפור על ערב עם בייביסיטר · sourced_fact · ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
 
 </details>
 
-### kid-6 · אמא, בגן הבוקר היה רגוע, בכיתה א׳ אני נתקעת
+### kid-2 · אמא, אל תצאי בשקט כשהבייביסיטר באה, אני מחפש אותך
 
-- **על מי:** ליבי (בת), לאמא
-- **זווית:** ליבי, בת 6, מספרת לאמא איך נראה הבוקר פעם בגן ואיך הוא נראה מאז כיתה א׳: ערב לפני ליד הדלת, שיר במקום צלצול, שינה בזמן ומשחק קטן שמחזיר את פעם.
-- **למי:** אמהות לילדה שעברה מהגן לכיתה א׳ והבקרים השתנו, ורוצות להחזיר קצת מהרוגע.
+- **על מי:** (בן), לאמא
+- **זווית:** ילד בן 4 עונה לחמש מחשבות של אמא בדלת: למה ביי עדיף על להתגנב, למה לא להישאר בדלת, משפט שהוא מבין, להכיר את הבייביסיטר לפני, ולחזור כמו שהבטחת.
+- **למי:** אמא לילד בן 2 עד 5 שמחכה שישחק ויוצאת בשקט כשבאה בייביסיטר.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** child-dont
+- **נושא:** ערב ראשון עם בייביסיטר (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדבר ועל מה: הילד לאמא, ערב עם בייביסיטר, ולמה לא לצאת בשקט. אחר כך חמש מחשבות של אמא ותשובה עם פתרון קטן לכל אחת.
+
+- **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**אמא, אל תצאי בשקט**  
+**כשהבייביסיטר באה**  
+**אני מחפש אותך**  
+מה כן עוזר לי כשאת יוצאת  
+
+#### שקופית 2 · סיפור
+
+**את יוצאת כשאני משחק**  
+וחושבת שככה אני לא אבכה.  
+אבל אני מרים את הראש מהלגו, ואת לא פה.  
+אני יודע מה את חושבת,  
+אז הנה **התשובות שלי**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy looks up from his toy cars on the rug toward the empty front door, his face falling, the babysitter sitting beside him. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור
+
+**״אם אגיד ביי, הוא יבכה״**  
+אולי אבכה קצת. אבל אם את נעלמת,  
+אני מחפש אותך כל הערב.  
+*מה יעזור לי:*  
+ביי קצר, חיבוק ונשיקה, ואז את הולכת.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* His mother kneels at the front door and hugs the boy, smiling, the babysitter waiting nearby. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור
+
+**״אשאר עוד קצת עד שיירגע״**  
+כשאת נשארת בדלת, זה רק נמשך יותר.  
+*מה יעזור לי:*  
+אותו ביי בכל פעם, קצר וקבוע,  
+כמו **לחיצת יד סודית** שלנו.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother do a playful secret handshake at the door, her coat on. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור
+
+**״הוא לא מבין מתי אחזור״**  
+נכון, אני לא מבין ״בעשר וחצי״.  
+*מה יעזור לי:*  
+משפט שאני כן מבין:  
+▪ ״כשתתעורר בבוקר, אני פה.״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* His mother crouches to the boy's eye level at the door, one hand on his shoulder, speaking softly; the boy listens closely. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור
+
+**״הוא לא מכיר אותה בכלל״**  
+נכון. אז תזמיני אותה קודם,  
+ביום שאת בבית, ונשחק ביחד.  
+*מה יעזור לי:*  
+שבערב היא כבר **מוכרת** לי.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* On a sunny afternoon the boy, his mother and the babysitter play with toy cars together on the rug, everyone laughing. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+**״מה אם אחזור מאוחר?״**  
+תחזרי מתי שאמרת. באמת.  
+*מה יעזור לי:*  
+להתעורר בבוקר ולראות אותך,  
+כמו שהבטחת.  
+ככה אני **לומד** שאני מסתדר גם בלעדייך.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* In soft morning light the boy runs into his mother's arms in the hallway, both of them in pyjamas, smiling. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**ביי אמיתי, ואני אסתדר**  
+אולי אבכה רגע כשהדלת נסגרת.  
+אבל כשאני יודע שאת חוזרת,  
+קל לי יותר **לשחק** עם הבייביסיטר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy plays happily with the babysitter on the rug, a toy car in each hand, the front door quietly closed behind them. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לו בייביסיטר  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps in his bed holding a small toy car, a warm night light glowing, the room calm. A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, אל תצאי בשקט כשהבייביסיטר באה אני מחפש אותך ← את יוצאת כשאני משחק ← ״אם אגיד ביי, הוא יבכה״ ← ״אשאר עוד קצת עד שיירגע״ ← ״הוא לא מבין מתי אחזור״ ← ״הוא לא מכיר אותה בכלל״ ← ״מה אם אחזור מאוחר?״ ← ביי אמיתי, ואני אסתדר ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, כשאת יוצאת בלי ביי, אני מרים את הראש ואת לא פה.  
+תגידי לי ביי קצר, עם אותה לחיצת יד סודית בכל פעם.  
+תגידי לי מתי את חוזרת במילים שאני מבין.  
+תזמיני אותה אלינו לפני, ותחזרי מתי שאמרת.  
+תשמרי את הפוסט לפעם הבאה שיש לו בייביסיטר  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לו בייביסיטר
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Separation Anxiety](https://kidshealth.org/en/parents/sep-anxiety.html) · Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD): Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games.
+- [How to Ease Your Child's Separation Anxiety](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026): A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour.
+- [Books About Feelings for Babies and Toddlers](https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/) · ZERO TO THREE (1 Feb 2016): Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result.
+
+**טענות**
+
+- שקופית 3 · ביי קצר, חיבוק ונשיקה, ואז הולכים · sourced_fact · KidsHealth: create an exit ritual with a pleasant, loving, and firm goodbye; AAP: keep the goodbye short and sweet.
+- שקופית 4 · לא להישאר בדלת, ואותו ביי קבוע · sourced_fact · AAP: if you linger, the transition time does too, so will the anxiety; the same ritual each time, special hand movements.
+- שקופית 5 · ״כשתתעורר בבוקר, אני פה״ · sourced_fact · AAP: provide specifics about your return that your child understands; KidsHealth: explain when you'll return using concepts kids will understand.
+- שקופית 6 · להזמין את הבייביסיטר לפני, כשאת בבית · sourced_fact · KidsHealth: invite a new babysitter over in advance so they can spend time together while you're in the room.
+- שקופית 7 · לחזור מתי שאמרת · sourced_fact · KidsHealth: return when you have promised to; this is how the child develops the confidence to make it through the time apart.
+- שקופית 8 · כשאני יודע שאת חוזרת, קל לי יותר לשחק · lumebook_wording · The boy's imagined feeling on the turn slide, no fact and no recap.
+- שקופית 9 · סיפור על ערב עם בייביסיטר · sourced_fact · ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
+
+</details>
+
+### kid-3 · אמא, 20:00 בדלת, אני עם בייביסיטר ולא יודעת מתי תחזרי
+
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 3 מספרת לאמא איך היה פעם (יציאה בלי ביי, בכי עד שנרדמה) ומה השתנה מאז שהכירו את הבייביסיטר לפני: ביי קבוע, משפט על הבוקר, יציאה אחרי ארוחת ערב, ומה מחזיר אותה לדלת.
+- **למי:** אמא לילדה בת 2 עד 4 שהערב הראשון עם בייביסיטר הלך קשה.
 - **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** two-faces
-- **מילת קוד:** כיתה
-- **למה זה עשוי להמיר:** פעם, ואז, ומאז נותנים רקע רגשי לפני העצות, והמשחק הקטן מחזיר את פעם. הכריכה בנויה כניגוד (גן מול כיתה א׳) ולא כרשימה.
+- **פתיח:** moment-time
+- **נושא:** ערב ראשון עם בייביסיטר (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדבר ועל מה: הילדה לאמא, בדלת, עם בייביסיטר, ולא יודעת מתי אמא חוזרת. אחר כך פעם, ואז, ומאז, ומה מחזיר את הבכי.
 
 - **מבנה:** פעם ועכשיו · 10 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא, בגן הבוקר**  
-**היה רגוע. בכיתה א׳**  
-**אני נתקעת**  
-ומה שעוזר לי לחזור לרוגע  
+**אמא, 20:00 בדלת**  
+**ואני עם בייביסיטר**  
+**לא יודעת מתי תחזרי**  
+פעם בכיתי, ומה עזר לי מאז  
 
 #### שקופית 2 · סיפור · פעם
 
-**פעם בגן קמנו לאט**  
-אכלנו לאט, התלבשנו לאט.  
-ואת אפילו הספקת לשיר איתי.  
-אף אחד לא הסתכל בשעון.  
-היה לי בוקר **שלי**.  
+**יצאת כשהייתי באמבטיה**  
+יצאתי עטופה במגבת, ואת כבר לא היית.  
+רק בייביסיטר שלא הכרתי,  
+ואני עמדתי **ליד הדלת**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother sit at the kitchen table in the morning eating breakfast slowly and singing, both smiling, sunlight on the table. A bright Israeli family kitchen: a wooden table, a pale counter, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl wrapped in a bath towel stands in the hallway staring at the closed front door, an unfamiliar babysitter behind her. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור · פעם
 
-**ופעם הכל היה במקום**  
-התיק חיכה על הקולב, הנעליים ליד הדלת.  
-כמו כל יום בגן.  
-לא חיפשנו כלום ברגע האחרון.  
-כמה **שקט** היה לי.  
+**בכיתי עד שנרדמתי על הספה**  
+היא ניסתה לשחק איתי, באמת.  
+אבל לא רציתי משחקים.  
+רציתי לדעת מתי את חוזרת,  
+ואף אחד **לא אמר לי**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl hangs a small backpack on a low peg by the front door while her mother smiles, the shoes lined up neatly beside her. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl has fallen asleep on the sofa with tear marks on her cheeks, the babysitter gently covering her with a blanket. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור · ואז
 
-**ואז הגיעה כיתה א׳**  
-פתאום יש שעה שצריך להגיע בה.  
-הצלצול בבית הספר לא מחכה.  
-כל הבית התחיל לרוץ,  
-והבוקר שלי נהיה **מהיר**.  
+**ואז היא באה אלינו לפני**  
+ביום שישי, כשאת היית בבית כל הזמן.  
+בנינו מגדל, והיא צחקה מהבדיחות שלי,  
+ופתאום היא כבר לא **מישהי זרה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl stands in the middle of the busy kitchen holding her purple backpack with wide surprised eyes while her mother moves quickly past with a lunchbox in her hand. A bright Israeli family kitchen: a wooden table, a pale counter, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* On a bright Friday afternoon the girl, her mother and the babysitter build a block tower on the rug, all three laughing. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור · ומאז
 
-**ומאז אני לא מוצאת כלום**  
-*מה את רואה:*  
-ילדה שמחפשת תיק ונעל.  
-*מה קורה לי בפנים:*  
-הראש כבר בכיתה, והנעל עדיין בבית.  
+**ומאז יש לנו ביי קבוע**  
+חיבוק, נשיקה על האף, ״ביי״,  
+ואת יוצאת. קצר, בלי לחזור מהדלת.  
 *מה יעזור לי:*  
-שנכין הכל בערב, ליד הדלת.  
+אותו ביי, **בכל פעם**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl looks under the hallway bench for a missing sneaker with a worried face while her mother stands by the door holding the backpack. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother kisses the girl on the nose at the front door, the girl giggling, the babysitter holding her other hand. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור · ומאז
 
-**ומאז הצלצול מקפיץ אותי**  
-הוא חזק, ואני עוד חצי בחלום.  
-אני לא מתעכבת, אני לא מוכנה.  
-*מה יעזור לי:*  
-שיר שאני אוהבת במקום צלצול,  
-וחיבוק לפני שקמים.  
+**ומאז אני יודעת מתי תחזרי**  
+לא ״בעשר וחצי״, אלא במילים שלי:  
+▪ ״כשתתעוררי בבוקר, אני פה.״  
+ובבוקר את באמת פה,  
+אז אני **סומכת** עלייך.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother sits on the girl's bed in the morning hugging her gently while the girl rubs her eyes and smiles, soft light through the curtains. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, soft curtains, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* In soft morning light the girl opens her eyes in bed and sees her mother sitting beside her with a cup of tea, smiling. A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור · ומאז
 
-**ומאז אני עייפה כל בוקר**  
-אני הולכת לישון מאוחר,  
-ואז הבוקר מרגיש לי כמו הר.  
-*מה יעזור לי:*  
-לספור אחורה מהשעה שקמים,  
-ולכבות מסכים שעה לפני השינה.  
+**ומאז את יוצאת אחרי שאכלתי**  
+לא כשאני עייפה ורעבה,  
+אלא אחרי ארוחת ערב ומקלחת.  
+ככה יש לי כוח לשחק עם הבייביסיטר,  
+ולא רק **לחכות לך** בדלת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* In the evening the girl lies in bed with her mother sitting beside her reading aloud from a picture book, a warm bedside lamp glowing and no screens in the room. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, soft curtains, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl in clean pyjamas plays a board game with the babysitter on the rug, her empty dinner bowl on the table behind them. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · סיפור · מה שמחזיר לי את פעם
+#### שקופית 8 · סיפור · מה מחזיר את פעם
 
-**משחק קטן לפני היציאה**  
-כשאני מוכנה ונשאר לנו זמן,  
-בואי נשחק משחק קטן או נקרא עמוד.  
-זה מה שמחזיר לי את פעם.  
-שהבוקר מתחיל ב**שלנו**, ולא בשעון.  
+**מה מחזיר אותי לבכות בדלת?**  
+כשאת יוצאת בשקט, בלי ביי.  
+כשאת חוזרת מהדלת לעוד חיבוק.  
+וכשאני לא יודעת מתי תחזרי.  
+ואז אני שוב **ליד הדלת**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother sit on the hallway floor by the ready backpack playing a small card game, both laughing, calm morning light. An Israeli apartment entrance hallway in the morning: a shoe rack by the front door, a plain warm cream wall, a school backpack nearby, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl stands alone by the front door in her pyjamas holding her plush rabbit, looking up at the handle. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · פנייה להורים
 
-**אני לא מתעכבת, אמא**  
-אני ליבי, והכל השתנה בבת אחת.  
-אני עוד לומדת בוקר של כיתה א׳.  
-עם סדר קבוע ועם קצת פחות לחץ,  
-אני חוזרת להיות **רגועה**.  
-
-וגם את, תקומי קצת לפניי.  
+**אמא, אני כבר מכירה את הערב**  
+אני עדיין מתגעגעת כשאת יוצאת.  
+אבל אני כבר יודעת שאת חוזרת,  
+אז אני מצליחה **לשחק** בינתיים.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl stands in the kitchen between the table and her mother, who has just poured her a glass of water, both calm and smiling, the backpack on a chair. A bright Israeli family kitchen: a wooden table, a pale counter, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl waves goodbye cheerfully from the babysitter's arms as her mother steps out of the front door smiling back. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 10 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם הבקרים הלחוצים**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "כיתה"  
-ואשלח לך קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לה בייביסיטר  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother walk out together hand in hand through a sunny doorway toward the street in calm morning light, the girl wearing her purple backpack. The sunny entrance of an Israeli apartment building in the morning with a pale plain stone wall and a soft pale sky, calm bright light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sleeps peacefully in her bed hugging her plush rabbit, a warm night light glowing. A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** אמא, בגן הבוקר היה רגוע. בכיתה א׳ אני נתקעת ← פעם בגן קמנו לאט ← ופעם הכל היה במקום ← ואז הגיעה כיתה א׳ ← ומאז אני לא מוצאת כלום ← ומאז הצלצול מקפיץ אותי ← ומאז אני עייפה כל בוקר ← משחק קטן לפני היציאה ← אני לא מתעכבת, אמא ← אפשר גם לעזור להם עם הבקרים הלחוצים בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** אמא, 20:00 בדלת ואני עם בייביסיטר לא יודעת מתי תחזרי ← יצאת כשהייתי באמבטיה ← בכיתי עד שנרדמתי על הספה ← ואז היא באה אלינו לפני ← ומאז יש לנו ביי קבוע ← ומאז אני יודעת מתי תחזרי ← ומאז את יוצאת אחרי שאכלתי ← מה מחזיר אותי לבכות בדלת? ← אמא, אני כבר מכירה את הערב ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, בגן הבוקר היה רגוע, ובכיתה א׳ אני נתקעת.  
-תכיני איתי בערב הכל ליד הדלת.  
-תעירי אותי בשיר ובחיבוק, ותעזרי לי לישון בזמן.  
-ואם נשאר זמן לפני היציאה, נשחק משחק קטן.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם הבקרים הלחוצים בעזרת ספר מותאם אישית.  
-תכתבי "כיתה" ואשלח לך קישור להכנת הספר  
+אמא, כשאני לא יודעת מתי תחזרי, אני מחכה לך בדלת.  
+תני לי להכיר את הבייביסיטר לפני, ביום שאת בבית.  
+תגידי לי ביי קצר, ואותו ביי בכל פעם.  
+תגידי לי מתי תחזרי במילים שלי, ותצאי אחרי שאכלתי.  
+תשמרי את הפוסט לפעם הבאה שיש לה בייביסיטר  
 
-**CTA:** אפשר גם לעזור להם עם הבקרים הלחוצים בעזרת ספר מותאם אישית.
-תכתבי "כיתה" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לה בייביסיטר
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [8 ways to make school morning routines easier](https://www.understood.org/articles/school-morning-routines-tips) · Understood (The Understood Team, expert review Donna Volpitta, EdD): Prepare the night before, parents wake a little earlier, a favorite song or snuggles instead of a jarring alarm, one routine, visible clocks with manageable countdowns, a double check, and a quick game if there is time to spare. A US page for families, applied as general advice.
-- [Back to School (for Parents)](https://kidshealth.org/NemoursEMR/en/parents/back-school.html) · Nemours KidsHealth (reviewed August 2022): Set out clothes and the backpack by the door the night before; a consistent bedtime routine.
-- [Sleep and Your School-Aged Child](https://kidshealth.org/en/parents/sleep-school-age.html) · Nemours KidsHealth (reviewed January 2021): School-age children need 9 to 12 hours of sleep, count back from the wake-up time, and screens go off an hour before bed.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
+- [Separation Anxiety](https://kidshealth.org/en/parents/sep-anxiety.html) · Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD): Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games.
+- [How to Ease Your Child's Separation Anxiety](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026): A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour.
+- [Books About Feelings for Babies and Toddlers](https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/) · ZERO TO THREE (1 Feb 2016): Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result.
 
 **טענות**
 
-- שקופית 5 · מכינים הכל בערב ליד הדלת · sourced_fact · Understood: start the night before and check that books and changes of clothing are packed up and by the door; KidsHealth: organize and set out what they need the night before.
-- שקופית 6 · שיר במקום צלצול חזק, וחיבוק · sourced_fact · Understood: loud alarms can be jarring; set your child's alarm to play a favorite song or wake your child with lots of snuggles.
-- שקופית 7 · לספור אחורה מהשעה שקמים, מסכים כבויים שעה לפני · sourced_fact · KidsHealth: decide when your child needs to get up for school and count back 9 to 12 hours; turn off all screens at least 1 hour before bedtime.
-- שקופית 8 · משחק קטן או עמוד בספר אם נשאר זמן · sourced_fact · Understood: if your child gets ready for school and still has time to spare, play a quick game together or read a book.
-- שקופית 9 · ההורה קם קצת לפני הילדה · sourced_fact · Understood: wake up a little earlier than your child and try not to be racing around to get yourself ready at the same time.
-- שקופית 10 · סיפורים על רגשות יכולים לעזור · sourced_fact · Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment, no promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 2 · בייביסיטר שלא הכרתי · lumebook_wording · The imagined memory of this one girl; no statement about children in general.
+- שקופית 4 · להכיר את הבייביסיטר לפני, כשאמא בבית · sourced_fact · KidsHealth: invite a new babysitter over in advance so they can spend time together while you're in the room.
+- שקופית 5 · ביי קבוע וקצר, בלי לחזור מהדלת · sourced_fact · AAP: a short goodbye ritual, the same each time; KidsHealth: when you say you're leaving, mean it, coming back will only make things worse.
+- שקופית 6 · ״כשתתעוררי בבוקר, אני פה״, ולהיות שם · sourced_fact · AAP: provide specifics about your return that your child understands; KidsHealth: return when you have promised to.
+- שקופית 7 · לצאת אחרי ארוחת ערב, לא כשאני עייפה ורעבה · sourced_fact · KidsHealth: try not to leave when your child is tired, hungry, or restless; schedule departures for after naps and mealtimes.
+- שקופית 8 · יציאה בשקט, חזרה לדלת, ולא לדעת מתי חוזרים · sourced_fact · KidsHealth: an exit ritual with a goodbye, explain when you'll return, coming back will only make things worse. Said as what brings back this girl's crying.
+- שקופית 9 · אני כבר יודעת שאת חוזרת, אז אני מצליחה לשחק · lumebook_wording · The girl's imagined feeling on the turn slide, no fact and no recap.
+- שקופית 10 · סיפור על ערב עם בייביסיטר · sourced_fact · ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result.
+- שקופית 10 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
+
+</details>
+
+## גישה מקצועית מבוססת מקורות
+
+### expert-1 · ״אני תכף חוזרת״, ובן 3 מחכה בדלת עם הבייביסיטר
+
+- **על מי:** (בן), לאמא
+- **זווית:** דקת הפרידה בדלת עם בן 3, שנייה אחרי שנייה, לפי האקדמיה האמריקאית לרפואת ילדים ובית החולים נמורס: תשומת לב מלאה, משפט על הבוקר במקום ״תכף״, ביי קבוע, לא לחזור מהדלת, משחק עם הבייביסיטר, ולהיות שם בבוקר.
+- **למי:** אמא לילד בן 2 עד 5 שהיציאה מהבית בערב נגמרת בבכי בדלת.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** sentence-we-all-say
+- **נושא:** ערב ראשון עם בייביסיטר (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר: המשפט שכולנו אומרות בדלת, ובן 3 שנשאר לחכות עם הבייביסיטר, ומה אומרים במקום. אחר כך דקה אחת בדלת, שנייה אחרי שנייה.
+
+- **מבנה:** דקה אחת · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**״אני תכף חוזרת״**  
+**ובן 3 מחכה בדלת**  
+**עם הבייביסיטר**  
+המשפט שעוזר לו יותר מ״תכף״  
+
+#### שקופית 2 · סיפור · הדקה מתחילה
+
+**הבייביסיטר פה, ואת בדלת**  
+הוא מבין שאת יוצאת, ונצמד לרגל.  
+ואז יוצא לנו מעצמו:  
+״אני תכף חוזרת״.  
+אבל בשביל בן 3, ״תכף״ זה לא **זמן** ברור.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy clings to his mother's leg at the front door while she holds her bag, the babysitter standing nearby. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · עשר שניות
+
+**יורדים לגובה שלו לרגע**  
+מסתכלים לו בעיניים,  
+חיבוק אמיתי, בלי טלפון ביד.  
+לפי האקדמיה האמריקאית לרפואת ילדים,  
+קודם **תשומת לב מלאה**, ואז ביי מהיר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother kneels to the boy's eye level and hugs him warmly, her phone tucked away. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · עשרים שניות
+
+**מה אומרים במקום ״תכף״?**  
+אומרים מתי חוזרים, במילים שלו:  
+▪ ״כשתתעורר בבוקר, אני פה.״  
+לא שעה, ולא ״עוד מעט״,  
+אלא משהו שהוא **מכיר** מהיום שלו.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother crouches in front of the boy and speaks softly, the boy listening with big serious eyes. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · שלושים שניות
+
+**ביי קצר, ואותו ביי כל פעם**  
+חיבוק, נשיקה על האף, לחיצת יד סודית.  
+אותו דבר בכל פעם, באותו סדר,  
+וזה לוקח רק כמה **שניות**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother do a funny secret handshake together at the door, the boy starting to smile. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ארבעים שניות
+
+**הולכים, גם אם הוא בוכה**  
+זה החלק הכי קשה:  
+לא חוזרים מהדלת לעוד חיבוק.  
+לפי האקדמיה האמריקאית לרפואת ילדים,  
+כשמאריכים את הביי, גם **הקושי** נמשך.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother steps out through the front door waving, while the babysitter holds the crying boy's hand inside. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · דקה
+
+**הבייביסיטר מתחילה משחק**  
+קוביות, שיר או משחק שהוא אוהב.  
+לפי בית החולים לילדים נמורס,  
+עד שאת מגיעה לאוטו,  
+הוא כנראה כבר **נרגע** ומשחק.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The babysitter sits on the rug with the boy building a block tower, his tears drying, a small smile on his face. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · בבוקר
+
+**בבוקר הוא מוצא אותך בבית**  
+*מה יעזור לו:*  
+שתהיי שם בבוקר, כמו שאמרת.  
+לפי נמורס, כשאת חוזרת מתי שהבטחת,  
+הוא לומד **שהוא יכול** לעבור את הערב.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* In soft morning light the boy climbs into his mother's bed, his mother hugging him and laughing. A calm Israeli bedroom in the morning with a wide bed and soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לו בייביסיטר  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps peacefully in his bed holding a small plush dog, a warm night light glowing. A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** ״אני תכף חוזרת״ ובן 3 מחכה בדלת עם הבייביסיטר ← הבייביסיטר פה, ואת בדלת ← יורדים לגובה שלו לרגע ← מה אומרים במקום ״תכף״? ← ביי קצר, ואותו ביי כל פעם ← הולכים, גם אם הוא בוכה ← הבייביסיטר מתחילה משחק ← בבוקר הוא מוצא אותך בבית ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+בשביל בן 3, ״תכף״ זה לא זמן, אז הוא נשאר לחכות בדלת.  
+יורדים לגובה שלו, חיבוק אמיתי, וביי קצר וקבוע.  
+אומרים מתי חוזרים במילים שלו: ״כשתתעורר בבוקר, אני פה.״  
+לא חוזרים מהדלת, ובבוקר את שם, כמו שאמרת.  
+תשמרי את הפוסט לפעם הבאה שיש לו בייביסיטר  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לו בייביסיטר
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [How to Ease Your Child's Separation Anxiety](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026): A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour.
+- [Separation Anxiety](https://kidshealth.org/en/parents/sep-anxiety.html) · Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD): Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games.
+- [Books About Feelings for Babies and Toddlers](https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/) · ZERO TO THREE (1 Feb 2016): Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result.
+
+**טענות**
+
+- שקופית 2 · ״תכף״ זה לא זמן ברור בשבילו · sourced_fact · AAP: when you discuss your return, provide specifics your child understands, define time they can understand; KidsHealth: explain when you'll return using concepts kids will understand.
+- שקופית 3 · קודם תשומת לב מלאה, ואז ביי מהיר · sourced_fact · AAP: when separating, give your child full attention, be loving and provide affection, then say goodbye quickly.
+- שקופית 4 · ״כשתתעורר בבוקר, אני פה״ · sourced_fact · AAP: be specific, child style, for example after nap time and before afternoon snack.
+- שקופית 5 · ביי קצר, ואותו סדר בכל פעם · sourced_fact · AAP: keep the goodbye short and sweet (hand movements, triple kisses, a special toy); try to do the same drop-off with the same ritual at the same time each day you separate.
+- שקופית 6 · לא חוזרים מהדלת, כי ביי ארוך מאריך את הקושי · sourced_fact · AAP: if you linger, the transition time does too, so will the anxiety; KidsHealth: coming back will only make things worse.
+- שקופית 7 · משחק עם הבייביסיטר, ועד האוטו הוא כנראה כבר נרגע · sourced_fact · KidsHealth: distract the child with an activity or toy, songs or games; by the time you get to your car, your child is likely to have calmed down and be playing with other things.
+- שקופית 8 · לחזור מתי שהבטחת, ככה הוא לומד שהוא יכול לעבור את הערב · sourced_fact · KidsHealth: return when you have promised to; this is how the child develops the confidence that they can make it through the time apart.
+- שקופית 9 · סיפור על ערב עם בייביסיטר · sourced_fact · ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
+
+</details>
+
+### expert-2 · ״אל תלכי״ בדלת, ובת 3 עם בייביסיטר שהיא לא מכירה?
+
+- **על מי:** (בת), לאמא
+- **זווית:** רשימה קצרה על בת 3, לפי נמורס והאקדמיה האמריקאית לרפואת ילדים: היכרות כשאמא בבית, יציאה קצרה לתרגול, לצאת אחרי ארוחת ערב, ביי קצר עם משפט ברור, ומשחק שהבייביסיטר מביאה.
+- **למי:** אמא לילדה בת 2 עד 5 שמתכננת ערב ראשון עם בייביסיטר.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** numbered-small-things
+- **נושא:** ערב ראשון עם בייביסיטר (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר: בת 3 בוכה בדלת עם בייביסיטר שהיא לא מכירה, וחמישה דברים קטנים לערב הראשון, כל אחד בשקופית משלו.
+
+- **מבנה:** רשימה קצרה · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**״אל תלכי״ בדלת**  
+**ובת 3 עם בייביסיטר**  
+**שהיא לא מכירה?**  
+5 דברים קטנים לערב הראשון  
+
+#### שקופית 2 · סיפור
+
+**ערב ראשון עם בייביסיטר**  
+לפי בית החולים לילדים נמורס בארה״ב,  
+בייביסיטר חדשה יכולה לעורר אצלה  
+פחד להיפרד ממך.  
+וזה חלק רגיל לגמרי מההתפתחות.  
+אז הנה 5 דברים קטנים שאפשר לעשות.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl in pyjamas clings to her mother's arm on the sofa, peeking shyly at a smiling young babysitter who has just arrived. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 1: היכרות כשאת בבית
+
+**מזמינים אותה יום לפני**  
+או יומיים, כשגם את בבית.  
+הילדה מראה לה את הצעצועים,  
+ואת נשארת **בחדר** כל הזמן.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* On a sunny afternoon the girl proudly shows her toy kitchen to the babysitter while her mother sits nearby on the sofa. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 2: יציאה קצרה לתרגול
+
+**אפשר לצאת קודם לשעה?**  
+כן. יוצאים לשעה, לקניות או לגינה,  
+וחוזרים **בזמן**.  
+לפי נמורס, יציאות קצרות כאלה  
+עוזרות לה להתרגל להיות בלעדייך.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother steps back in through the front door with a shopping bag, and the girl runs to her with open arms, the babysitter smiling behind. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 3: אחרי ארוחת ערב
+
+**יוצאים אחרי ארוחת ערב**  
+אוכל.  
+מקלחת.  
+פיג׳מה.  
+ורק אז יוצאים.  
+לפי נמורס, עדיף לא לצאת  
+כשהיא **עייפה או רעבה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl in clean pyjamas eats a small bowl of soup at the kitchen table, calm and content, her mother beside her. A small Israeli home kitchen in the early evening with a wooden table and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 4: ביי קצר ומשפט ברור
+
+**ביי קצר, ומשפט שהיא מבינה**  
+חיבוק, נשיקה, ויוצאים.  
+בלי לחזור מהדלת לעוד חיבוק.  
+▪ ״כשתתעוררי בבוקר, אני פה.״  
+ובבוקר, את **באמת** שם.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother kneels at the front door and kisses the girl's forehead, the babysitter holding the girl's hand. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 5: משחק שמחכה לה
+
+**מספרים לבייביסיטר**  
+**מה היא הכי אוהבת**  
+שיר, פאזל, בובה מסוימת.  
+לפי נמורס, משחק או שיר  
+עוזרים להעסיק אותה ברגע **אחרי הדלת**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The babysitter sits on the rug with the girl doing a big animal puzzle together, the girl laughing. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**ואם היא בוכה כשאת יוצאת?**  
+זה קשה לשמוע, אבל ממשיכים ללכת.  
+לפי נמורס, עד שאת מגיעה לאוטו,  
+היא כנראה כבר **נרגעה** ומשחקת.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl waves goodbye from the babysitter's lap on the sofa, holding a puzzle piece, as the front door closes softly. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לה בייביסיטר  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sleeps in her bed hugging a soft doll, a warm night light glowing, the room calm. A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** ״אל תלכי״ בדלת ובת 3 עם בייביסיטר שהיא לא מכירה? ← ערב ראשון עם בייביסיטר ← מזמינים אותה יום לפני ← אפשר לצאת קודם לשעה? ← יוצאים אחרי ארוחת ערב ← ביי קצר, ומשפט שהיא מבינה ← מספרים לבייביסיטר מה היא הכי אוהבת ← ואם היא בוכה כשאת יוצאת? ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+בת 3 נצמדת לרגל ובוכה כשהבייביסיטר החדשה נכנסת?  
+מזמינים אותה לפני, כשאת בבית, ומתרגלים יציאה של שעה.  
+יוצאים אחרי ארוחת ערב, לא כשהיא עייפה.  
+ביי קצר, משפט ברור על הבוקר, ומשחק שהיא אוהבת.  
+ואם היא בוכה, ממשיכים ללכת, היא כנראה נרגעת מהר.  
+תשמרי את הפוסט לפעם הבאה שיש לה בייביסיטר  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לה בייביסיטר
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Separation Anxiety](https://kidshealth.org/en/parents/sep-anxiety.html) · Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD): Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games.
+- [How to Ease Your Child's Separation Anxiety](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026): A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour.
+- [Books About Feelings for Babies and Toddlers](https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/) · ZERO TO THREE (1 Feb 2016): Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result.
+
+**טענות**
+
+- שקופית 2 · בייביסיטר חדשה יכולה לעורר פחד להיפרד ממך, וזה חלק רגיל מההתפתחות · sourced_fact · KidsHealth: separation anxiety is a perfectly normal part of childhood development; a new childcare situation or caregiver can trigger feelings of anxiety about being separated from a parent.
+- שקופית 3 · להזמין את הבייביסיטר לפני, כשאת בבית · sourced_fact · KidsHealth: invite a new babysitter over in advance so they can spend time together while you're in the room.
+- שקופית 4 · יציאה קצרה של שעה, כדי להתרגל · sourced_fact · KidsHealth: practice leaving your child with a caregiver for short periods so that they can get used to being away from you; AAP: allow friends and family to provide child care for you (even for an hour).
+- שקופית 5 · לצאת אחרי אוכל, לא כשהיא עייפה או רעבה · sourced_fact · KidsHealth: try not to leave when your child is tired, hungry, or restless; schedule departures for after naps and mealtimes.
+- שקופית 6 · ביי קצר, לא חוזרים מהדלת, ומשפט על הבוקר · sourced_fact · AAP: keep the goodbye short and sweet, say goodbye quickly, define time they can understand; KidsHealth: coming back will only make things worse; return when you have promised to.
+- שקופית 7 · לספר לבייביסיטר מה היא אוהבת, משחק או שיר · sourced_fact · KidsHealth: try to distract the child with an activity or toy, or with songs, games, or anything else that's fun.
+- שקופית 8 · אם היא בוכה, ממשיכים ללכת, ועד האוטו היא כנראה נרגעת · sourced_fact · KidsHealth: when you say you're leaving, mean it; by the time you get to your car, your child is likely to have calmed down and be playing with other things. The turn slide now gives this one line instead of a recap.
+- שקופית 9 · סיפור על ערב עם בייביסיטר · sourced_fact · ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
+
+</details>
+
+### expert-3 · בייביסיטר חדשה והוא נרדם בלעדייך: איך מכינים בן 4?
+
+- **על מי:** (בן), לאמא
+- **זווית:** יום אחד של בן 4, שבערב נרדם בפעם הראשונה עם בייביסיטר: מספרים לו בבוקר, היא באה מוקדם כשאמא בבית, יוצאים אחרי ארוחת ערב, ביי קצר וקבוע, משחק שהיא מביאה, הסדר של השינה כמו תמיד, ובבוקר אמא שם. לפי נמורס והאקדמיה האמריקאית לרפואת ילדים.
+- **למי:** אמא לילד בן 3 עד 5 שבפעם הראשונה ילך לישון עם בייביסיטר.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** practical-question
+- **נושא:** ערב ראשון עם בייביסיטר (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר: בייביסיטר חדשה, בן 4 שנרדם בלי אמא, ואיך מכינים אותו. אחר כך יום אחד לפי השעון, פעולה אחת בכל שעה.
+
+- **מבנה:** יום אחד · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**בייביסיטר חדשה**  
+**והוא נרדם בלעדייך**  
+**איך מכינים בן 4?**  
+מהבוקר עד הלילה, שעה אחרי שעה  
+
+#### שקופית 2 · סיפור · 07:30, בבוקר
+
+**בבוקר מספרים לו על הערב**  
+בארוחת הבוקר, במילים פשוטות:  
+▪ ״הערב באה בייביסיטר לשחק איתך.״  
+ואומרים מתי חוזרים, במילים שהוא מבין:  
+״כשתתעורר בבוקר, **אני פה**.״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy eats breakfast at the kitchen table while his mother leans in, talking to him gently, both smiling. A bright Israeli apartment kitchen with a small wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 16:00, בסלון
+
+**הבייביסיטר באה מוקדם**  
+הוא מראה לה את המכוניות, ואת **בחדר**.  
+לפי בית החולים לילדים נמורס,  
+כדאי שהם יבלו קצת ביחד  
+כשאת עדיין בבית.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy shows the babysitter his toy cars on the rug while his mother sits on the sofa nearby with a cup of tea. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 18:00, ארוחת ערב
+
+**קודם ארוחת ערב, ואז יוצאים**  
+לא יוצאים כשהוא עייף או רעב.  
+אוכלים ביחד, מקלחת, פיג׳מה.  
+עדיף לתכנן את היציאה  
+אחרי ארוחה או אחרי **שינה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother eat dinner together at the kitchen table, the boy in his dinosaur pyjamas, the babysitter laughing with them. A bright Israeli apartment kitchen with a small wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 19:00, בדלת
+
+**ביי קצר, ואותו ביי בכל פעם**  
+יורדים לגובה שלו, חיבוק ונשיקה,  
+ויוצאים. גם אם הוא בוכה,  
+לא חוזרים לעוד חיבוק.  
+לפי האקדמיה האמריקאית לרפואת ילדים,  
+כשנשארים בדלת, **הפרידה נמשכת**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother, in her coat, kneels at the front door to hug the boy and kiss his head, the babysitter holding his hand. The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 19:10, בסלון
+
+**הבייביסיטר מתחילה משחק**  
+מספרים לה מראש מה הוא אוהב:  
+מכוניות, פאזל, או שיר מהגן.  
+ועד שאת מגיעה לאוטו,  
+הוא כנראה כבר **נרגע** ומשחק.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The babysitter and the boy race toy cars along the rug, the boy laughing with drying tears on his cheeks. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 20:00, במיטה
+
+**שעת השינה, כמו בכל ערב**  
+מספרים לבייביסיטר מראש  
+איך נראה ערב רגיל שלו:  
+צחצוח, סיפור קצר ואור קטן במסדרון.  
+ככה היא שומרת על הסדר שהוא **מכיר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The babysitter tucks the boy into bed under his dinosaur blanket and switches on the small night light, the boy hugging his plush dinosaur. A child's bedroom at night: a low bed with a dinosaur blanket, a small night light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · 23:00, חוזרים
+
+**חוזרים הביתה כמו שאמרת**  
+מציצים לו בחדר, והוא ישן.  
+ובבוקר הוא פותח עיניים, ואת שם.  
+לפי נמורס, כשאת חוזרת מתי שהבטחת,  
+הוא לומד **שהוא יכול** לעבור ערב בלעדייך.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother, still in her coat, tiptoes into the dim bedroom and smile down at the boy asleep with his plush dinosaur. A child's bedroom at night: a low bed with a dinosaur blanket, a small night light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לו בייביסיטר  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother cuddle on the sofa in the morning under a soft blanket, the plush dinosaur between them. A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** בייביסיטר חדשה והוא נרדם בלעדייך איך מכינים בן 4? ← בבוקר מספרים לו על הערב ← הבייביסיטר באה מוקדם ← קודם ארוחת ערב, ואז יוצאים ← ביי קצר, ואותו ביי בכל פעם ← הבייביסיטר מתחילה משחק ← שעת השינה, כמו בכל ערב ← חוזרים הביתה כמו שאמרת ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+ערב ראשון שבן 4 נרדם בלעדייך? ככה מכינים אותו.  
+בבוקר אומרים לו מתי חוזרים, במילים שלו.  
+הבייביסיטר באה מוקדם, ויוצאים אחרי ארוחת ערב.  
+ביי קצר וקבוע, ולא חוזרים מהדלת.  
+מספרים לה מה הוא אוהב, ואיך נראה ערב רגיל שלו.  
+תשמרי את הפוסט לפעם הבאה שיש לו בייביסיטר  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לו בייביסיטר
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Separation Anxiety](https://kidshealth.org/en/parents/sep-anxiety.html) · Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD): Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games.
+- [How to Ease Your Child's Separation Anxiety](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026): A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour.
+- [Choosing and Instructing a Babysitter](https://kidshealth.org/en/parents/babysitter.html) · Nemours KidsHealth: Telling the babysitter the child's usual routine, bedtime included, before the parents leave.
+- [Books About Feelings for Babies and Toddlers](https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/) · ZERO TO THREE (1 Feb 2016): Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result.
+
+**טענות**
+
+- שקופית 2 · אומרים מתי חוזרים במילים שהוא מבין: ״כשתתעורר בבוקר, אני פה״ · sourced_fact · Nemours KidsHealth: explain when you'll return using concepts kids will understand; AAP: provide specifics that your child understands.
+- שקופית 3 · הבייביסיטר מבלה איתו כשאמא עדיין בבית · sourced_fact · Nemours KidsHealth: invite a new babysitter over in advance so they can spend time together while you're in the room.
+- שקופית 4 · לא יוצאים כשהוא עייף או רעב, אלא אחרי ארוחה או שינה · sourced_fact · Nemours KidsHealth: try not to leave when your child is tired, hungry, or restless; schedule departures for after naps and mealtimes.
+- שקופית 5 · ביי קצר וקבוע, לא חוזרים לעוד חיבוק, כשנשארים בדלת הפרידה נמשכת · sourced_fact · AAP: keep the goodbye short and sweet, if you linger the transition time does too, the same ritual each time; KidsHealth: coming back will only make things worse.
+- שקופית 6 · משחק או שיר עם הבייביסיטר, ועד האוטו הוא כנראה כבר נרגע · sourced_fact · Nemours KidsHealth: by the time you get to your car, your child is likely to have calmed down; distract the child with an activity or toy, songs or games.
+- שקופית 7 · מספרים לבייביסיטר על הסדר הקבוע של השינה · sourced_fact · Nemours KidsHealth (Choosing and Instructing a Babysitter): go over your child's usual routine (homework, bedtime, meal times).
+- שקופית 8 · לחזור מתי שהבטחת מלמד אותו שהוא יכול לעבור ערב בלעדייך · sourced_fact · Nemours KidsHealth: return when you have promised to; this is how your child will develop the confidence that they can make it through the time apart.
+- שקופית 9 · סיפור על ערב עם בייביסיטר · sourced_fact · ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
 
 </details>
 
 ## עובדות מוצר שנבדקו
 
-- Creating the book is free until the preview; parents pay only after they see it and love it · [3. רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-10-31
-- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-10-31
-- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-10-31
-- Catalogue book 43 (ages 2 to 4): a funny story about saying goodbye to diapers through zoo animals (internal only, never named on slides) · [הילד/ה מגלה/ה שגם לו/ה מחכים כוחות חדשים לאחר הפרידה מהטיטול.](https://lumebook.com/IL/he/books/43) · 2026-10-31
-- Catalogue book 10 (ages 5 to 7): the move from gan to first grade, worries into excitement (internal only, never named on slides) · [הספר מלווה את הילד במעבר המרגש מהגן לכיתה א', ממיר חששות וחרדות להתרגשות וביטחון דרך סיפור קסום על תיק מיוחד המעניק אומץ.](https://lumebook.com/IL/he/books/10) · 2026-10-31
+- Parents see a free preview before paying · [רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-12-01
+- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-12-01
+- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-12-01
 
 </div>

@@ -1,0 +1,277 @@
+{
+  "sent_at": "2026-12-03T19:51:00+02:00",
+  "date": "2026-12-17T18:30:00+02:00",
+  "status": "schedule",
+  "slides": 10,
+  "media": [
+    "https://uploads.postiz.com/AOUyKKxK4j.png",
+    "https://uploads.postiz.com/NrFXvWn108.png",
+    "https://uploads.postiz.com/APm6JNNFJF.png",
+    "https://uploads.postiz.com/kXw2c2oCTV.png",
+    "https://uploads.postiz.com/ykCKADQHWm.png",
+    "https://uploads.postiz.com/8VcCK27eOp.png",
+    "https://uploads.postiz.com/BDSrB31X99.png",
+    "https://uploads.postiz.com/KMNhYYpzbk.png",
+    "https://uploads.postiz.com/Yv6XbHpgxX.png",
+    "https://uploads.postiz.com/hGxkFZ3WhD.png"
+  ],
+  "media_stamp": "0a914be73ef7a961",
+  "result": [
+    {
+      "postId": "cmx7upbfi0l8mjw07moahyd3x",
+      "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+    },
+    {
+      "postId": "cmx7upbg00l8njw07kec8s6i7",
+      "integration": "cmvozzo1daqn2p71c77n17ksr"
+    }
+  ],
+  "previous": [
+    {
+      "sent_at": "2026-12-03T13:14:25+02:00",
+      "date": "2026-12-17T18:30:00+02:00",
+      "status": "schedule",
+      "result": [
+        {
+          "postId": "cmx7gjbb907xpjw07c0js93ws",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmx7gjbbq07xqjw0758t1pbxv",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ]
+    },
+    {
+      "sent_at": "2026-12-03T13:49:24+02:00",
+      "date": "2026-12-17T18:30:00+02:00",
+      "status": "schedule",
+      "result": [
+        {
+          "postId": "cmx7hsalw08usnr081lw5pyng",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmx7hsamb08utnr08fplmzuqp",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ],
+      "replaced": {
+        "date": "2026-12-17T18:30:00+02:00",
+        "status": "schedule",
+        "result": [
+          {
+            "postId": "cmx7gjbb907xpjw07c0js93ws",
+            "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+          },
+          {
+            "postId": "cmx7gjbbq07xqjw0758t1pbxv",
+            "integration": "cmvozzo1daqn2p71c77n17ksr"
+          }
+        ],
+        "deleted": [
+          {
+            "postId": "cmx7gjbb907xpjw07c0js93ws",
+            "ok": true,
+            "answer": "✅ Post cmx7gjbb907xpjw07c0js93ws deleted successfully!"
+          },
+          {
+            "postId": "cmx7gjbbq07xqjw0758t1pbxv",
+            "ok": true,
+            "answer": "✅ Post cmx7gjbbq07xqjw0758t1pbxv deleted successfully!"
+          }
+        ]
+      }
+    },
+    {
+      "sent_at": "2026-12-03T14:07:20+02:00",
+      "date": "2026-12-17T18:30:00+02:00",
+      "status": "schedule",
+      "result": [
+        {
+          "postId": "cmx7ifdf809arjw07hsxayjb4",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmx7ifdfp09asjw07554bz0nw",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ],
+      "replaced": {
+        "date": "2026-12-17T18:30:00+02:00",
+        "status": "schedule",
+        "result": [
+          {
+            "postId": "cmx7hsalw08usnr081lw5pyng",
+            "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+          },
+          {
+            "postId": "cmx7hsamb08utnr08fplmzuqp",
+            "integration": "cmvozzo1daqn2p71c77n17ksr"
+          }
+        ],
+        "deleted": [
+          {
+            "postId": "cmx7hsalw08usnr081lw5pyng",
+            "ok": true,
+            "answer": "✅ Post cmx7hsalw08usnr081lw5pyng deleted successfully!"
+          },
+          {
+            "postId": "cmx7hsamb08utnr08fplmzuqp",
+            "ok": true,
+            "answer": "✅ Post cmx7hsamb08utnr08fplmzuqp deleted successfully!"
+          }
+        ]
+      }
+    },
+    {
+      "sent_at": "2026-12-03T14:18:27+02:00",
+      "date": "2026-12-17T18:30:00+02:00",
+      "status": "schedule",
+      "result": [
+        {
+          "postId": "cmx7itnl809mijw07ob3dclsl",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmx7itnln09mjjw07y65b0wuz",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ],
+      "replaced": {
+        "date": "2026-12-17T18:30:00+02:00",
+        "status": "schedule",
+        "result": [
+          {
+            "postId": "cmx7ifdf809arjw07hsxayjb4",
+            "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+          },
+          {
+            "postId": "cmx7ifdfp09asjw07554bz0nw",
+            "integration": "cmvozzo1daqn2p71c77n17ksr"
+          }
+        ],
+        "deleted": [
+          {
+            "postId": "cmx7ifdf809arjw07hsxayjb4",
+            "ok": true,
+            "answer": "✅ Post cmx7ifdf809arjw07hsxayjb4 deleted successfully!"
+          },
+          {
+            "postId": "cmx7ifdfp09asjw07554bz0nw",
+            "ok": true,
+            "answer": "✅ Post cmx7ifdfp09asjw07554bz0nw deleted successfully!"
+          }
+        ]
+      }
+    },
+    {
+      "sent_at": "2026-12-03T19:16:57+02:00",
+      "date": "2026-12-17T18:30:00+02:00",
+      "status": "schedule",
+      "result": [
+        {
+          "postId": "cmx7thjf40jzbjw072c9mj2gu",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmx7thjfp0jzcjw07cl1tbnxk",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ],
+      "replaced": {
+        "date": "2026-12-17T18:30:00+02:00",
+        "status": "schedule",
+        "result": [
+          {
+            "postId": "cmx7itnl809mijw07ob3dclsl",
+            "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+          },
+          {
+            "postId": "cmx7itnln09mjjw07y65b0wuz",
+            "integration": "cmvozzo1daqn2p71c77n17ksr"
+          }
+        ],
+        "deleted": [
+          {
+            "postId": "cmx7itnl809mijw07ob3dclsl",
+            "ok": true,
+            "answer": "✅ Post cmx7itnl809mijw07ob3dclsl deleted successfully!"
+          },
+          {
+            "postId": "cmx7itnln09mjjw07y65b0wuz",
+            "ok": true,
+            "answer": "✅ Post cmx7itnln09mjjw07y65b0wuz deleted successfully!"
+          }
+        ]
+      }
+    },
+    {
+      "sent_at": "2026-12-03T19:40:41+02:00",
+      "date": "2026-12-17T18:30:00+02:00",
+      "status": "schedule",
+      "result": [
+        {
+          "postId": "cmx7uc1qp0kw4jw07mnzjfuq0",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmx7uc1r70kw5jw07p5basjq1",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ],
+      "replaced": {
+        "date": "2026-12-17T18:30:00+02:00",
+        "status": "schedule",
+        "result": [
+          {
+            "postId": "cmx7thjf40jzbjw072c9mj2gu",
+            "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+          },
+          {
+            "postId": "cmx7thjfp0jzcjw07cl1tbnxk",
+            "integration": "cmvozzo1daqn2p71c77n17ksr"
+          }
+        ],
+        "deleted": [
+          {
+            "postId": "cmx7thjf40jzbjw072c9mj2gu",
+            "ok": true,
+            "answer": "✅ Post cmx7thjf40jzbjw072c9mj2gu deleted successfully!"
+          },
+          {
+            "postId": "cmx7thjfp0jzcjw07cl1tbnxk",
+            "ok": true,
+            "answer": "✅ Post cmx7thjfp0jzcjw07cl1tbnxk deleted successfully!"
+          }
+        ]
+      }
+    }
+  ],
+  "replaced": {
+    "date": "2026-12-17T18:30:00+02:00",
+    "status": "schedule",
+    "result": [
+      {
+        "postId": "cmx7uc1qp0kw4jw07mnzjfuq0",
+        "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+      },
+      {
+        "postId": "cmx7uc1r70kw5jw07p5basjq1",
+        "integration": "cmvozzo1daqn2p71c77n17ksr"
+      }
+    ],
+    "deleted": [
+      {
+        "postId": "cmx7uc1qp0kw4jw07mnzjfuq0",
+        "ok": true,
+        "answer": "✅ Post cmx7uc1qp0kw4jw07mnzjfuq0 deleted successfully!"
+      },
+      {
+        "postId": "cmx7uc1r70kw5jw07p5basjq1",
+        "ok": true,
+        "answer": "✅ Post cmx7uc1r70kw5jw07p5basjq1 deleted successfully!"
+      }
+    ]
+  }
+}

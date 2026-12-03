@@ -1,0 +1,1889 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-06",
+  "generated_at": "2026-12-01T17:30:00+02:00",
+  "format": "one_topic_mix",
+  "copy_style": "story",
+  "cta_style": "save_for_later",
+  "voice_style": "to_parents",
+  "cast": "mom_child",
+  "topic": {
+    "id": "first-gan-party",
+    "title_he": "המסיבה הראשונה בגן מול ההורים",
+    "reason": "יום ראשון 06 / 12 / 2026 הוא היום השלישי של חנוכה (החג מתחיל בערב 04 / 12 / 2026 ונגמר 12 / 12 / 2026, shared/facts.json key_dates), השבוע של מסיבות החנוכה בגנים, שההורים באים לראות. הנושא מתוך עמודת דצמבר בבנק הנושאים: דבר חדש בחיים של הילד. המקורות (NHS, Better Health Channel של ממשלת ויקטוריה, האקדמיה האמריקאית לרפואת ילדים) נקראו היום."
+  },
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין: שורות קצרות, בלי שורות מחברות, מילים יומיומיות, משפט להגיד בכרטיס."
+  },
+  "product_facts": [
+    {
+      "id": "site-star",
+      "fact": "The child's name appears in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-photo",
+      "fact": "Parents upload a photo of the child and add the name",
+      "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-preview",
+      "fact": "Parents see a free preview before paying",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "hook_slate": {
+    "kid": [
+      {
+        "id": "k1",
+        "formula": "child-numbered-ask",
+        "family": "child_pov",
+        "hook": "אמא\nהבטן שלי מתכווצת\nלפני הבמה בגן\n4 דברים שיעזרו לי לעלות בכל זאת",
+        "slide2": "השבוע יש מסיבת חנוכה בגן\nאני סביבון בשיר, בשורה הראשונה.\nבבית אני שרה את זה בקול.\nאבל כשאני חושבת על הבמה\nועל ההורים שיושבים ומסתכלים,\nהבטן שלי מתכווצת.",
+        "slide2_move": "promise",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "Her belly clenches at the thought of the stage; which four things help her go up anyway?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 6 give the four things, one per slide.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-4",
+        "note": "Yarin graded this formula 5 twice; freshness 1 because it is a repeat of the formula."
+      },
+      {
+        "id": "k2",
+        "formula": "child-letter",
+        "family": "child_pov",
+        "hook": "אמא,\nרציתי להגיד לך\nשאני מפחד להיתקע\nומה עוזר לי אם זה קורה על הבמה",
+        "slide2": "אמא שלי,\nביום שלישי יש מסיבת חנוכה בגן.\nאני הסופגנייה בריקוד,\nעם כובע עגול על הראש.\nואת תשבי שם, בין ההורים.\nואני כבר עכשיו חושב על זה.",
+        "slide2_move": "scene_restart",
+        "mechanism": "perspective_shift",
+        "awareness_stage": "problem_aware",
+        "gap": "He is afraid of freezing in the middle of the dance at the gan party; what helps him if it happens on stage?",
+        "payoff_slide": 4,
+        "answer": "Slide 3 prepares him, slide 4 answers the freeze itself: no shouting from the audience, a sign practised at home and slow breaths to 3.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-2"
+      },
+      {
+        "id": "k3",
+        "formula": "child-question",
+        "family": "child_quote",
+        "hook": "״ואם אשכח את השיר\nמול כולם?״\nאני שואלת כל ערב\nומה עוזר לי כשכל העיניים עליי",
+        "slide2": "אני רואה איך את\nמסתכלת עליי\nאני שואלת את זה שוב ושוב,\nלפני השינה, באמבטיה, באוטו.\nואת בטח חושבת שאני סתם מתרגשת.\nאז הנה מה שעובר לי בראש\nלפני מסיבת החנוכה בגן.",
+        "slide2_move": "zoom_in",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "problem_aware",
+        "gap": "She is afraid of forgetting the song with every parent watching; what helps her when all eyes are on her?",
+        "payoff_slide": 4,
+        "answer": "Slide 4 names the real fear (being in front, many eyes) and gives the 3 breaths practised at home; slides 5 to 7 add what helps.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-3"
+      },
+      {
+        "id": "k4",
+        "formula": "child-body-moment",
+        "family": "moment",
+        "hook": "על הבמה בגן\nאני מרגיש את זה\nבבטן\nומה עוזר לי אז",
+        "slide2": "הגננת מפעילה את המוזיקה.\nההורים יושבים בשורות מולי.\nוהבטן שלי מתהפכת, עוד לפני השיר.",
+        "slide2_move": "zoom_in",
+        "mechanism": "recognition",
+        "awareness_stage": "problem_aware",
+        "gap": "What does a 4 year old feel in his belly on the gan stage, and what helps?",
+        "payoff_slide": 3,
+        "answer": "The body feeling, then what helps.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 1,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 1,
+          "emotional_truth": 2,
+          "swipe_promise": 1,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Calmer than k1 to k3; not used."
+      }
+    ],
+    "expert": [
+      {
+        "id": "e1",
+        "formula": "moment-time",
+        "family": "moment",
+        "hook": "10:15, הקהל מסתכל\nובן 4 קופא\nעל הבמה\nמה עושים מהקהל בדקה הזאת",
+        "slide2": "הוא עומד בשורה\nהגננת מפעילה את המוזיקה.\nהילדים מסביבו מתחילים לשיר.\nהוא עומד, מסתכל על הקהל,\nוהידיים שלו נשארות למטה.\nלעמוד מול קהל זה רגע שבו\nילד ביישן נתקע הכי הרבה.",
+        "slide2_move": "zoom_in",
+        "mechanism": "recognition",
+        "awareness_stage": "problem_aware",
+        "gap": "He freezes on stage while every parent watches; what do the parents do from the audience in that minute?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 starts the minute (no calling out, catch his eye), slides 4 to 6 go on second by second.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-1"
+      },
+      {
+        "id": "e2",
+        "formula": "practical-question",
+        "family": "practical_question",
+        "hook": "איך מכינים בת 4\nשנבהלת מהקהל\nלמסיבה בגן?\nיום המסיבה, שעה אחרי שעה",
+        "slide2": "בוקר רגיל, בלי נאום\nארוחת בוקר, בגדים, כמו ביום רגיל.\nהיא לובשת את חולצת הסביבון,\nושגרה מוכרת עוזרת להתחיל רגוע.\n״אחרי השיר, אני מחכה לך ליד הבמה״",
+        "slide2_move": "first_answer",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "The audience frightens her; how do you get a 4 year old through party day, hour by hour?",
+        "payoff_slide": 2,
+        "answer": "The day by the clock, each hour one thing to do, starting with the morning on slide 2.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-2",
+        "note": "Yarin graded practical-question 5; freshness 1 for the repeat."
+      },
+      {
+        "id": "e3",
+        "formula": "instead-of-say",
+        "family": "sentences_we_say",
+        "hook": "במקום ״תשיר חזק!״\nנסו משפט אחר\nמהשורה השנייה",
+        "slide2": "כולנו רוצים לעזור מהקהל.\nקריאה בשם מול הקהל מגבירה את הלחץ.\nיש משפט אחר להגיד אחרי.",
+        "slide2_move": "contrast",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "What to say instead of shouting encouragement from the audience?",
+        "payoff_slide": 3,
+        "answer": "The sentence after the party, and why not shout.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 1,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 1,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Not used: the why would need a stronger source than we have."
+      },
+      {
+        "id": "e4",
+        "formula": "parent-worry-quote",
+        "family": "objection",
+        "hook": "״ואם הוא יבכה\nמול ההורים?״\nבמסיבת חנוכה\nמה עושים לפני, על הבמה ואחרי",
+        "slide2": "במסיבת ראש השנה, הוא בכה\nהוא בן 4, ועלה לבמה עם כל הגן.\nהמוזיקה התחילה, והוא חיפש את אמא.\nואז הבכי, מול כל השורות.\nואמא שלו ישבה שם, ולא ידעה\nאם לרוץ אליו או לחכות.",
+        "slide2_move": "other_side",
+        "mechanism": "reassurance",
+        "awareness_stage": "problem_aware",
+        "gap": "What if he cries on stage in front of all the parents again, and what helps before, on stage and after?",
+        "payoff_slide": 4,
+        "answer": "Slide 4 starts what helped (a quiet talk and listening), slides 5 to 7 add knowing what will happen, 3 breaths and a small step without force, slide 9 says what to do if he cries anyway.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-3"
+      }
+    ]
+  },
+  "directions": [
+    {
+      "id": "kid",
+      "label_he": "הילד מספר לאמא",
+      "versions": [
+        {
+          "id": "kid-2",
+          "title": "אמא, רציתי להגיד לך שאני מפחד להיתקע על הבמה",
+          "angle": "ילד בן 4, סופגנייה בריקוד החנוכה. מכתב לאמא: מה מפחיד אותו בבמה, ומה יעזור לו: לדעת מראש, סימן מהבית ונשימה, לא לדחוף, שמחה בנפנוף, וסיפור שלה על פחד מבמה.",
+          "target_parent": "אמהות לבנים בני 3 עד 6 לפני מסיבת חנוכה בגן.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-letter",
+            "gap": "He is afraid of freezing in the middle of the dance at the gan party; what helps him if it happens on stage?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k2",
+            "mechanism": "perspective_shift",
+            "slide2_move": "scene_restart"
+          },
+          "structure": "letter",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short straight light brown hair, fair olive skin, freckles across his nose, hazel eyes, about 104 cm tall.",
+            "parent": "His mother, mid thirties, olive skin, shoulder-length wavy brown hair, round glasses, warm smile.",
+            "wardrobe": "Boy: a mustard T-shirt, navy trousers and a round brown doughnut costume hat for the party. Mother: a soft grey cardigan over a white top."
+          },
+          "image": {
+            "beat": "a big worried pout before the party",
+            "action": "The boy faces the viewer and looks straight into the camera with a dramatic pout and puffed cheeks, raised eyebrows, holding a round doughnut costume hat in both hands; his mother is small and soft in the background at the door.",
+            "setting": "The boy's Israeli bedroom in the afternoon: a small bed, a toy shelf, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Warm afternoon light from a window on the right, lighting the plain wall above the bed.",
+            "wardrobe_objects": "A round brown doughnut costume hat, held by the boy.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale warm wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא,\nרציתי להגיד לך\nשאני מפחד להיתקע",
+              "body": "ומה עוזר לי אם זה קורה על הבמה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "אמא שלי,",
+              "body": "ביום שלישי יש מסיבת חנוכה בגן.\nאני הסופגנייה בריקוד,\nעם כובע עגול על הראש.\nואת תשבי שם, בין ההורים.\nואני כבר עכשיו **חושב** על זה.",
+              "scene": {
+                "action": "The boy stands in front of a mirror in a round doughnut costume hat, looking worried at his own reflection.",
+                "setting": "The boy's Israeli bedroom in the afternoon: a small bed, a toy shelf, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "",
+              "body": "בבית אני רוקד בסלון בלי בעיה.\nאבל שם יש במה, ומוזיקה חזקה,\nוהרבה פנים שאני לא מכיר.\n## מה יעזור לי:\nשתספרי לי מה יקרה שם,\nצעד אחרי צעד, ואיפה את יושבת.",
+              "scene": {
+                "action": "The boy dances freely on the living room rug in socks while his mother laughs on the sofa.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "",
+              "body": "ואם אני אתקע באמצע,\nאל תצעקי לי מהקהל ״תרקוד!״\n## מה יעזור לי:\nשנתאמן בבית על סימן שלנו.\nאת נוגעת באוזן,\nואני נושם לאט, עד 3.",
+              "scene": {
+                "action": "The boy and his mother practise a secret sign at home: she touches her ear, he takes a slow deep breath with his eyes closed.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "",
+              "body": "ואם בכלל לא אעלה לבמה,\nואשב עלייך עד הסוף?\n## מה יעזור לי:\nשלא תדחפי אותי לשם בכוח.\nשתשאלי מה מפחיד אותי,\nותחכי לתשובה שלי.",
+              "scene": {
+                "action": "The boy sits curled on his mother's lap on a small chair at the side of the gan hall, his mother bending her head to listen.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "",
+              "body": "ואם רק אנופף לך מהשורה,\nגם זה בשבילי **המון**.\n## מה יעזור לי לשמוע:\n> ״ראיתי אותך עומד שם. אני גאה בך.״",
+              "scene": {
+                "action": "The boy stands at the end of the row of children on the stage and gives a small wave toward the audience.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "",
+              "body": "ועוד משהו קטן.\nאת יכולה לספר לי על פעם\nשגם את פחדת לעלות לבמה?\nככה אני יודע שזה קורה גם לגדולים,\nושאפשר לעלות **גם עם פחד**.",
+              "scene": {
+                "action": "The mother sits on the edge of the boy's bed showing him an old childhood photo album, both smiling.",
+                "setting": "The boy's Israeli bedroom in the evening: a small bed, a warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "headline": "",
+              "body": "אני רוצה לעלות לשם, באמת.\nרק צריך שתהיי שם בשבילי,\nבשורה שאני רואה.\n**אוהב, הבן שלך**",
+              "scene": {
+                "action": "The boy hugs his mother tightly around the neck at the gan door, the doughnut hat in his hand.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שיש לו מסיבה בגן",
+              "scene": {
+                "action": "The boy and his mother walk home hand in hand in the late morning, the boy wearing his doughnut hat proudly.",
+                "setting": "A quiet Israeli street with low stone buildings and a few trees, soft winter sun. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, אני מפחד שאתקע באמצע הריקוד, מול כולם.\nתספרי לי מה יקרה שם, צעד אחרי צעד.\nואם אני נתקע, תני לי סימן ואני אנשום.\nאל תדחפי אותי, ותשמחי גם בנפנוף קטן.\nתשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן",
+          "cta": "תשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Anxiety in children",
+              "publisher": "NHS (page last reviewed 5 August 2026)",
+              "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/",
+              "accessed": "2026-12-01",
+              "quote": "Some children feel shy in social situations and may need support with this. ... First and foremost, it's important to talk to your child about their anxiety or worries. Listen to them carefully to understand their feelings. ... Do not force your child into a stressful situation without talking to them about what's making them anxious first. ... children of all ages find routines reassuring, so try to stick to regular daily routines where possible ... if you know a change, such as a house move, is coming up, prepare your child by talking to them about what is going to happen and why ... practise simple relaxation techniques with your child, such as taking 3 deep, slow breaths, breathing in for a count of 3 and out for 3 ... distraction can be helpful for young children. For example, if they are anxious about going to nursery, play games on the way there, such as seeing who can spot the most red cars",
+              "supports": "Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way."
+            },
+            {
+              "id": "src-bh",
+              "title": "Children and shyness",
+              "publisher": "Better Health Channel, Department of Health, State Government of Victoria",
+              "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children",
+              "accessed": "2026-12-01",
+              "quote": "A shy child is most likely to be nervously constrained if they feel they are ‘on show’, such as when meeting someone new or having to speak in front of others. ... Be careful not to label your child as ‘shy’. Children (and adults) tend to live up to the labels others give them. ... Tell your child about times in your life when you have been shy and how you overcame it. ... Praise your child when they handle an unfamiliar situation or meet a new person without resorting to shyness. ... Aim for small, incremental steps and praise them for their progress.",
+              "supports": "Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "לספר לי מה יקרה שם, צעד אחרי צעד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: prepare your child by talking to them about what is going to happen and why."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לנשום לאט עד 3, בסימן שתרגלנו בבית",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: practise 3 slow breaths, in for 3 and out for 3, and make a plan for the worry. The ear sign is our wording."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לא לדחוף בכוח, לשאול מה מפחיד ולחכות לתשובה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: do not force your child into a stressful situation without talking to them about what is making them anxious first."
+            },
+            {
+              "slide": 6,
+              "wording_he": "ראיתי אותך עומד שם, אני גאה בך",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health: aim for small steps and praise them for their progress."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לספר לי על פעם שגם את פחדת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health: tell your child about times in your life when you have been shy and how you overcame it."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "מכתב מהילד שמרגיש אמיתי לאמא לפני המסיבה, וכל שקופית נותנת לה דבר אחד לעשות. המכתב חוזר לאמא בסוף.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "אמא, אני מפחד שאתקע באמצע הריקוד, מול כולם. 💛\nתספרי לי מה יקרה שם, צעד אחרי צעד.\nואם אני נתקע, תני לי סימן ואני אנשום.\nאל תדחפי אותי, ותשמחי גם בנפנוף קטן.\nתשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן 🔖",
+            "fb_text": "אמא שלי, 💛\nביום שלישי יש מסיבת חנוכה בגן.\nאני הסופגנייה בריקוד,\nעם כובע עגול על הראש.\nואת תשבי שם, בין ההורים.\nואני כבר עכשיו חושב על זה.\n\nבבית אני רוקד בסלון בלי בעיה.\nאבל שם יש במה, ומוזיקה חזקה,\nוהרבה פנים שאני לא מכיר.\nמה יעזור לי:\nשתספרי לי מה יקרה שם,\nצעד אחרי צעד, ואיפה את יושבת.\n\nואם אני אתקע באמצע,\nאל תצעקי לי מהקהל ״תרקוד!״\nמה יעזור לי:\nשנתאמן בבית על סימן שלנו.\nאת נוגעת באוזן,\nואני נושם לאט, עד 3.\n\nואם בכלל לא אעלה לבמה,\nואשב עלייך עד הסוף?\nמה יעזור לי:\nשלא תדחפי אותי לשם בכוח.\nשתשאלי מה מפחיד אותי,\nותחכי לתשובה שלי.\n\nואם רק אנופף לך מהשורה,\nגם זה בשבילי המון.\nמה יעזור לי לשמוע:\n״ראיתי אותך עומד שם. אני גאה בך.״\n\nועוד משהו קטן.\nאת יכולה לספר לי על פעם\nשגם את פחדת לעלות לבמה?\nככה אני יודע שזה קורה גם לגדולים,\nושאפשר לעלות גם עם פחד.\n\nאני רוצה לעלות לשם, באמת.\nרק צריך שתהיי שם בשבילי,\nבשורה שאני רואה.\nאוהב, הבן שלך\n\nתשמרי את הפוסט\nלפעם הבאה שיש לו מסיבה בגן 🔖"
+          }
+        },
+        {
+          "id": "kid-3",
+          "title": "״ואם אשכח את השיר מול כולם?״ מה עוזר לי כשכל העיניים עליי",
+          "angle": "ילדה בת 5 שואלת כל ערב מה יקרה אם תשכח את השיר. המחשבות של אמא, והתשובות שלה: לדעת מראש, לנשום, להקשיב, צעד קטן, ובלי התווית ״ביישנית״.",
+          "target_parent": "אמהות לילדה בת 4 עד 6 ששואלת שוב ושוב על המסיבה בגן.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_quote",
+          "hook": {
+            "formula": "child-question",
+            "gap": "She is afraid of forgetting the song with every parent watching; what helps her when all eyes are on her?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k3",
+            "mechanism": "honest_curiosity",
+            "slide2_move": "zoom_in"
+          },
+          "structure": "thoughts_answers",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 5-year-old Israeli girl with long straight black hair in a braid, light brown skin, big brown eyes, a small dimple, about 108 cm tall.",
+            "parent": "Her mother, early thirties, light brown skin, black hair in a messy bun, small gold earrings, kind tired eyes.",
+            "wardrobe": "Girl: a light blue dress with a white cardigan and a paper spinning top hat for the party. Mother: an oatmeal sweater and jeans."
+          },
+          "image": {
+            "beat": "a giant worried question, wide eyes",
+            "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes and raised eyebrows, both hands pressed to her cheeks as if she just forgot something; her mother is small and soft in the background by the stage.",
+            "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft warm morning light from tall windows, lighting the plain wall above the stage.",
+            "wardrobe_objects": "A paper spinning top hat in blue and white on the girl's head.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream wall above the stage"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "״ואם אשכח את השיר\nמול כולם?״\nאני שואלת כל ערב",
+              "body": "ומה עוזר לי כשכל העיניים עליי"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "אני רואה איך את\nמסתכלת עליי",
+              "body": "אני שואלת את זה שוב ושוב,\nלפני השינה, באמבטיה, באוטו.\nואת בטח חושבת שאני סתם מתרגשת.\nאז הנה מה שעובר לי בראש\nלפני מסיבת החנוכה בגן.",
+              "scene": {
+                "action": "In the bath the girl asks her mother something with a worried face, bubbles around her, her mother kneeling by the tub.",
+                "setting": "A small Israeli bathroom in the evening: white tiles, a bath with bubbles, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "״היא תהיה בסדר,\nהיא ילדה גדולה״",
+              "body": "## אני עונה:\nבגן אני מסתדרת יופי.\nאבל במה זה משהו חדש לגמרי.\n## מה יעזור לי:\nשתגידי לי מה בדיוק יקרה שם,\nמי עולה ראשון ואיפה את יושבת.",
+              "label": "את חושבת:",
+              "scene": {
+                "action": "The girl sits at the kitchen table drawing the stage with her mother, who points at where she will sit.",
+                "setting": "A cosy Israeli kitchen in the evening: a wooden table, a bowl of clementines, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "״למה היא נבהלת\nמסתם שיר?״",
+              "body": "## אני עונה:\nזה לא השיר. זה הרגע שאני מקדימה,\nוהרבה עיניים עליי.\n## מה יעזור לי:\nשנתאמן בבית על 3 נשימות,\nפנימה עד 3, החוצה עד 3.",
+              "label": "את חושבת:",
+              "scene": {
+                "action": "The girl and her mother lie on the rug side by side, both breathing in with big puffed cheeks.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "״למה היא לא אומרת\nמה מפחיד אותה?״",
+              "body": "## אני עונה:\nאין לי עדיין מילים לזה.\n## מה יעזור לי:\nשתשאלי בשקט, בלי למהר,\nותקשיבי לי עד הסוף.",
+              "label": "את חושבת:",
+              "scene": {
+                "action": "The girl whispers into her mother's ear on the sofa, her mother listening with her eyes closed and a soft smile.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "״אולי פשוט\nלא נלך השנה״",
+              "body": "## אני עונה:\nאני רוצה להיות שם, גם אם רק קצת.\n## מה יעזור לי:\nצעד קטן. אולי רק לעמוד בשורה\nולשיר בשקט, וזה מספיק לשנה הזאת.",
+              "label": "את חושבת:",
+              "scene": {
+                "action": "On the low stage the girl stands in the row of children with her lips barely moving, holding a paper spinning top.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "״את ביישנית\nבדיוק כמוני״",
+              "body": "## אני עונה:\nכשאומרים עליי ״ביישנית״,\nאני מתחילה להאמין שזאת אני.\n## מה יעזור לי:\nשתספרי לי על פעם שגם את פחדת,\nומה עשית אז.",
+              "label": "ואחרונה:",
+              "scene": {
+                "action": "The mother sits on the girl's bed showing her a photo of herself as a little girl in a school play, the girl leaning in curious.",
+                "setting": "The girl's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "ביום המסיבה, תהיי שם",
+              "body": "תגידי לי מה יקרה, תנשמי איתי,\nותשמחי גם בצעד קטן שלי.\nואני אחפש אותך בשורה השנייה,\nואחייך **רק אלייך**.",
+              "scene": {
+                "action": "From the stage the girl finds her mother in the second row and breaks into a small smile.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שיש לה מסיבה בגן",
+              "scene": {
+                "action": "The girl and her mother share a doughnut at the kitchen table after the party, laughing, powdered sugar on the girl's nose.",
+                "setting": "A cosy Israeli kitchen in the afternoon: a wooden table, a plate of doughnuts, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, אני מפחדת לשכוח את השיר מול כולם.\nתגידי לי מה בדיוק יקרה, ותנשמי איתי עד 3.\nתשאלי מה מפחיד אותי, ותקשיבי עד הסוף.\nואל תקראי לי ביישנית, גם לא בצחוק.\nתשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן",
+          "cta": "תשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Anxiety in children",
+              "publisher": "NHS (page last reviewed 5 August 2026)",
+              "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/",
+              "accessed": "2026-12-01",
+              "quote": "Some children feel shy in social situations and may need support with this. ... First and foremost, it's important to talk to your child about their anxiety or worries. Listen to them carefully to understand their feelings. ... Do not force your child into a stressful situation without talking to them about what's making them anxious first. ... children of all ages find routines reassuring, so try to stick to regular daily routines where possible ... if you know a change, such as a house move, is coming up, prepare your child by talking to them about what is going to happen and why ... practise simple relaxation techniques with your child, such as taking 3 deep, slow breaths, breathing in for a count of 3 and out for 3 ... distraction can be helpful for young children. For example, if they are anxious about going to nursery, play games on the way there, such as seeing who can spot the most red cars",
+              "supports": "Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way."
+            },
+            {
+              "id": "src-bh",
+              "title": "Children and shyness",
+              "publisher": "Better Health Channel, Department of Health, State Government of Victoria",
+              "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children",
+              "accessed": "2026-12-01",
+              "quote": "A shy child is most likely to be nervously constrained if they feel they are ‘on show’, such as when meeting someone new or having to speak in front of others. ... Be careful not to label your child as ‘shy’. Children (and adults) tend to live up to the labels others give them. ... Tell your child about times in your life when you have been shy and how you overcame it. ... Praise your child when they handle an unfamiliar situation or meet a new person without resorting to shyness. ... Aim for small, incremental steps and praise them for their progress.",
+              "supports": "Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "להגיד לי מה בדיוק יקרה שם",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: prepare your child by talking to them about what is going to happen and why."
+            },
+            {
+              "slide": 4,
+              "wording_he": "להתאמן על 3 נשימות, פנימה עד 3 והחוצה עד 3",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-bh"
+              ],
+              "supports": "NHS: 3 deep, slow breaths, in for 3 and out for 3. Better Health: being on show in front of others is when a shy child is most nervous; said as this child's feeling."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לשאול בשקט ולהקשיב עד הסוף",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: talk to your child about their worries and listen carefully to understand their feelings."
+            },
+            {
+              "slide": 6,
+              "wording_he": "צעד קטן, לעמוד בשורה ולשיר בשקט",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh",
+                "src-nhs"
+              ],
+              "supports": "Better Health: aim for small, incremental steps and praise progress. NHS: do not force your child into a stressful situation."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לא לקרוא לי ביישנית, ולספר על פעם שגם את פחדת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health: be careful not to label your child as shy; tell your child about times you were shy and how you overcame it."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "השאלה שהילדה חוזרת עליה כל ערב היא הכריכה, וכל מחשבה של אמא מקבלת תשובה ומשהו לעשות. אמהות יזהו את עצמן במחשבות.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "אמא, אני מפחדת לשכוח את השיר מול כולם. 🎶\nתגידי לי מה בדיוק יקרה, ותנשמי איתי עד 3.\nתשאלי מה מפחיד אותי, ותקשיבי עד הסוף.\nואל תקראי לי ביישנית, גם לא בצחוק.\nתשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן 🔖",
+            "fb_text": "אני רואה איך את 🎶\nמסתכלת עליי\nאני שואלת את זה שוב ושוב,\nלפני השינה, באמבטיה, באוטו.\nואת בטח חושבת שאני סתם מתרגשת.\nאז הנה מה שעובר לי בראש\nלפני מסיבת החנוכה בגן.\n\n״היא תהיה בסדר,\nהיא ילדה גדולה״\nאני עונה:\nבגן אני מסתדרת יופי.\nאבל במה זה משהו חדש לגמרי.\nמה יעזור לי:\nשתגידי לי מה בדיוק יקרה שם,\nמי עולה ראשון ואיפה את יושבת.\n\n״למה היא נבהלת\nמסתם שיר?״\nאני עונה:\nזה לא השיר. זה הרגע שאני מקדימה,\nוהרבה עיניים עליי.\nמה יעזור לי:\nשנתאמן בבית על 3 נשימות,\nפנימה עד 3, החוצה עד 3.\n\n״למה היא לא אומרת\nמה מפחיד אותה?״\nאני עונה:\nאין לי עדיין מילים לזה.\nמה יעזור לי:\nשתשאלי בשקט, בלי למהר,\nותקשיבי לי עד הסוף.\n\n״אולי פשוט\nלא נלך השנה״\nאני עונה:\nאני רוצה להיות שם, גם אם רק קצת.\nמה יעזור לי:\nצעד קטן. אולי רק לעמוד בשורה\nולשיר בשקט, וזה מספיק לשנה הזאת.\n\n״את ביישנית\nבדיוק כמוני״\nאני עונה:\nכשאומרים עליי ״ביישנית״,\nאני מתחילה להאמין שזאת אני.\nמה יעזור לי:\nשתספרי לי על פעם שגם את פחדת,\nומה עשית אז.\n\nביום המסיבה, תהיי שם\nתגידי לי מה יקרה, תנשמי איתי,\nותשמחי גם בצעד קטן שלי.\nואני אחפש אותך בשורה השנייה,\nואחייך רק אלייך.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לה מסיבה בגן 🔖"
+          }
+        },
+        {
+          "id": "kid-4",
+          "title": "אמא, הבטן שלי מתכווצת לפני הבמה: 4 דברים שיעזרו לי",
+          "angle": "ילדה בת 4, סביבון בשיר של מסיבת החנוכה. היא מבקשת מאמא ארבעה דברים: לספר לה מה יהיה, לנשום איתה עד 3, לא לקרוא לה ביישנית, ולשמוח גם בנפנוף קטן.",
+          "target_parent": "הורים לילד או ילדה בני 3 עד 6 לפני מסיבת חנוכה ראשונה בגן.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-numbered-ask",
+            "gap": "Her belly clenches at the thought of the stage; which four things help her go up anyway?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k1",
+            "mechanism": "practical_utility",
+            "slide2_move": "promise"
+          },
+          "structure": "short_list",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with curly dark brown hair in two puffs, warm tan skin, big dark eyes, about 102 cm tall.",
+            "parent": "Her mother, early thirties, olive skin, long dark hair in a low ponytail, kind eyes.",
+            "wardrobe": "Girl: a royal blue T-shirt with a paper spinning top hat for the party, grey leggings. Mother: cream knit sweater."
+          },
+          "image": {
+            "beat": "nervous before her first stage, a huge wide-eyed gasp",
+            "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and an open-mouthed gasp, clutching a paper spinning top to her chest; her mother is small and soft in the background on the small chairs.",
+            "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft warm morning light from tall windows on the left, lighting the plain wall above the stage.",
+            "wardrobe_objects": "A paper spinning top in blue and white, held by the girl.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream wall above the stage"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא\nהבטן שלי מתכווצת\nלפני הבמה בגן",
+              "body": "4 דברים שיעזרו לי לעלות בכל זאת"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "השבוע יש מסיבת חנוכה בגן",
+              "body": "אני סביבון בשיר, בשורה הראשונה.\nבבית אני שרה את זה בקול.\nאבל כשאני חושבת על הבמה\nועל ההורים שיושבים ומסתכלים,\nהבטן שלי **מתכווצת**.",
+              "scene": {
+                "action": "The girl stands in a row of children on a low stage, holding a paper spinning top, her eyes searching the audience.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "תספרי לי איך זה ייראה",
+              "body": "איפה אני עומדת, מתי אנחנו שרים,\nואיפה את יושבת.\nכשאני יודעת מה יקרה,\nיש פחות הפתעות בבטן.\n## מה יעזור לי:\nשתעברי איתי על הבוקר, צעד אחרי צעד.",
+              "label": "1: לספר לי מה יהיה",
+              "scene": {
+                "action": "The girl sits on her mother's lap on the sofa, her mother pointing to toy figures lined up on the coffee table like a little stage.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "שלוש נשימות לפני הבמה",
+              "body": "נושמים פנימה, סופרים עד 3.\nנושפים החוצה, סופרים עד 3.\n> ״נושמים ביחד עד 3״\nככה הבטן שלי **נרגעת**.",
+              "label": "2: לנשום איתי",
+              "scene": {
+                "action": "The girl and her mother sit cross-legged on the rug facing each other, both breathing in slowly with puffed cheeks and hands on their bellies.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "בבקשה, בלי ״היא ביישנית״",
+              "body": "## מה את רואה:\nאני מסתתרת מאחורי הרגל שלך.\n## מה קורה לי בפנים:\nאני צריכה עוד רגע להתרגל.\nכשאומרים עליי ״ביישנית״,\nאני מתחילה להאמין **שזאת אני**.",
+              "label": "3: לא לקרוא לי ביישנית",
+              "scene": {
+                "action": "The girl peeks out from behind her mother's leg at the gan entrance, holding her trouser with one hand.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "ואם אני רק מנופפת לך?",
+              "body": "אולי לא אשיר בקול רם.\nאולי רק אעמוד ואנופף.\n## מה יעזור לי לשמוע:\nשגם צעד קטן הוא צעד,\nושאת **גאה** בי עליו.",
+              "label": "4: גם צעד קטן נחשב",
+              "scene": {
+                "action": "On the stage the girl waves a small shy wave toward the audience while the other children sing around her.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "אחרי המסיבה, בבית",
+              "body": "אני רוצה לספר לך מה היה,\nגם אם לא שרתי עד הסוף.\n## מה יעזור לי:\nשתשאלי מה היה לי קשה,\nותקשיבי עד הסוף, בלי למהר.",
+              "scene": {
+                "action": "Back home, the girl sits beside her mother on the sofa still wearing her paper spinning top hat, talking with her hands while she listens.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "אמא, אני מוכנה לנסות",
+              "body": "תספרי לי מה יהיה, תנשמי איתי,\nאל תקראי לי ביישנית,\nותשמחי גם בצעד קטן.\nואז אולי אחפש אותך בקהל,\nואחייך אלייך **מהבמה**.",
+              "scene": {
+                "action": "From the stage the girl smiles toward her mother in the second row, who smiles back with a soft proud face.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שיש לה מסיבה בגן",
+              "scene": {
+                "action": "The girl sleeps peacefully hugging a paper spinning top, her mother tucking a blanket over her.",
+                "setting": "The girl's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, אני מפחדת לעמוד על הבמה מול ההורים.\nתספרי לי מה יהיה, ותנשמי איתי עד 3.\nאל תקראי לי ביישנית, גם כשאני נצמדת אלייך.\nותשמחי איתי גם בצעד קטן.\nתשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן",
+          "cta": "תשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Anxiety in children",
+              "publisher": "NHS (page last reviewed 5 August 2026)",
+              "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/",
+              "accessed": "2026-12-01",
+              "quote": "Some children feel shy in social situations and may need support with this. ... First and foremost, it's important to talk to your child about their anxiety or worries. Listen to them carefully to understand their feelings. ... Do not force your child into a stressful situation without talking to them about what's making them anxious first. ... children of all ages find routines reassuring, so try to stick to regular daily routines where possible ... if you know a change, such as a house move, is coming up, prepare your child by talking to them about what is going to happen and why ... practise simple relaxation techniques with your child, such as taking 3 deep, slow breaths, breathing in for a count of 3 and out for 3 ... distraction can be helpful for young children. For example, if they are anxious about going to nursery, play games on the way there, such as seeing who can spot the most red cars",
+              "supports": "Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way."
+            },
+            {
+              "id": "src-bh",
+              "title": "Children and shyness",
+              "publisher": "Better Health Channel, Department of Health, State Government of Victoria",
+              "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children",
+              "accessed": "2026-12-01",
+              "quote": "A shy child is most likely to be nervously constrained if they feel they are ‘on show’, such as when meeting someone new or having to speak in front of others. ... Be careful not to label your child as ‘shy’. Children (and adults) tend to live up to the labels others give them. ... Tell your child about times in your life when you have been shy and how you overcame it. ... Praise your child when they handle an unfamiliar situation or meet a new person without resorting to shyness. ... Aim for small, incremental steps and praise them for their progress.",
+              "supports": "Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "הבטן מתכווצת כשחושבים על ההורים שמסתכלים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health: a shy child is most nervous when on show in front of others. Said as this child's feeling only."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לספר לי מה יקרה, צעד אחרי צעד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: prepare your child by talking to them about what is going to happen and why."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לנשום ביחד, פנימה עד 3 והחוצה עד 3",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: 3 deep, slow breaths, in for a count of 3 and out for 3."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לא לקרוא לי ביישנית",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health: be careful not to label your child as shy; children tend to live up to labels."
+            },
+            {
+              "slide": 6,
+              "wording_he": "גם צעד קטן הוא צעד, ולהיות גאה בו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health: aim for small, incremental steps and praise them for their progress."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לשאול מה היה קשה ולהקשיב עד הסוף",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: talk to your child about their worries and listen carefully to understand their feelings."
+            },
+            {
+              "slide": 8,
+              "wording_he": "סיכום של ארבעת הדברים",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "Recap of slides 3 to 6 in the child's imagined voice; no new fact."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "רשימה קצרה של ארבעה דברים שאפשר לעשות כבר הערב, לפני מסיבת החנוכה. הכריכה שומרת על הבקשה הישירה מאמא שקיבלה ציון גבוה.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "אמא, אני מפחדת לעמוד על הבמה מול ההורים. 🌟\nתספרי לי מה יהיה, ותנשמי איתי עד 3.\nאל תקראי לי ביישנית, גם כשאני נצמדת אלייך.\nותשמחי איתי גם בצעד קטן.\nתשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן 🔖",
+            "fb_text": "השבוע יש מסיבת חנוכה בגן 🌟\nאני סביבון בשיר, בשורה הראשונה.\nבבית אני שרה את זה בקול.\nאבל כשאני חושבת על הבמה\nועל ההורים שיושבים ומסתכלים,\nהבטן שלי מתכווצת.\n\nתספרי לי איך זה ייראה\nאיפה אני עומדת, מתי אנחנו שרים,\nואיפה את יושבת.\nכשאני יודעת מה יקרה,\nיש פחות הפתעות בבטן.\nמה יעזור לי:\nשתעברי איתי על הבוקר, צעד אחרי צעד.\n\nשלוש נשימות לפני הבמה\nנושמים פנימה, סופרים עד 3.\nנושפים החוצה, סופרים עד 3.\n״נושמים ביחד עד 3״\nככה הבטן שלי נרגעת.\n\nבבקשה, בלי ״היא ביישנית״\nמה את רואה:\nאני מסתתרת מאחורי הרגל שלך.\nמה קורה לי בפנים:\nאני צריכה עוד רגע להתרגל.\nכשאומרים עליי ״ביישנית״,\nאני מתחילה להאמין שזאת אני.\n\nואם אני רק מנופפת לך?\nאולי לא אשיר בקול רם.\nאולי רק אעמוד ואנופף.\nמה יעזור לי לשמוע:\nשגם צעד קטן הוא צעד,\nושאת גאה בי עליו.\n\nאחרי המסיבה, בבית\nאני רוצה לספר לך מה היה,\nגם אם לא שרתי עד הסוף.\nמה יעזור לי:\nשתשאלי מה היה לי קשה,\nותקשיבי עד הסוף, בלי למהר.\n\nאמא, אני מוכנה לנסות\nתספרי לי מה יהיה, תנשמי איתי,\nאל תקראי לי ביישנית,\nותשמחי גם בצעד קטן.\nואז אולי אחפש אותך בקהל,\nואחייך אלייך מהבמה.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לה מסיבה בגן 🔖"
+          }
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "label_he": "גישה מקצועית מבוססת מקורות",
+      "versions": [
+        {
+          "id": "expert-1",
+          "title": "הקהל מסתכל, ובן 4 קופא על הבמה: מה עושים בדקה הזאת",
+          "angle": "דקה אחת על הבמה של מסיבת החנוכה, שנייה אחרי שנייה: מה אמא עושה מהקהל (לא לקרוא, לנשום, סימן קבוע, להישאר רגועים) ומה בערב (שבח על הצעד, להקשיב, בלי תווית).",
+          "target_parent": "הורים לילד בן 3 עד 6 שהולכים לראות אותו במסיבת חנוכה בגן.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "moment",
+          "hook": {
+            "formula": "moment-time",
+            "gap": "He freezes on stage while every parent watches; what do the parents do from the audience in that minute?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e1",
+            "mechanism": "recognition",
+            "slide2_move": "zoom_in"
+          },
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "structure": "one_minute",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short curly black hair, brown skin, big dark eyes and round cheeks, about 103 cm tall.",
+            "parent": "His mother, mid thirties, brown skin, curly black hair tied back, warm smile.",
+            "wardrobe": "Boy: a white T-shirt, blue trousers and a paper spinning top hat. Mother: a mustard sweater."
+          },
+          "image": {
+            "beat": "frozen on stage, a huge wide-eyed look",
+            "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and a tight frozen mouth, arms straight down by his sides on the stage; the singing children around him are soft in the background.",
+            "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft warm morning light from tall windows, lighting the plain wall above the stage.",
+            "wardrobe_objects": "A paper spinning top hat in blue and white on the boy's head.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream wall above the stage"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "10:15, הקהל מסתכל\nובן 4 קופא\nעל הבמה",
+              "body": "מה עושים מהקהל בדקה הזאת"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "הוא עומד בשורה",
+              "body": "הגננת מפעילה את המוזיקה.\nהילדים מסביבו מתחילים לשיר.\nהוא עומד, מסתכל על הקהל,\nוהידיים שלו נשארות למטה.\nלעמוד מול קהל זה רגע שבו\nילד ביישן נתקע הכי הרבה.",
+              "label": "רגע לפני",
+              "scene": {
+                "action": "A small boy stands frozen in a row of singing children on a low gan stage, his arms straight down, staring at the audience.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "לא לקרוא לו מהקהל",
+              "body": "הדחף הוא לצעוק ״תשיר!״.\n## מה יעזור לו:\nלא לדחוף אותו לשיר בכוח.\nלתפוס את העיניים שלו,\nולחייך אליו מהשורה.",
+              "label": "הדקה מתחילה",
+              "scene": {
+                "action": "In the second row his mother sits calmly, catching his eye with a warm smile, her hands resting on her knees.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "נשימה אחת, ביחד מהקהל",
+              "body": "> ״פנימה עד 3, החוצה עד 3״\nאם תרגלת את זה בבית, הוא מכיר.\nאת נושמת לאט ובגלוי,\nהוא רואה, ולפעמים מצטרף.",
+              "label": "עשר שניות",
+              "scene": {
+                "action": "The mother in the audience takes a slow visible breath with her hand on her chest while the boy on stage copies her, cheeks puffed.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "הסימן שתרגלת בבית",
+              "body": "יד על הלב.\nאגודל למעלה.\nנפנוף קטן.\nסימן אחד שקבעת מראש\nאומר לו בלי מילים: אני פה.",
+              "label": "עשרים שניות",
+              "scene": {
+                "action": "The mother in the audience gives a small thumbs up near his chest; on stage the boy notices and his shoulders relax.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "גם עמידה בשורה היא צעד",
+              "body": "אולי הוא לא ישיר בכלל.\nאולי רק יזוז קצת עם המוזיקה.\nזה עדיין צעד, ושווה לראות אותו.\nעכשיו לא הזמן לתקן,\nרק להישאר רגועה בשורה.",
+              "label": "ארבעים שניות",
+              "scene": {
+                "action": "On stage the boy sways a little to the music, not singing, while the other children sing around him.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "בבית, אחרי המסיבה",
+              "body": "## מה יעזור לו:\nלשבח את מה שכן עשה:\n> ״ראיתי אותך עומד שם עד הסוף״\nלשאול מה היה הכי קשה, ולהקשיב.\nולא לקרוא לו ״ביישן״, גם לא בצחוק.",
+              "label": "בערב",
+              "scene": {
+                "action": "At home the boy sits on the sofa beside his mother with a doughnut, talking, while she listens closely.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "מה לוקחים מהדקה הזאת",
+              "body": "הכנה בבית, נשימה, סימן קבוע,\nושבח על צעד קטן.\nככה הבמה הבאה שלו\nיכולה להרגיש **קצת פחות** גדולה.",
+              "scene": {
+                "action": "The boy and his mother practise the thumbs up sign together on the living room rug, both laughing.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שיש לו מסיבה בגן",
+              "scene": {
+                "action": "The boy falls asleep holding a paper spinning top while his mother switches off the lamp.",
+                "setting": "The boy's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "כל העיניים על הבמה, והוא, בן 4, עומד בלי לזוז.\nלא לקרוא לו מהקהל, רק לחייך ולנשום איתו עד 3.\nסימן קבוע מהבית אומר לו שאת שם.\nאחרי המסיבה, לשבח את הצעד שעשה, גם אם קטן.\nתשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן",
+          "cta": "תשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Anxiety in children",
+              "publisher": "NHS (page last reviewed 5 August 2026)",
+              "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/",
+              "accessed": "2026-12-01",
+              "quote": "Some children feel shy in social situations and may need support with this. ... First and foremost, it's important to talk to your child about their anxiety or worries. Listen to them carefully to understand their feelings. ... Do not force your child into a stressful situation without talking to them about what's making them anxious first. ... children of all ages find routines reassuring, so try to stick to regular daily routines where possible ... if you know a change, such as a house move, is coming up, prepare your child by talking to them about what is going to happen and why ... practise simple relaxation techniques with your child, such as taking 3 deep, slow breaths, breathing in for a count of 3 and out for 3 ... distraction can be helpful for young children. For example, if they are anxious about going to nursery, play games on the way there, such as seeing who can spot the most red cars",
+              "supports": "Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way."
+            },
+            {
+              "id": "src-bh",
+              "title": "Children and shyness",
+              "publisher": "Better Health Channel, Department of Health, State Government of Victoria",
+              "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children",
+              "accessed": "2026-12-01",
+              "quote": "A shy child is most likely to be nervously constrained if they feel they are ‘on show’, such as when meeting someone new or having to speak in front of others. ... Be careful not to label your child as ‘shy’. Children (and adults) tend to live up to the labels others give them. ... Tell your child about times in your life when you have been shy and how you overcame it. ... Praise your child when they handle an unfamiliar situation or meet a new person without resorting to shyness. ... Aim for small, incremental steps and praise them for their progress.",
+              "supports": "Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "לעמוד מול קהל זה רגע שבו ילד ביישן נתקע הכי הרבה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh",
+                "src-nhs"
+              ],
+              "supports": "Better Health: a shy child is most likely to be nervously constrained when on show, such as having to speak in front of others. NHS: some children feel shy in social situations."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לא לדחוף אותו לשיר בכוח",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: do not force your child into a stressful situation without talking to them about what is making them anxious first."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לנשום ביחד, פנימה עד 3 והחוצה עד 3",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: practise 3 deep, slow breaths, in for a count of 3 and out for 3."
+            },
+            {
+              "slide": 5,
+              "wording_he": "סימן שקבעת מראש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: help children find solutions to their worries, for example make a plan with a parent being there. The hand sign itself is our wording."
+            },
+            {
+              "slide": 6,
+              "wording_he": "גם עמידה בשורה היא צעד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health: aim for small, incremental steps and praise them for their progress."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לשבח, לשאול ולהקשיב, ובלי התווית ״ביישן״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh",
+                "src-nhs"
+              ],
+              "supports": "Better Health: praise steps and do not label the child shy. NHS: talk and listen carefully."
+            },
+            {
+              "slide": 8,
+              "wording_he": "סיכום",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "Recap of slides 3 to 7, no new fact; no promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "רגע שהורים מפחדים ממנו ביום המסיבה עצמו, מפורק לשניות, עם מה לעשות מהקהל. שמירה טבעית לקראת המסיבה הבאה.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "כל העיניים על הבמה, והוא, בן 4, עומד בלי לזוז. 🌟\nלא לקרוא לו מהקהל, רק לחייך ולנשום איתו עד 3.\nסימן קבוע מהבית אומר לו שאת שם.\nאחרי המסיבה, לשבח את הצעד שעשה, גם אם קטן.\nתשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן 🔖",
+            "fb_text": "הוא עומד בשורה 🌟\nהגננת מפעילה את המוזיקה.\nהילדים מסביבו מתחילים לשיר.\nהוא עומד, מסתכל על הקהל,\nוהידיים שלו נשארות למטה.\nלעמוד מול קהל זה רגע שבו\nילד ביישן נתקע הכי הרבה.\n\nלא לקרוא לו מהקהל\nהדחף הוא לצעוק ״תשיר!״.\nמה יעזור לו:\nלא לדחוף אותו לשיר בכוח.\nלתפוס את העיניים שלו,\nולחייך אליו מהשורה.\n\nנשימה אחת, ביחד מהקהל\n״פנימה עד 3, החוצה עד 3״\nאם תרגלת את זה בבית, הוא מכיר.\nאת נושמת לאט ובגלוי,\nהוא רואה, ולפעמים מצטרף.\n\nהסימן שתרגלת בבית\nיד על הלב.\nאגודל למעלה.\nנפנוף קטן.\nסימן אחד שקבעת מראש\nאומר לו בלי מילים: אני פה.\n\nגם עמידה בשורה היא צעד\nאולי הוא לא ישיר בכלל.\nאולי רק יזוז קצת עם המוזיקה.\nזה עדיין צעד, ושווה לראות אותו.\nעכשיו לא הזמן לתקן,\nרק להישאר רגועה בשורה.\n\nבבית, אחרי המסיבה\nמה יעזור לו:\nלשבח את מה שכן עשה:\n״ראיתי אותך עומד שם עד הסוף״\nלשאול מה היה הכי קשה, ולהקשיב.\nולא לקרוא לו ״ביישן״, גם לא בצחוק.\n\nמה לוקחים מהדקה הזאת\nהכנה בבית, נשימה, סימן קבוע,\nושבח על צעד קטן.\nככה הבמה הבאה שלו\nיכולה להרגיש קצת פחות גדולה.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לו מסיבה בגן 🔖"
+          }
+        },
+        {
+          "id": "expert-2",
+          "title": "איך מכינים בת 4 שנבהלת מהקהל למסיבת חנוכה בגן? יום המסיבה שעה אחרי שעה",
+          "angle": "יום המסיבה של ילדה בת 4 לפי השעון: שגרה רגילה בבוקר, משחק מכוניות אדומות בדרך, הסבר בשער, נשימה ובלי לדחוף מול הבמה, שבח באיסוף, ושיחה במיטה.",
+          "target_parent": "אמהות לילדה בת 3 עד 6 שיש לה מסיבת חנוכה ראשונה בגן.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "practical_question",
+          "hook": {
+            "formula": "practical-question",
+            "gap": "The audience frightens her; how do you get a 4 year old through party day, hour by hour?",
+            "payoff_slide": 2,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e2",
+            "mechanism": "practical_utility",
+            "slide2_move": "first_answer"
+          },
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "structure": "one_day",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with shoulder-length wavy auburn hair, fair skin, light freckles, green eyes, about 101 cm tall.",
+            "parent": "Her mother, late twenties, fair skin, straight brown hair to the shoulders, a warm wide smile.",
+            "wardrobe": "Girl: a blue T-shirt with a spinning top print, a grey skirt and white sneakers. Mother: a cream coat over a striped top."
+          },
+          "image": {
+            "beat": "excited and nervous on the party morning, a giant grin with wide eyes",
+            "action": "The girl faces the viewer and looks straight into the camera with a giant nervous grin, huge wide eyes and raised eyebrows, holding a paper spinning top; her mother is small and soft in the background by the gan door.",
+            "setting": "The gate of an Israeli gan in the morning decorated for Hanukkah with paper spinning tops, a low green fence, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Bright soft winter morning light lighting the plain wall behind her.",
+            "wardrobe_objects": "A paper spinning top in blue and white, held by the girl.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream wall above the gan fence"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "איך מכינים בת 4\nשנבהלת מהקהל\nלמסיבה בגן?",
+              "body": "יום המסיבה, שעה אחרי שעה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "בוקר רגיל, בלי נאום",
+              "body": "ארוחת בוקר, בגדים, כמו ביום רגיל.\nהיא לובשת את חולצת הסביבון,\nושגרה מוכרת עוזרת להתחיל רגוע.\n> ״אחרי השיר, אני מחכה לך ליד הבמה״",
+              "label": "07:30, בבוקר",
+              "scene": {
+                "action": "The girl eats breakfast in her blue party shirt while her mother braids her hair from behind.",
+                "setting": "A cosy Israeli kitchen in the morning: a wooden table, a bowl of clementines, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "משחק בדרך, לא חזרות",
+              "body": "אם היא נראית לחוצה בדרך,\nאפשר לשחק במי מוצאת ראשונה\nשלוש מכוניות אדומות.\nככה הראש עסוק במשהו אחר,\nוהבטן משתחררת קצת.",
+              "label": "08:00, בדרך לגן",
+              "scene": {
+                "action": "Walking hand in hand on the street, the girl points excitedly at a red car while her mother laughs.",
+                "setting": "A quiet Israeli street in the morning with low stone buildings, trees and parked cars, soft winter sun. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "לספר לה איפה תשבי",
+              "body": "## מה יעזור לה:\nלדעת בדיוק מה יקרה:\nמתי מתחילים, מה היא שרה,\nואיפה את יושבת.\n> ״אני בשורה השנייה, ליד החלון״",
+              "label": "08:15, בשער",
+              "scene": {
+                "action": "At the gan gate the mother crouches to the girl's height and points toward the hall window, the girl nodding.",
+                "setting": "The gate of an Israeli gan in the morning: a low green fence, a bench, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "בלי לקרוא לה מהקהל",
+              "body": "## מה את רואה:\nהיא עומדת בשורה ולא שרה.\n## מה יעזור לה:\nלא לדחוף אותה מהקהל.\nלנשום לאט, עד 3, שהיא תראה.\nגם לעמוד בשורה זה צעד.",
+              "label": "10:30, מול הבמה",
+              "scene": {
+                "action": "The mother in the second row breathes slowly with a calm smile; on stage the girl stands quietly in the row of singing children.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "שבח על מה שכן עשתה",
+              "body": "> ״ראיתי אותך עומדת שם עד הסוף״\nבלי ״למה לא שרת?״\nלהתמקד בצעד שהיא עשתה,\nגם אם הוא קטן ממה שקיווית.",
+              "label": "13:00, באיסוף",
+              "scene": {
+                "action": "At pickup the mother kneels and hugs the girl, who beams with a paper spinning top in her hand.",
+                "setting": "The gate of an Israeli gan at noon: a low green fence, a bench, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "לשאול מה היה הכי קשה",
+              "body": "## מה יעזור לה:\nלשאול, ולהקשיב עד הסוף.\nאם היא אומרת ״אני ביישנית״,\nלא להסכים עם התווית.\nאפשר לספר על פעם שגם את פחדת,\nומה עזר לך אז.",
+              "label": "19:30, במיטה",
+              "scene": {
+                "action": "The mother lies beside the girl in bed, both looking up and talking softly, the girl hugging a stuffed bear.",
+                "setting": "The girl's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "יום אחד, הרבה רגעים קטנים",
+              "body": "שגרה בבוקר, משחק בדרך,\nהסבר בשער ונשימה מול הבמה.\nואחר כך שבח ושיחה.\nככה המסיבה הבאה שלה\nמתחילה ממקום **קצת יותר** רגוע.",
+              "scene": {
+                "action": "The girl and her mother sit together on the sofa looking at a photo from the party on a printed picture, both smiling.",
+                "setting": "A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שיש לה מסיבה בגן",
+              "scene": {
+                "action": "The girl sleeps with a paper spinning top on her nightstand, her mother turning off the lamp at the door.",
+                "setting": "The girl's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "בת 4, מסיבת חנוכה בגן, והקהל מבהיל אותה. איך מכינים אותה?\nבבוקר שגרה רגילה, ובדרך משחק במכוניות אדומות.\nבשער, לספר לה איפה את יושבת ומה יקרה.\nמול הבמה לנשום איתה, ובאיסוף לשבח את הצעד שעשתה.\nתשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן",
+          "cta": "תשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Anxiety in children",
+              "publisher": "NHS (page last reviewed 5 August 2026)",
+              "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/",
+              "accessed": "2026-12-01",
+              "quote": "Some children feel shy in social situations and may need support with this. ... First and foremost, it's important to talk to your child about their anxiety or worries. Listen to them carefully to understand their feelings. ... Do not force your child into a stressful situation without talking to them about what's making them anxious first. ... children of all ages find routines reassuring, so try to stick to regular daily routines where possible ... if you know a change, such as a house move, is coming up, prepare your child by talking to them about what is going to happen and why ... practise simple relaxation techniques with your child, such as taking 3 deep, slow breaths, breathing in for a count of 3 and out for 3 ... distraction can be helpful for young children. For example, if they are anxious about going to nursery, play games on the way there, such as seeing who can spot the most red cars",
+              "supports": "Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way."
+            },
+            {
+              "id": "src-bh",
+              "title": "Children and shyness",
+              "publisher": "Better Health Channel, Department of Health, State Government of Victoria",
+              "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children",
+              "accessed": "2026-12-01",
+              "quote": "A shy child is most likely to be nervously constrained if they feel they are ‘on show’, such as when meeting someone new or having to speak in front of others. ... Be careful not to label your child as ‘shy’. Children (and adults) tend to live up to the labels others give them. ... Tell your child about times in your life when you have been shy and how you overcame it. ... Praise your child when they handle an unfamiliar situation or meet a new person without resorting to shyness. ... Aim for small, incremental steps and praise them for their progress.",
+              "supports": "Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "שגרה מוכרת בבוקר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: children of all ages find routines reassuring, so try to stick to regular daily routines."
+            },
+            {
+              "slide": 3,
+              "wording_he": "משחק מכוניות אדומות בדרך",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: distraction can help young children, for example spotting the most red cars on the way to nursery."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לספר לה מה יקרה ואיפה את יושבת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: prepare your child by talking to them about what is going to happen and why."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לא לדחוף, לנשום עד 3, וגם לעמוד בשורה זה צעד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-bh"
+              ],
+              "supports": "NHS: do not force your child into a stressful situation; 3 slow breaths counting to 3. Better Health: small steps."
+            },
+            {
+              "slide": 6,
+              "wording_he": "שבח על הצעד שעשתה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health: aim for small, incremental steps and praise them for their progress."
+            },
+            {
+              "slide": 7,
+              "wording_he": "להקשיב, לא להסכים עם התווית, ולספר על פעם שגם את פחדת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-bh"
+              ],
+              "supports": "NHS: talk and listen carefully. Better Health: do not label your child shy; tell your child about times you were shy."
+            },
+            {
+              "slide": 8,
+              "wording_he": "סיכום",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "Recap of slides 2 to 7, no new fact."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 9,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "שאלה מעשית שאמא שואלת בשבוע של מסיבות החנוכה, ותשובה לפי השעון של יום המסיבה. קל לשמור ולחזור אליה בבוקר.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "בת 4, מסיבת חנוכה בגן, והקהל מבהיל אותה. איך מכינים אותה? 🌟\nבבוקר שגרה רגילה, ובדרך משחק במכוניות אדומות.\nבשער, לספר לה איפה את יושבת ומה יקרה.\nמול הבמה לנשום איתה, ובאיסוף לשבח את הצעד שעשתה.\nתשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן 🔖",
+            "fb_text": "בוקר רגיל, בלי נאום 🌟\nארוחת בוקר, בגדים, כמו ביום רגיל.\nהיא לובשת את חולצת הסביבון,\nושגרה מוכרת עוזרת להתחיל רגוע.\n״אחרי השיר, אני מחכה לך ליד הבמה״\n\nמשחק בדרך, לא חזרות\nאם היא נראית לחוצה בדרך,\nאפשר לשחק במי מוצאת ראשונה\nשלוש מכוניות אדומות.\nככה הראש עסוק במשהו אחר,\nוהבטן משתחררת קצת.\n\nלספר לה איפה תשבי\nמה יעזור לה:\nלדעת בדיוק מה יקרה:\nמתי מתחילים, מה היא שרה,\nואיפה את יושבת.\n״אני בשורה השנייה, ליד החלון״\n\nבלי לקרוא לה מהקהל\nמה את רואה:\nהיא עומדת בשורה ולא שרה.\nמה יעזור לה:\nלא לדחוף אותה מהקהל.\nלנשום לאט, עד 3, שהיא תראה.\nגם לעמוד בשורה זה צעד.\n\nשבח על מה שכן עשתה\n״ראיתי אותך עומדת שם עד הסוף״\nבלי ״למה לא שרת?״\nלהתמקד בצעד שהיא עשתה,\nגם אם הוא קטן ממה שקיווית.\n\nלשאול מה היה הכי קשה\nמה יעזור לה:\nלשאול, ולהקשיב עד הסוף.\nאם היא אומרת ״אני ביישנית״,\nלא להסכים עם התווית.\nאפשר לספר על פעם שגם את פחדת,\nומה עזר לך אז.\n\nיום אחד, הרבה רגעים קטנים\nשגרה בבוקר, משחק בדרך,\nהסבר בשער ונשימה מול הבמה.\nואחר כך שבח ושיחה.\nככה המסיבה הבאה שלה\nמתחילה ממקום קצת יותר רגוע.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לה מסיבה בגן 🔖"
+          }
+        },
+        {
+          "id": "expert-3",
+          "title": "״ואם הוא יבכה מול ההורים?״ מה עזר לו מהמסיבה הקודמת",
+          "angle": "לפני ואחרי של ילד בן 4: במסיבת ראש השנה בכה על הבמה וירד לברכיים של אמא. ואז שיחה שקטה והקשבה, ומאז הוא יודע מה יקרה, נושם 3 נשימות ועולה לצעד קטן בלי לחץ. מה יכול להחזיר את הבכי, ומה עושים אם הוא בוכה בכל זאת.",
+          "target_parent": "אמהות לילד בן 3 עד 5 שבכה במסיבה הקודמת בגן ושחוששות מהמסיבה של חנוכה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "objection",
+          "hook": {
+            "formula": "parent-worry-quote",
+            "gap": "What if he cries on stage in front of all the parents again, and what helps before, on stage and after?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e4",
+            "mechanism": "reassurance",
+            "slide2_move": "other_side"
+          },
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "structure": "before_after",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short dark brown hair, olive skin, big brown eyes with long lashes and a round face; about 103 cm tall.",
+            "parent": "His mother, early thirties, olive skin, long dark hair in a low ponytail, small gold earrings and a gentle smile; calm and warm.",
+            "wardrobe": "Boy: a white long-sleeved T-shirt with a small blue candle print and dark blue trousers, a paper Hanukkah crown on party day. Mother: a sage green sweater and jeans."
+          },
+          "image": {
+            "beat": "the brink of tears just before the stage",
+            "action": "The boy faces the viewer and looks straight into the camera with huge wide watery eyes, raised eyebrows and a big trembling pout, hugging a paper Hanukkah crown to his chest; behind him, soft and small, his mother sits in a row of small chairs.",
+            "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft bright morning light from the hall windows, the wall above calm and pale.",
+            "wardrobe_objects": "A paper Hanukkah crown in blue and white, held by the boy; paper spinning tops on the wall behind.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 42,
+              "surface": "plain pale wall above the low stage"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "״ואם הוא יבכה\nמול ההורים?״\nבמסיבת חנוכה",
+              "body": "מה עושים לפני, על הבמה ואחרי"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "במסיבת ראש השנה, הוא בכה",
+              "body": "הוא בן 4, ועלה לבמה עם כל הגן.\nהמוזיקה התחילה, והוא חיפש את אמא.\nואז הבכי, מול כל השורות.\nואמא שלו ישבה שם, ולא ידעה\nאם לרוץ אליו או לחכות.",
+              "scene": {
+                "action": "On the gan stage the boy stands crying with his crown slipping, while his mother half rises from her small chair in the second row.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "עד הסוף, על הברכיים שלה",
+              "body": "הוא ירד מהבמה וישב עליה עד הסוף.\nובערב, מישהו אמר לידו:\n״הוא ביישן, זה יעבור לו.״\nוהוא שמע כל **מילה**.",
+              "scene": {
+                "action": "The boy sits curled on his mother's lap in the audience row, his face in her sweater, while other children sing on the stage.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "ואז",
+              "headline": "מה היה הכי מפחיד שם?",
+              "body": "לפני מסיבת חנוכה, אמא ישבה איתו\nושאלה אותו את זה, בשקט.\nוחיכתה לתשובה, גם כשזה לקח זמן.\nשירות הבריאות הבריטי ממליץ\nקודם לדבר עם הילד, ולהקשיב לו.",
+              "scene": {
+                "action": "Mother and boy sit close on the sofa in the evening, she listens with her head tilted while he talks and gestures.",
+                "setting": "The warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "הוא יודע מראש מה יקרה שם",
+              "body": "אמא סיפרה לו צעד אחרי צעד:\nמי עולה ראשון, מתי השיר,\nואיפה היא יושבת.\n> ״אני בשורה השלישית, ליד הדלת״\nככה יש לו פחות **הפתעות** על הבמה.",
+              "scene": {
+                "action": "The mother crouches at the gan gate and points toward the hall door, the boy listening with a serious nod.",
+                "setting": "The gate of an Israeli gan in the morning decorated for Hanukkah: a low green fence, a bench, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "3 נשימות שתרגלו בבית",
+              "body": "פנימה עד 3, החוצה עד 3.\nכל ערב פעם אחת, כמו משחק.\nובמסיבה, אמא נושמת ככה מהשורה,\nוהוא רואה, ויכול לנשום איתה.",
+              "scene": {
+                "action": "Mother and boy sit cross-legged on the rug facing each other, cheeks puffed, breathing out slowly together and laughing.",
+                "setting": "The warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "צעד קטן, ולא בכוח",
+              "body": "## מה עוזר:\nלא לדחוף אותו לבמה בכוח.\nלהסכים מראש על צעד קטן:\nלעמוד בשורה, גם בלי לשיר.\nואחר כך לשבח בדיוק את הצעד הזה.",
+              "scene": {
+                "action": "On the gan stage the boy stands quietly in the row of singing children, holding his crown, and looks toward his smiling mother.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "מה מחזיר את פעם",
+              "headline": "כשכל העיניים רק עליו",
+              "body": "אם פתאום קוראים לו לעמוד לבד מקדימה,\nאו שהקהל מוחא כפיים רק לו,\nהבכי יכול לחזור.\n## מה עוזר:\nלספר לו על פעם שגם את פחדת,\nומה עזר לך אז.",
+              "scene": {
+                "action": "At bedtime the mother sits on the edge of the bed telling a story with her hands, the boy listening wide eyed under his blanket.",
+                "setting": "The boy's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "ואם הוא בוכה בכל זאת?",
+              "body": "לא דוחפים אותו להמשיך.\nמחייכים אליו מהשורה, ונושמים לאט.\nאחר כך, בלי המילה ״ביישן״:\n> ״ראיתי אותך עולה לשם. אני גאה בך.״\nככה המסיבה הבאה מתחילה **ממקום אחר**.",
+              "scene": {
+                "action": "After the party the mother kneels and hugs the boy, who smiles shyly with his crown back on his head.",
+                "setting": "An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שיש לו מסיבה בגן",
+              "scene": {
+                "action": "The boy sleeps peacefully with the paper crown on his nightstand, his mother turning off the lamp at the door.",
+                "setting": "The boy's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "מסיבת חנוכה בגן, ואת חוששת שהוא שוב יבכה על הבמה?\nלפני המסיבה, לשאול מה היה הכי קשה, ולהקשיב עד הסוף.\nלספר לו צעד אחרי צעד מה יקרה, ולתרגל 3 נשימות בבית.\nלא לדחוף אותו בכוח, ולשבח גם צעד קטן.\nתשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן",
+          "cta": "תשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Anxiety in children",
+              "publisher": "NHS (page last reviewed 5 August 2026)",
+              "url": "https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/",
+              "accessed": "2026-12-01",
+              "quote": "Some children feel shy in social situations and may need support with this. ... First and foremost, it's important to talk to your child about their anxiety or worries. Listen to them carefully to understand their feelings. ... Do not force your child into a stressful situation without talking to them about what's making them anxious first. ... children of all ages find routines reassuring, so try to stick to regular daily routines where possible ... if you know a change, such as a house move, is coming up, prepare your child by talking to them about what is going to happen and why ... practise simple relaxation techniques with your child, such as taking 3 deep, slow breaths, breathing in for a count of 3 and out for 3 ... distraction can be helpful for young children. For example, if they are anxious about going to nursery, play games on the way there, such as seeing who can spot the most red cars",
+              "supports": "Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way."
+            },
+            {
+              "id": "src-bh",
+              "title": "Children and shyness",
+              "publisher": "Better Health Channel, Department of Health, State Government of Victoria",
+              "url": "https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children",
+              "accessed": "2026-12-01",
+              "quote": "A shy child is most likely to be nervously constrained if they feel they are ‘on show’, such as when meeting someone new or having to speak in front of others. ... Be careful not to label your child as ‘shy’. Children (and adults) tend to live up to the labels others give them. ... Tell your child about times in your life when you have been shy and how you overcame it. ... Praise your child when they handle an unfamiliar situation or meet a new person without resorting to shyness. ... Aim for small, incremental steps and praise them for their progress.",
+              "supports": "Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps."
+            },
+            {
+              "id": "src-aap-bbb",
+              "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+              "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+              "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "לעמוד מול קהל זה רגע שבו ילד ביישן נלחץ",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health Channel: a shy child is most likely to be nervously constrained when they feel 'on show', such as speaking in front of others. The scene itself is this one child's story."
+            },
+            {
+              "slide": 3,
+              "wording_he": "״הוא ביישן״ שנאמר לידו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health Channel: be careful not to label your child as shy; children tend to live up to the labels others give them."
+            },
+            {
+              "slide": 4,
+              "wording_he": "קודם לדבר עם הילד ולהקשיב, לשאול מה היה הכי קשה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: talk to your child about their worries and listen carefully to understand their feelings."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לספר לו מראש מה יקרה, צעד אחרי צעד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: prepare your child by talking to them about what is going to happen and why."
+            },
+            {
+              "slide": 6,
+              "wording_he": "3 נשימות, פנימה עד 3 והחוצה עד 3",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: practise taking 3 deep, slow breaths, in for a count of 3 and out for 3."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לא לדחוף בכוח, צעד קטן ושבח עליו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-bh"
+              ],
+              "supports": "NHS: do not force your child into a stressful situation; Better Health Channel: small, incremental steps and praise for progress."
+            },
+            {
+              "slide": 8,
+              "wording_he": "כשהוא במרכז, הבכי יכול לחזור, ולספר על פעם שגם את פחדת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-bh"
+              ],
+              "supports": "Better Health Channel: being 'on show' is when a shy child is most constrained; tell your child about times you were shy and how you overcame it."
+            },
+            {
+              "slide": 9,
+              "wording_he": "לא לדחוף, בלי התווית ״ביישן״, ושבח על מה שעשה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-bh"
+              ],
+              "supports": "NHS: do not force; Better Health Channel: do not label the child shy, praise them when they handle an unfamiliar situation."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור בערב, כחלק מהשגרה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-bbb"
+              ],
+              "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+            },
+            {
+              "slide": 10,
+              "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+            }
+          ],
+          "conversion_rationale": "הפחד שאמהות מכירות מהמסיבה הקודמת, במילים שלהן, וסיפור לפני ואחרי עם שלושה דברים לעשות כבר השבוע. כל צעד נשען על שירות הבריאות הבריטי ועל משרד הבריאות של ויקטוריה.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "מסיבת חנוכה בגן, ואת חוששת שהוא שוב יבכה על הבמה? 🌟\nלפני המסיבה, לשאול מה היה הכי קשה, ולהקשיב עד הסוף.\nלספר לו צעד אחרי צעד מה יקרה, ולתרגל 3 נשימות בבית.\nלא לדחוף אותו בכוח, ולשבח גם צעד קטן.\nתשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן 🔖",
+            "fb_text": "במסיבת ראש השנה, הוא בכה 🌟\nהוא בן 4, ועלה לבמה עם כל הגן.\nהמוזיקה התחילה, והוא חיפש את אמא.\nואז הבכי, מול כל השורות.\nואמא שלו ישבה שם, ולא ידעה\nאם לרוץ אליו או לחכות.\n\nעד הסוף, על הברכיים שלה\nהוא ירד מהבמה וישב עליה עד הסוף.\nובערב, מישהו אמר לידו:\n״הוא ביישן, זה יעבור לו.״\nוהוא שמע כל מילה.\n\nמה היה הכי מפחיד שם?\nלפני מסיבת חנוכה, אמא ישבה איתו\nושאלה אותו את זה, בשקט.\nוחיכתה לתשובה, גם כשזה לקח זמן.\nשירות הבריאות הבריטי ממליץ\nקודם לדבר עם הילד, ולהקשיב לו.\n\nהוא יודע מראש מה יקרה שם\nאמא סיפרה לו צעד אחרי צעד:\nמי עולה ראשון, מתי השיר,\nואיפה היא יושבת.\n״אני בשורה השלישית, ליד הדלת״\nככה יש לו פחות הפתעות על הבמה.\n\n3 נשימות שתרגלו בבית\nפנימה עד 3, החוצה עד 3.\nכל ערב פעם אחת, כמו משחק.\nובמסיבה, אמא נושמת ככה מהשורה,\nוהוא רואה, ויכול לנשום איתה.\n\nצעד קטן, ולא בכוח\nמה עוזר:\nלא לדחוף אותו לבמה בכוח.\nלהסכים מראש על צעד קטן:\nלעמוד בשורה, גם בלי לשיר.\nואחר כך לשבח בדיוק את הצעד הזה.\n\nכשכל העיניים רק עליו\nאם פתאום קוראים לו לעמוד לבד מקדימה,\nאו שהקהל מוחא כפיים רק לו,\nהבכי יכול לחזור.\nמה עוזר:\nלספר לו על פעם שגם את פחדת,\nומה עזר לך אז.\n\nואם הוא בוכה בכל זאת?\nלא דוחפים אותו להמשיך.\nמחייכים אליו מהשורה, ונושמים לאט.\nאחר כך, בלי המילה ״ביישן״:\n״ראיתי אותך עולה לשם. אני גאה בך.״\nככה המסיבה הבאה מתחילה ממקום אחר.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לו מסיבה בגן 🔖"
+          }
+        }
+      ]
+    }
+  ]
+}

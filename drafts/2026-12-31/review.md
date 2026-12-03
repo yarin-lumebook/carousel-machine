@@ -1,1100 +1,1025 @@
-# קרוסלות לבוקר 2026-12-31 · מקנא בתינוק החדש · המילים הראשונות
+# קרוסלות לבוקר 2026-12-31 · הלילות הראשונים בלי טיטול
 
 <div dir="rtl" lang="he" style="direction:rtl;text-align:right">
 
-**למה הנושא הזה:** הנושא נקבע בתוכנית החודשית (חריץ 12 מתוך 12, 31.12.2026) ושייך לספר מהמכירות הגבוהות בקטלוג. אפשר לכתוב עליו בצורה מעשית: קראתי היום בעמודי KidsHealth ו HealthyChildren שקנאה בתינוק חדש נפוצה, ושיש כמה דברים פשוטים שעוזרים (זמן אחד על אחד, תפקיד קטן, הכללים נשארים). לא נטענת עובדת לוח שנה. / הנושא נקבע בתוכנית החודשית (חריץ 12 מתוך 12, 31.12.2026) ושייך לספר מהמכירות הגבוהות בקטלוג (ספר ראשון לגילאי שנה עד שנתיים). קראתי היום בעמודי NHS ו KidsHealth שילדים מבינים מילים לפני שהם אומרים אותן, ושיש דברים קטנים שאפשר לעשות ביום יום (לתת שם למה שמצביעים עליו, שירים, ספר תמונות). לא נטענת עובדת לוח שנה.
+**למה הנושא הזה:** נושא החודש של דצמבר, משהו חדש בחיים של הילד (topic-bank.md, story-format.md סעיף 9). ביום הזה אין צורך בחיבור לאירוע בלוח השנה. הלילות הראשונים בלי טיטול הם שלב חדש ומוכר, וכל גרסה נותנת דברים מעשיים רק ממה שהמקורות אומרים (NHS, האקדמיה האמריקאית לרפואת ילדים, KidsHealth, נקראו היום), בלי עצה רפואית מעבר להם ובלי בושה. בקטלוג יש ספר על הפרידה מהטיטולים (לשימוש פנימי בלבד, לא מוזכר בשקופיות).
 
-**סטטוס קול:** קול מכויל. נכתב בקול של ירין לפי 40 דוגמאות מתוך תיקוני ירין בעמוד הסקירה (מכויל), עם בדיקת הכללים של כלי הסגנון.
+**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין. משפטים קצרים ומדוברים, משפט אחד להגיד בכרטיס, בלי בושה ובלי מילים של מטפלים.
 
 בוחרים אפשרות ואומרים לקלוד למשל `produce kid-2`. אין יצירת תמונות בתשלום לפני בחירה ואישור.
 
-## הילד מספר להורים
+## הילד מספר לאמא
 
-### kid-1 · ״אורי, תהיה גדול״ מה אתם חושבים ומה יעזור לי
+### kid-1 · אמא, הלילה אני ישן בלי טיטול, ואם אתעורר רטוב? כתבתי לך מה עוזר לי בלילה
 
-- **על מי:** אורי (בן), לשני ההורים
-- **זווית:** הילד בן 4 עונה לחמש מחשבות של ההורים על הקנאה בתינוק החדש, ולכל מחשבה אומר מה באמת קורה לו ומה יעזור לו.
-- **למי:** הורים לילד בן 3 עד 5 שהתינוק החדש בבית והוא מתנהג אחרת מאז.
+- **על מי:** (בן), לאמא
+- **זווית:** מכתב של ילד בן 4 לאמא בלילה הראשון בלי טיטול: גאה וקצת מפחד, ומה יעזור לו.
+- **למי:** אמהות לילד בן 3 עד 5 שמורידים לו את טיטול הלילה.
 - **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** sentence-we-all-say
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** הכריכה פותחת במשפט שהילד שומע כל יום (״תהיה גדול״) ומבטיחה שנדע מה ההורים חושבים ומה באמת יעזור. שקופית 2 מגדירה את המבנה, שקופיות 3 עד 7 עונות על מחשבה אחר מחשבה, ושקופית 8 סוגרת בשאלה שכל הורה שואל.
-
-- **מבנה:** אתם חושבים, אני עונה · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**״אורי, תהיה גדול״**  
-**אני שומע את זה**  
-**מאז שהתינוק נולד**  
-מה אתם חושבים, ומה עוזר לי  
-
-#### שקופית 2 · סיפור
-
-**אני רואה איך**  
-**אתם מסתכלים עליי**  
-כשאני מתקרב לתינוק,  
-אתם עוצרים לרגע ונושמים.  
-
-אני יודע מה עובר לכם בראש.  
-אז אני אגיד לכם מה קורה  
-לי **באמת**, ומה יעזור לי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands a step away from his parents and looks at the baby in his mother's arms with a quiet, wary face. A warm Israeli living room in the afternoon, a low sofa and a play mat, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 3 · סיפור · אתם חושבים:
-
-**״הוא סתם מקנא בתינוק״**  
-*אני עונה:*  
-אני לא סתם. כל הבית השתנה.  
-לפעמים אני רוצה שתהיו רק שלי.  
-
-*מה יעזור לי:*  
-שתגידו ״אנחנו רואים שקשה עם התינוק״  
-ושתנו לי לספר, גם אם זה מכעיס.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits on the play mat with his arms folded and glances sideways while his mother kneels beside him and listens with a soft face. A warm Israeli living room in the afternoon, a low sofa and a play mat, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 4 · סיפור · אתם חושבים:
-
-**״הוא כבר גדול, הוא יבין״**  
-*אני עונה:*  
-אני בן 4. אני גדול רק לפעמים.  
-בערב אני רוצה להיות קטן שוב.  
-
-*מה יעזור לי:*  
-חצי שעה רק אני ואתם,  
-כשהתינוק ישן.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits close beside his father on the sofa, leaning on his arm, while the baby sleeps in a bassinet nearby. A warm Israeli living room in the afternoon, a low sofa and a play mat, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 5 · סיפור · אתם חושבים:
-
-**״הוא עושה את זה בכוונה״**  
-*אני עונה:*  
-כשאני זורק צעצוע על הרצפה,  
-אני רוצה שתסתכלו עליי.  
-
-*מה יעזור לי:*  
-▪ ״אסור לזרוק. אני רואה שקשה לך.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy holds a small wooden toy truck low above the floor while his mother kneels in front of him and speaks gently with one hand open. A warm Israeli living room in the afternoon, a low sofa and a play mat, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 6 · סיפור · אתם חושבים:
-
-**״הוא לא מתעניין בתינוק״**  
-*אני עונה:*  
-אני עוד לא בטוח שאני אוהב אותו.  
-אל תכריחו אותי לנשק אותו.  
-
-*מה יעזור לי:*  
-להביא לו חיתול או מגבונים,  
-אבל רק כשאני מוכן.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy carries a clean folded diaper from a basket toward his mother, who holds the baby, looking proud but a little unsure. A warm Israeli living room in the afternoon, a low sofa and a play mat, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 7 · סיפור · אתם חושבים:
-
-**״למה הוא מדבר כמו תינוק?״**  
-*אני עונה:*  
-בא לי להיות קטן, כמו התינוק.  
-אז אני מדבר כמוהו.  
-
-*מה יעזור לי:*  
-שתגידו לי שאני אהוב,  
-גם כשאני גדול וגם כשאני קטן.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy curls up small in his father's lap on the sofa while his father rests a calm hand on his back. A warm Israeli living room in the afternoon, a low sofa and a play mat, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 8 · סיפור · ואחרונה:
-
-**״מתי זה כבר ייגמר?״**  
-זה לא ייגמר ביום אחד.  
-אני לומד להיות אח גדול,  
-וזה לוקח לי זמן.  
-
-ואתם? אתם עושים עבודה טובה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his parents sit together on the floor around a soft blanket where the baby sleeps, everyone relaxed and unhurried. A warm Israeli living room in the afternoon, a low sofa and a play mat, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**אמא ואבא, תשמרו לי מקום**  
-אני אוהב את התינוק,  
-גם כשאני כועס עליו.  
-
-אני רק צריך לדעת  
-שיש מקום גם בשבילי, בספה שלכם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits snugly between his mother and father on the sofa with the baby asleep in a bassinet in front of them, a calm warm evening. A warm Israeli living room in the afternoon, a low sofa and a play mat, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הקנאה באח החדש**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "אח"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sleeps peacefully in his bed hugging a soft plush animal, a night light glowing, the room calm and warm. The same home, the boy's bedroom at night with a plain warm wall above the bed.
-
-</div>
-
-**הכותרות בלבד:** ״אורי, תהיה גדול״ אני שומע את זה מאז שהתינוק נולד ← אני רואה איך אתם מסתכלים עליי ← ״הוא סתם מקנא בתינוק״ ← ״הוא כבר גדול, הוא יבין״ ← ״הוא עושה את זה בכוונה״ ← ״הוא לא מתעניין בתינוק״ ← ״למה הוא מדבר כמו תינוק?״ ← ״מתי זה כבר ייגמר?״ ← אמא ואבא, תשמרו לי מקום ← אפשר גם לעזור להם עם הקנאה באח החדש בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, ״תהיה גדול״ זה קשה לי מאז שהתינוק נולד  
-תשאלו אותי ״קשה עם התינוק?״ ותנו לי לספר  
-תנו לי חצי שעה רק איתכם, כשהוא ישן  
-תגידו לי שאני אהוב, גם כשאני קטן  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הקנאה באח החדש בעזרת ספר מותאם אישית.  
-תכתבו "אח" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הקנאה באח החדש בעזרת ספר מותאם אישית.
-תכתבו "אח" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy toward a newborn is common; talk about feelings; acting out and baby talk can follow; keep the rules and understand the feeling behind them; daily one-on-one time (for example while the baby sleeps); include the older child in the baby's daily care without forcing interest; books about the new baby are one way to encourage interest; keep routines such as childcare; relatives can ask about the older child too. Applied to Israeli families as general child-health advice.
-- [Sibling Relationships: How to Help Your Kids Build Healthy Bonds](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/sibling-synergy.aspx) · HealthyChildren.org, American Academy of Pediatrics (adapted from Healthy Children Magazine; last updated 4/6/2026): Short one-on-one time with each child, for example a chat at bedtime, so the child knows they have your full attention.
-- [Sibling Rivalry](https://kidshealth.org/en/parents/sibling-rivalry.html) · Nemours KidsHealth (medically reviewed by Jennifer Shroff Pendley, PhD, reviewed March 2023): Some jealousy between siblings is common; one-on-one attention directed to each child's interests; telling the child that love has no limits and that they are safe, important and loved.
-
-**טענות**
-
-- שקופית 3 · לשאול איך קשה עם התינוק ולתת לילד לספר · sourced_fact · KidsHealth: encourage older kids to talk about their feelings about the new baby.
-- שקופית 4 · חצי שעה רק איתם כשהתינוק ישן · sourced_fact · KidsHealth: spend time together while the baby is sleeping, set aside time each day for one parent's undivided attention; HealthyChildren: one-on-one time with each child.
-- שקופית 5 · הכללים נשארים וההורים מבינים מה הרגש מאחורי ההתנהגות · sourced_fact · KidsHealth: don't bend the rules, but understand what feelings may be motivating the behavior.
-- שקופית 6 · לא לכפות עניין בתינוק, ולכלול בטיפול היומיומי · sourced_fact · KidsHealth: include the older child in the baby's daily activities; if the child expresses no interest, don't force it.
-- שקופית 7 · לתת לילד לשמוע שהוא אהוב גם כשהוא חוזר לדבר כמו תינוק · sourced_fact · KidsHealth: kids may revert to baby talk; love is not something that comes with limits, they are safe, important and loved.
-- שקופית 10 · ספר על התינוק החדש הוא עוד דרך לעודד עניין בו · sourced_fact · KidsHealth: if the child shows more interest in the baby, reading age appropriate books is one way to encourage it. Applied here as one more tool; no promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור, עם השם והתמונה שלו · product_fact · Live site, 2026-10-31: the child's name is in the text and the child stars in every illustration; parents upload a photo and add the name; creating the book and the preview are free; the catalogue has a book on this topic. The carousel names no book.
-
-</details>
-
-### kid-2 · 17:40 את עם התינוק ואני לידך
-
-- **על מי:** מאיה (בת), לאמא
-- **זווית:** הילדה בת 4 מספרת לאמא יום אחד שלה לפי השעון, מהבוקר עד המיטה, ובכל שעה אומרת מה יעזור לה לא להרגיש שהתינוק לקח את אמא.
-- **למי:** אמהות לילדה בת 3 עד 5 שמרגישות שהבכורה מחכה לידן ושואלות איך נותנים לה מקום.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** moment-time
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** שעה מדויקת (17:40) ומשפט בגוף ראשון עוצרים את מי שמכירה את הרגע. היום לפי השעון נותן שש פעולות קטנות שאפשר לעשות מחר, כל אחת מקושרת למקור.
-
-- **מבנה:** יום אחד · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**17:40**  
-**את עם התינוק**  
-**ואני לידך**  
-יום אחד שלי, ומה יעזור לי בו  
-
-#### שקופית 2 · סיפור · 07:30, בבוקר
-
-**אני קמה ורצה אלייך**  
-אני קמה לפני כולם,  
-ומקווה שיש לך זמן רק בשבילי.  
-
-אבל התינוק כבר ער,  
-ואת כבר איתו במטבח.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl stands in the kitchen doorway in her pyjamas, looking at her mother who holds the baby by the counter. A bright Israeli kitchen in the early morning, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 3 · סיפור · 08:15, בדלת הגן
-
-**בגן אני משחקת ושוכחת**  
-בגן אני רק מאיה, לא אחות גדולה.  
-אני רוצה שזה יישאר ככה.  
-
-*מה יעזור לי:*  
-שהבוקר יהיה כמו תמיד,  
-אותו חיבוק ואותו שיר בדלת.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl hugs her mother goodbye at the kindergarten gate, the baby asleep in a carrier, the girl smiling. An Israeli kindergarten gate with a leafy bush, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 4 · סיפור · 13:30, באיסוף
-
-**כולם שואלים על התינוק**  
-אני מחכה בפינה עם הציור שלי.  
-אף אחד לא שואל מה ציירתי.  
-
-*מה יעזור לי:*  
-שתגידי לסבתא ולשכנה  
-לשאול גם עליי, לא רק עליו.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl stands beside her mother holding a crayon drawing while a grandmother in the doorway bends toward the baby. A bright Israeli entrance hall with a coat rack, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 5 · סיפור · 17:40, בסלון
-
-**אני מביאה לך ציור**  
-את מחייכת אליי, אבל העיניים אצלו.  
-אני מפילה את הכוס. בטעות, כמעט.  
-
-*מה יעזור לי:*  
-שתתני לי תפקיד קטן ליד התינוק.  
-▪ ״מאיה, תביאי לי חיתול, בבקשה.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl brings a folded diaper to her mother, who sits in an armchair with the baby, both smiling at each other. A cosy Israeli living room in the early evening with an armchair and a toy basket, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 6 · סיפור · 18:45, באמבטיה
-
-**אני מדברת כמו תינוק**  
-באמבטיה יוצא לי קול קטן ומצחיק.  
-אני רוצה לראות מה תעשי.  
-
-*מה יעזור לי:*  
-להגיד לי שאני אהובה,  
-גם כשאני גדולה וגם כשאני קטנה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits in a shallow bath with a rubber duck while her mother kneels beside the tub with a warm, amused face. A small Israeli bathroom with pale tiles, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 7 · סיפור · 20:00, במיטה
-
-**עשר דקות רק אני**  
-בלילה הכי קל לי להגיד מה אני מרגישה.  
-החושך עוזר, והשקט גם.  
-
-*מה יעזור לי:*  
-עשר דקות איתך לפני השינה,  
-בזמן שהתינוק ישן.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl lies in bed with her mother sitting beside her on the edge of the mattress, the two talking quietly in the soft glow of a night light. The girl's bedroom at night, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 8 · פנייה להורים
-
-**אמא, מחר זה מתחיל מחדש**  
-אני אוהבת אותו, אמא.  
-אני רק רוצה לדעת שאת עדיין שלי.  
-
-מחר בבוקר אני אקום שוב,  
-ותגידי לי אם יש לך רגע.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and her mother hold hands at the bedroom door, the girl looking up, the baby asleep in a crib behind them. The girl's bedroom doorway at night, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הקנאה באח החדש**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "אח"  
-ואשלח לך קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sleeps peacefully in her bed hugging a soft plush rabbit, a night light glowing, the room calm and warm. The same home, the girl's bedroom at night with a plain warm wall above the bed.
-
-</div>
-
-**הכותרות בלבד:** 17:40 את עם התינוק ואני לידך ← אני קמה ורצה אלייך ← בגן אני משחקת ושוכחת ← כולם שואלים על התינוק ← אני מביאה לך ציור ← אני מדברת כמו תינוק ← עשר דקות רק אני ← אמא, מחר זה מתחיל מחדש ← אפשר גם לעזור להם עם הקנאה באח החדש בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא, בשעה 17:40 את עם התינוק ואני מחכה לידך  
-תני לי חיבוק קצר לפני שהוא מתעורר  
-תגידי לי מה התפקיד שלי, ואני אביא חיתול  
-תשאלי גם עליי, לא רק על התינוק  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם הקנאה באח החדש בעזרת ספר מותאם אישית.  
-תכתבי "אח" ואשלח לך קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הקנאה באח החדש בעזרת ספר מותאם אישית.
-תכתבי "אח" ואשלח לך קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy toward a newborn is common; talk about feelings; acting out and baby talk can follow; keep the rules and understand the feeling behind them; daily one-on-one time (for example while the baby sleeps); include the older child in the baby's daily care without forcing interest; books about the new baby are one way to encourage interest; keep routines such as childcare; relatives can ask about the older child too. Applied to Israeli families as general child-health advice.
-- [Sibling Rivalry](https://kidshealth.org/en/parents/sibling-rivalry.html) · Nemours KidsHealth (medically reviewed by Jennifer Shroff Pendley, PhD, reviewed March 2023): Some jealousy between siblings is common; one-on-one attention directed to each child's interests; telling the child that love has no limits and that they are safe, important and loved.
-- [Sibling Relationships: How to Help Your Kids Build Healthy Bonds](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/sibling-synergy.aspx) · HealthyChildren.org, American Academy of Pediatrics (adapted from Healthy Children Magazine; last updated 4/6/2026): Short one-on-one time with each child, for example a chat at bedtime, so the child knows they have your full attention.
-
-**טענות**
-
-- שקופית 3 · הבוקר נשאר כרגיל, אותה שגרה בדלת הגן · sourced_fact · KidsHealth: continue to send the older child to childcare or school; keeping normal routines is helpful for siblings.
-- שקופית 4 · לבקש מקרובים לשאול גם על הילדה הגדולה · sourced_fact · KidsHealth: remind relatives and friends that the older child might want to talk about something other than the new baby.
-- שקופית 5 · לתת לילדה תפקיד קטן ליד התינוק · sourced_fact · KidsHealth: include them in the daily activities involving the baby, for example help with a diaper change.
-- שקופית 6 · להגיד לילדה שהיא אהובה גם כשהיא חוזרת להיות קטנה · sourced_fact · KidsHealth: kids may revert to baby talk; let them know they are safe, important and loved.
-- שקופית 7 · עשר דקות לפני השינה רק איתה, כשהתינוק ישן · sourced_fact · KidsHealth: one-on-one time while the baby sleeps; HealthyChildren: a nightly chat at bedtime so the child knows they have your full attention.
-- שקופית 9 · ספר על התינוק החדש הוא עוד דרך לעודד עניין בו · sourced_fact · KidsHealth: if the child shows more interest in the baby, reading age appropriate books is one way to encourage it. Applied here as one more tool; no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור, עם השם והתמונה שלו · product_fact · Live site, 2026-10-31: the child's name is in the text and the child stars in every illustration; parents upload a photo and add the name; creating the book and the preview are free; the catalogue has a book on this topic. The carousel names no book.
-
-</details>
-
-### kid-3 · כשהתינוק בוכה ואתם רצים אליו
-
-- **על מי:** גיא (בן), לשני ההורים
-- **זווית:** הדקה שבה התינוק מתחיל לבכות באמצע סיפור, שנייה אחרי שנייה מהצד של הילד בן 5, ומה עוזר אחריה ובערב.
-- **למי:** הורים לילד בן 4 עד 6 שמרגיש נשכח ברגעים שהתינוק דורש את כולם.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** child-body-moment
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** הכריכה נותנת רגע מדויק (התינוק בוכה והורים רצים) ומבטיחה גם את הדקה וגם את מה שיעזור. הדקה מסופרת שנייה אחר שנייה, ושתי השקופיות האחרונות נותנות מה לעשות אחריה ובערב.
-
-- **מבנה:** דקה אחת · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**כשהתינוק בוכה**  
-**ואתם רצים אליו**  
-**אני מרגיש בבטן**  
-הדקה הזאת, ומה עוזר לי אחריה  
-
-#### שקופית 2 · סיפור · הדקה מתחילה
-
-**אתם קוראים לי סיפור**  
-אני יושב על הספה, צמוד אליכם.  
-הסיפור בדיוק נהיה מעניין.  
-
-ואז התינוק מתחיל לבכות.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits snugly between his parents on the sofa while his mother reads from a picture book and his father listens. A calm Israeli living room in the evening with a soft floor lamp, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 3 · סיפור · עשר שניות
-
-**אתם קמים, אני נשאר**  
-אתם קמים.  
-הספר נשאר פתוח על הספה.  
-אני נשאר לבד באמצע המשפט.  
-
-אף אחד לא אמר לי ״רגע, גיא״.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits alone on the sofa next to an open picture book while his parents walk toward a bouncer at the other side of the room. A calm Israeli living room in the evening with a soft floor lamp, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 4 · סיפור · עשרים שניות
-
-**אני מרגיש בבטן**  
-*מה אתם רואים:*  
-ילד שיושב ושותק.  
-
-*מה קורה לי בפנים:*  
-הבטן שלי מתכווצת והלב דופק.  
-אני כועס ואני גם מפחד.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits very still on the sofa with his eyes wide, his hands in his lap, the room quiet around him. A calm Israeli living room in the evening with a soft floor lamp, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 5 · סיפור · שלושים שניות
-
-**אני זורק את הספר**  
-הוא נופל על הרצפה בקול גדול.  
-אני לא רוצה לפגוע בתינוק.  
-אני רוצה שתחזרו אליי.  
-
-זה כל מה שאני רוצה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The picture book lies on the floor and the boy looks at his parents with a flushed, upset face while they turn toward him. A calm Israeli living room in the evening with a soft floor lamp, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 6 · סיפור · ארבעים שניות
-
-**משפט אחד מרגיע אותי**  
-אם תגידו לי רק משפט אחד, אני אירגע.  
-הוא צריך להיות קצר ושקט.  
-
-▪ ״גיא, קשה לך. אנחנו חוזרים עוד רגע.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy's mother crouches in front of him and speaks calmly while his father stays by the baby, the boy's shoulders slowly relaxing. A calm Israeli living room in the evening with a soft floor lamp, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 7 · סיפור · חמישים שניות
-
-**אתם חוזרים אליי**  
-אחד מכם נשאר איתי,  
-השני מרים את התינוק.  
-אני נושם עמוק פעם אחת.  
-אני עדיין כועס, אבל קצת פחות.  
-
-אני מרים את הספר בעצמי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy picks up the picture book from the floor while his mother sits beside him and his father holds the baby nearby. A calm Israeli living room in the evening with a soft floor lamp, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 8 · סיפור · אחרי הדקה
-
-**מה אחרי הדקה**  
-*מה יעזור לי:*  
-להגיד שזה בסדר להיות כועס.  
-אבל לזרוק ספרים אסור, גם כשכועסים.  
-
-הכללים נשארים, וגם אתם נשארים.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits on his mother's lap with the picture book open in front of them, the baby calm in his father's arms. A calm Israeli living room in the evening with a soft floor lamp, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 9 · סיפור · בערב
-
-**הזמן שלי לפני השינה**  
-*מה יעזור לי:*  
-כמה דקות רק איתכם, בלי התינוק.  
-סיפור אחד, או סתם לשבת ולדבר.  
-
-ככה אני יודע שהמקום שלי נשאר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy lies in bed with both parents sitting close beside him and a picture book open on the blanket, the baby not in the room. The boy's bedroom at night, a plain warm wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הקנאה באח החדש**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "אח"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sleeps peacefully in his bed with a soft plush animal beside him, a night light glowing, the room calm and warm. The same home, the boy's bedroom at night with a plain warm wall above the bed.
-
-</div>
-
-**הכותרות בלבד:** כשהתינוק בוכה ואתם רצים אליו אני מרגיש בבטן ← אתם קוראים לי סיפור ← אתם קמים, אני נשאר ← אני מרגיש בבטן ← אני זורק את הספר ← משפט אחד מרגיע אותי ← אתם חוזרים אליי ← מה אחרי הדקה ← הזמן שלי לפני השינה ← אפשר גם לעזור להם עם הקנאה באח החדש בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, הדקה שבה התינוק בוכה היא הכי קשה לי  
-תגידו לי ״קשה לך, אנחנו חוזרים עוד רגע״  
-תזכירו לי שמותר לכעוס, אבל לא לזרוק  
-ובערב תנו לי כמה דקות רק איתכם  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הקנאה באח החדש בעזרת ספר מותאם אישית.  
-תכתבו "אח" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הקנאה באח החדש בעזרת ספר מותאם אישית.
-תכתבו "אח" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy toward a newborn is common; talk about feelings; acting out and baby talk can follow; keep the rules and understand the feeling behind them; daily one-on-one time (for example while the baby sleeps); include the older child in the baby's daily care without forcing interest; books about the new baby are one way to encourage interest; keep routines such as childcare; relatives can ask about the older child too. Applied to Israeli families as general child-health advice.
-- [Sibling Relationships: How to Help Your Kids Build Healthy Bonds](https://www.healthychildren.org/English/family-life/family-dynamics/Pages/sibling-synergy.aspx) · HealthyChildren.org, American Academy of Pediatrics (adapted from Healthy Children Magazine; last updated 4/6/2026): Short one-on-one time with each child, for example a chat at bedtime, so the child knows they have your full attention.
-
-**טענות**
-
-- שקופית 4 · ילד מרגיש קנאה ומגיב בהתנהגות קשה כשהתינוק מקבל תשומת לב · sourced_fact · KidsHealth: it's common for older siblings to feel jealousy toward the newborn and to act out.
-- שקופית 6 · משפט קצר שמכיר ברגש ומבטיח לחזור · sourced_fact · KidsHealth: understand what feelings may be motivating the behavior; feelings are important.
-- שקופית 8 · הכללים נשארים וההורים מכירים ברגש · sourced_fact · KidsHealth: don't bend the rules, but understand what feelings may be motivating that behavior; feelings have to be expressed in appropriate ways.
-- שקופית 9 · כמה דקות רק עם ההורים בלי התינוק לפני השינה · sourced_fact · KidsHealth: set aside time each day for older kids to get one parent's undivided attention; HealthyChildren: one-on-one time at bedtime.
-- שקופית 10 · ספר על התינוק החדש הוא עוד דרך לעודד עניין בו · sourced_fact · KidsHealth: if the child shows more interest in the baby, reading age appropriate books is one way to encourage it. Applied here as one more tool; no promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור, עם השם והתמונה שלו · product_fact · Live site, 2026-10-31: the child's name is in the text and the child stars in every illustration; parents upload a photo and add the name; creating the book and the preview are free; the catalogue has a book on this topic. The carousel names no book.
-
-</details>
-
-### kid-4 · אמא, יש לי משהו להגיד לך על המילים שלי
-
-- **על מי:** תמר (בת), לאמא
-- **זווית:** מכתב מילדה בת שנתיים לאמא: ששה דברים קטנים ביום שעוזרים לה למצוא את המילים, ושלא נורא אם זה לוקח עוד זמן.
-- **למי:** אמהות לילדה בת שנה עד שנתיים שמחכות למילים הראשונות ורוצות לדעת מה אפשר לעשות כבר מחר.
-- **שלב מודעות:** מחפש פתרון
 - **פתיח:** child-letter
-- **מילת קוד:** מילה
-- **למה זה עשוי להמיר:** מכתב בגוף ראשון מילדה שמבטיח לספר מה יעזור לה. כל שקופית נותנת פעולה קטנה אחת (לתת שם, לספר על השגרה, ספר, שיר) ושקופית 8 מרגיעה שילדים מדברים בזמנים שונים.
+- **נושא:** הלילות הראשונים בלי טיטול (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת בשלוש שורות מי מדבר ועל מה: ילד כותב לאמא בלילה הראשון בלי טיטול, והחשש להתעורר רטוב. כל דבר שעוזר בשקופית משלו, בלי בושה ובלי רשימת סיכום.
 
 - **מבנה:** מכתב · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא, יש לי**  
-**משהו להגיד לך**  
-**על המילים שלי**  
-מכתב ממני, ומה עוזר לי  
+**אמא, הלילה אני ישן**  
+**בלי טיטול**  
+**ואם אתעורר רטוב?**  
+כתבתי לך מה עוזר לי בלילה  
 
 #### שקופית 2 · סיפור
 
 **אמא שלי,**  
-יש לי המון מילים בראש.  
-הן עוד לא יוצאות כמו שאני רוצה.  
-
-אז כתבתי לך מכתב.  
-יש כמה דברים שיעזרו לי **להגיד**.  
+הלילה אני ישן בלי טיטול, כמו גדול.  
+ואני ממש גאה בעצמי.  
+אבל בבטן יש לי גם קצת **פחד**:  
+מה אם אני אתעורר רטוב?  
+אז כתבתי לך מה יעזור לי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits at a small table with a crayon and a plain sheet of paper, drawing scribbles, her mother watching nearby with a soft smile. A bright Israeli kitchen in the morning, a wooden table and a bowl of fruit, a plain pale wall filling the upper part of the frame.
+*Picture:* The boy sits on his bed in pyjamas holding a folded diaper at arm's length, a proud and slightly worried face, his mother sitting beside him. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור
 
-כשאני מצביעה על התפוז,  
-תגידי לי ״כן, זה תפוז״.  
-ככה אני לומדת איך קוראים לו.  
-
-לא צריך שאגיד אותו נכון.  
-מספיק שתגידי אותו לידי.  
+קודם, אם קורה פספוס,  
+תגידי לי שזה לא באשמתי.  
+▪ ״זה לא באשמתך. הגוף עוד לומד.״  
+ככה אני לא **מתבייש** בבוקר.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl points at an orange in the bowl on the table while her mother crouches beside her and holds up the fruit with a smile. A bright Israeli kitchen in the morning, a wooden table and a bowl of fruit, a plain pale wall filling the upper part of the frame.
+*Picture:* The mother sits on the edge of the bed stroking the boy's hair, both smiling softly in the morning light. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור
 
-תספרי לי מה את עושה, כל הזמן.  
-״אני חותכת״, ״אני מערבבת״,  
-״אני שופכת״.  
-
-אני שומעת את אותן מילים כל יום,  
-ואז הן מתחילות **להישאר** אצלי.  
+ותני לי לשתות הרבה מים ביום,  
+בגן ובצהריים, ופחות בערב.  
+ובלי קולה ותה,  
+כי הם עושים לי עוד **פיפי**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits on a stool watching her mother stir a bowl with a wooden spoon, the girl's eyes following her mother's hands. A bright Israeli kitchen in the morning, a wooden table and a bowl of fruit, a plain pale wall filling the upper part of the frame.
+*Picture:* The boy drinks from a big water bottle at the kitchen table in the afternoon, his mother filling a glass beside him. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור
 
-תדברי אליי כמו אל גדולה.  
-בלי ״תפוזוש״, עם השם האמיתי.  
-
-אני עוד לא אגיד אותו,  
-אבל אני שומעת אותו **נכון**.  
+ולפני שאני נכנס למיטה,  
+פיפי אחרון, גם אם אני אומר שלא בא לי.  
+ומנורת לילה קטנה בחדר,  
+למקרה שאני **מתעורר** וצריך לשירותים.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother face each other at eye level on the kitchen floor, the mother speaking slowly and clearly, the girl watching her mouth with curiosity. A bright Israeli kitchen in the morning, a wooden table and a bowl of fruit, a plain pale wall filling the upper part of the frame.
+*Picture:* The boy in pyjamas stands at the bathroom door at bedtime, his mother holding his hand, a small night light glowing in the hallway. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור
 
-בערב, בואי נשב עם ספר תמונות.  
-תני לי זמן להצביע, ולא למהר.  
-
-את קוראת, אני מצביעה,  
-ואז אני אומרת ״אה!״ וזאת **מילה**.  
+ומתחת לסדין, תשימי כיסוי  
+שלא נותן למזרן להירטב.  
+ככה אם קורה משהו בלילה,  
+זה סתם סדין, לא **סיפור גדול**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits on her mother's lap on the sofa with an open picture book of colourful animals, pointing at a picture. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
+*Picture:* The mother and the boy make the bed together, tucking a sheet over a mattress cover, the boy holding a pillow. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-תשירי לי שירים עם תנועות.  
-״גלגלי האוטובוס״ זה הכי טוב.  
-אני מחכה לחלק שבו אני מצטרפת.  
-
-בלי מסך, רק אני ואת.  
+ואם התעוררתי רטוב, אל תכעסי עליי.  
+גם אני לא רציתי שזה יקרה.  
+תני לי לעזור לך להחליף את הסדין,  
+ואז חוזרים **לישון**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother sit on the rug singing with hand movements, the girl lifting her arms in a circle. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
+*Picture:* In soft night light the boy carries a clean folded sheet while his mother removes the wet one, both calm. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · סיפור
 
-ואם ייקח לי עוד זמן, זה בסדר.  
-ילדים מתחילים לדבר בזמנים שונים.  
+ובבוקר, כשהמיטה יבשה,  
+תגידי לי שראית.  
+וכשהיא רטובה, תגידי לי  
+שזה בסדר, ושננסה שוב בלילה.  
 
-אם את דואגת, תשאלי את הרופא.  
-אני אמשיך להקשיב לך, ולנסות.  
-
-**אוהבת, תמר**  
+**אוהב, הבן שלך**  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl rests in her mother's lap in an armchair with her head on her mother's shoulder, an open picture book on the arm of the chair, calm and warm. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
+*Picture:* In the morning the boy jumps on his dry bed with his arms up, his mother laughing in the doorway. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם המילים הראשונות**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "מילה"  
-ואשלח לך קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא ישן בלי טיטול  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sleeps peacefully in her bed hugging a soft plush duck, a night light glowing, the room calm and warm. The same home, the girl's bedroom at night with a plain warm wall above the bed.
+*Picture:* The mother and her son rest together in warm evening light, calm and close, the child smiling softly. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** אמא, יש לי משהו להגיד לך על המילים שלי ← אמא שלי, ← אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** אמא, הלילה אני ישן בלי טיטול ואם אתעורר רטוב? ← אמא שלי, ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, כתבתי לך מכתב על המילים שלי  
-תגידי לי איך קוראים לדברים שאני מצביעה עליהם  
-תשירי איתי שירים עם תנועות  
-תני לי זמן להצביע בספר, בלי למהר  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.  
-תכתבי "מילה" ואשלח לך קישור להכנת הספר  
+אמא, זה הלילה הראשון שלי בלי טיטול, ואני מפחד להתעורר רטוב.  
+אם קורה פספוס, תגידי לי שזה לא באשמתי.  
+תני לי מים ביום, פחות בערב, ופיפי אחרון לפני המיטה.  
+ואם התעוררתי רטוב, תני לי לעזור להחליף, בלי לכעוס.  
+תשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול  
 
-**CTA:** אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
-תכתבי "מילה" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Developmental Milestones: 12 Months (1 Year)](https://kidshealth.org/en/parents/development-12mos.html) · Nemours KidsHealth (medically reviewed by Larissa Hirsch, MD, reviewed June 2025): Toddlers understand many words before they say them; pointing is a gesture to answer by naming the item; use the correct words instead of baby talk and speak slowly; songs, rhymes and picture books; children differ in how talkative they are; ask the doctor about concerns.
-- [First words and little sentences: 1 to 2 years](https://www.nhs.uk/best-start-in-life/toddler/learning-to-talk/first-words-and-little-sentences-1-to-2-years/) · NHS, Best Start in Life: Talk through daily routines so the child hears the same words every day; name objects and offer choices; picture books with time to point; songs and rhymes; follow the child's lead; avoid screens under 2; children learn to talk at different ages and a health professional can be asked. A UK page, applied to Israeli families as general advice.
+- [Bedwetting](https://www.nhs.uk/conditions/bedwetting/) · NHS (UK National Health Service): Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night.
+- [Bedwetting](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx) · American Academy of Pediatrics, HealthyChildren.org: Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned.
+- [Bedwetting (Enuresis)](https://kidshealth.org/en/parents/enuresis.html) · Nemours KidsHealth (medically reviewed): Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance.
+- [Toilet Teaching Your Child](https://kidshealth.org/en/parents/toilet-teaching.html) · Nemours KidsHealth (medically reviewed): Night dryness can take months to years; no punishment or disappointment over a wet bed.
+- [The Right Age to Potty Train](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx) · American Academy of Pediatrics, HealthyChildren.org: Reading children's books about using the toilet (written for toilet training in general, applied here to the nights).
 
 **טענות**
 
-- שקופית 3 · לענות להצבעה בשם של הדבר · sourced_fact · KidsHealth: respond to your child's gestures by naming the item they gesture to.
-- שקופית 4 · לספר על מה שעושים ביום יום כדי שהילדה תשמע את אותן מילים · sourced_fact · NHS: chatting about the daily routine is a great way for the child to hear the same words every day, matching words to things and actions.
-- שקופית 5 · לדבר בשם האמיתי ובלי שפת תינוקות, לאט וברור · sourced_fact · KidsHealth: skip the baby talk and use the correct words, speak slowly and clearly.
-- שקופית 6 · ספר תמונות עם זמן להצביע · sourced_fact · NHS: look at picture books together and give the child time to point things out; KidsHealth: read colorful picture books.
-- שקופית 7 · שירים עם תנועות, בלי מסך · sourced_fact · NHS: songs and rhymes with actions, look at your little one so they see your expressions, avoid screen time under 2; KidsHealth: sing and play rhyming games.
-- שקופית 8 · ילדים מתחילים לדבר בזמנים שונים ואפשר לשאול את הרופא · sourced_fact · NHS: children learn to talk at different ages, if worried ask a health professional; KidsHealth: talk to the doctor if concerned about language development.
-- שקופית 9 · ספר תמונות הוא עוד דרך לשמוע ולהצביע ולדבר · sourced_fact · NHS: look at picture books together and give the child time to point; KidsHealth: read colorful picture books. Applied here as one more tool; no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור, עם השם והתמונה שלו · product_fact · Live site, 2026-10-31: the child's name is in the text and the child stars in every illustration; parents upload a photo and add the name; creating the book and the preview are free; the catalogue has a book on this topic. The carousel names no book.
+- שקופית 3 · זה לא באשמתי, הגוף עוד לומד · sourced_fact · AAP: it is not your child's fault; KidsHealth: often a natural part of development.
+- שקופית 4 · הרבה מים ביום, פחות בערב, בלי קולה ותה · sourced_fact · KidsHealth: more fluids in the daytime and less at night; NHS: no caffeine drinks such as cola and tea, which can make them pee more.
+- שקופית 5 · פיפי אחרון לפני המיטה, מנורת לילה למקרה שאני מתעורר · sourced_fact · NHS: the toilet just before bedtime, a night light in the room; KidsHealth: the bathroom again before bedtime.
+- שקופית 6 · כיסוי מתחת לסדין, לא סיפור גדול · sourced_fact · AAP: a plastic cover under the sheets protects the mattress; not making a big issue of it.
+- שקופית 7 · לא לכעוס, לתת לי לעזור להחליף · sourced_fact · NHS: do not punish; AAP: support, not punishment, the child helps change the sheets; KidsHealth: part of the process. That he did not want it either is this child's imagined voice.
+- שקופית 8 · מחמאה על לילה יבש, ובלילה רטוב, שזה בסדר וננסה שוב · sourced_fact · KidsHealth: praise a dry night; no disappointment over a wet bed.
+- שקופית 9 · סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב · sourced_fact · The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result.
+- שקופית 9 · ספר שבו הילד הוא הגיבור · product_fact · Live site 2026-12-01, behind the brand on the save slide.
 
 </details>
 
-### kid-5 · המילה הראשונה שלי יצאה ליד המקרר
+### kid-2 · ״למה אני רטובה?״ ישנתי בלי טיטול ולא הרגשתי כלום: ומה עוזר לי בלילה
 
-- **על מי:** רון (בן), לשני ההורים
-- **זווית:** ילד בן שנתיים מספר מה היה פעם (הצבעות ו״אה״), הרגע שיצאה לו מילה, ומה ההורים עושים מאז שעוזר לו להגיד עוד.
-- **למי:** הורים לילד בן שנה עד שנתיים שמגיב בהצבעות ורוצים לעודד את המילים הראשונות.
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 4 עונה לחמש מחשבות של אמא בשבוע הראשון בלי טיטול בלילה.
+- **למי:** אמהות לילדה בת 3 עד 5 בלילות הראשונים בלי טיטול.
 - **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** milestone-week
-- **מילת קוד:** מילה
-- **למה זה עשוי להמיר:** הכריכה מציעה רגע אחד ברור (מילה ליד המקרר) ומבטיחה גם מה השתנה וגם מה עזר. פעם, ואז, ומאז נותנים שלוש פעולות פשוטות עם מקורות.
+- **פתיח:** child-question
+- **נושא:** הלילות הראשונים בלי טיטול (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה היא השאלה של הילדה במילים שלה, ושתי שורות שאומרות על מה מדובר: לילה בלי טיטול, והיא לא מרגישה כלום. כל מחשבה של אמא מקבלת תשובה מעשית אחת, והסיום הוא תחושה אחת, בלי רשימת סיכום.
 
-- **מבנה:** פעם ועכשיו · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**המילה הראשונה**  
-**שלי יצאה**  
-**ליד המקרר**  
-מה היה פעם, ומה עוזר לי להגיד  
-
-#### שקופית 2 · סיפור · פעם
-
-**פעם רק הצבעתי**  
-פעם הצבעתי על המקרר,  
-ואתם ניחשתם מה אני רוצה.  
-
-לפעמים צדקתם, ולפעמים צעקתי.  
-לא היו לי מילים, רק אצבע.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy points at the refrigerator with one finger while his father opens a cupboard and his mother looks puzzled, trying to guess what he wants. A bright Israeli kitchen in the morning, a wooden table and a bowl of fruit, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 3 · סיפור · פעם
-
-**פעם אמרתי ״אה״ על הכול**  
-אה על המים.  
-אה על התפוז.  
-אה על הכלב של השכנים.  
-
-הכול נשמע אותו דבר,  
-ואני הבנתי הכול.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits in a high chair pointing at a glass of water and at a dog outside the window, his mouth open making a sound, his mother smiling beside him. A bright Israeli kitchen in the morning, a wooden table and a bowl of fruit, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 4 · סיפור · ואז
-
-**ואז יצאה לי מילה**  
-יום אחד, ליד המקרר,  
-הצבעתי ואמרתי ״מים״.  
-
-אמא ואבא, אתם קפצתם עליי מהכיסאות.  
-ראיתי איך אתם מחייכים.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands at the open refrigerator pointing at a water bottle with his mouth open while his parents jump up from the table with delighted faces. A bright Israeli kitchen in the morning, a wooden table and a bowl of fruit, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 5 · סיפור · ומאז
-
-**ומאז אתם נותנים לי שם**  
-*מה יעזור לי:*  
-כשאני מצביע, תגידו את השם.  
-
-▪ ״כן, רון! זה כלב.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy points at a plush toy dog on the rug while his mother crouches beside him and nods with a big smile. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 6 · סיפור · ומאז
-
-**ומאז אתם נותנים לי לבחור**  
-*מה יעזור לי:*  
-״רוצה תפוח או תפוז?״  
-אני מצביע, ואז אני אומר ״פו״.  
-קיבלתי בחירה, וגם **מילה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits at the kitchen table while his father holds up an apple in one hand and an orange in the other and the boy points at the apple. A bright Israeli kitchen in the morning, a wooden table and a bowl of fruit, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 7 · סיפור · ומאז
-
-**ומאז יש לנו ספר לפני השינה**  
-*מה יעזור לי:*  
-אתם מראים לי תמונה, ואני מצביע.  
-אתם מחכים ולא ממהרים.  
-
-כל ערב אני לומד עוד **שם**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits in his mother's lap with an open picture book of colourful animals, his father beside them, the boy pointing at a picture. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 8 · סיפור · מה מחזיר לי את פעם
-
-**כשאף אחד לא רואה**  
-אם אני מצביע ואף אחד לא עונה,  
-אני מפסיק לנסות.  
-
-*מה יעזור לי:*  
-לעצור לרגע, להסתכל לאן אני מצביע  
-ולהגיד את המילה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy points toward the window while his parents are busy with a stroller at the front door, the boy looking a little left out, then his mother turning to look. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם המילים הראשונות**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "מילה"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sleeps peacefully in his bed with a soft plush toy dog beside him, a night light glowing, the room calm and warm. The same home, the boy's bedroom at night with a plain warm wall above the bed.
-
-</div>
-
-**הכותרות בלבד:** המילה הראשונה שלי יצאה ליד המקרר ← פעם רק הצבעתי ← פעם אמרתי ״אה״ על הכול ← ואז יצאה לי מילה ← ומאז אתם נותנים לי שם ← ומאז אתם נותנים לי לבחור ← ומאז יש לנו ספר לפני השינה ← כשאף אחד לא רואה ← אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, ככה נראית המילה הראשונה שלי ליד המקרר  
-תגידו לי את השם כשאני מצביע  
-תנו לי לבחור בין שני דברים, ותחכו לתשובה  
-תקריאו לי ספר תמונות ותנו לי להצביע  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.  
-תכתבו "מילה" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
-תכתבו "מילה" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Developmental Milestones: 12 Months (1 Year)](https://kidshealth.org/en/parents/development-12mos.html) · Nemours KidsHealth (medically reviewed by Larissa Hirsch, MD, reviewed June 2025): Toddlers understand many words before they say them; pointing is a gesture to answer by naming the item; use the correct words instead of baby talk and speak slowly; songs, rhymes and picture books; children differ in how talkative they are; ask the doctor about concerns.
-- [First words and little sentences: 1 to 2 years](https://www.nhs.uk/best-start-in-life/toddler/learning-to-talk/first-words-and-little-sentences-1-to-2-years/) · NHS, Best Start in Life: Talk through daily routines so the child hears the same words every day; name objects and offer choices; picture books with time to point; songs and rhymes; follow the child's lead; avoid screens under 2; children learn to talk at different ages and a health professional can be asked. A UK page, applied to Israeli families as general advice.
-
-**טענות**
-
-- שקופית 3 · ילד קטן מבין הרבה מילים לפני שהוא אומר אותן · sourced_fact · KidsHealth: toddlers recognize and understand many words, even if they can't say them.
-- שקופית 5 · לענות להצבעה בשם הדבר · sourced_fact · KidsHealth: respond to your child's gestures by naming the item they gesture to.
-- שקופית 6 · להציע בחירה בין שני דברים · sourced_fact · NHS: name objects and offer your child choices, for example an apple or an orange.
-- שקופית 7 · ספר תמונות עם זמן להצביע · sourced_fact · NHS: look at picture books together and give the child time to point; KidsHealth: read colorful picture books.
-- שקופית 8 · לעצור, לעקוב אחרי ההצבעה ולהגיד את המילה · sourced_fact · NHS: follow your child's lead, follow their gaze and talk about it; KidsHealth: respond to gestures by naming the item.
-- שקופית 9 · ספר תמונות הוא עוד דרך לשמוע ולהצביע ולדבר · sourced_fact · NHS: look at picture books together and give the child time to point; KidsHealth: read colorful picture books. Applied here as one more tool; no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור, עם השם והתמונה שלו · product_fact · Live site, 2026-10-31: the child's name is in the text and the child stars in every illustration; parents upload a photo and add the name; creating the book and the preview are free; the catalogue has a book on this topic. The carousel names no book.
-
-</details>
-
-### kid-6 · אמא, 3 דברים שיעזרו לי להגיד את המילה הבאה
-
-- **על מי:** נטע (בת), לאמא
-- **זווית:** ילדה בת שנה וחצי מבקשת מאמא שלושה דברים: לתת שם למה שהיא מצביעה עליו, לשיר איתה ולחכות לה רגע, ומרגיעה שילדים מתחילים לדבר בזמנים שונים.
-- **למי:** אמהות לילדה בת שנה עד שנתיים שמחכות למילה הבאה ורוצות שלושה צעדים פשוטים.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-numbered-ask
-- **מילת קוד:** מילה
-- **למה זה עשוי להמיר:** מספר על הכריכה (3 דברים) ופנייה ישירה לאמא. שלוש נקודות בצורות שונות (משפט לומר, מה רואים ומה קורה בפנים, שאלה) ושקופית 6 מרגיעה ומפנה לרופא.
-
-- **מבנה:** רשימה קצרה · 9 שקופיות
+- **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא, 3 דברים**  
-**שיעזרו לי להגיד**  
-**את המילה הבאה**  
-אני בת שנה וחצי, ואני מקשיבה  
+**״למה אני רטובה?״**  
+**ישנתי בלי טיטול**  
+**ולא הרגשתי כלום**  
+ומה עוזר לי בלילה  
 
 #### שקופית 2 · סיפור
 
-**אני לא שותקת, אמא**  
-אני מקשיבה לכל מה שאת אומרת.  
-המילים כבר מסתובבות לי בפנים.  
-
-הנה שלושה דברים  
-שיעזרו להן **לצאת**.  
+**כל בוקר את בודקת את הסדין**  
+כבר שבוע אני ישנה בלי טיטול.  
+וכל בוקר את נכנסת לחדר,  
+ומסתכלת קודם על **הסדין**.  
+גם אני מסתכלת, ומקווה שהוא יבש.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits on the rug looking up attentively at her mother, who speaks to her, the girl's mouth closed and her eyes bright. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
+*Picture:* In the morning her mother peeks into the bedroom doorway while the girl sits up in bed rubbing her eyes and looking down at her sheet. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
-#### שקופית 3 · סיפור · 1: תגידי לי את השם
+#### שקופית 3 · סיפור
 
-**תני לי את השם של הדבר**  
-כשאני מצביעה,  
-תגידי לי איך קוראים לזה.  
-
-▪ ״כן, נטע, זה כדור. כדור גדול.״  
-
-לא צריך שאגיד אותו נכון, רק שאשמע.  
+**״היא עושה את זה בכוונה?״**  
+לא, אמא. אני ישנה, ולא מרגישה כלום.  
+*מה יעזור לי:*  
+לשמוע שזה **לא אשמתי**,  
+ושהרבה ילדים קטנים עוד רטובים בלילה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl points at a big red ball on the rug while her mother crouches beside her and holds it up with a smile. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
+*Picture:* The girl sleeps deeply hugging a stuffed rabbit, moonlight on her duvet, peaceful face. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
-#### שקופית 4 · סיפור · 2: תשירי איתי
+#### שקופית 4 · סיפור
 
-**תשירי לי שיר עם תנועות**  
-*מה את רואה:*  
-ילדה שמסתכלת על הפה שלך.  
-
-*מה קורה לי בפנים:*  
-אני מחכה לחלק שבו אני מצטרפת.  
+**״פחות מים, פחות פיפי״**  
+בלי מים ביום, אני צמאה ועצבנית.  
+*מה יעזור לי:*  
+לשתות הרבה ביום, ופחות בערב.  
+ופיפי אחרון **ממש לפני** המיטה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother sit face to face on the rug singing with hand movements, the girl watching her mother's face. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
+*Picture:* The girl drinks happily from a pink water bottle at the kitchen table in the afternoon sun. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור · 3: תחכי לי רגע
+#### שקופית 5 · סיפור
 
-**רוצה תפוח או תפוז?**  
-אני מצביעה על התפוז.  
-אל תמהרי להושיט לי אותו.  
-
-חכי שנייה,  
-ותני לי לנסות להגיד ״פו״.  
+**״נעיר אותה באמצע הלילה״**  
+ככה אני קמה עייפה ובוכה,  
+וזה גם לא עוזר לי לאורך זמן.  
+*מה יעזור לי:*  
+מנורת לילה קטנה בחדר,  
+ושתבואי לעזור לי **אם אני קמה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl points at an orange in a fruit bowl that her mother holds a little way off, the mother waiting patiently with a gentle smile. A bright Israeli kitchen in the morning, a wooden table and a bowl of fruit, a plain pale wall filling the upper part of the frame.
+*Picture:* A small night light glows by the bed while the girl, awake at night, walks hand in hand with her mother toward the hallway. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור
 
-**ואם זה לוקח עוד זמן?**  
-זה בסדר. ילדים מתחילים לדבר  
-בזמנים שונים.  
-
+**״מדבקה על כל לילה יבש?״**  
+לילה יבש זה לא משהו שאני מחליטה.  
 *מה יעזור לי:*  
-אם את דואגת, לשאול את הרופא.  
-לא צריך לחכות לבד.  
+מדבקה על מה שאני **כן** יכולה:  
+פיפי לפני המיטה, ועזרה עם הסדין.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits in her mother's lap in an armchair while her mother strokes her hair, a calm unhurried moment. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
+*Picture:* The girl proudly presses a sticker onto a chart on her bedroom door, her mother smiling beside her. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-**את כבר עושה את זה**  
-כל פעם שאת מדברת אליי,  
-אני שומעת עוד מילה.  
-כל פעם שאת עונה לי,  
-אני מבינה שמישהי מקשיבה.  
+**״למה היא שוב רטובה?״**  
+*מה יעזור לי:*  
+▪ ״זה קורה. בואי נחליף ביחד.״  
+בלי כעס, ובלי לעשות מזה סיפור.  
+ושאף אחד בבית לא **יצחק** עליי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother stack soft building blocks together on the rug, the mother talking and the girl listening closely. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
+*Picture:* The mother and the girl change the bed together in the morning, the girl holding a clean pillowcase, both calm. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · פנייה להורים
 
-**אמא, המילה הראשונה בדרך**  
-אני כבר יודעת איך היא נשמעת בפנים.  
-עוד קצת, והיא תצא.  
-
-תהיי הראשונה ששומעת אותה.  
-אני רוצה לראות איך את מחייכת.  
+**אני לומדת, בקצב שלי**  
+יש לילות יבשים, ויש לילות רטובים.  
+וגם אני רוצה כבר שכולם יהיו יבשים.  
+אבל כשאת רגועה בבוקר,  
+הלילות פחות **מפחידים** אותי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl stands on the rug a few steps from her mother with her arms stretched out, about to say something, her mother leaning toward her with a smile. A cosy Israeli living room in the morning, a low sofa and a soft rug, a plain pale wall filling the upper part of the frame.
+*Picture:* The girl lies in bed smiling at her mother sitting beside her, the night light glowing softly. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם המילים הראשונות**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "מילה"  
-ואשלח לך קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא ישנה בלי טיטול  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sleeps peacefully in her bed hugging a soft plush rabbit, a night light glowing, the room calm and warm. The same home, the girl's bedroom at night with a plain warm wall above the bed.
+*Picture:* The mother and her daughter rest together in warm evening light, calm and close, the child smiling softly. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** אמא, 3 דברים שיעזרו לי להגיד את המילה הבאה ← אני לא שותקת, אמא ← תני לי את השם של הדבר ← תשירי לי שיר עם תנועות ← רוצה תפוח או תפוז? ← ואם זה לוקח עוד זמן? ← את כבר עושה את זה ← אמא, המילה הראשונה בדרך ← אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** ״למה אני רטובה?״ ישנתי בלי טיטול ולא הרגשתי כלום ← כל בוקר את בודקת את הסדין ← ״היא עושה את זה בכוונה?״ ← ״פחות מים, פחות פיפי״ ← ״נעיר אותה באמצע הלילה״ ← ״מדבקה על כל לילה יבש?״ ← ״למה היא שוב רטובה?״ ← אני לומדת, בקצב שלי ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, שלושה דברים קטנים שיעזרו לי להגיד מילה  
-תגידי לי איך קוראים לכל דבר שאני מצביעה עליו  
-תשירי איתי ותני לי להצטרף  
-תחכי רגע כשאני מנסה, ולא תמהרי לתת לי  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.  
-תכתבי "מילה" ואשלח לך קישור להכנת הספר  
+אמא, אני ישנה עמוק, ולא מרגישה כשזה קורה בלילה.  
+אל תכעסי עליי, ותני לי לשתות הרבה ביום ופחות בערב.  
+אל תעירי אותי כל לילה, רק תשאירי לי אור קטן.  
+ומדבקה על מה שאני כן יכולה, לא על לילה יבש.  
+תשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול  
 
-**CTA:** אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
-תכתבי "מילה" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Developmental Milestones: 12 Months (1 Year)](https://kidshealth.org/en/parents/development-12mos.html) · Nemours KidsHealth (medically reviewed by Larissa Hirsch, MD, reviewed June 2025): Toddlers understand many words before they say them; pointing is a gesture to answer by naming the item; use the correct words instead of baby talk and speak slowly; songs, rhymes and picture books; children differ in how talkative they are; ask the doctor about concerns.
-- [First words and little sentences: 1 to 2 years](https://www.nhs.uk/best-start-in-life/toddler/learning-to-talk/first-words-and-little-sentences-1-to-2-years/) · NHS, Best Start in Life: Talk through daily routines so the child hears the same words every day; name objects and offer choices; picture books with time to point; songs and rhymes; follow the child's lead; avoid screens under 2; children learn to talk at different ages and a health professional can be asked. A UK page, applied to Israeli families as general advice.
+- [Bedwetting](https://www.nhs.uk/conditions/bedwetting/) · NHS (UK National Health Service): Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night.
+- [Bedwetting](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx) · American Academy of Pediatrics, HealthyChildren.org: Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned.
+- [Bedwetting (Enuresis)](https://kidshealth.org/en/parents/enuresis.html) · Nemours KidsHealth (medically reviewed): Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance.
+- [Toilet Teaching Your Child](https://kidshealth.org/en/parents/toilet-teaching.html) · Nemours KidsHealth (medically reviewed): Night dryness can take months to years; no punishment or disappointment over a wet bed.
+- [The Right Age to Potty Train](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx) · American Academy of Pediatrics, HealthyChildren.org: Reading children's books about using the toilet (written for toilet training in general, applied here to the nights).
 
 **טענות**
 
-- שקופית 2 · ילדה קטנה מבינה הרבה מילים גם לפני שהיא אומרת אותן · sourced_fact · KidsHealth: toddlers recognize and understand many words, even if they can't say them.
-- שקופית 3 · לענות להצבעה בשם הדבר · sourced_fact · KidsHealth: respond to your child's gestures by naming the item they gesture to; speak slowly and clearly.
-- שקופית 4 · לשיר שירים עם תנועות ולהסתכל על הילדה · sourced_fact · NHS: songs and rhymes, make sure to look at your little one so they can see your expressions; KidsHealth: sing and play rhyming games.
-- שקופית 5 · להציע בחירה ולתת זמן · sourced_fact · NHS: name objects and offer choices such as an apple or an orange; give your child time.
-- שקופית 6 · ילדים מתחילים לדבר בזמנים שונים ואפשר לשאול את הרופא · sourced_fact · NHS: children learn to talk at different ages, ask a health professional if worried; KidsHealth: talk to the doctor if concerned.
-- שקופית 9 · ספר תמונות הוא עוד דרך לשמוע ולהצביע ולדבר · sourced_fact · NHS: look at picture books together and give the child time to point; KidsHealth: read colorful picture books. Applied here as one more tool; no promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור, עם השם והתמונה שלו · product_fact · Live site, 2026-10-31: the child's name is in the text and the child stars in every illustration; parents upload a photo and add the name; creating the book and the preview are free; the catalogue has a book on this topic. The carousel names no book.
+- שקופית 3 · זה לא אשמתי, והרבה ילדים קטנים עוד רטובים בלילה · sourced_fact · AAP: not your child's fault; NHS: many children under 5 wet the bed. Not feeling it in her sleep is this child's imagined voice.
+- שקופית 4 · לשתות הרבה ביום, פחות בערב, פיפי לפני המיטה · sourced_fact · NHS: enough water during the day, the toilet just before bedtime; KidsHealth: more fluids by day and less at night.
+- שקופית 5 · לא להעיר כל לילה, זה לא עוזר לאורך זמן; מנורת לילה; לעזור אם אני קמה · sourced_fact · NHS: do not regularly wake or carry the child to the toilet, this will not help in the long term; a night light in the room; help the child use the toilet if they wake during the night. Waking up tired and crying is this child's imagined voice.
+- שקופית 6 · מדבקה על מה שאני יכולה: פיפי לפני המיטה, עזרה עם הסדין · sourced_fact · NHS: reward your child for things they can control, like using the toilet before bed or helping change wet bedding.
+- שקופית 7 · בלי כעס, בלי עניין, אף אחד לא צוחק · sourced_fact · AAP: support, not punishment; do not let family members tease; don't make a big issue.
+- שקופית 8 · אני לומדת בקצב שלי: כשאת רגועה, הלילות פחות מפחידים · lumebook_wording · The child's imagined feeling in the turn slide, no fact and no recap.
+- שקופית 9 · סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב · sourced_fact · The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result.
+- שקופית 9 · ספר שבו הילדה היא הגיבורה · product_fact · Live site 2026-12-01, behind the brand on the save slide.
+
+</details>
+
+### kid-3 · 06:45, אני ממשש את הסדין ומפחד שהוא רטוב: בלי טיטול בלילה, ומה עוזר לי
+
+- **על מי:** (בן), לאמא
+- **זווית:** יום אחד של ילד בן 4, לפי השעון, מהבדיקה של הסדין בבוקר ועד המנורה בלילה.
+- **למי:** אמהות לילד בן 3 עד 5 בשבועות הראשונים בלי טיטול בלילה.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** moment-time
+- **נושא:** הלילות הראשונים בלי טיטול (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדבר ועל מה: ילד בודק את הסדין בבוקר, והשורה מתחת אומרת שזה על לילות בלי טיטול. היום עובר לפי השעון, וכל שעה נותנת דבר אחד שעוזר.
+
+- **מבנה:** יום אחד · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**06:45, אני ממשש**  
+**את הסדין**  
+**ומפחד שהוא רטוב**  
+בלי טיטול בלילה, ומה עוזר לי  
+
+#### שקופית 2 · סיפור · 06:45, במיטה
+
+**הבוקר הסדין יבש**  
+אני מתעורר, ויד אחת ישר לסדין.  
+הוא יבש! ואני רץ אלייך לספר.  
+*מה יעזור לי:*  
+שתגידי ״ראיתי, לילה יבש!״  
+בלי מסיבה גדולה, רק **שתראי**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sits up in bed patting his dry sheet with a delighted surprised face, early light on the duvet. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 10:00, בגן
+
+**בגן אני שותה הרבה מים**  
+יש לי בקבוק מים בתיק,  
+ואני שותה ממנו כל היום.  
+והגננת ממלאת לי אותו שוב.  
+ככה בערב אני כבר לא **צמא**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At a sunny kindergarten table the boy drinks from his water bottle, a teacher refilling a jug in the soft background. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 16:00, בבית
+
+**בבית, מים במקום קולה**  
+אחרי הגן אני רוצה קולה, כמו במסיבה.  
+אבל קולה ותה עושים לי עוד פיפי,  
+אז בבית אני שותה **מים**,  
+ואת שותה איתי.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother clink two glasses of water at the kitchen counter, both grinning. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 19:00, בחדר
+
+**מכינים את המיטה ביחד**  
+*מה יעזור לי:*  
+כיסוי שלא נותן למזרן להירטב,  
+מתחת לסדין שבחרתי בעצמי.  
+ככה פספוס הוא רק סדין, **לא סיפור**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy helps his mother spread a sheet with little rockets over the mattress, smoothing it with both hands. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 19:40, בשירותים
+
+**פיפי אחרון, גם בלי חשק**  
+אני אומר שלא בא לי.  
+ואת אומרת לי בשקט:  
+▪ ״רק לנסות, ואז סיפור.״  
+אז אני **מנסה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy in pyjamas walks toward the bathroom with a sleepy shrug, his mother gently pointing the way. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 20:00, במיטה
+
+**מנורה קטנה ליד המיטה**  
+*מה את רואה:*  
+אני מבקש להשאיר מנורה קטנה דולקת.  
+*מה קורה לי בפנים:*  
+אם אני מתעורר בלילה ורוצה פיפי,  
+אני רוצה **לראות** את הדרך.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy lies in bed under the duvet looking at a small glowing night light shaped like a moon on his shelf. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**ואם התעוררתי רטוב**  
+אל תכעסי, אמא. גם אני לא רציתי.  
+תני לי לעזור להחליף את הסדין,  
+ותגידי לי שננסה שוב **מחר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* In soft night light the boy hands his mother a clean sheet, his mother kneeling and smiling at him. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא ישן בלי טיטול  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother and her son rest together in warm evening light, calm and close, the child smiling softly. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** 06:45, אני ממשש את הסדין ומפחד שהוא רטוב ← הבוקר הסדין יבש ← בגן אני שותה הרבה מים ← בבית, מים במקום קולה ← מכינים את המיטה ביחד ← פיפי אחרון, גם בלי חשק ← מנורה קטנה ליד המיטה ← ואם התעוררתי רטוב ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, מאז שאין לי טיטול בלילה, אני מפחד לקום רטוב.  
+תני לי לשתות הרבה ביום, ומים במקום קולה.  
+בערב, כיסוי על המזרן, פיפי אחרון ואור קטן.  
+ואם התעוררתי רטוב, תני לי לעזור, ותגידי שננסה שוב מחר.  
+תשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Bedwetting](https://www.nhs.uk/conditions/bedwetting/) · NHS (UK National Health Service): Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night.
+- [Bedwetting](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx) · American Academy of Pediatrics, HealthyChildren.org: Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned.
+- [Bedwetting (Enuresis)](https://kidshealth.org/en/parents/enuresis.html) · Nemours KidsHealth (medically reviewed): Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance.
+- [Toilet Teaching Your Child](https://kidshealth.org/en/parents/toilet-teaching.html) · Nemours KidsHealth (medically reviewed): Night dryness can take months to years; no punishment or disappointment over a wet bed.
+- [The Right Age to Potty Train](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx) · American Academy of Pediatrics, HealthyChildren.org: Reading children's books about using the toilet (written for toilet training in general, applied here to the nights).
+
+**טענות**
+
+- שקופית 2 · מחמאה על לילה יבש, בלי מסיבה גדולה · sourced_fact · KidsHealth: offer praise when your child has a dry night; AAP: don't make a big issue.
+- שקופית 3 · לשתות הרבה ביום · sourced_fact · NHS: enough water during the day; KidsHealth: more fluids in the daytime.
+- שקופית 4 · קולה ותה עושים עוד פיפי, מים במקומם · sourced_fact · NHS: no drinks containing caffeine such as cola and tea; this can make them pee more.
+- שקופית 5 · כיסוי שלא נותן למזרן להירטב · sourced_fact · NHS: waterproof covers on the mattress; AAP: a plastic cover under the sheets.
+- שקופית 6 · פיפי אחרון לפני המיטה · sourced_fact · NHS: the toilet just before bedtime; KidsHealth: the bathroom again before bedtime.
+- שקופית 7 · מנורת לילה קטנה, אם אני מתעורר ורוצה פיפי · sourced_fact · NHS: have a night light in the room in case they wake up in the night to pee.
+- שקופית 8 · לא לכעוס, לעזור להחליף, לנסות שוב · sourced_fact · AAP: support, not punishment, the child helps change the sheets; KidsHealth: no punishment or disappointment.
+- שקופית 9 · סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב · sourced_fact · The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result.
+- שקופית 9 · ספר שבו הילד הוא הגיבור · product_fact · Live site 2026-12-01, behind the brand on the save slide.
+
+</details>
+
+## גישה מקצועית מבוססת מקורות
+
+### expert-1 · תפסיקי להעיר אותה לפיפי בשתיים בלילה: מה כן עוזר בלילות בלי טיטול
+
+- **על מי:** (בת), לאמא
+- **זווית:** דבר אחד להפסיק (להעיר בלילה) וארבעה דברים שכן עוזרים, כל אחד ממקור רשמי, עם ילדה בת 5 כדוגמה.
+- **למי:** אמהות לילדה בת 3 עד 6 שהורידו לה טיטול לילה.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** stop-one-thing
+- **נושא:** הלילות הראשונים בלי טיטול (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת למי ועל מה: לאמא שמעירה את הבת שלה לפיפי בלילות בלי טיטול, ולפי המקור זה לא עוזר לאורך זמן. ארבעה דברים שכן עוזרים, כל אחד בשקופית משלו.
+
+- **מבנה:** רשימה קצרה · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**תפסיקי להעיר אותה**  
+**לפיפי בשתיים בלילה**  
+מה כן עוזר בלילות בלי טיטול  
+
+#### שקופית 2 · סיפור
+
+**להעיר כל לילה? זה לא עוזר**  
+זה נשמע הגיוני:  
+מעירים אותה בלילה, והמיטה יבשה.  
+אבל לפי שירות הבריאות הבריטי,  
+להעיר או לסחוב ילד לשירותים כל לילה  
+**לא יעזור** לאורך זמן.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* A sleepy mother carries the drowsy girl down a dim hallway at night, her face scrunched and tired. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 1: הרבה מים, אבל ביום
+
+**מים ביום, פחות בערב**  
+בקבוק בגן, כוס בצהריים, כוס בארבע.  
+ובערב, קצת פחות.  
+ובלי קולה, תה וקפה,  
+כי לפי שירות הבריאות הבריטי,  
+הם גורמים **לעוד פיפי**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl drinks from a glass of water at a sunny kitchen table in the afternoon, her mother beside her. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 2: פיפי אחרון לפני המיטה
+
+**רגע לפני המיטה, לשירותים**  
+גם אם היא אומרת שלא בא לה,  
+אפשר להגיד בחיוך:  
+▪ ״רק לנסות, ואז סיפור.״  
+ומנורת לילה קטנה בחדר,  
+למקרה שהיא **מתעוררת** בלילה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl in pyjamas walks to the bathroom at bedtime holding her mother's hand, a small night light glowing. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 3: מגן על המזרן
+
+**מה עושים עם הסדין הרטוב?**  
+מתחת לסדין, כיסוי עמיד למים.  
+ואם היה פספוס, היא עוזרת להחליף.  
+לא כעונש, אלא כחלק **מהתהליך**.  
+ככה בבוקר, זה סתם סדין רטוב.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother and the girl change a sheet together in the morning, the girl pulling a corner with a determined face. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 4: מדבקה על מה שבידיים שלה
+
+**מחמאה, מדבקה, ובלי כעס**  
+לילה יבש? מחמאה.  
+פיפי לפני המיטה? מדבקה.  
+עזרה עם הסדין? גם מדבקה.  
+ולילה רטוב? **בלי** כעס.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl adds a star sticker to a chart on her bedroom door while her mother gives her a high five. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+**לילה יבש לוקח זמן**  
+ללמוד להישאר יבשה בלילה  
+יכול לקחת חודשים, ולפעמים אפילו שנים.  
+ולפי שירות הבריאות הבריטי,  
+הרבה ילדים מתחת לגיל 5  
+עוד **מרטיבים** בלילה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sleeps peacefully in her bed under a starry duvet, a calendar softly out of focus on the wall. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**זה לא באשמתה**  
+לפי האקדמיה האמריקאית לרפואת ילדים,  
+על לילה רטוב צריך תמיכה, לא עונש.  
+ואם משהו מדאיג אותך, או אותה,  
+אפשר לדבר עם **רופא הילדים**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother sits on the bed hugging the girl in the morning light, both relaxed. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא ישנה בלי טיטול  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother and her daughter rest together in warm evening light, calm and close, the child smiling softly. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** תפסיקי להעיר אותה לפיפי בשתיים בלילה ← להעיר כל לילה? זה לא עוזר ← מים ביום, פחות בערב ← רגע לפני המיטה, לשירותים ← מה עושים עם הסדין הרטוב? ← מחמאה, מדבקה, ובלי כעס ← לילה יבש לוקח זמן ← זה לא באשמתה ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+מעירים אותה לפיפי כל לילה? לאורך זמן זה לא עוזר לה.  
+מה שכן עוזר: מים ביום, פחות בערב, ובלי קולה ותה.  
+פיפי אחרון ממש לפני המיטה, ומנורה קטנה בחדר.  
+כיסוי על המזרן, ומדבקה על מה שבידיים שלה.  
+תשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Bedwetting](https://www.nhs.uk/conditions/bedwetting/) · NHS (UK National Health Service): Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night.
+- [Bedwetting](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx) · American Academy of Pediatrics, HealthyChildren.org: Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned.
+- [Bedwetting (Enuresis)](https://kidshealth.org/en/parents/enuresis.html) · Nemours KidsHealth (medically reviewed): Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance.
+- [Toilet Teaching Your Child](https://kidshealth.org/en/parents/toilet-teaching.html) · Nemours KidsHealth (medically reviewed): Night dryness can take months to years; no punishment or disappointment over a wet bed.
+- [The Right Age to Potty Train](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx) · American Academy of Pediatrics, HealthyChildren.org: Reading children's books about using the toilet (written for toilet training in general, applied here to the nights).
+
+**טענות**
+
+- שקופית 1 · להעיר לפיפי כל לילה לא יעזור לאורך זמן · sourced_fact · NHS: do not regularly wake or carry your child in the night to use the toilet; this will not help in the long term.
+- שקופית 2 · להעיר או לסחוב כל לילה לא יעזור לאורך זמן · sourced_fact · NHS, the same line, named on the slide.
+- שקופית 3 · מים ביום, פחות בערב, בלי קולה ותה · sourced_fact · NHS: enough water by day, no caffeine drinks that make them pee more; KidsHealth: more fluids by day and less at night.
+- שקופית 4 · פיפי אחרון לפני המיטה, מנורת לילה למקרה שהיא מתעוררת · sourced_fact · NHS: the toilet just before bedtime and a night light in the room; KidsHealth: the bathroom again before bed.
+- שקופית 5 · כיסוי, עוזרת להחליף, לא כעונש · sourced_fact · AAP: a plastic cover under the sheets, the child helps change the sheets; KidsHealth: this isn't punishment, it is part of the process.
+- שקופית 6 · מחמאה על לילה יבש, מדבקה על מה שבשליטתה, בלי כעס · sourced_fact · KidsHealth: praise a dry night; NHS: reward things they can control, do not punish.
+- שקופית 7 · חודשים ולפעמים שנים, הרבה ילדים מתחת לגיל 5 · sourced_fact · KidsHealth: months to even years to master staying dry at night; NHS: many children under 5 wet the bed.
+- שקופית 8 · לא באשמתה, תמיכה ולא עונש, רופא הילדים אם זה מדאיג אותך או אותה · sourced_fact · AAP: not your child's fault, support not punishment, talk with your child's doctor if you are concerned or your child expresses concern.
+- שקופית 9 · סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב · sourced_fact · The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result.
+- שקופית 9 · ספר שבו הילדה היא הגיבורה · product_fact · Live site 2026-12-01, behind the brand on the save slide.
+
+</details>
+
+### expert-2 · 02:00, רטוב ובוכה: במקום ״שוב?!״ נסי ״נחליף ביחד״, בלילות הראשונים בלי טיטול
+
+- **על מי:** (בן), לאמא
+- **זווית:** הדקה של לילה רטוב בשתיים בלילה, לאט, עם המשפט שאפשר להגיד במקום ״שוב?!״, ומה עוזר בערב הבא.
+- **למי:** אמהות לילד בן 3 עד 5 שמתעורר רטוב בלילות הראשונים בלי טיטול.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** instead-of-say
+- **נושא:** הלילות הראשונים בלי טיטול (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מה קורה, למי ומה להגיד: ילד רטוב ובוכה בשתיים בלילה, בלילות הראשונים בלי טיטול, ומשפט אחד במקום ״שוב?!״. הדקה עוברת לאט, ובערב רק מה שעוד לא נאמר.
+
+- **מבנה:** דקה אחת · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**02:00, רטוב ובוכה**  
+**במקום ״שוב?!״**  
+**נסי ״נחליף ביחד״**  
+בלילות הראשונים בלי טיטול  
+
+#### שקופית 2 · סיפור · קודם
+
+**שבוע ראשון בלי טיטול**  
+הוא בן 4, וכבר שבוע ישן בלי טיטול.  
+רוב הלילות יבשים, וחלק לא.  
+ולפי האקדמיה האמריקאית לרפואת ילדים,  
+זה **לא** באשמתו.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps in his bed hugging a plush dinosaur, a folded diaper pack forgotten on a high shelf. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · הדקה מתחילה
+
+**02:00, בכי מהחדר**  
+הוא עומד ליד המיטה,  
+והפיג׳מה רטובה.  
+הוא בוכה, וגם קצת מתבייש.  
+ואת **עייפה** מאוד.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* In dim night light the boy stands next to his bed in wet pyjamas, crying, his mother appearing tired in the doorway. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · עשר שניות
+
+**המילה הראשונה: ״שוב?!״**  
+היא קופצת לבד,  
+וזה מובן לגמרי בשתיים בלילה.  
+אבל לפי שירות הבריאות הבריטי,  
+עונש יכול רק **להחמיר** את זה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother pauses in the doorway with her eyes closed, taking a slow breath, one hand on the door frame. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · עשרים שניות
+
+**נושמת, ומתכופפת אליו**  
+בקול שקט, בגובה העיניים שלו:  
+▪ ״זה קורה. נחליף ביחד?״  
+בלי שאלות, ובלי **הרצאה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother kneels in front of the boy and gently holds his hands, speaking softly, his tears slowing. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · שלושים שניות
+
+**הוא עוזר להחליף את הסדין**  
+הוא מביא סדין נקי מהארון,  
+ואת מורידה בינתיים את הרטוב.  
+לפי האקדמיה האמריקאית לרפואת ילדים,  
+כדאי לעודד אותו **לעזור**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy carries a clean folded sheet from a cupboard while his mother pulls the wet sheet off the bed. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · ארבעים שניות
+
+**המזרן יבש, והלילה ממשיך**  
+כי מתחת לסדין יש כיסוי עמיד למים.  
+סדין נקי, פיג׳מה יבשה,  
+נשיקה, ואור קטן דולק.  
+וחוזרים **לישון**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy lies back in his freshly made bed under the duvet, his mother kissing his forehead, a small night light glowing. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · בערב
+
+**מה יעזור לו בערב הבא**  
+*מה יעזור לו:*  
+הרבה מים ביום, ופחות בערב.  
+פיפי אחרון ממש לפני המיטה.  
+ומחמאה על כל לילה **יבש**,  
+בלי כעס על הרטובים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* In the evening the boy drinks a small glass of water at the table, his mother smiling at him, the sky dusky outside. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא ישן בלי טיטול  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother and her son rest together in warm evening light, calm and close, the child smiling softly. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** 02:00, רטוב ובוכה במקום ״שוב?!״ נסי ״נחליף ביחד״ ← שבוע ראשון בלי טיטול ← 02:00, בכי מהחדר ← המילה הראשונה: ״שוב?!״ ← נושמת, ומתכופפת אליו ← הוא עוזר להחליף את הסדין ← המזרן יבש, והלילה ממשיך ← מה יעזור לו בערב הבא ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+הלילות הראשונים בלי טיטול, והוא מתעורר רטוב ובוכה בשתיים בלילה.  
+פספוס בלילה הוא לא באשמתו, ועונש רק מקשה עליו.  
+במקום ״שוב?!״, אפשר להגיד ״זה קורה. נחליף ביחד?״  
+ולתת לו לעזור להחליף, עם כיסוי על המזרן.  
+ובערב: מים ביום, פיפי לפני המיטה, ומחמאה על לילה יבש.  
+תשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Bedwetting](https://www.nhs.uk/conditions/bedwetting/) · NHS (UK National Health Service): Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night.
+- [Bedwetting](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx) · American Academy of Pediatrics, HealthyChildren.org: Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned.
+- [Bedwetting (Enuresis)](https://kidshealth.org/en/parents/enuresis.html) · Nemours KidsHealth (medically reviewed): Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance.
+- [Toilet Teaching Your Child](https://kidshealth.org/en/parents/toilet-teaching.html) · Nemours KidsHealth (medically reviewed): Night dryness can take months to years; no punishment or disappointment over a wet bed.
+- [The Right Age to Potty Train](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx) · American Academy of Pediatrics, HealthyChildren.org: Reading children's books about using the toilet (written for toilet training in general, applied here to the nights).
+
+**טענות**
+
+- שקופית 2 · זה לא באשמתו · sourced_fact · AAP: remember that it is not your child's fault.
+- שקופית 4 · עונש יכול להחמיר את זה · sourced_fact · NHS: do not punish your child; it is not their fault and can make bedwetting worse.
+- שקופית 5 · ״זה קורה, נחליף ביחד?״, בלי הרצאה · sourced_fact · AAP: offer support, not punishment, don't make a big issue; KidsHealth: no punishment or disappointment over a wet bed.
+- שקופית 6 · לעודד אותו לעזור להחליף · sourced_fact · AAP: encourage your child to help change the wet sheets and covers; KidsHealth: part of the process, not punishment.
+- שקופית 7 · כיסוי עמיד למים, אור קטן · sourced_fact · NHS: waterproof covers and a night light in the room; AAP: a plastic cover under the sheets.
+- שקופית 8 · מים ביום, פחות בערב, פיפי לפני המיטה, מחמאה על לילה יבש · sourced_fact · KidsHealth: more fluids by day and less at night, the bathroom before bed, praise a dry night; NHS: the toilet just before bedtime, do not punish.
+- שקופית 9 · סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב · sourced_fact · The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result.
+- שקופית 9 · ספר שבו הילד הוא הגיבור · product_fact · Live site 2026-12-01, behind the brand on the save slide.
+
+</details>
+
+### expert-3 · בת 5, ועדיין קמה רטובה רוב הלילות? מה עוזר, ומתי הולכים לרופא
+
+- **על מי:** (בת), לאמא
+- **זווית:** לפני ואחרי: ילדה בת 5, יבשה ביום ורטובה רוב הלילות. אמא מבינה שזה לא בכוונה, משנה מים, פיפי, כיסוי ומדבקות, יודעת מה מחזיר אחורה ומתי לדבר עם רופא, לפי NHS והאקדמיה האמריקאית לרפואת ילדים.
+- **למי:** אמהות לילדה בת 5 עד 6 שעדיין רטובה בלילה ודואגות.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** practical-question
+- **נושא:** הלילות הראשונים בלי טיטול (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה היא השאלה שאמא שואלת את עצמה, במילים פשוטות: בת 5 ועדיין רטובה בלילה. השורה מתחת אומרת מה מקבלים: מה עוזר ומתי הולכים לרופא, לפי שירות הבריאות הבריטי והאקדמיה האמריקאית לרפואת ילדים.
+
+- **מבנה:** פעם ועכשיו · 10 שקופיות
+
+#### שקופית 1 · שער
+
+**בת 5, ועדיין**  
+**קמה רטובה**  
+**רוב הלילות?**  
+מה עוזר, ומתי הולכים לרופא  
+
+#### שקופית 2 · סיפור · פעם
+
+**כל בוקר, אותו סדין רטוב**  
+היא בת 5, ובגן כבר מזמן בלי טיטול.  
+אבל בלילה, רוב הבקרים מתחילים  
+בסדין רטוב ובמכונת כביסה.  
+ואמא שלה מתחילה **לדאוג**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother carries a bundle of bedding toward the washing machine in the hallway at dawn, the girl in pyjamas watching from her doorway. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · פעם
+
+**״גם הלילה אני אהיה רטובה?״**  
+היא שואלת את זה בערב, במיטה.  
+ובבוקר היא שקטה,  
+ולא רוצה לדבר על הסדין.  
+ואמא רואה, ולא יודעת **מה להגיד**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits on her bed hugging her knees at bedtime, looking up at her mother who sits on the edge of the bed. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · ואז
+
+**היא לא מרגישה את זה בשינה**  
+לפי שירות הבריאות הבריטי, אחת הסיבות  
+היא שבשינה לא מרגישים שצריך פיפי.  
+אז זה לא באשמתה, וזה לא בכוונה.  
+▪ ״הגוף שלך עוד **לומד**.״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother kneels by the bed and holds the girl's hands, speaking softly, the girl's face relaxing. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · ומאז
+
+**עכשיו היא שותה ביום**  
+הרבה מים בגן ובצהריים,  
+וקצת פחות בערב.  
+ובלי קולה ותה,  
+כי לפי שירות הבריאות הבריטי  
+הם גורמים לעוד **פיפי**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl drinks a big glass of water at the sunny kitchen table in the afternoon, a water jug beside her. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ומאז
+
+**בערב, פיפי אחרון ואור קטן**  
+*מה עושים בערב:*  
+פיפי אחרון, גם כשהיא אומרת שלא צריך.  
+ומנורת לילה קטנה, למקרה שהיא מתעוררת.  
+*ומתחת לסדין:*  
+כיסוי עמיד **למים**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother smooths a waterproof cover under a fresh sheet while the girl switches on a small star night light on the shelf. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · ומאז
+
+**מדבקה על מה שבידיים שלה**  
+פיפי לפני המיטה? מדבקה.  
+עזרה בהחלפת הסדין? מדבקה.  
+לילה יבש? מחמאה, בלי מסיבה.  
+ולילה רטוב? **בלי** עונש.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl proudly puts a sticker on a chart on her bedroom door, her mother smiling beside her. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · מה מחזיר את פעם
+
+**עונש וצחוק מחזירים אחורה**  
+לפי שירות הבריאות הבריטי,  
+עונש יכול להחמיר את המצב.  
+וגם צחוק של אחים לא עוזר לה:  
+▪ ״אצלנו לא **צוחקים** על זה.״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother gently stops an older brother at the bedroom door with a calm hand on his shoulder, the girl safe in bed behind them. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · פנייה להורים
+
+**ומתי מדברים עם רופא?**  
+לפי שירות הבריאות הבריטי:  
+אם ניסית את מה שאפשר בבית  
+והיא עדיין רטובה,  
+או שהתחילה להרטיב שוב  
+אחרי יותר מחצי שנה יבשה.  
+ועד אז, היא לומדת **בקצב שלה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother sit together in a bright, friendly paediatrician's waiting room, the girl swinging her legs and smiling. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא ישנה בלי טיטול  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother cuddle on her bed in warm evening light, calm and close, the night light glowing. A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** בת 5, ועדיין קמה רטובה רוב הלילות? ← כל בוקר, אותו סדין רטוב ← ״גם הלילה אני אהיה רטובה?״ ← היא לא מרגישה את זה בשינה ← עכשיו היא שותה ביום ← בערב, פיפי אחרון ואור קטן ← מדבקה על מה שבידיים שלה ← עונש וצחוק מחזירים אחורה ← ומתי מדברים עם רופא? ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+היא כבר בת 5, ורוב הבקרים מתחילים בסדין רטוב? זה מוכר.  
+הרבה מים ביום, פחות בערב, ובלי קולה ותה.  
+פיפי אחרון לפני המיטה, אור קטן, וכיסוי על המזרן.  
+מדבקה על מה שבידיים שלה, ובלי עונש על לילה רטוב.  
+ואם ניסית בבית והיא עדיין רטובה, מדברים עם רופא הילדים.  
+תשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Bedwetting](https://www.nhs.uk/conditions/bedwetting/) · NHS (UK National Health Service): Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night.
+- [Bedwetting](https://www.nhs.uk/conditions/bedwetting/) · NHS (UK National Health Service): Causes include not feeling the need to pee while sleeping; most bedwetting gets better over time; see a GP if the home steps were tried and the child keeps wetting, or if the child starts wetting again after more than 6 months dry.
+- [Bedwetting](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx) · American Academy of Pediatrics, HealthyChildren.org: Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned.
+- [Bedwetting (Enuresis)](https://kidshealth.org/en/parents/enuresis.html) · Nemours KidsHealth (medically reviewed): Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance.
+- [The Right Age to Potty Train](https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx) · American Academy of Pediatrics, HealthyChildren.org: Reading children's books about using the toilet (written for toilet training in general, applied here to the nights).
+
+**טענות**
+
+- שקופית 2 · יבשה ביום, רטובה רוב הלילות · lumebook_wording · This one child's imagined example, no statement about children.
+- שקופית 4 · אחת הסיבות: בשינה לא מרגישים שצריך פיפי; זה לא באשמתה; הגוף לומד · sourced_fact · NHS lists not feeling the need to pee while sleeping as a cause; AAP: it is not your child's fault; KidsHealth: often a natural part of development. 'Not on purpose' and 'the body is learning' are our plain wording of these.
+- שקופית 5 · הרבה מים ביום, פחות בערב, בלי קולה ותה · sourced_fact · NHS: enough water during the day, no caffeine drinks such as cola and tea, they make them pee more; KidsHealth: more fluids by day and less at night.
+- שקופית 6 · פיפי אחרון לפני המיטה, מנורת לילה, כיסוי עמיד למים · sourced_fact · NHS: the toilet just before bedtime, a night light in case they wake, waterproof covers; AAP: a plastic cover under the sheets.
+- שקופית 7 · מדבקה על פיפי לפני המיטה ועזרה עם הסדין, מחמאה על לילה יבש, בלי עונש · sourced_fact · NHS: reward things they can control like using the toilet before bed or helping change wet bedding, do not punish; KidsHealth: praise for a dry night.
+- שקופית 8 · עונש יכול להחמיר את המצב; לא נותנים לאחים לצחוק · sourced_fact · NHS: do not punish your child, it can make bedwetting worse; AAP: do not let family members, especially siblings, tease your child.
+- שקופית 9 · לרופא: אם ניסית בבית והיא עדיין רטובה, או התחילה להרטיב שוב אחרי יותר מחצי שנה יבשה · sourced_fact · NHS: speak to a GP if you've tried things at home and your child keeps wetting the bed, or if the child started wetting the bed again after being dry for more than 6 months; most bedwetting gets better over time; AAP: talk with your child's doctor if concerned.
+- שקופית 10 · סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב · sourced_fact · The save slide carries no story line; the brand drawn under the button rests on AAP: reading children's books about using the toilet (written for toilet training in general).
+- שקופית 10 · ספר שבו הילדה היא הגיבורה · product_fact · Live site 2026-12-01, behind the brand on the save slide.
 
 </details>
 
 ## עובדות מוצר שנבדקו
 
-- Creating the book and the preview are free; parents pay only if they love it · [יצירת הספר והתצוגה המקדימה בחינם — משלמים רק אם אהבתם.](https://lumebook.com/IL/he) · 2026-10-31
-- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-10-31
-- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-10-31
-- Catalogue book 2 (ages 3 to 6): accompanies the child through preparing for and welcoming a new brother or sister (internal only, never named on slides) · [הספר מלווה את הילד בתהליך ההכנה והקבלה של אח חדש למשפחה, מעודד אחריות, אהבה וגאווה אחאית דרך סיפור מרגש.](https://lumebook.com/IL/he/books/2) · 2026-10-31
-- Catalogue book 29 (ages 1 to 2): colours and animals for one-year-olds, simple repeating text, helps early language skills (internal only, never named on slides) · [סיפור מקסים שמכניס תינוקות לעולם הצבעים והחיות דרך טקסט פשוט וחוזר וצלילים משחקיים.](https://lumebook.com/IL/he/books/29) · 2026-10-31
+- Creating the book and the preview are free; parents see a free preview before paying · [רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-12-01
+- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-12-01
+- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-12-01
 
 </div>

@@ -1580,8 +1580,7 @@
               "number": 3,
               "role": "beat",
               "headline": "״הוא עוד קטן,\nהוא לא מבין״",
-              "body": "## אני עונה:\nאני מבין יותר ממה שנדמה לכם.\n## מה יעזור לי:\nשתספרו לי שהתינוק יהיה חמוד,\nאבל גם יבכה ויקח לכם **זמן**.",
-              "label": "אתם חושבים:",
+              "body": "אני מבין יותר ממה שנדמה לכם.\n## מה יעזור לי:\nשתספרו לי שהתינוק יהיה חמוד,\nאבל גם יבכה ויקח לכם **זמן**.",
               "scene": {
                 "action": "The father kneels in front of the boy and talks to him seriously and kindly while the boy listens with his truck in his lap.",
                 "setting": "The family's Israeli living room in the evening: a sofa, a plain pale cream wall, a warm floor lamp. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1591,8 +1590,7 @@
               "number": 4,
               "role": "beat",
               "headline": "״אולי נקרא לו ספר\nעל תינוקות?״",
-              "body": "## אני עונה:\nכן, בבקשה, בערב לפני השינה.\n## מה יעזור לי:\nשנקרא ספרים על תינוקות ביחד,\nואני אשאל **הכול**.",
-              "label": "אתם חושבים:",
+              "body": "כן, בבקשה, בערב לפני השינה.\n## מה יעזור לי:\nשנקרא ספרים על תינוקות ביחד,\nואני אשאל **הכול**.",
               "scene": {
                 "action": "The mother and the boy read a picture book on the bed with the father leaning in the doorway, the boy pointing at the pictures.",
                 "setting": "The boy's small Israeli bedroom in the evening: a low bed, a plain pale cream wall, a warm night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1602,8 +1600,7 @@
               "number": 5,
               "role": "beat",
               "headline": "״כבר הזמן שיעבור\nלמיטה גדולה״",
-              "body": "## אני עונה:\nעכשיו יש לי יותר מדי שינויים.\n## מה יעזור לי:\nשתחכו עם המיטה, ושהחדר שלי\nיישאר **כמו שהוא**.",
-              "label": "אתם חושבים:",
+              "body": "עכשיו יש לי יותר מדי שינויים.\n## מה יעזור לי:\nשתחכו עם המיטה, ושהחדר שלי\nיישאר **כמו שהוא**.",
               "scene": {
                 "action": "The boy lies in his own familiar small bed hugging his toy truck, his mother sitting beside him smoothing the blanket.",
                 "setting": "The boy's small Israeli bedroom: a low bed, a plain pale cream wall, soft lamp light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1613,8 +1610,7 @@
               "number": 6,
               "role": "beat",
               "headline": "״הוא ישמח לעזור\nעם החדר של התינוק״",
-              "body": "## אני עונה:\nכן! אני רוצה לעזור.\n## מה יעזור לי:\n> ״אורי, איזה בגדים לתינוק תבחר?״\nואני רוצה לבחור את **הצהובים**.",
-              "label": "אתם חושבים:",
+              "body": "כן! אני רוצה לעזור.\n## מה יעזור לי:\n> ״אורי, איזה בגדים לתינוק תבחר?״\nואני רוצה לבחור את **הצהובים**.",
               "scene": {
                 "action": "The boy proudly holds up a tiny yellow baby outfit while his parents laugh beside a small open drawer of baby clothes.",
                 "setting": "An Israeli baby corner at home: a wooden crib, a small dresser, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1624,8 +1620,7 @@
               "number": 7,
               "role": "beat",
               "headline": "״נהיה עסוקים מאוד\nעם התינוק״",
-              "body": "## אני עונה:\nאני יודע, אבל אני עדיין כאן.\n## מה יעזור לי:\nדייט רק שלי עם אחד מכם,\nגלידה או נדנדה בגינה.",
-              "label": "אתם חושבים:",
+              "body": "אני יודע, אבל אני עדיין כאן.\n## מה יעזור לי:\nדייט רק שלי עם אחד מכם,\nגלידה או נדנדה בגינה.",
               "scene": {
                 "action": "The father and the boy sit together on a playground bench eating ice cream, the boy swinging his legs happily.",
                 "setting": "A sunny Israeli neighbourhood playground: a bench, a plain pale cream wall behind, soft afternoon light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1635,8 +1630,7 @@
               "number": 8,
               "role": "beat",
               "headline": "״מה אם הוא יתנהג\nכמו תינוק?״",
-              "body": "אני אולי אבקש בקבוק, ואולי אבכה.\nאל תגידו לי ״תתנהג כמו גדול״.\n## אני עונה:\nאני צריך **תשומת לב**, לא נזיפה.",
-              "label": "ואחרונה:",
+              "body": "אני אולי אבקש בקבוק, ואולי אבכה.\nאל תגידו לי ״תתנהג כמו גדול״.\nאני צריך **תשומת לב**, לא נזיפה.",
               "scene": {
                 "action": "The boy sits curled on his mother's lap holding a small bottle toy while his father gently pats his back.",
                 "setting": "The family's Israeli living room in the evening: a sofa, a plain pale cream wall, a warm floor lamp. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1669,7 +1663,7 @@
           "caption": "כשאתם מדברים על התינוק, אני מרגיש את זה בבטן.\nתספרו לי מראש, ותקראו איתי ספרים על תינוקות.\nאל תחליפו לי מיטה עכשיו, ותנו לי לבחור לו בגדים.\nותקבעו איתי דייט, ואל תגידו לי להתנהג כמו גדול.\nובערב אפשר להמשיך עם סיפור שבו אני הגיבור\nאפשר גם לעזור להם עם התינוק שבדרך בעזרת ספר מותאם אישית.\nתכתבו \"אח\" ואשלח לכם קישור להכנת הספר",
           "post_text": {
             "caption": "כשאתם מדברים על התינוק, אני מרגיש את זה בבטן. 💛\nתספרו לי מראש, ותקראו איתי ספרים על תינוקות.\nאל תחליפו לי מיטה עכשיו, ותנו לי לבחור לו בגדים.\nותקבעו איתי דייט, ואל תגידו לי להתנהג כמו גדול.\nובערב אפשר להמשיך עם סיפור שבו אני הגיבור\nאפשר גם לעזור להם עם התינוק שבדרך בעזרת ספר מותאם אישית.\nתכתבו \"אח\" ואשלח לכם קישור להכנת הספר 📖",
-            "fb_text": "אני שם לב איך אתם 💛\nמסתכלים עליי\nכשאתם מדברים על התינוק,\nאתם מסתכלים עליי ומחכים.\nאני לא בטוח מה להגיד.\nאז הנה מה שאתם חושבים,\nומה אני עונה.\n\n״הוא עוד קטן,\nהוא לא מבין״\nאני עונה:\nאני מבין יותר ממה שנדמה לכם.\nמה יעזור לי:\nשתספרו לי שהתינוק יהיה חמוד,\nאבל גם יבכה ויקח לכם זמן.\n\n״אולי נקרא לו ספר\nעל תינוקות?״\nאני עונה:\nכן, בבקשה, בערב לפני השינה.\nמה יעזור לי:\nשנקרא ספרים על תינוקות ביחד,\nואני אשאל הכול.\n\n״כבר הזמן שיעבור\nלמיטה גדולה״\nאני עונה:\nעכשיו יש לי יותר מדי שינויים.\nמה יעזור לי:\nשתחכו עם המיטה, ושהחדר שלי\nיישאר כמו שהוא.\n\n״הוא ישמח לעזור\nעם החדר של התינוק״\nאני עונה:\nכן! אני רוצה לעזור.\nמה יעזור לי:\n״אורי, איזה בגדים לתינוק תבחר?״\nואני רוצה לבחור את הצהובים.\n\n״נהיה עסוקים מאוד\nעם התינוק״\nאני עונה:\nאני יודע, אבל אני עדיין כאן.\nמה יעזור לי:\nדייט רק שלי עם אחד מכם,\nגלידה או נדנדה בגינה.\n\n״מה אם הוא יתנהג\nכמו תינוק?״\nאני אולי אבקש בקבוק, ואולי אבכה.\nאל תגידו לי ״תתנהג כמו גדול״.\nאני עונה:\nאני צריך תשומת לב, לא נזיפה.\n\nאני כבר אח גדול,\nאבל עדיין הקטן שלכם\nתגידו לי מראש, תקראו איתי,\nתנו לי תפקיד, ותשמרו לי זמן.\nככה אני מחכה לתינוק,\nוגם מרגיש שאני עדיין שלכם.\n\nאפשר גם לעזור להם\nעם התינוק שבדרך\nבעזרת ספר מותאם אישית.\nתכתבו \"אח\"\nואשלח לכם קישור להכנת הספר 📖"
+            "fb_text": "אני שם לב איך אתם 💛\nמסתכלים עליי\nכשאתם מדברים על התינוק,\nאתם מסתכלים עליי ומחכים.\nאני לא בטוח מה להגיד.\nאז הנה מה שאתם חושבים,\nומה אני עונה.\n\n״הוא עוד קטן,\nהוא לא מבין״\nאני מבין יותר ממה שנדמה לכם.\nמה יעזור לי:\nשתספרו לי שהתינוק יהיה חמוד,\nאבל גם יבכה ויקח לכם זמן.\n\n״אולי נקרא לו ספר\nעל תינוקות?״\nכן, בבקשה, בערב לפני השינה.\nמה יעזור לי:\nשנקרא ספרים על תינוקות ביחד,\nואני אשאל הכול.\n\n״כבר הזמן שיעבור\nלמיטה גדולה״\nעכשיו יש לי יותר מדי שינויים.\nמה יעזור לי:\nשתחכו עם המיטה, ושהחדר שלי\nיישאר כמו שהוא.\n\n״הוא ישמח לעזור\nעם החדר של התינוק״\nכן! אני רוצה לעזור.\nמה יעזור לי:\n״אורי, איזה בגדים לתינוק תבחר?״\nואני רוצה לבחור את הצהובים.\n\n״נהיה עסוקים מאוד\nעם התינוק״\nאני יודע, אבל אני עדיין כאן.\nמה יעזור לי:\nדייט רק שלי עם אחד מכם,\nגלידה או נדנדה בגינה.\n\n״מה אם הוא יתנהג\nכמו תינוק?״\nאני אולי אבקש בקבוק, ואולי אבכה.\nאל תגידו לי ״תתנהג כמו גדול״.\nאני צריך תשומת לב, לא נזיפה.\n\nאני כבר אח גדול,\nאבל עדיין הקטן שלכם\nתגידו לי מראש, תקראו איתי,\nתנו לי תפקיד, ותשמרו לי זמן.\nככה אני מחכה לתינוק,\nוגם מרגיש שאני עדיין שלכם.\n\nאפשר גם לעזור להם\nעם התינוק שבדרך\nבעזרת ספר מותאם אישית.\nתכתבו \"אח\"\nואשלח לכם קישור להכנת הספר 📖"
           },
           "sources": [
             {

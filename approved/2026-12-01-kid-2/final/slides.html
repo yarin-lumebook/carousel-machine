@@ -1,0 +1,96 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>2026-12-01 kid-2</title><style>
+@font-face{font-family:"Heebo";src:url("../../../assets/fonts/Heebo-Variable.ttf") format("truetype");font-weight:100 900;font-display:block}
+:root{--ink:#0B0518;--ink-2:#1D1039;--gold:#FFEA00;--gold-soft:#F3D9A1;--cream:#FFFFFF;--hl:#FFEA00}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{direction:rtl;background:#0B0518}
+body.single .slide:not(.on){display:none}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--ink);font-family:"Heebo",sans-serif;font-weight:900;color:var(--cream);text-align:center;direction:rtl}
+.art{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,5,24,.62) 0,rgba(11,5,24,.56) 18%,rgba(11,5,24,.42) 32%,rgba(11,5,24,.26) 42%,rgba(11,5,24,.12) 51%,rgba(11,5,24,.04) 58%,rgba(11,5,24,0) 64%)} /* 03 Dec 2026, Yarin: more translucent, only the top half, fading smoothly */
+.cover .veil{background:linear-gradient(180deg,rgba(11,5,24,.6) 0,rgba(11,5,24,.5) 15%,rgba(11,5,24,.34) 27%,rgba(11,5,24,.18) 38%,rgba(11,5,24,.07) 47%,rgba(11,5,24,0) 55%)}
+.copy{position:absolute;top:70px;left:70px;right:70px;direction:rtl;text-align:center}
+.h,.t{text-wrap:balance;-webkit-text-stroke:.022em currentColor;paint-order:stroke fill;text-shadow:0 2px 22px rgba(11,5,24,.7)}
+.h{line-height:1.16;letter-spacing:-.005em}
+.h .ln{display:block}
+.t{font-size:.74em;line-height:1.3;margin-top:.15em;-webkit-text-stroke-width:.014em}
+.part{margin-top:.5em}
+.lab{display:block;color:var(--gold);font-size:.56em;letter-spacing:.01em;margin-bottom:.15em;-webkit-text-stroke:.012em currentColor;text-shadow:0 2px 16px rgba(11,5,24,.8)}
+.q{color:var(--cream)}
+.num{display:inline-flex;align-items:center;justify-content:center;width:84px;height:84px;border-radius:50%;background:var(--gold);color:var(--ink);font-size:46px;margin-bottom:26px;box-shadow:0 8px 24px rgba(11,5,24,.45)}
+.pill{display:inline-block;margin-top:34px;background:var(--hl);color:var(--ink);border-radius:.22em;padding:.22em .9em .3em;font-size:.5em;line-height:1.2;box-shadow:0 10px 28px rgba(11,5,24,.45)}
+.btn{display:inline-flex;white-space:nowrap;align-items:center;gap:.35em;background:var(--hl);color:var(--ink);border-radius:.22em;padding:.16em .8em .24em;-webkit-text-stroke:.02em currentColor;text-shadow:none;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.btn svg{width:.8em;height:.8em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.cta .brand{margin-top:1.1em;font-size:.5em;letter-spacing:.04em;color:var(--gold);opacity:.95}
+.tag{display:inline-flex;align-items:center;gap:.3em;color:var(--gold);font-size:.46em;margin-bottom:.45em;-webkit-text-stroke:.012em currentColor;text-shadow:0 2px 16px rgba(11,5,24,.8)}
+.tag .num{width:1.55em;height:1.55em;margin:0;font-size:1em;box-shadow:0 6px 18px rgba(11,5,24,.45);-webkit-text-stroke:0}
+.body{font-size:.6em;margin-top:.55em}
+.bk3-fade{position:absolute;left:0;top:500px;width:1080px;height:220px;background:linear-gradient(180deg,rgba(11,5,24,0),rgba(11,5,24,.9) 55%,rgba(11,5,24,0))}
+.bk3{position:absolute;left:0;top:0;width:1080px;height:1350px;pointer-events:none}
+.bk3 svg{position:absolute;left:0;top:0;overflow:visible}
+.bk3-strip{position:absolute;left:0;top:0;transform-origin:0 0;background-repeat:no-repeat;backface-visibility:hidden}
+.bk3-strip i{position:absolute;inset:0}
+.bk3-page{position:absolute;left:0;top:0;transform-origin:0 0;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:38px;line-height:1.45;color:#2a2340;text-align:center;direction:rtl;font-family:inherit}
+.bk3-page span{display:block;white-space:nowrap}
+.bk3-kid{position:absolute;left:830px;top:505px;width:230px;height:230px;border-radius:50%;border:7px solid #fff;box-shadow:0 8px 22px rgba(0,0,0,.35);background-size:cover;background-position:50% 38%}
+.body .t{font-size:1em;margin-top:0}
+.body .t .ln{display:block;white-space:nowrap}
+.body .gap{height:.55em}
+.body .lab{font-size:.8em;margin:.55em 0 .05em}
+.body .lab:first-child{margin-top:0}
+.em{color:var(--ink);background:var(--hl);border-radius:.22em;padding:0 .18em .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:none}
+.say{display:inline-block;margin-top:.15em;color:var(--cream);padding:.1em 0;line-height:1.3;text-shadow:0 2px 22px rgba(11,5,24,.7);white-space:nowrap}
+.say .q{color:var(--cream)}
+.tag.plain{font-size:.5em}
+.letter .h{font-size:.92em}
+/* the medical disclaimer at the foot of every slide from slide 2 (Yarin, 31 Oct 2026: "only from the second slide") */
+.disc-bg{position:absolute;left:0;right:0;bottom:0;height:190px;background:linear-gradient(180deg,rgba(11,5,24,0),rgba(11,5,24,.62))}
+.disc{position:absolute;left:150px;right:150px;bottom:30px;font-size:20px;line-height:1.38;color:rgba(255,255,255,.82);text-align:center;direction:rtl;text-wrap:balance;text-shadow:0 1px 6px rgba(0,0,0,.75)}
+pre#rtl-report{display:none}
+
+.slide,.slide *{font-family:"Heebo",sans-serif;-webkit-text-stroke-width:0!important}
+.h,.h .ln,.em,.num{font-weight:900}
+.t,.t .ln,.say,.letter .t{font-weight:500}
+.lab,.tag,.cta .brand,.q{font-weight:700}
+.pill,.btn{font-weight:800}
+.disc{font-weight:400}
+/* the swipe arrow, back on every slide but the last (Yarin, 03 Dec 2026: "add arrows like we used to to all of them"): a yellow round
+   button at the bottom left, clear of the centred disclaimer */
+.slide .arrow{position:absolute;left:50%;transform:translateX(-50%);bottom:40px;width:88px;height:88px;border-radius:50%;background:#FFEA00;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(11,5,24,.35)}
+.slide .arrow svg{width:44px;height:44px}
+.slide .arrow path{fill:none;stroke:#0B0518;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+</style></head><body dir="rtl" class="look-story structure-thoughts_answers"><section class="slide cover" data-n="1"><img class="art" src="../generated-assets/slide-01.png" alt=""><div class="veil" style="background:linear-gradient(180deg,rgba(11,5,24,.88) 0,rgba(11,5,24,.66) 356px,rgba(11,5,24,0) 509px)"></div><div class="copy" data-max="104" data-min="72" data-maxh="439" style="font-size:104px"><div class="h"><span class="ln">אני לא נוגע בנר</span><span class="ln">כדי לעצבן אותך</span></div><div class="pill">אני פשוט לא יודע שזה שורף</div></div><div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div></section><section class="slide " data-n="2"><img class="art" src="../generated-assets/slide-02.png" alt=""><div class="veil"></div><div class="copy" data-max="84" data-min="62" data-maxh="900" style="font-size:84px"><div class="h"><span class="ln">השנה אני כבר גדול</span></div><div class="body"><div class="t"><span class="ln">אני רואה איך את מסתכלת עליי</span><span class="ln">כשאני מתקרב לחנוכייה.</span><span class="ln">את מתוחה, ואני מבין למה.</span><span class="ln">אבל השנה אני יודע מה זה חנוכה,</span><span class="ln">ואני רוצה להיות חלק מזה, באמת.</span></div></div></div><div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div></section><section class="slide " data-n="3"><img class="art" src="../generated-assets/slide-03.png" alt=""><div class="veil"></div><div class="copy" data-max="84" data-min="62" data-maxh="900" style="font-size:84px"><div class="h"><span class="ln"><span class="q">״הוא קטן מדי בשביל זה״</span></span></div><div class="body"><div class="t"><span class="ln">לגפרורים אני קטן, זה נכון.</span><span class="ln">אבל לא קטן מדי לעזור.</span></div><div class="lab">מה יעזור לי:</div><div class="t"><span class="ln">תני לי לסדר את הנרות לפני ההדלקה,</span><span class="ln">והגפרורים יישארו אצלך, למעלה.</span></div></div></div><div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div></section><section class="slide " data-n="4"><img class="art" src="../generated-assets/slide-04.png" alt=""><div class="veil"></div><div class="copy" data-max="84" data-min="62" data-maxh="900" style="font-size:84px"><div class="h"><span class="ln"><span class="q">״אם הוא קרוב, הוא ייגע״</span></span></div><div class="body"><div class="t"><span class="ln">אם אני יודע איפה לעמוד, אני לא נוגע.</span></div><div class="lab">מה יעזור לי:</div><div class="t"><span class="ln">מקום קבוע שלי, צעד אחורה מהשולחן.</span><span class="ln">והחנוכייה על משהו יציב,</span><span class="ln">רחוק מהווילון ומהקצה.</span></div></div></div><div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div></section><section class="slide " data-n="5"><img class="art" src="../generated-assets/slide-05.png" alt=""><div class="veil"></div><div class="copy" data-max="84" data-min="62" data-maxh="900" style="font-size:84px"><div class="h"><span class="ln"><span class="q">״למה הוא לא יושב בשקט?״</span></span></div><div class="body"><div class="t"><span class="ln">כי לחכות ליד נר זה המון זמן בשבילי.</span></div><div class="lab">מה יעזור לי:</div><div><span class="say"><span class="q">״הנרות דולקים, ואנחנו איתם.״</span></span></div><div class="t"><span class="ln">ובינתיים שרים, או מסובבים סביבון.</span></div></div></div><div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div></section><section class="slide " data-n="6"><img class="art" src="../generated-assets/slide-06.png" alt=""><div class="veil"></div><div class="copy" data-max="84" data-min="62" data-maxh="900" style="font-size:84px"><div class="h"><span class="ln"><span class="q">״הוא יהיה עייף מחר״</span></span></div><div class="body"><div class="t"><span class="ln">את צודקת. ערב ארוך,</span><span class="ln">ובבוקר אני על הקצה.</span></div><div class="lab">מה יעזור לי:</div><div class="t"><span class="ln">ללכת לישון קרוב לשעה הרגילה,</span><span class="ln">לא יותר משעה אחרי.</span></div></div></div><div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div></section><section class="slide " data-n="7"><img class="art" src="../generated-assets/slide-07.png" alt=""><div class="veil"></div><div class="copy" data-max="84" data-min="62" data-maxh="900" style="font-size:84px"><div class="h"><span class="ln">״הוא עוד לא מבין</span><span class="ln">מה זה חנוכה״</span></div><div class="body"><div class="t"><span class="ln">אני מבין יותר ממה שנראה.</span><span class="ln">תספרי לי בקצרה למה מדליקים,</span><span class="ln">ומה יקרה בכל ערב, מי בא ומתי.</span><span class="ln">ככה אני יודע <span class="em">למה לחכות</span>.</span></div></div></div><div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div></section><section class="slide " data-n="8"><img class="art" src="../generated-assets/slide-08.png" alt=""><div class="veil"></div><div class="copy" data-max="84" data-min="62" data-maxh="900" style="font-size:84px"><div class="h"><span class="ln">תני לי מקום ליד האור</span></div><div class="body"><div class="t"><span class="ln">תפקיד קטן לפני ההדלקה, מקום קבוע,</span><span class="ln">מבוגר ליד הנרות עד הסוף,</span><span class="ln">ושינה קרוב לשעה הרגילה.</span><span class="ln">ככה אני לא <span class="q">״השובב של החנוכייה״</span>,</span><span class="ln">אני <span class="em">חלק מהחג</span>.</span></div></div></div><div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div></section><section class="slide cta" data-n="9"><img class="art" src="../generated-assets/slide-09.png" alt=""><div class="veil"></div><div class="copy" data-max="84" data-min="60" data-maxh="520" style="font-size:84px"><div class="h"><span class="btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h11a1.5 1.5 0 0 1 1.5 1.5V21l-7-6.2L5 21V4.5A1.5 1.5 0 0 1 6.5 3z"/></svg>תשמרי את הפוסט</span></div><div class="part"><div class="t" style="font-size:.9em">לפעם הבאה שמדליקים איתו נרות</div></div></div></section><pre id="rtl-report"></pre><script>
+const q = new URLSearchParams(location.search), one = q.get('s');
+if (one) { document.body.classList.add('single'); document.querySelector('.slide[data-n="' + one + '"]').classList.add('on'); }
+const WIDE = '.h,.t,.ln,.pill,.say,.tag,.btn';
+function fit(s) {
+  // the whole copy block shrinks in steps of 2px until it ends above data-maxh and no line runs past the sides
+  const c = s.querySelector('.copy'), maxH = Number(c.dataset.maxh), min = Number(c.dataset.min);
+  let k = Number(c.dataset.max);
+  const over = () => c.scrollHeight > maxH || [...c.querySelectorAll(WIDE)].some(e => e.scrollWidth > e.clientWidth + 1);
+  c.style.fontSize = k + 'px';
+  while (over() && k > min) { k -= 2; c.style.fontSize = k + 'px'; }
+  c.dataset.fit = over() ? 'overflow' : 'ok'; c.dataset.size = k;
+}
+(async () => {
+  try { await document.fonts.ready; } catch (e) {}
+  await Promise.all([...document.images].map(i => i.complete ? null : new Promise(r => { i.onload = r; i.onerror = r; })));
+  try { document.querySelectorAll('.slide').forEach(fit); }
+  catch (e) { document.getElementById('rtl-report').textContent = 'JSERROR ' + e + ' ' + e.stack; document.body.dataset.ready = '1'; return; }
+  if (q.get('check')) {
+    const font = document.fonts.check('500 40px "Heebo"', 'אב');
+    const rep = [...document.querySelectorAll('.slide')].map(s => {
+      const c = s.querySelector('.copy'), cs = getComputedStyle(c), k = Number(c.dataset.size);
+      const blocks = [...s.querySelectorAll('.copy .ln, .copy .lab, .copy .tag, .copy .say, .copy .pill, .copy .btn, .cta .t')].map(el => ({
+        text: el.textContent, direction: getComputedStyle(el).direction, textAlign: getComputedStyle(el).textAlign,
+        mixed: /[A-Za-z0-9]/.test(el.textContent), overflow: el.scrollWidth > el.clientWidth + 1 }));
+      return { n: Number(s.dataset.n), lang: document.documentElement.lang, htmlDir: document.documentElement.dir,
+               direction: cs.direction, textAlign: cs.textAlign, fit: c.dataset.fit, push: 0, clear: 'ok', dark: true,
+               headSize: k, bodySize: Math.round(k * (s.classList.contains('cover') ? .5 : s.classList.contains('cta') ? .67 : .6)),
+               splits: 0, clearance: Math.round(Number(c.dataset.maxh) - c.scrollHeight), height: c.scrollHeight, maxH: Number(c.dataset.maxh),
+               contrast: 0, contrastAfter: 0, contrastFix: 'veil', font, blocks };
+    });
+    document.getElementById('rtl-report').textContent = JSON.stringify(rep);
+  }
+  document.body.dataset.ready = '1';
+})();
+</script></body></html>

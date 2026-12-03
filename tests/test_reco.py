@@ -48,7 +48,7 @@ class Base(unittest.TestCase):
         self.folder.mkdir(parents=True)
         self.history_path = self.tmp / "reco-history.json"
         for fmt in rl.FORMATS:
-            if fmt == rl.MIXED2:  # only a weekly batch pack has the second one (test_batch.py)
+            if fmt == rl.MIXED2:  # only a weekly batch pack has the second one (test_weekly_batch.py)
                 continue
             car = load(fmt)
             (self.folder / rl.FILES[fmt]).write_text(json.dumps(car, ensure_ascii=False), encoding="utf-8")

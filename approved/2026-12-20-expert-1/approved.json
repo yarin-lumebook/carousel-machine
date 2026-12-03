@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-20",
+  "topic": {
+    "id": "moving-home",
+    "title_he": "עוברים דירה",
+    "reason": "יום ראשון 20 / 12 / 2026, נושא מתוכנית דצמבר (story-format.md סעיף 9): דבר חדש בחיים של הילד. אין צורך בקשר ללוח השנה ביום הזה. מעבר דירה הוא רגע שהורים שומרים לו מידע מראש, ויש לו עצות מעשיות ממקורות שקראתי היום (Illinois Early Learning, AACAP, KidsHealth)."
+  },
+  "direction": "expert",
+  "option_id": "expert-1",
+  "source_pack": "/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/2026-12-20/pack.json",
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין בעמוד הסקירה (44 דוגמאות). נכתב כמו השורות אחרי העריכה: משפט להגיד, פעולה קטנה ליד כל רגע, ושורות קצרות שנשמעות בקול."
+  },
+  "product_facts": [
+    {
+      "id": "site-preview",
+      "fact": "Parents see a free preview before paying",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-star",
+      "fact": "The child's name appears in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-photo",
+      "fact": "Parents upload a photo of the child and add the name",
+      "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "option": {
+    "id": "expert-1",
+    "title": "איך מספרים לבן 4 שעוברים דירה וכל הבית בארגזים?",
+    "angle": "ארבעה דברים מבוססי מקורות למעבר דירה עם ילד בן 4: לספר ולהראות לפני, ארגז משלו, החדר שלו ראשון, ואותו ערב בלי שינויים נוספים.",
+    "target_parent": "אמא לילד בן 3 עד 6 שמתכננת מעבר דירה בשבועות הקרובים.",
+    "awareness_stage": "solution_aware",
+    "hook_family": "practical_question",
+    "hook": {
+      "formula": "practical-question",
+      "gap": "How do you tell a 4 year old that his whole home is going into boxes, and which four things help before, during and after the move?",
+      "payoff_slide": 3,
+      "score": {
+        "specific": 2,
+        "feeling": 2,
+        "honest_gap": 2,
+        "short_spoken": 2,
+        "filters": 2,
+        "not_an_ad": 2
+      },
+      "slate_id": "e1",
+      "mechanism": "practical_utility",
+      "slide2_move": "promise"
+    },
+    "structure": "short_list",
+    "child_gender": "boy",
+    "addressee": "mom",
+    "child_name": "",
+    "brand_on_cta": true,
+    "character_anchor": {
+      "child": "A 4-year-old Israeli boy with short curly light brown hair, light skin with rosy cheeks, big hazel eyes; about 104 cm tall.",
+      "parent": "His mother, early thirties, olive skin, dark hair in a messy bun, warm smile, a little tired in a real way.",
+      "wardrobe": "Boy: red cotton T-shirt and navy shorts. Mother: white T-shirt and denim overalls."
+    },
+    "image": {
+      "beat": "amazed and a bit overwhelmed by the boxes",
+      "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes and raised eyebrows and an open-mouthed gasp, peeking out of a big empty cardboard box he stands in; his mother is small and soft in the background carrying boxes.",
+      "setting": "An Israeli apartment in the middle of a move: towers of cardboard boxes, a rolled rug, bare shelves.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Bright soft daylight from a big window on the left, lighting the plain wall above.",
+      "wardrobe_objects": "A big empty cardboard box around the boy; a toy truck on top of a box.",
+      "text_zone": {
+        "edge": "top",
+        "percent": 45,
+        "surface": "plain light cream wall above the boxes"
+      }
+    },
+    "slides": [
+      {
+        "number": 1,
+        "role": "hook",
+        "headline": "איך מספרים לבן 4\nשעוברים דירה?",
+        "body": "4 דברים לפני המעבר ואחריו"
+      },
+      {
+        "number": 2,
+        "role": "beat",
+        "headline": "במעבר, הרבה משתנה בבת אחת",
+        "body": "החדר, הרחוב, הריחות, הדרך לגן.\nלפי מדריך של אוניברסיטת אילינוי,\nכדאי לשמור כמה שיותר על מה **שהוא מכיר**:\nהאוכל, השינה, הספרים והשירים.\nאז הנה 4 דברים, לפני ואחרי המעבר.",
+        "scene": {
+          "action": "The boy stands in the doorway of an empty new apartment holding his mother's hand, looking around with curiosity.",
+          "setting": "An empty Israeli apartment: bare floors, a big window, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 3,
+        "role": "beat",
+        "label": "1: לספר ולהראות",
+        "headline": "מספרים לו כמה ימים לפני",
+        "body": "במילים פשוטות:\n> ״כולנו עוברים ביחד לבית חדש.״\nואם אפשר, מבקרים שם ביחד.\nואם רחוק, מראים לו **תמונות** בטלפון.",
+        "scene": {
+          "action": "The mother sits with the boy on the sofa showing him a photo of a sunny room on her phone, the boy pointing at it.",
+          "setting": "An Israeli apartment in the middle of a move: cardboard boxes, a soft rug, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 4,
+        "role": "beat",
+        "label": "2: ארגז רק שלו",
+        "headline": "נותנים לו ארגז משלו",
+        "body": "הוא בוחר מה נכנס לארגז,\nסוגר אותו בעצמו, ומצייר עליו.\nככה הוא רואה שהצעצועים שלו\nלא נשארים מאחור, הם **באים איתו**.",
+        "scene": {
+          "action": "The boy draws a big smiling sun on his own small moving box with a crayon, his toy truck inside.",
+          "setting": "An Israeli apartment in the middle of a move: cardboard boxes, a soft rug, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 5,
+        "role": "beat",
+        "label": "3: החדר שלו קודם",
+        "headline": "מה מסדרים ראשון בבית החדש?",
+        "body": "את החדר שלו, עוד ביום הראשון.\nהמיטה, השמיכה המוכרת, הבובה,\nוהוא בוחר איפה הן יעמדו.\nככה יש לו פינה אחת **מוכרת**.",
+        "scene": {
+          "action": "The mother pushes the boy's small bed into the new room while the boy points to the spot by the window.",
+          "setting": "A new Israeli children's room on the first day: a low wooden bed, a few boxes, a big window, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 6,
+        "role": "beat",
+        "label": "4: אותו ערב",
+        "headline": "אותו ערב, ולא עוד שינויים",
+        "body": "אותה ארוחה.\nאותו סדר במיטה.\nאותו ספר, אותו שיר.\nועכשיו לא גמילה מטיטול,\nוגם לא מעבר **למיטה גדולה**.",
+        "scene": {
+          "action": "The mother reads the boy a picture book in his bed in the new room, warm lamp light, boxes in the corner.",
+          "setting": "A new Israeli children's room at night: a low bed, a warm bedside lamp, a few boxes, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 7,
+        "role": "beat",
+        "headline": "השבועיים הראשונים\nהם בדרך כלל הכי קשים",
+        "body": "ואם הוא נצמד יותר, או מתנהג כמו קטן,\nזה מוכר אחרי מעבר.\nאז תגידי לו שוב ושוב\nשאת אוהבת אותו, ושאת **פה**.",
+        "scene": {
+          "action": "The boy hugs his mother's neck tightly in the new kitchen and the mother holds him close, smiling.",
+          "setting": "A new Israeli kitchen with a few boxes still on the counter, plain pale walls, soft morning light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 8,
+        "role": "turn",
+        "headline": "ומה מחכה לו בשכונה החדשה?",
+        "body": "מספרים לו מה יש שם שהוא יאהב:\nגינה, גלידרייה, כלב של השכנים.\nככה יש לו גם משהו **לחכות** לו.",
+        "scene": {
+          "action": "The boy and his mother sit together on the rug of the new living room eating sandwiches among the boxes, the boy laughing.",
+          "setting": "An Israeli apartment in the middle of a move: cardboard boxes, a soft rug, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      },
+      {
+        "number": 9,
+        "role": "story_cta",
+        "headline": "תשמרי את הפוסט",
+        "body": "לפעם הבאה שהוא עובר דירה",
+        "scene": {
+          "action": "The boy sleeps peacefully in his new room hugging a soft toy, his mother watching from the doorway in warm evening light.",
+          "setting": "An Israeli apartment in the middle of a move: cardboard boxes, a soft rug, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+        }
+      }
+    ],
+    "caption": "כל הבית נכנס לארגזים, ובן 4 מסתכל. איך מספרים לו שעוברים דירה?\nמספרים לו לפני, ומראים לו את הבית החדש.\nנותנים לו ארגז משלו, ומסדרים קודם את החדר שלו.\nשומרים על אותו ערב, בלי עוד שינויים עכשיו.\nומספרים לו מה מחכה לו בשכונה החדשה.\nתשמרי את הפוסט לפעם הבאה שהוא עובר דירה",
+    "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא עובר דירה",
+    "sources": [
+      {
+        "id": "src-iel",
+        "title": "Old Home, New Home, Our Home",
+        "publisher": "Illinois Early Learning Project, University of Illinois (tip sheet, reviewed 2023)",
+        "url": "https://illinoisearlylearning.org/tipsheets/moving/",
+        "accessed": "2026-12-01",
+        "quote": "Reassure toddlers and preschoolers the family will be together in the new home, if true. ... If possible, visit the new home and neighborhood ahead of the move. If it’s too far, show them pictures in a book or online. ... Read children’s books about moving and play a pretend game of moving to a new home. ... Encourage toddlers and preschoolers to help pack some belongings. Be sure they understand that their toys and clothes will be moved to the new home. ... Keep your child’s eating and sleeping routine as consistent as possible. Be sure they can hold on to their favorite blanket or toy. ... Let your child’s age, personality, and safety help you decide whether to have them with you on moving day or have them stay with a friend or relative. Some children will find it exciting while others will be upset by the confusion. ... Make the new home feel more welcoming by setting up your child’s space as soon as possible. Familiar meals, books, and music can help them feel at home. ... Delay other changes, such as toilet learning or moving a child from a crib to a bed, until they feel at home in the new setting. ... Help your child connect to the new community by meeting new neighbors. ... The first two weeks are usually the most stressful. ... Be patient if your child is more clingy than usual. ... Some behavior typical of children younger than their age is common. ... Be sure to reassure your child often that you love them and will be there to take care of them in their new home.",
+        "supports": "Saying the family moves together, visiting or showing pictures of the new home, books about moving, packing some of their own things, keeping eating and sleeping routines and the favourite blanket or toy, choosing whether the child is there on moving day, setting up the child's space first, familiar meals, books and music, delaying other changes, meeting neighbours, the first two weeks being the hardest, patience with clinging and younger behaviour, reassuring the child often."
+      },
+      {
+        "id": "src-aacap",
+        "title": "Moving: Helping Children Cope (Facts for Families No. 14)",
+        "publisher": "American Academy of Child and Adolescent Psychiatry (updated October 2017)",
+        "url": "https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Children-And-Family-Moves-014.aspx",
+        "accessed": "2026-12-01",
+        "quote": "Explain clearly to the children why the move is necessary. ... Familiarize the children as much as possible with the new area with maps, photographs or the daily newspaper. ... Describe advantages of the new location that the child might appreciate such as a lake, mountain or an amusement park. ... Let children participate in designing or furnishing their room.",
+        "supports": "Explaining why the family moves, getting to know the new area from photographs, pointing out things in the new place the child will like, and letting the child take part in arranging the room."
+      },
+      {
+        "id": "src-khsleep",
+        "title": "Sleep and Your Preschooler",
+        "publisher": "Nemours KidsHealth (medically reviewed by Mary L. Gavin, MD)",
+        "url": "https://kidshealth.org/en/parents/sleep-preschool.html",
+        "accessed": "2026-12-01",
+        "quote": "Having a regular bedtime routine and a quiet, comfortable bedroom can help your child sleep well. A relaxing routine may include going to the bathroom, changing into pajamas, brushing teeth, and reading a book. ... Let your child choose a special toy or blanket to sleep with. ... If your child gets out of bed, calmly take them back to bed.",
+        "supports": "A regular bedtime routine with a book, a special toy or blanket in bed, and calmly taking the child back to bed when they get up."
+      }
+    ],
+    "claims": [
+      {
+        "slide": 2,
+        "wording_he": "לשמור כמה שיותר על מה שהוא מכיר: האוכל, השינה, הספרים והשירים",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-iel"
+        ],
+        "supports": "Illinois Early Learning: keep your child's eating and sleeping routine as consistent as possible; familiar meals, books, and music can help them feel at home."
+      },
+      {
+        "slide": 3,
+        "wording_he": "לספר לו שכולנו עוברים ביחד, לבקר או להראות תמונות",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-iel",
+          "src-aacap"
+        ],
+        "supports": "Illinois Early Learning: reassure the family will be together, visit ahead or show pictures; AACAP: explain why the move is necessary and use photographs of the new area."
+      },
+      {
+        "slide": 4,
+        "wording_he": "ארגז משלו שהוא סוגר",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-iel"
+        ],
+        "supports": "Illinois Early Learning: encourage toddlers and preschoolers to help pack some belongings and make sure they understand their toys will be moved."
+      },
+      {
+        "slide": 5,
+        "wording_he": "החדר שלו קודם, והוא בוחר איפה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-iel",
+          "src-aacap"
+        ],
+        "supports": "Illinois Early Learning: set up your child's space as soon as possible and keep the favourite blanket or toy; AACAP: let children participate in furnishing their room."
+      },
+      {
+        "slide": 6,
+        "wording_he": "אותו ערב, בלי גמילה ובלי מיטה גדולה עכשיו",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-iel",
+          "src-khsleep"
+        ],
+        "supports": "Illinois Early Learning: delay other changes such as toilet learning or moving from a crib to a bed; KidsHealth: a regular bedtime routine with a book."
+      },
+      {
+        "slide": 7,
+        "wording_he": "השבועיים הראשונים בדרך כלל הכי קשים, נצמד יותר, מתנהג כמו קטן",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-iel"
+        ],
+        "supports": "Illinois Early Learning: the first two weeks are usually the most stressful; be patient if more clingy; younger behaviour is common; reassure often."
+      },
+      {
+        "slide": 8,
+        "wording_he": "לספר לו מה יש בשכונה החדשה שהוא יאהב",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aacap"
+        ],
+        "supports": "AACAP: describe advantages of the new location that the child might appreciate such as a lake, mountain or an amusement park. The turn slide now gives this one tip instead of a recap."
+      },
+      {
+        "slide": 9,
+        "wording_he": "ספרים על מעבר דירה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-iel"
+        ],
+        "supports": "Illinois Early Learning: read children's books about moving. No promise of a result."
+      },
+      {
+        "slide": 9,
+        "wording_he": "סיפור אישי שבו הילד הוא הגיבור",
+        "kind": "product_fact",
+        "source_ids": [
+          "site-star",
+          "site-photo",
+          "site-preview"
+        ],
+        "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview."
+      }
+    ],
+    "conversion_rationale": "הכריכה אומרת על מה מדובר: מעבר דירה, בן 4, כל הבית בארגזים, ואיך מספרים לו. אחר כך ארבעה דברים, כל אחד בשקופית משלו, ודבר אחד שמחכה לו בשכונה במקום רשימת סיכום.",
+    "expert_frame": {
+      "type": "evidence_based_take"
+    },
+    "post_text": {
+      "caption": "כל הבית נכנס לארגזים, ובן 4 מסתכל. איך מספרים לו שעוברים דירה? 📦\nמספרים לו לפני, ומראים לו את הבית החדש.\nנותנים לו ארגז משלו, ומסדרים קודם את החדר שלו.\nשומרים על אותו ערב, בלי עוד שינויים עכשיו.\nומספרים לו מה מחכה לו בשכונה החדשה.\nתשמרי את הפוסט לפעם הבאה שהוא עובר דירה 🔖",
+      "fb_text": "במעבר, הרבה משתנה בבת אחת 📦\nהחדר, הרחוב, הריחות, הדרך לגן.\nלפי מדריך של אוניברסיטת אילינוי,\nכדאי לשמור כמה שיותר על מה שהוא מכיר:\nהאוכל, השינה, הספרים והשירים.\nאז הנה 4 דברים, לפני ואחרי המעבר.\n\nמספרים לו כמה ימים לפני\nבמילים פשוטות:\n״כולנו עוברים ביחד לבית חדש.״\nואם אפשר, מבקרים שם ביחד.\nואם רחוק, מראים לו תמונות בטלפון.\n\nנותנים לו ארגז משלו\nהוא בוחר מה נכנס לארגז,\nסוגר אותו בעצמו, ומצייר עליו.\nככה הוא רואה שהצעצועים שלו\nלא נשארים מאחור, הם באים איתו.\n\nמה מסדרים ראשון בבית החדש?\nאת החדר שלו, עוד ביום הראשון.\nהמיטה, השמיכה המוכרת, הבובה,\nוהוא בוחר איפה הן יעמדו.\nככה יש לו פינה אחת מוכרת.\n\nאותו ערב, ולא עוד שינויים\nאותה ארוחה.\nאותו סדר במיטה.\nאותו ספר, אותו שיר.\nועכשיו לא גמילה מטיטול,\nוגם לא מעבר למיטה גדולה.\n\nהשבועיים הראשונים\nהם בדרך כלל הכי קשים\nואם הוא נצמד יותר, או מתנהג כמו קטן,\nזה מוכר אחרי מעבר.\nאז תגידי לו שוב ושוב\nשאת אוהבת אותו, ושאת פה.\n\nומה מחכה לו בשכונה החדשה?\nמספרים לו מה יש שם שהוא יאהב:\nגינה, גלידרייה, כלב של השכנים.\nככה יש לו גם משהו לחכות לו.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא עובר דירה 🔖"
+    }
+  },
+  "copy_style": "story",
+  "frozen_at": "2026-12-03T00:41:18+02:00"
+}

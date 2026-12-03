@@ -42,9 +42,9 @@ STRUCTURES_EN = {
                     "one slide of what brings back פעם, then a turn back to the parents",
     "letter": "a letter from the child: slide 2 headline אמא שלי, (both parents: אמא ואבא שלי,), the following slides have no "
               "headline (body only), the last letter slide ends with the signature line **אוהב, NAME** / **אוהבת, NAME**; no labels",
-    "thoughts_answers": "slide 2 sets up (אני רואה איך אתם מסתכלים עליי...), then each slide is labelled אתם חושבים: (mom: את חושבת:), "
-                        "its headline is the parent's thought in ״...״ and its body the child's answer under ## אני עונה: and/or "
-                        "## מה יעזור לי:, the last one labelled ואחרונה:",
+    "thoughts_answers": "slide 2 sets up (אני רואה איך אתם מסתכלים עליי...), then each slide has NO label (03 Dec 2026, Yarin: no "
+                        "את חושבת: / אתם חושבים: / אני עונה: labels), its headline is the parent's thought in ״...״ and its body the child's "
+                        "answer, then ## מה יעזור לי: (the only label kept), no ואחרונה: either",
     "one_minute": "one hard moment slowed down second by second (labels הדקה מתחילה, עשר שניות, עשרים שניות...), then what helps after (בערב)",
     "one_day": "one day of the child by the clock, morning to bed, every story slide labelled HH:MM, place (07:30, בבוקר ... 20:00, במיטה)",
     "short_list": "a short list of 3 to 5 points only, each point slide labelled N: short title with a monologue body, neighbouring "
@@ -258,6 +258,8 @@ def time_minutes(label):
 
 
 def signature_line(gender, name):
+    if not name:   # no child names since 02 Dec 2026 (cast mom_child): the letter to mom is signed by her son or daughter
+        return f"**{LETTER_SIGN_WORD.get(gender, 'אוהבת')}, {'הבן' if gender == 'boy' else 'הבת'} שלך**"
     return f"**{LETTER_SIGN_WORD.get(gender, 'אוהבת')}, {name}**"
 
 

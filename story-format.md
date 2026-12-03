@@ -23,7 +23,7 @@ A pack is in the story format when it has `"copy_style": "story"` at the top lev
 |---|---|---|
 | `before_after` | "פעם" (2 to 3 slides of how it was), "ואז" (the change), "ומאז" (3 to 5 slides of what the child does now and why), one slide of what brings back "פעם", a turn back to the parents | `פעם`, `ואז`, `ומאז`, free text |
 | `letter` | a letter from the child: slide 2 headline `אמא שלי,` or `אמא ואבא שלי,`, the following slides have no headline (body only), the last letter slide ends with the signature line `**אוהב, NAME**` / `**אוהבת, NAME**`. Rendered on a cream sheet | none |
-| `thoughts_answers` | slide 2 sets up ("אני רואה איך אתם מסתכלים עליי..."), then each slide: label `אתם חושבים:` / `את חושבת:`, headline = the parent's thought in ״...״, body = the child's answer (`## אני עונה:` and/or `## מה יעזור לי:`); the last one labelled `ואחרונה:` | as described |
+| `thoughts_answers` | slide 2 sets up ("אני רואה איך אתם מסתכלים עליי..."), then each slide: NO label (since 03 Dec 2026, Yarin: no `אתם חושבים:` / `את חושבת:` / `## אני עונה:`), headline = the parent's thought in ״...״, body = the child's answer, then `## מה יעזור לי:` (the only label kept); no `ואחרונה:` either (03 Dec 2026) | as described |
 | `one_minute` | one hard moment slowed down, second by second, then what helps after | `הדקה מתחילה`, `עשר שניות`, `עשרים שניות`, ..., `בערב` |
 | `one_day` | one day of the child by the clock, morning to bed | `07:30, בבוקר`, `13:30, בדלת`, ..., `20:00, במיטה` |
 | `short_list` | a short list, 3 to 5 points only, each point slide with label `N: short title` and a monologue body; neighbouring point slides use different shapes (see 3) | `1: ...` to `5: ...` |
@@ -93,3 +93,40 @@ A pack has it with `"cta_style": "book_link"` at the top level, or one option wi
 - **Its picture** is slide 1 as exported, with its text, 1080 x 1350 (Yarin first asked for the picture without text, then the same day: "add the text back to the facebook images"). The facebook/ folder sits beside final/, so a re-export keeps the text.
 - Carousel Machine: the Facebook card in "איך זה ייראה" shows slide 1 and the text, and the text is editable there (saved after the same check). A run without facebook.txt keeps the old Facebook post (slide 1 with the slides written out).
 - Postiz: `postiz_export.py` sends the Facebook text over slide 1 with the Instagram slides; changed slides are uploaded again (a stamp in postiz.json). A post already in Postiz is changed only with Yarin's OK: `postiz_export.py RUN_DIR --replace` sends it again at the same date and status, then deletes the old post.
+
+### 9. December 2026: one topic, five versions, save only (`format: "one_topic_mix"`)
+
+Yarin, 30 Nov 2026: "i want a months worth of content for december, 3 times a week, 5 different versions for each / dont forget carousel structure, hooks, ctas. if we have new rules for that read it. dont forget RTM and awerness for lumebook, i want the cta to be save and nothing else, educational, informative". Asked the same day, he chose: a mix of voices (3 versions in the child's voice, 2 informative), the brand on the save slide only, and Sunday, Tuesday and Thursday (the evening slot of `sites/content-calendar/posting-hours.json`). The theme of the month, from the November results ("lets focus on new things in the kids lives"): **a new thing in the child's life**, one per day (`topic-bank.md`, the 14 rows added on 1 Dec 2026).
+
+Posting days and topics (one pack each, `drafts/DATE/pack.json`):
+
+| date | topic id | RTM / calendar tie-in |
+|---|---|---|
+| Tue 01 / 12 | `first-hanukkah` | Hanukkah starts the evening of 04 / 12 / 2026 (`shared/facts.json` key_dates) |
+| Thu 03 / 12 | `hanukkah-break-home` | the Hanukkah break from gan and school (RTM opportunity "חופשת חנוכה בגנים ובבתי הספר") |
+| Sun 06 / 12 | `first-gan-party` | Hanukkah parties at gan, the first week of Hanukkah |
+| Tue 08 / 12 | `big-kid-bed` | none needed |
+| Thu 10 / 12 | `first-thunderstorm` | the start of winter (RTM opportunity "תחילת החורף", 07 to 21 / 12) |
+| Sun 13 / 12 | `back-after-break` | back to gan after Hanukkah, which ends 12 / 12 / 2026 |
+| Tue 15 / 12 | `first-haircut` | none needed |
+| Thu 17 / 12 | `new-babysitter` | none needed |
+| Sun 20 / 12 | `moving-home` | none needed |
+| Tue 22 / 12 | `first-night-grandparents` | none needed |
+| Thu 24 / 12 | `new-sibling-first-meeting` | none needed (new-sibling topics reached the most people in October and November) |
+| Sun 27 / 12 | `first-loose-tooth` | none needed |
+| Tue 29 / 12 | `first-playdate-away` | none needed |
+| Thu 31 / 12 | `first-dry-nights` | none needed |
+
+The pack (everything in sections 1 to 6 holds unless said here):
+
+- Top level: `schema_version` 3, `format: "one_topic_mix"`, `copy_style: "story"`, `cta_style: "save_for_later"`, `voice_style: "to_parents"`, `cast: "mom_child"`, one `topic` (id from the table, `title_he`, `reason` naming the RTM tie-in), no `topics`. `product_facts`: at least one fact checked on lumebook.com that day (the brand line on the save slide rests on it).
+- Directions (since 1 Dec 2026, Yarin: "3 child + 3 expert"; six versions a day): `kid` with kid-1, kid-2, kid-3 (the child tells mom, every rule of the child's voice) and `expert` with expert-1, expert-2, expert-3 (an informative voice to mom: what is going on and what helps, every "what helps" line and every statement about children a `sourced_fact`, `expert_frame` `evidence_based_take`).
+- **Cast: the mother and one child, no names (Yarin, 2 Dec 2026: "dont use spesific name / mother and boy/girl (randomize)"; `cast: "mom_child"`).** `child_name` is empty: the copy never names the child, not in a quoted sentence, the letter's signature (`אוהב, הבן שלך` / `אוהבת, הבת שלך`) or the caption; say בן 3, בת 4, הילד, הילדה, or nothing (a sentence for mom to say starts without a name: ״הנרות דולקים, ואנחנו איתם״). `addressee` is always `mom` (feminine singular: את, תני, תשמרי; the thought label `את חושבת:`, the letter opens `אמא שלי,`); never אתם, אמא ואבא or אבא. The pictures show the mother and the child only: `character_anchor.parent` is the mother, and no scene names a father, dad or the parents (grandparents and other children stay where the topic needs them). The validator checks all of it (`validate_pack.cast_issues`; any names.md name in the copy is a warning to look at).
+- Educational first: every option teaches. Each one gives at least three concrete things to do or say (a sentence on a `> ` card, a ten second action, a number), each mapped to a source with a verbatim quote. No fake certainty, no diagnosis words.
+- Structures: three different ones in each direction and at least five different ones across the six. The informative three use only `short_list`, `before_after`, `one_minute` or `one_day` (the letter and the answers belong to the child). At most one `short_list` in the pack.
+- Children: each option's child is a boy or a girl drawn at random (`lib.random_genders`, 2 Dec 2026: "randomize"); no 50/50 split and no girl and boy in each direction any more.
+- **Fear is the hook (1 Dec 2026, Yarin: "on all carousels use fear as the main motivator of the hook to continue reading", tried first on 01 / 12 expert-1 and kid-2).** Every cover opens with a real worry about the child's moment that makes the parent swipe to see how to handle it: a danger within reach (״החנוכייה שלכם / בגובה של היד / של בן 3?״), what the child does not yet know (״אני לא נוגע בנר / כדי לעצבן אתכם / לא יודע שזה שורף״), what can go wrong in the first minute. Guardrails that stay: the fear is true (a fact on the cover is a sourced_fact on slide 1 or 2), it is about the child's situation and never the parent's failing (no shame, no "you are doing it wrong", nothing from HOOK_BANNED such as «לפני שיהיה מאוחר» or «אם את לא»), it is never invented or exaggerated, and the carousel answers it by the payoff slide. Caption line 1 restates the fear in other words. This replaces "the parent is never scared" (hook-bank.md) for these packs.
+- Hooks: the slate is `hook_slate.kid` (k1 to k4) and `hook_slate.expert` (e1 to e4), each candidate scored as in hook-bank.md, exactly one candidate `used_by` each option, kid formulas for kid, expert or both formulas for expert. The cover is the loudest true thing the topic allows and says what the viewer gets.
+- CTA: the save for later CTA and nothing else (Yarin: "i want the cta to be save and nothing else"): `תשמרי את הפוסט לפעם הבאה ש...` (mom; `תשמרו` only in packs before 2 Dec 2026), the moment about the child (הוא / היא), up to 5 words, the same line for every option of that gender. No comment word, no link, no share, no follow, no booklet. No story bridge line in the caption either (`ובערב אפשר להמשיך עם סיפור...`, which the story packs of November carried): the line before the CTA is a value line, and the validator rejects the bridge in these packs.
+- Awareness: `brand_on_cta: true` on every option. The export draws לומיבוק under the save button (`compose_slides.py`, `lib.BRAND_HE`); the brand is never written in a slide, the caption or post_text.
+- Check: `python3 scripts/validate_pack.py drafts/DATE/pack.json --no-history` until VALID (writers in parallel never run `finish`, which writes `history.json`); Claude then runs `nightly.py finish` date by date.

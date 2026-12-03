@@ -38,6 +38,20 @@ Since 24 Oct 2026 every pack (one per day) has two topics, each tied to a best-s
 | `first-grade-ready` | מתכוננים לכיתה א׳ | getting ready for first grade | 5, 6, 7, 8 | כיתה / תיק | שלום כיתה א׳ |
 | `bedtime-stalling` | עוד כוס מים לפני השינה | bedtime stalling | any | מים / לילה / שינה | check catalogue |
 | `birthday-expectations` | יום הולדת שלא הולך לפי התוכנית | birthday expectations | any | הולדת / עוגה | יום הולדת |
+| `first-hanukkah` | החנוכה הראשון שהם באמת מבינים | the first Hanukkah a child really understands (candles, light, waiting) | 12 | חנוכה / נר | check catalogue |
+| `hanukkah-break-home` | שבוע חופש בבית בלי גן | a week at home without gan over the Hanukkah break | 12 | חופש / בית | check catalogue |
+| `first-gan-party` | המסיבה הראשונה בגן מול כל ההורים | the first gan party on stage in front of the parents | 12, 6 | מסיבה / במה | check catalogue |
+| `big-kid-bed` | עוברים ממיטת תינוק למיטה של גדולים | moving from a cot to a big bed | any | מיטה / לילה | check catalogue |
+| `first-thunderstorm` | הסערה הראשונה שהם שומעים באמת | the first thunderstorm a child really notices | 11, 12, 1, 2 | רעם / גשם | check catalogue |
+| `back-after-break` | חוזרים לגן אחרי החופש | going back to gan after a long break | 9, 10, 12, 4 | גן / בוקר | לב האומץ של אלי |
+| `first-haircut` | התספורת הראשונה | the first haircut | any | תספורת / שיער | check catalogue |
+| `new-babysitter` | ערב ראשון עם בייביסיטר | the first evening with a babysitter | any | ערב / בייביסיטר | check catalogue |
+| `moving-home` | עוברים דירה | moving to a new home | any | בית / ארגזים | check catalogue |
+| `first-night-grandparents` | הלילה הראשון אצל סבא וסבתא | the first night at the grandparents' home | any | סבתא / לילה | check catalogue |
+| `new-sibling-first-meeting` | הפגישה הראשונה עם התינוק | meeting the new baby for the first time | any | אח / תינוק | אח חדש · אחות חדשה |
+| `first-loose-tooth` | השן הראשונה שמתנדנדת | the first wobbly tooth | any | שן / פיה | check catalogue |
+| `first-playdate-away` | ביקור ראשון לבד אצל חבר מהגן | the first playdate alone at a friend's home | any | חבר / ביקור | check catalogue |
+| `first-dry-nights` | הלילות הראשונים בלי טיטול | the first nights without a night diaper | any | לילה / טיטול | עדן והחיות החופשיות - נפרדים מהטיטולים |
 | `birthday-countdown` | סופר את הימים עד יום ההולדת | counting the days to the birthday | any | הולדת / ימים | יום הולדת |
 | `birthday-at-gan` | חוגגים לה יום הולדת בגן | being the birthday child at gan | any | הולדת / גן | יום הולדת |
 | `left-out` | הרגיש שלא שיתפו אותו | feeling left out | any | חבר / לבד | check catalogue |

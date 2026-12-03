@@ -1,1076 +1,1022 @@
-# קרוסלות לבוקר 2026-12-13 · סופר את הימים עד יום ההולדת · לא רוצה לתת לאף אחד את הצעצוע
+# קרוסלות לבוקר 2026-12-13 · חוזרים לגן אחרי החופש
 
 <div dir="rtl" lang="he" style="direction:rtl;text-align:right">
 
-**למה הנושא הזה:** הנושא והספר נקבעו בתוכנית האצווה השבועית (חריץ 4 מתוך 12), ולכן נבחרו בלי קשר לתאריך. יש עליו חומר מעשי ברור מעמודי הורים שקראתי היום: לוח שנה שסופרים עליו, מדבקות, התראה של חמש דקות ואיתות מוסכם. בקטלוג יש ספר על יום הולדת (נבדק באתר היום), רק לשימוש פנימי בקישור בהודעה. לא נאמרת עובדת לוח שנה. / הנושא והספר נקבעו בתוכנית האצווה השבועית (חריץ 4 מתוך 12), ולכן נבחרו בלי קשר לתאריך. יש עליו חומר מעשי ממקורות שקראתי היום: שעון חול, תור ארוך, להחביא את הצעצוע האהוב ולתרגל מילים. בקטלוג יש ספר על נדיבות וטוב לב (נבדק באתר היום), רק לשימוש פנימי בקישור בהודעה. לא נאמרת עובדת לוח שנה.
+**למה הנושא הזה:** יום ראשון 13 / 12 / 2026 הוא הבוקר הראשון בגן ובבית הספר אחרי חופשת חנוכה (חנוכה מסתיים ב 12 / 12 / 2026, וחופשת חנוכה בגנים ובבתי הספר היא 06 עד 12 / 12 לפי חוזר מנכ״ל משרד החינוך, לוח החופשות תשפ״ז, כפי שנקרא ב 27 / 11 / 2026 ונשמר בלוח ה RTM). אחרי שבוע בבית, ילד שכבר נכנס לבד יכול שוב להיצמד בשער. העצות נשענות על HealthyChildren.org של האקדמיה האמריקאית לרפואת ילדים ועל Nationwide Children's Hospital, שנקראו היום; הם כותבים על פרידה בכניסה לגן ולבית הספר, לא על חזרה מחופש דווקא, וזה כתוב בכל טענה.
 
-**סטטוס קול:** קול מכויל. קול מכויל: 40 דוגמאות מאושרות מתוך העריכות של ירין. הכתיבה לפי העריכות האחרונות: משפט קצר במירכאות, גוף קצר, והילד מבקש מההורים ישירות.
+**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין בעמוד הסקירה: שורות קצרות, משפט להגיד במירכאות, ובקשה ישירה מההורים.
 
 בוחרים אפשרות ואומרים לקלוד למשל `produce kid-2`. אין יצירת תמונות בתשלום לפני בחירה ואישור.
 
-## הילד מספר להורים
+## הילד מספר לאמא
 
-### kid-1 · ״עוד 6 ימים״ ואני לא יודע כמה זה
+### kid-1 · אמא, אחרי חנוכה אני לא בוכה בגן כי רע לי שם
 
-- **על מי:** עידו (בן), לשני ההורים
-- **זווית:** הילד עונה לחמש מחשבות של ההורים על הספירה לאחור, וכל תשובה היא דבר קטן לעשות: לוח, ריבועים, התראה, איתות.
-- **למי:** הורים לילד בן 4 עד 6 ששואל כל יום כמה ימים נשארו עד יום ההולדת.
+- **על מי:** (בת), לאמא
+- **זווית:** הילדה, בת 4, נצמדת לאמא בשער בבוקר הראשון אחרי חנוכה. היא עונה על מה שאמא חושבת ומבקשת: לדבר בערב על מה שמחכה בגן, חיבוק אחד קצר, לא לחזור להציץ, להגיד מתי באים במילים שלה, ולספר לגננת.
+- **למי:** אמהות לילדת גן בת 3 עד 6 שחוזרת לבכות בשער אחרי שבוע בבית.
 - **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** sentence-we-all-say
-- **מילת קוד:** הולדת
-- **למה זה עשוי להמיר:** משפט שכל הורה אומר, ושאלה אמיתית על מה שילד בן חמש מבין. כל מחשבה של ההורים מקבלת פעולה קטנה שאפשר לעשות כבר מחר.
+- **פתיח:** child-not-because
+- **נושא:** חוזרים לגן אחרי החופש (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדברת, על מה ומתי: הילדה לאמא, בגן אחרי חנוכה, ולמה היא בוכה בשער. כל שקופית עונה על מחשבה של אמא עם דבר אחד לעשות מחר בבוקר.
 
 - **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**״עוד 6 ימים״,**  
-**אתם אומרים לי.**  
-**כמה זה בכלל?**  
-מה אתם חושבים, ומה יעזור לי  
+**אמא, אחרי חנוכה**  
+**אני לא בוכה בגן**  
+**כי רע לי שם**  
+רק שכחתי איך נפרדים. מה יעזור לי  
 
 #### שקופית 2 · סיפור
 
-**אני רואה איך**  
-**אתם מסתכלים עליי**  
-כל בוקר אני שואל כמה ימים נשארו,  
-ואתם נושמים עמוק וחושבים משהו.  
-
-אני לא יודע לקרוא מחשבות,  
-אבל אני **מרגיש** אותן.  
-אז הנה מה שאני רוצה לענות לכם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands in front of his parents in the living room, looking up at them with a curious face while they glance at each other. A bright Israeli family living room in the afternoon, a big wall calendar with only colourful sticker squares next to a cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · אתם חושבים:
-
-**״הוא שואל שוב,**  
-**כמה ימים נשארו?״**  
-אני לא שואל כדי להציק לכם.  
-״עוד שבוע״ לא אומר לי כלום.  
-*מה יעזור לי:*  
-לפתוח איתי לוח שנה  
-ולספור את הימים **ביחד**.  
+**הבוקר הראשון אחרי חנוכה**  
+שבוע שלם היינו ביחד בבית.  
+סופגניות, פיג׳מות, בלי למהר לשום מקום.  
+והיום, ליד השער של הגן,  
+אני נצמדת לך לרגל.  
+אני רואה איך את מסתכלת עליי,  
+ואני יודעת מה את **חושבת**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy and his mother sit on the floor in front of a big wall calendar, the boy pointing a finger at one square while his father watches smiling. A bright Israeli family living room in the afternoon, a big wall calendar with only colourful sticker squares next to a cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · אתם חושבים:
-
-**״אפשר כבר**  
-**לדבר על משהו אחר?״**  
-אני מדבר על זה כי אני מחכה כל כך.  
-המחשבה על יום ההולדת לא עוזבת אותי.  
-*מה יעזור לי:*  
-ריבוע על הלוח לכל יום,  
-שאצייר בו **כוכב** בעצמי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy kneels at a low paper calendar on the floor and draws a big star in one square with a crayon, his tongue between his teeth. A bright Israeli family living room in the afternoon, a big wall calendar with only colourful sticker squares next to a cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · אתם חושבים:
-
-**״איך מסבירים לו**  
-**מתי זה יגיע?״**  
-״אחרי שני סופי שבוע״ אני לא מבין.  
-*מה יעזור לי:*  
-▪ ״אחרי עוד שלוש פעמים שיש חוג.״  
-את זה אני **מכיר**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy holds up three fingers while his father crouches beside him and nods, a small swimming bag hanging on the hook behind them. A bright Israeli family living room in the afternoon, a big wall calendar with only colourful sticker squares next to a cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · אתם חושבים:
-
-**״הוא כל כך נסער,**  
-**מה לעשות?״**  
-כשאני מתרגש, אני לא שומע אתכם.  
-לא עושה דווקא. הלב שלי **רץ**.  
-*מה יעזור לי:*  
-▪ ״עידו, עוד חמש דקות נגמר המשחק.״  
-אז אספיק לסיים.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy plays with colourful building blocks on the carpet while his mother kneels next to him and gently shows five fingers with a warm smile. A bright Israeli family living room in the afternoon, a big wall calendar with only colourful sticker squares next to a cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ואחרונה:
-
-**״הוא יתפרק**  
-**בדיוק ביום הגדול?״**  
-אולי קצת. ואם כן, אני אצטרך אתכם.  
-*מה יעזור לי:*  
-איתות סודי שרק אנחנו מכירים.  
-אצבע על הכתף שלי, וזה אומר:  
-▪ ״עידו, הלב רץ. נעצור רגע.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The father rests one hand lightly on the boy's shoulder while the boy takes a slow deep breath with closed eyes, the mother smiling beside them. A bright Israeli family living room in the afternoon, a big wall calendar with only colourful sticker squares next to a cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · פנייה להורים
-
-**אז הנה מה שאני מבקש**  
-לוח שנה שאפשר לראות.  
-ריבוע לכל יום, ומדבקה בכל ערב.  
-חמש דקות לפני שנגמר משהו.  
-ואיתות סודי ביני לביניכם.  
-
-ככה אחכה ליום ההולדת **יחד** איתכם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The whole family stands together in front of the wall calendar, the boy between his parents, all three looking at it with happy faces. A bright Israeli family living room in the afternoon, a big wall calendar with only colourful sticker squares next to a cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם ההמתנה ליום הולדת**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "הולדת"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sleeps peacefully in bed, a small star sticker on his pyjamas, his mother's hand resting gently on the blanket, his father smiling at the door. A cosy Israeli child bedroom in the evening with a plain warm cream wall and a small night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** ״עוד 6 ימים״, אתם אומרים לי. כמה זה בכלל? ← אני רואה איך אתם מסתכלים עליי ← ״הוא שואל שוב, כמה ימים נשארו?״ ← ״אפשר כבר לדבר על משהו אחר?״ ← ״איך מסבירים לו מתי זה יגיע?״ ← ״הוא כל כך נסער, מה לעשות?״ ← ״הוא יתפרק בדיוק ביום הגדול?״ ← אז הנה מה שאני מבקש ← אפשר גם לעזור להם עם ההמתנה ליום הולדת בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, כשאתם אומרים ״עוד 6 ימים״ אני לא מבין כמה זה.  
-תפתחו איתי לוח שנה ותספרו איתי ריבועים.  
-תגידו לי חמש דקות לפני שנגמר משחק.  
-ותמצאו איתי איתות סודי כשהלב שלי רץ.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם ההמתנה ליום הולדת בעזרת ספר מותאם אישית.  
-תכתבו "הולדת" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם ההמתנה ליום הולדת בעזרת ספר מותאם אישית.
-תכתבו "הולדת" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Tips, Tricks, and Books for Helping Kids Understand Calendars](https://www.readbrightly.com/books-help-kids-understand-calendars) · Brightly (Penguin Random House), written by a kindergarten and preschool teacher: A week or a month is an abstract unit for a young child; a calendar used to count the days until an event, and time tied to things from the child's own life, make it concrete. A US early educator's parenting article, applied to Israeli families as general advice.
-- [Create a Kid's Calendar in Two Ways](https://www.pbs.org/parents/crafts-and-experiments/create-a-kids-calendar) · PBS KIDS for Parents, 23 Jul 2018: Waiting for a birthday is an occasion to learn to track days; the child decorates and numbers the squares of a calendar with pictures and stickers.
-- [How to help your preschooler manage overexcitement](https://www.understood.org/en/articles/how-to-help-your-preschooler-manage-overexcitement) · Understood, 5 Aug 2019: A five-minute notice, an agreed signal and naming what you see when a preschooler gets overexcited. The page is about overexcitement in general; applied to the days before a birthday. No promise of a result.
-
-**טענות**
-
-- שקופית 1 · ״עוד 6 ימים״ ואני לא יודע כמה זה · lumebook_wording · The imagined voice of this one child; the facts behind it are claimed on slides 3 to 7.
-- שקופית 3 · ״עוד שבוע״ לא אומר לי כלום, ולוח שמונים עליו ימים עוזר · sourced_fact · Brightly: explanations like 'in a week' feel arbitrary when you're little; a calendar used to count the days until a significant event.
-- שקופית 4 · ריבוע לכל יום שמקשטים בעצמם · sourced_fact · PBS KIDS: invite the child to decorate day squares and number the days with stickers; birthdays are an occasion to learn to keep track of days.
-- שקופית 5 · לקשור את הזמן למשהו מוכר, כמו חוג · sourced_fact · Brightly: kids internalize calendar concepts when they are put in the context of their own lives.
-- שקופית 6 · להגיד חמש דקות לפני שנגמר משחק · sourced_fact · Understood: plan on giving a five-minute notice when you see they start to get louder and too excited.
-- שקופית 7 · איתות שמוסכם מראש כשהילד מתרגש · sourced_fact · Understood: an agreed-upon signal when they seem to be getting too excited; making them aware of how they act and feel can help over time.
-- שקופית 8 · סיכום שקופיות 3 עד 7, בלי עובדה חדשה · lumebook_wording · Our recap in the child's imagined voice.
-- שקופית 9 · ספר יכול להיות עוד כלי שעוזר להבין את הזמן · sourced_fact · Brightly: there are lots of great books that help kids with calendar and time concepts. The page is about calendar books in general; the personalised book is offered as one more tool. No promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד מככב · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-2 · מכתב לאמא על הימים עד ההולדת
-
-- **על מי:** שירה (בת), לאמא
-- **זווית:** מכתב מהילדה לאמא: שלוש בקשות קטנות שעוזרות לחכות ליום הולדת, והבטחה שאין צורך בשלמות.
-- **למי:** אמהות לילדה בת 4 עד 6 שמתרגשת ושואלת על ההולדת כל בוקר.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-letter
-- **מילת קוד:** הולדת
-- **למה זה עשוי להמיר:** מכתב אישי ללב של אמא, עם בקשות קטנות שאפשר לעשות כבר הערב. כותרת עם שאלה פתוחה ומכתב שמסתיים בחתימה.
-
-- **מבנה:** מכתב · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא,**  
-**רציתי להגיד לך**  
-**על הימים עד ההולדת**  
-מה יעזור לי לחכות, במכתב אחד  
-
-#### שקופית 2 · סיפור
-
-**אמא שלי,**  
-אני מתעוררת בבוקר,  
-ועוד לפני שקמתי אני חושבת:  
-כמה ימים נשארו?  
-
-אז כתבתי לך מכתב.  
-יש בו דברים שיעזרו לי **לחכות**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits up in bed in the morning with a thoughtful face, hugging her knees, sunlight on the blanket. A cosy Israeli child bedroom and kitchen in soft morning light, a plain cream wall, a paper calendar with only sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl clings to her mother's leg at the kindergarten gate while other children run inside behind them. An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור
 
-אמרת לי ״עוד שבוע״.  
-אבל אצלי שבוע זה ענן גדול.  
-
-אפשר לפתוח לוח שנה ביחד?  
-נספור עם האצבע, יום אחרי יום,  
-עד הריבוע של **יום ההולדת**.  
+**״היא כבר הייתה רגילה לגן״**  
+הייתי. ואז היה לי שבוע שלם איתך.  
+*מה יעזור לי:*  
+שנדבר בערב על הבוקר של מחר,  
+מי מחכה לי בגן, ובמה אני **אשחק**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother sit on the kitchen floor in front of a big paper calendar, the girl tracing a line along the squares with her finger. A cosy Israeli child bedroom and kitchen in soft morning light, a plain cream wall, a paper calendar with only sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The evening before, the mother and girl sit on the sofa looking at a few photos of the girl's kindergarten friends on the mother's phone, the girl smiling. An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור
 
-ואם אפשר, אני רוצה לצייר בעצמי  
-על כל ריבוע.  
-כוכב ליום שיש גן.  
-לב ליום שסבתא באה.  
-
-ככה כל יום מקבל **פנים**.  
+**״עוד חיבוק אחד, ואז אלך״**  
+בכל חיבוק נוסף, הפרידה מתחילה לי מחדש.  
+*מה יעזור לי:*  
+חיבוק אחד, נשיקה, ״ביי״,  
+ואז את **הולכת**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl kneels at the calendar and draws a heart in a square with a red crayon while her mother holds the page steady. A cosy Israeli child bedroom and kitchen in soft morning light, a plain cream wall, a paper calendar with only sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* At the gate the mother gives the girl one warm hug and a kiss on the forehead, already standing to leave. An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור
 
-יש ימים שאני כל כך מתרגשת  
-שאני לא שומעת מה את אומרת.  
-אני לא מתעלמת ממך.  
-
-הלב שלי פשוט **קופץ** חזק,  
-והרגליים קופצות איתו.  
+**״אולי אחזור להציץ בה״**  
+כשאת חוזרת, אני מתחילה לבכות שוב.  
+*מה יעזור לי:*  
+שתלכי כשאמרת שאת הולכת,  
+ושתחזרי בדיוק **כשהבטחת**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl bounces up and down in the living room with a wide grin and her arms in the air, her mother watching with an amused smile. A cosy Israeli child bedroom and kitchen in soft morning light, a plain cream wall, a paper calendar with only sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother walks away down the path without looking back, while inside the yard the girl holds the teacher's hand. An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור
 
-כשאני באמצע משחק,  
-תגידי לי חמש דקות לפני.  
-▪ ״שירה, עוד חמש דקות יוצאים.״  
-ככה אספיק לסיים **לאט**.  
+**״אני אבוא בשלוש וחצי״**  
+אני לא יודעת מתי זה שלוש וחצי.  
+*מה יעזור לי:*  
+משפט שאני מבינה:  
+▪ ״אני באה אחרי המנוחה, לפני הגינה.״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl plays with a doll house on the carpet while her mother crouches beside her and shows five fingers with a gentle smile. A cosy Israeli child bedroom and kitchen in soft morning light, a plain cream wall, a paper calendar with only sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* Kneeling at the girl's eye level at the gate, the mother counts on her fingers as she explains when she will come back. An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-ואם את רואה שאני קופצת,  
-תגידי לי מה את רואה.  
-▪ ״שירה, אני רואה שהגוף שלך קופץ.״  
-ככה אני מבינה מה קורה בתוכי,  
-ואולי אצליח להירגע **קצת**.  
+**״אולי היא לא מוכנה לחזור״**  
+אני רק צריכה כמה בקרים.  
+אל תוותרי לי על הגן בגלל הבכי,  
+ותספרי לגננת שקשה לי הבוקר,  
+ככה היא תדע לעזור לי **להיכנס**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother kneels in front of the girl and looks at her kindly, the girl taking a slow breath with her hand on her tummy. A cosy Israeli child bedroom and kitchen in soft morning light, a plain cream wall, a paper calendar with only sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור
-
-וביום ההולדת עצמו  
-אני לא צריכה שהכול יהיה מושלם.  
-אני צריכה שתשבי איתי בבוקר  
-ותספרי איתי את הריבוע האחרון.  
-
-**אוהבת, שירה**  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In the morning the girl and her mother sit close together on the floor in front of the calendar with every square decorated, both smiling. A cosy Israeli child bedroom and kitchen in soft morning light, a plain cream wall, a paper calendar with only sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם ההמתנה ליום הולדת**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "הולדת"  
-ואשלח לך קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sleeps peacefully in bed with a small paper crown on the shelf beside her, her mother sitting on the bed edge smiling softly. A cosy Israeli child bedroom in the evening with a plain warm cream wall and a small night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא, רציתי להגיד לך על הימים עד ההולדת ← אמא שלי, ← אפשר גם לעזור להם עם ההמתנה ליום הולדת בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא, רציתי להגיד לך על הימים עד ההולדת שלי.  
-תפתחי איתי לוח שנה ותספרי איתי, יום אחרי יום.  
-תני לי לצייר כוכב או לב על כל ריבוע.  
-ותגידי לי חמש דקות לפני שנגמר משחק.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם ההמתנה ליום הולדת בעזרת ספר מותאם אישית.  
-תכתבי "הולדת" ואשלח לך קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם ההמתנה ליום הולדת בעזרת ספר מותאם אישית.
-תכתבי "הולדת" ואשלח לך קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Tips, Tricks, and Books for Helping Kids Understand Calendars](https://www.readbrightly.com/books-help-kids-understand-calendars) · Brightly (Penguin Random House), written by a kindergarten and preschool teacher: A week or a month is an abstract unit for a young child; a calendar used to count the days until an event, and time tied to things from the child's own life, make it concrete. A US early educator's parenting article, applied to Israeli families as general advice.
-- [Create a Kid's Calendar in Two Ways](https://www.pbs.org/parents/crafts-and-experiments/create-a-kids-calendar) · PBS KIDS for Parents, 23 Jul 2018: Waiting for a birthday is an occasion to learn to track days; the child decorates and numbers the squares of a calendar with pictures and stickers.
-- [How to help your preschooler manage overexcitement](https://www.understood.org/en/articles/how-to-help-your-preschooler-manage-overexcitement) · Understood, 5 Aug 2019: A five-minute notice, an agreed signal and naming what you see when a preschooler gets overexcited. The page is about overexcitement in general; applied to the days before a birthday. No promise of a result.
-
-**טענות**
-
-- שקופית 1 · מכתב ממני עם מה שיעזור לי לחכות · lumebook_wording · The imagined voice of this one child; the facts behind it are claimed on slides 3 to 7.
-- שקופית 3 · שבוע זה ענן גדול, ולוח שנה שסופרים עליו עוזר · sourced_fact · Brightly: 'in a week' feels arbitrary when you're little; ask them to count the days or weeks until a significant event.
-- שקופית 4 · לצייר בעצמה על כל ריבוע ביום · sourced_fact · PBS KIDS: invite the child to decorate day squares to reflect the activities they do on certain days.
-- שקופית 6 · להגיד חמש דקות לפני שנגמר משחק · sourced_fact · Understood: plan on giving a five-minute notice when you see they start to get louder and too excited.
-- שקופית 7 · לתאר לילדה מה רואים אצלה כשהיא מתרגשת · sourced_fact · Understood: making your child more aware of how they act and feel when they're getting overexcited can eventually help them stay calmer.
-- שקופית 8 · סיום המכתב, בלי עובדה חדשה · lumebook_wording · Our closing in the child's imagined voice.
-- שקופית 9 · ספר יכול להיות עוד כלי שעוזר להבין את הזמן · sourced_fact · Brightly: there are lots of great books that help kids with calendar and time concepts. The page is about calendar books in general; the personalised book is offered as one more tool. No promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד מככב · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-3 · השבוע שלפני יום ההולדת היה פעם אחר
-
-- **על מי:** אורי (בן), לשני ההורים
-- **זווית:** פעם ושאלות כל דקה ובערב קפיצות, ואז לוח עם מדבקות, ומאז התראה של חמש דקות ואיתות שקט.
-- **למי:** הורים לילד בן 4 עד 6 שמתרגש מאוד לפני יום הולדת ושואל כל היום.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** milestone-week
-- **מילת קוד:** הולדת
-- **למה זה עשוי להמיר:** מבנה של פעם ועכשיו שמראה שינוי קטן ואמיתי: לוח, התראה, איתות. הורה מזהה את הקפיצות על הספה ואת השאלה כל דקה.
-
-- **מבנה:** פעם ועכשיו · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**השבוע שלפני**  
-**יום ההולדת שלי**  
-**היה פעם אחר**  
-מה השתנה אצלי ומה עוזר לי  
-
-#### שקופית 2 · סיפור · פעם
-
-**פעם שאלתי כל דקה**  
-שבוע לפני יום ההולדת  
-שאלתי כל דקה: ״זה מחר?״  
-אמרתם ״עוד קצת״,  
-ולא הבנתי **כמה** זה קצת.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy tugs at his father's sleeve with an eager face while his father, holding a coffee cup, looks down at him with a patient smile. A bright Israeli family living room in soft daylight, a plain cream wall, a large wall calendar with only colourful sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · פעם
-
-**ופעם לא ישנתי טוב**  
-בערב הייתי כל כך מתרגש,  
-שקפצתי על הספה וצעקתי.  
-אמרתם ״תירגע כבר״,  
-ואני לא ידעתי **איך**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy bounces on the sofa cushions in his pyjamas with his arms in the air while his mother stands nearby holding a folded blanket. A bright Israeli family living room in soft daylight, a plain cream wall, a large wall calendar with only colourful sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · ואז
-
-**ואז תלינו לוח על הקיר**  
-לוח גדול, עם כל החודש.  
-ואני קיבלתי מדבקות  
-להדביק על כל יום שעבר.  
-פתאום ראיתי את היום הגדול **מגיע**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands on tiptoe pressing a round sticker onto a big wall calendar while his parents hold the corners and smile. A bright Israeli family living room in soft daylight, a plain cream wall, a large wall calendar with only colourful sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · ומאז
-
-**ומאז אני סופר ריבועים**  
-בבוקר אני מדביק מדבקה  
-ואחר כך סופר כמה נשארו.  
-שש, חמש, ארבע.  
-אני כבר **לא שואל** כל דקה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In the morning the boy sticks a round sticker on the calendar and counts the empty squares with a pointed finger, a bowl of cereal on the table behind him. A bright Israeli family living room in soft daylight, a plain cream wall, a large wall calendar with only colourful sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · ומאז
-
-**ומאז אתם מזהירים אותי**  
-אתם אומרים לי חמש דקות לפני  
-שנגמר משהו.  
-▪ ״אורי, עוד חמש דקות ונסיים.״  
-ככה אני **מספיק** להתכונן.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy builds a tower of wooden blocks while his mother crouches next to him and shows five fingers, both calm. A bright Israeli family living room in soft daylight, a plain cream wall, a large wall calendar with only colourful sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ומאז
-
-**ומאז יש לנו איתות**  
-אצבע על הכתף שלי,  
-ואני יודע שהלב רץ.  
-אין צעקות, אין ״תירגע״.  
-רק עוצרים, נושמים,  
-וממשיכים **ביחד**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The father rests a finger lightly on the boy's shoulder while the boy breathes in deeply with closed eyes, a quiet smile on his face. A bright Israeli family living room in soft daylight, a plain cream wall, a large wall calendar with only colourful sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · מה מחזיר את פעם
-
-**כשהלוח לא לידי**  
-כשאנחנו אצל סבתא והלוח נשאר בבית,  
-פעם חוזר ואני שואל שוב.  
-*מה יעזור לי:*  
-לשאול אותי ״כמה ריבועים נשארו?״  
-ואני סופר **בקול**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits next to his grandmother at a kitchen table, counting on his fingers while his parents smile in the doorway. A warm Israeli grandmother's kitchen in the afternoon with a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**אז הנה מה שאני רוצה**  
-לוח שאני רואה בכל בוקר.  
-חמש דקות לפני.  
-ואיתות קטן ביני לביניכם.  
-
-וביום ההולדת עצמו,  
-שתשבו איתי לספור את **הריבוע האחרון**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The family sits on the carpet together in front of the full wall calendar, the boy in the middle with a parent's arm around each shoulder. A bright Israeli family living room in soft daylight, a plain cream wall, a large wall calendar with only colourful sticker squares. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם ההמתנה ליום הולדת**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "הולדת"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sleeps peacefully in bed with a round sticker on his pyjama sleeve, his parents smiling together at the bedroom door. A cosy Israeli child bedroom in the evening with a plain warm cream wall and a small night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** השבוע שלפני יום ההולדת שלי היה פעם אחר ← פעם שאלתי כל דקה ← ופעם לא ישנתי טוב ← ואז תלינו לוח על הקיר ← ומאז אני סופר ריבועים ← ומאז אתם מזהירים אותי ← ומאז יש לנו איתות ← כשהלוח לא לידי ← אז הנה מה שאני רוצה ← אפשר גם לעזור להם עם ההמתנה ליום הולדת בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, השבוע שלפני יום ההולדת שלי היה פעם אחר.  
-תלו איתי לוח שנה ותנו לי מדבקה על כל יום.  
-תגידו לי חמש דקות לפני שנגמר משהו.  
-ותחליטו איתי על איתות שקט כשהלב שלי רץ.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם ההמתנה ליום הולדת בעזרת ספר מותאם אישית.  
-תכתבו "הולדת" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם ההמתנה ליום הולדת בעזרת ספר מותאם אישית.
-תכתבו "הולדת" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Tips, Tricks, and Books for Helping Kids Understand Calendars](https://www.readbrightly.com/books-help-kids-understand-calendars) · Brightly (Penguin Random House), written by a kindergarten and preschool teacher: A week or a month is an abstract unit for a young child; a calendar used to count the days until an event, and time tied to things from the child's own life, make it concrete. A US early educator's parenting article, applied to Israeli families as general advice.
-- [Create a Kid's Calendar in Two Ways](https://www.pbs.org/parents/crafts-and-experiments/create-a-kids-calendar) · PBS KIDS for Parents, 23 Jul 2018: Waiting for a birthday is an occasion to learn to track days; the child decorates and numbers the squares of a calendar with pictures and stickers.
-- [How to help your preschooler manage overexcitement](https://www.understood.org/en/articles/how-to-help-your-preschooler-manage-overexcitement) · Understood, 5 Aug 2019: A five-minute notice, an agreed signal and naming what you see when a preschooler gets overexcited. The page is about overexcitement in general; applied to the days before a birthday. No promise of a result.
-
-**טענות**
-
-- שקופית 1 · השבוע שלפני יום ההולדת היה פעם אחר · lumebook_wording · The imagined voice of this one child; the facts behind it are claimed on slides 4 to 8.
-- שקופית 4 · לוח שנה עם מדבקות לכל יום · sourced_fact · PBS KIDS: waiting for birthdays is a chance to keep track of days; decorate and number the days with stickers. Brightly: count the days or weeks until a significant event.
-- שקופית 6 · להגיד חמש דקות לפני שנגמר משהו · sourced_fact · Understood: plan on giving a five-minute notice when you see they start to get louder and too excited.
-- שקופית 7 · איתות מוסכם במקום ״תירגע״ · sourced_fact · Understood: an agreed-upon signal when they seem to be getting too excited.
-- שקופית 8 · לשאול כמה ריבועים נשארו ולספור בקול · sourced_fact · Brightly: ask them to count the days or weeks until a significant event.
-- שקופית 9 · סיכום, בלי עובדה חדשה · lumebook_wording · Our recap in the child's imagined voice.
-- שקופית 10 · ספר יכול להיות עוד כלי שעוזר להבין את הזמן · sourced_fact · Brightly: there are lots of great books that help kids with calendar and time concepts. The page is about calendar books in general; the personalised book is offered as one more tool. No promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד מככב · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-4 · בגן אני מחלקת הכול, בבית אני מחביאה
-
-- **על מי:** נטע (בת), לשני ההורים
-- **זווית:** יום של ילדה בת 4 מהבוקר ועד המיטה, ובכל שעה דבר קטן אחד שעוזר לה לשתף: להחביא את האהוב, תור ארוך, שעון חול ומילה על ההמתנה.
-- **למי:** הורים לילדה בת 3 עד 5 שמסרבת לתת צעצועים לחברים בבית.
-- **שלב מודעות:** לא מודע
-- **פתיח:** two-faces
-- **מילת קוד:** לשתף
-- **למה זה עשוי להמיר:** ניגוד אמיתי בין הגן לבית שהורה מזהה, ואחריו יום שלם עם שעות על הכותרת וכלי אחד בכל שעה.
-
-- **מבנה:** יום אחד · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**בגן אני מחלקת הכול**  
-**בבית אני מחביאה**  
-**את הדובי שלי**  
-מה יעזור לי לשתף, שעה אחרי שעה  
-
-#### שקופית 2 · סיפור · 07:30, בבוקר
-
-**הדובי נכנס לתיק**  
-אני מחביאה את הדובי  
-בתוך התיק, בלי שתראו.  
-אני לא רוצה שאף אחד יגע בו.  
-
-זה לא כי אני **רעה**.  
-הוא פשוט שלי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl pushes a small brown teddy bear deep into her backpack in the hallway, glancing sideways, her mother tying her own shoes nearby. A warm Israeli home and a sunny kindergarten, soft natural light, plain cream walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 09:15, בגן
-
-**בגן קל לי לחלק**  
-בגן הצבעים הם של כולם.  
-אני מחלקת טושים וגם דלי חול.  
-אף אחד לא שלי, אז זה **קל**.  
-אבל הדובי שלי הוא **שלי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In the kindergarten the girl hands a box of colourful markers to two smiling children at a low table, the teacher watching in the background. A sunny Israeli kindergarten classroom with low tables and a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 16:00, לפני שחברה באה
-
-**לפני שחברה באה אליי**  
-ביקשתי להחביא את הדובי בארון.  
-*מה יעזור לי:*  
-שנשים בצד את הצעצוע שהכי שלי,  
-ואת השאר אחלוק בשמחה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl stands on tiptoe and her father lifts the teddy bear onto a high shelf in her room while her mother arranges other toys on the rug. A warm Israeli home and a sunny kindergarten, soft natural light, plain cream walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 16:20, הדלי
-
-**היא תפסה את הדלי**  
-אני אחזתי בדלי הכתום  
-וצעקתי ״שלי!״ כשהיא רצתה.  
-*מה יעזור לי:*  
-▪ ״קחי תור ארוך, היא תשחק בכדור.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In the garden the girl holds an orange bucket tight against her chest while a friend stands beside her holding a red ball, the mother crouching between them calmly. A sunny Israeli garden with a sandbox and a plain cream wall behind it. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 16:40, השעון
-
-**השעון קובע מתי מחליפים**  
-הפעם הבאתם שעון חול.  
-כשהחול נגמר, מחליפים.  
-זה לא אתם שאמרתם ״די״,  
-זה ה**שעון**.  
-אז אני לא כועסת עליכם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and her friend watch a big sand timer set on a low garden table, the girl holding the orange bucket with a calmer face. A sunny Israeli garden with a low wooden table and a plain cream wall behind it. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 17:10, התור שלי
-
-**עכשיו אני זו שמחכה**  
-היא משחקת, ואני מחכה בצד.  
-הלב שלי רוצה כבר.  
-*מה יעזור לי:*  
-▪ ״קשה לחכות, נטע. קשה לכולנו.״  
-ואז לעשות משהו בינתיים.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on a low garden step hugging her knees, watching her friend play with the bucket, her mother sitting beside her with a hand on her back. A sunny Israeli garden with a low step and a plain cream wall behind it. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · 20:00, במיטה
-
-**מה אני מבקשת לפני השינה**  
-היום נתתי את הדלי, ואפילו חיכיתי.  
-תגידו לי בקול שקט:  
-▪ ״ראיתי שחיכית, נטע.״  
-וזה יעזור לי לנסות **שוב** מחר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl lies in bed with her teddy bear tucked under her chin while both parents sit on the bed edge, smiling at her softly. A cosy Israeli child bedroom in the evening with a plain cream wall and a warm night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם שיתוף בצעצועים**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "לשתף"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sleeps peacefully with her teddy bear in her arms and a small orange bucket on the floor by the bed, her mother's hand resting gently on the blanket. A cosy Israeli child bedroom in the evening with a plain warm cream wall and a small night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** בגן אני מחלקת הכול בבית אני מחביאה את הדובי שלי ← הדובי נכנס לתיק ← בגן קל לי לחלק ← לפני שחברה באה אליי ← היא תפסה את הדלי ← השעון קובע מתי מחליפים ← עכשיו אני זו שמחכה ← מה אני מבקשת לפני השינה ← אפשר גם לעזור להם עם שיתוף בצעצועים בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, בגן אני מחלקת הכול ובבית אני מחביאה את הדובי.  
-תנו לי לשים בצד את הצעצוע שהכי שלי לפני שחברה באה.  
-תביאו שעון חול, שהוא יגיד מתי מחליפים.  
-ותגידו לי ״קשה לחכות״ כשאני מחכה לתור.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם שיתוף בצעצועים בעזרת ספר מותאם אישית.  
-תכתבו "לשתף" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם שיתוף בצעצועים בעזרת ספר מותאם אישית.
-תכתבו "לשתף" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Helping Young Children With Sharing](https://www.zerotothree.org/resource/helping-young-children-with-sharing/) · ZERO TO THREE, 11 Aug 2017: Not sharing is normal for toddlers and preschoolers; a long turn, a different activity for the waiting child, a timer as the rule-keeper and naming that waiting is hard.
-- [Helping Kids Learn to Take Turns and Practice Waiting](https://www.pbs.org/parents/thrive/helping-kids-learn-to-take-turns-and-practice-waiting) · PBS KIDS for Parents (Samantha Gratton), 4 Aug 2023: Practising in advance how to ask for a turn with words, including asking for a shorter turn; a children's story (Daniel Tiger's Neighborhood) used to model taking turns. A US public media parenting article.
-- [Getting Preschoolers to Share…How Do You Do It?](https://pathways.org/getting-preschoolers-share) · Pathways.org (pediatric therapists' nonprofit, last updated 18 Jul 2025): A favorite toy can be put away before a playdate; a visual timer shows when it is time to hand over a toy.
-
-**טענות**
-
-- שקופית 1 · בגן אני מחלקת הכול ובבית אני מחביאה · lumebook_wording · The imagined voice of this one child; the facts behind it are claimed on slides 4 to 8.
-- שקופית 4 · להחביא את הצעצוע האהוב לפני שחבר מגיע · sourced_fact · Pathways.org: if your child has a toy that is their absolute favorite that they do not want to share, put it away before the play date.
-- שקופית 5 · לתת תור ארוך ולהציע לחבר משהו אחר · sourced_fact · ZERO TO THREE: it is okay to let children have a long turn; help the other child wait by offering a different activity.
-- שקופית 6 · שעון חול הוא שקובע מתי מחליפים · sourced_fact · ZERO TO THREE: a timer is a helpful rule-keeper, it is the bell and not the adult telling the children when to share. Pathways.org: something visual like a timer shows exactly when it is time to give up a toy.
-- שקופית 7 · להגיד לילדה שקשה לחכות · sourced_fact · ZERO TO THREE: it's OK to be upset when you have to wait. Waiting is hard.
-- שקופית 8 · לראות את הילדה ואת ההמתנה שלה · sourced_fact · PBS KIDS: working through big feelings with your kids helps them feel seen and understood while they wait.
-- שקופית 9 · סיפור יכול להדגים תורות והמתנה · sourced_fact · PBS KIDS: a children's story (Daniel Tiger's Neighborhood) is used to show characters taking turns and waiting. The page is about a TV story; the personalised book is offered as one more tool. No promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד מככב · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-5 · אל תגידו ״תן לו״, 4 דברים שיעזרו לי
-
-- **על מי:** גיא (בן), לשני ההורים
-- **זווית:** ארבעה כלים קטנים לרגע שבו חבר רוצה את הצעצוע של הילד: שעון חול, תור ארוך, להחביא את האהוב, ולתרגל מילים.
-- **למי:** הורים לילד בן 3 עד 5 שאומר ״שלי״ ואוחז בצעצוע כשחבר רוצה אותו.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** child-dont
-- **מילת קוד:** לשתף
-- **למה זה עשוי להמיר:** בקשה ישירה מההורים בכותרת, ומספר ברור שאפשר לשמור: ארבעה כלים שאפשר להפעיל כבר בפעם הבאה שחבר בא.
-
-- **מבנה:** רשימה קצרה · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא ואבא,**  
-**אל תגידו ״תן לו״**  
-**4 דברים שיעזרו לי**  
-כשחבר רוצה את הצעצוע שלי  
-
-#### שקופית 2 · סיפור
-
-**אני לא רע, אני לומד**  
-כשאני אוחז בצעצוע חזק,  
-אני חושב ״אני רוצה אותו, עכשיו!״.  
-
-אני בן 4, וזה רגיל בגיל שלי.  
-אני רק **לומד** לשתף.  
-אז הנה ארבעה דברים שיעזרו לי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy holds a red toy car tightly against his tummy and looks up at his parents with a worried frown, a friend watching from a few steps away. A bright Israeli playroom in the afternoon with a plain cream wall, a low shelf of toys. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 1: טיימר
-
-**שעון חול שאפשר לראות**  
-תנו לי שעון חול ליד הצעצוע.  
-כשהחול נגמר, מחליפים.  
-אז לא אתם אומרים לי ״די״.  
-השעון **אומר**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his friend sit on the rug watching a big sand timer on a low stool, the toy car between them. A bright Israeli playroom in the afternoon with a plain cream wall, a low shelf of toys. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 2: תור ארוך
-
-**תנו לי תור ארוך קודם**  
-קודם אני משחק עד שאני גמור.  
-▪ ״גיא, קח את הזמן עם המכונית.״  
-בינתיים החבר מקבל משהו אחר.  
-ואז אני נותן **בשמחה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy drives the red toy car along the rug with a happy face while his father shows the friend a basket of building blocks on the other side of the room. A bright Israeli playroom in the afternoon with a plain cream wall, a low shelf of toys. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 3: הצעצוע האהוב
-
-**את האהוב שלי נחביא**  
-לפני שחבר בא,  
-אני בוחר צעצוע אחד.  
-הוא נשאר בארון, ורק שלי.  
-
-את כל השאר אפשר **לחלוק**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy carefully places a toy robot on a high cupboard shelf with both hands while his mother holds the cupboard door open. A bright Israeli playroom in the afternoon with a plain cream wall, a low shelf of toys. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 4: מילים לתרגל
-
-**בואו נתרגל לבקש תור**  
-*מה אתם רואים:*  
-אני תופס ולא מוכן לשחרר.  
-*מה אני יכול להגיד:*  
-▪ ״אפשר תור קצר, בבקשה?״  
-תתרגלו איתי לפני שהחבר **מגיע**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his mother sit facing each other on the rug, her holding a toy truck and him reaching out his open palm politely, both smiling. A bright Israeli playroom in the afternoon with a plain cream wall, a low shelf of toys. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור
-
-**ואם אני בוכה כשמחכים**  
-אני בוכה כשאני מחכה לתור.  
-זה לא דרמה, זה באמת קשה לי.  
-תגידו לי: ״קשה לחכות, גם לנו.״  
-ואז תעזרו לי למצוא משהו  
-לעשות **בינתיים**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits on the rug with teary eyes while his father kneels beside him and holds out a picture book, a friend playing with the car in the background. A bright Israeli playroom in the afternoon with a plain cream wall, a low shelf of toys. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother speaks quietly with the kind kindergarten teacher at the gate while the girl peeks out from behind her coat. An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · פנייה להורים
 
-**אז מה תעשו כשאגיד ״שלי״?**  
-תביאו שעון חול.  
-תשאירו לי תור ארוך.  
-תחביאו את האהוב.  
-ותתרגלו איתי מילים.  
-
-אני מבטיח לנסות **יחד** איתכם.  
+**אמא, אני אוהבת את הגן שלי**  
+אחרי שבוע שלם איתך, קשה לי להתחיל שוב.  
+אני רק צריכה כמה בקרים  
+לזכור איך **נפרדים**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The family sits together on the playroom rug, the boy handing a toy car to his smiling friend while both parents watch happily. A bright Israeli playroom in the afternoon with a plain cream wall, a low shelf of toys. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* At pickup the girl runs out of the gate into her mother's open arms, both laughing. An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם שיתוף בצעצועים**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "לשתף"  
-ואשלח לכם קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא חוזרת לגן מחופש  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sleeps peacefully with the red toy car on the shelf beside his bed, his father's hand resting gently on the blanket and his mother smiling at the door. A cosy Israeli child bedroom in the evening with a plain warm cream wall and a small night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* Mother and girl walk home hand in hand along a sunny street, the yellow backpack bouncing on the girl's back. An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** אמא ואבא, אל תגידו ״תן לו״ 4 דברים שיעזרו לי ← אני לא רע, אני לומד ← שעון חול שאפשר לראות ← תנו לי תור ארוך קודם ← את האהוב שלי נחביא ← בואו נתרגל לבקש תור ← ואם אני בוכה כשמחכים ← אז מה תעשו כשאגיד ״שלי״? ← אפשר גם לעזור להם עם שיתוף בצעצועים בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** אמא, אחרי חנוכה אני לא בוכה בגן כי רע לי שם ← הבוקר הראשון אחרי חנוכה ← ״היא כבר הייתה רגילה לגן״ ← ״עוד חיבוק אחד, ואז אלך״ ← ״אולי אחזור להציץ בה״ ← ״אני אבוא בשלוש וחצי״ ← ״אולי היא לא מוכנה לחזור״ ← אמא, אני אוהבת את הגן שלי ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, אל תגידו לי ״תן לו״, יש 4 דברים שיעזרו לי.  
-תנו לי שעון חול ותור ארוך עם הצעצוע.  
-תנו לי להחביא את האהוב לפני שחבר בא.  
-ותתרגלו איתי לבקש ״אפשר תור קצר?״  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם שיתוף בצעצועים בעזרת ספר מותאם אישית.  
-תכתבו "לשתף" ואשלח לכם קישור להכנת הספר  
+אמא, אחרי חנוכה אני בוכה בשער, ולא כי רע לי בגן.  
+פשוט שכחתי איך נפרדים.  
+תדברי איתי בערב על מי מחכה לי מחר בגן.  
+בבוקר תני לי חיבוק אחד, ואז תלכי.  
+ותגידי לי מתי את באה, במילים שאני מבינה.  
+תשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש  
 
-**CTA:** אפשר גם לעזור להם עם שיתוף בצעצועים בעזרת ספר מותאם אישית.
-תכתבו "לשתף" ואשלח לכם קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהיא חוזרת לגן מחופש
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Helping Young Children With Sharing](https://www.zerotothree.org/resource/helping-young-children-with-sharing/) · ZERO TO THREE, 11 Aug 2017: Not sharing is normal for toddlers and preschoolers; a long turn, a different activity for the waiting child, a timer as the rule-keeper and naming that waiting is hard.
-- [Helping Kids Learn to Take Turns and Practice Waiting](https://www.pbs.org/parents/thrive/helping-kids-learn-to-take-turns-and-practice-waiting) · PBS KIDS for Parents (Samantha Gratton), 4 Aug 2023: Practising in advance how to ask for a turn with words, including asking for a shorter turn; a children's story (Daniel Tiger's Neighborhood) used to model taking turns. A US public media parenting article.
-- [Getting Preschoolers to Share…How Do You Do It?](https://pathways.org/getting-preschoolers-share) · Pathways.org (pediatric therapists' nonprofit, last updated 18 Jul 2025): A favorite toy can be put away before a playdate; a visual timer shows when it is time to hand over a toy.
+- [How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson): Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday.
+- [Back-to-School Tips for Families](https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx) · American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026): Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off.
+- [Your Child's Separation Anxiety and School](https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school) · Nationwide Children's Hospital: Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general.
 
 **טענות**
 
-- שקופית 1 · ארבעה דברים שיעזרו לי כשחבר רוצה את הצעצוע שלי · lumebook_wording · A grouping of the four tools claimed on slides 3 to 6, in the child's imagined voice.
-- שקופית 2 · חוסר רצון לשתף הוא רגיל בגיל הזה · sourced_fact · ZERO TO THREE: an unwillingness to share is perfectly normal at this age; children focus on their own feelings: I want those trains, and I want them now.
-- שקופית 3 · שעון חול הוא שקובע מתי מחליפים · sourced_fact · ZERO TO THREE: a timer is the bell, not the adult telling the children when to share. Pathways.org: a visual timer shows exactly when it is time to give up a toy.
-- שקופית 4 · תור ארוך ופעילות אחרת לחבר · sourced_fact · ZERO TO THREE: it is okay to let children have a long turn; help the other child wait by offering a different activity.
-- שקופית 5 · להחביא את הצעצוע האהוב לפני שחבר מגיע · sourced_fact · Pathways.org: put the absolute favorite toy away before the play date.
-- שקופית 6 · לתרגל מראש איך מבקשים תור במילים · sourced_fact · PBS KIDS: practice beforehand, showing your child how to use their words when asking for a turn; practice asking for a shorter turn.
-- שקופית 7 · להגיד שקשה לחכות · sourced_fact · ZERO TO THREE: it's OK to be upset when you have to wait. Waiting is hard.
-- שקופית 8 · סיכום ארבעת הכלים, בלי עובדה חדשה · lumebook_wording · Our recap in the child's imagined voice.
-- שקופית 9 · סיפור יכול להדגים תורות והמתנה · sourced_fact · PBS KIDS: a children's story (Daniel Tiger's Neighborhood) is used to show characters taking turns and waiting. The page is about a TV story; the personalised book is offered as one more tool. No promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד מככב · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 2 · אני נצמדת בשער · sourced_fact · Nationwide Children's: separation worries are a normal part of development and clingy behavior is common just before the separation. Here this child's imagined morning after the break.
+- שקופית 3 · לדבר בערב על מי מחכה בגן ובמה אשחק · sourced_fact · AAP: point out the fun aspects and talk about seeing old friends, so the child looks forward to the day (written for the first day of a school year).
+- שקופית 4 · חיבוק אחד, ״ביי״, והולכים, כי כל חיבוק נוסף מתחיל את הפרידה מחדש · sourced_fact · AAP: create quick goodbye rituals; keep the goodbye short and sweet; if you linger, the transition time does too, so will the anxiety. Nationwide Children's: create quick goodbye rituals.
+- שקופית 5 · לא לחזור להציץ, ולחזור כשהבטחת · sourced_fact · AAP: don't return to the room based on a plea; returning to visit extended the separation and started it all over again; keep your promise of return.
+- שקופית 6 · ״אני באה אחרי המנוחה, לפני הגינה״ · sourced_fact · AAP: give the return time in the child's terms, "I'll be back after nap time and before afternoon snack"; Nationwide: tell when you will return in a way the child understands.
+- שקופית 7 · לא לוותר על הגן בגלל הבכי, ולספר לגננת · sourced_fact · AAP: don't cancel plans based on separation anxiety; Nationwide: tell the teacher about the child's worries, most teachers are experts at handling separation anxiety.
+- שקופית 8 · כמה בקרים לזכור איך נפרדים · lumebook_wording · The child's imagined line in the turn; no recap and no new fact.
+- שקופית 9 · המותג מתחת לכפתור השמירה: ספר כאחד הכלים · sourced_fact · AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text.
+- שקופית 9 · השמירה, ומתחתיה המותג שהייצוא מצייר · product_fact · The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview.
 
 </details>
 
-### kid-6 · דקה אחת בגינה עם הדלי הכתום
+### kid-2 · 07:40, אחרי חנוכה, ואני שוכב על הרצפה ולא רוצה לגן
 
-- **על מי:** אגם (בת), לאמא
-- **זווית:** דקה אחת מרוכזת של מריבה על דלי בחול, שניות אחרי שניות, ואיך אמא שמתארת, נותנת תור ארוך ומחליפה את ההמתנה בפעילות עוזרת.
-- **למי:** אמהות לילדה בת 3 עד 5 שלא מוכנה לתת צעצוע בגינה ומתפרצת כשילד אחר תופס אותו.
+- **על מי:** (בן), לאמא
+- **זווית:** הילד, בן 4, מספר לאמא את היום הראשון בגן אחרי חנוכה לפי השעון: הקימה הקשה, מה מחכה לו בגן, טקס פרידה קבוע, האיסוף בזמן עם מילה טובה, וחזרה לשעת השינה.
+- **למי:** אמהות לילד גן בן 3 עד 6 ביום הראשון אחרי חופשת חנוכה.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** moment-time
+- **נושא:** חוזרים לגן אחרי החופש (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מתי ועל מה: 07:40, הבוקר הראשון אחרי חנוכה, והילד שוכב על הרצפה ולא רוצה לגן, ובפס הוא פונה לאמא. כל שקופית היא שעה ביום עם דבר אחד שעוזר לו.
+
+- **מבנה:** יום אחד · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**07:40, אחרי חנוכה**  
+**ואני שוכב על הרצפה**  
+**ולא רוצה לגן**  
+אמא, מה עוזר לי ביום הזה, שעה שעה  
+
+#### שקופית 2 · סיפור · 07:00, במיטה
+
+**בחנוכה ישנתי עד מאוחר**  
+קמנו מתי שרצינו.  
+היום השעון מצלצל, ואני עוד בחלום.  
+העיניים שלי לא רוצות להיפתח,  
+והבטן שלי כבר יודעת: היום **גן**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy buries his face in his pillow as his mother gently opens the curtain to the pale morning. An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 07:40, בדלת
+
+**אני לא מוכן לצאת לגן**  
+אני נשכב על הרצפה בכניסה.  
+*מה יעזור לי:*  
+שתזכירי לי מה מחכה לי בגן,  
+החברים, הקוביות, השיר של הבוקר.  
+שתהיה לי סיבה **לרוץ** לשם.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy lies flat on the hallway floor in his hoodie while his mother crouches beside him, smiling and pointing toward the door. An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 08:00, בשער
+
+**בשער, חיבוק ואת הולכת**  
+יש לנו טקס קבוע של פרידה:  
+חיבוק, כיף, ונשיקה על המצח.  
+▪ ״ביי. נתראה אחרי המנוחה.״  
+ואז את הולכת, בלי לחזור.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the kindergarten gate the boy and his mother do a high five, then she kisses his forehead. An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 08:05, בגן
+
+**מה שקורה אחרי שהלכת**  
+*מה את רואה:*  
+ילד עצוב בשער, עם הגב אלייך.  
+*מה קורה לי בפנים:*  
+אני כבר מחפש את החבר שלי מהקוביות,  
+והגננת מחזיקה לי את **היד**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Inside the kindergarten yard the boy holds the teacher's hand and looks toward a friend building with blocks. An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 13:30, באיסוף
+
+**באת בדיוק כשהבטחת**  
+אני רואה אותך ורץ אלייך.  
+באת אחרי המנוחה, כמו שאמרת.  
+*מה יעזור לי:*  
+שתגידי לי שאת גאה שנשארתי,  
+ומחר אני **סומך** עלייך קצת יותר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At pickup the boy runs through the gate into his mother's open arms. An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 19:30, במיטה
+
+**בערב חוזרים לשעת השינה**  
+מקלחת, סיפור, ולישון מוקדם,  
+כמו לפני החופש.  
+*מה יעזור לי:*  
+לחזור לשעת השינה הרגילה שלי,  
+כל ערב באותה שעה, גם **מחר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother reads a picture book to the boy in bed under a warm night lamp, the blanket tucked around him. An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**אמא, אני חוזר לאט לאט**  
+שבוע שלם הייתי בבית איתך,  
+אז לוקח לי כמה ימים לחזור לקצב של הגן.  
+ובכל בוקר זה נהיה לי קצת **יותר קל**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The next morning the boy walks to kindergarten with his mother, holding her hand and smiling. An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא חוזר לגן מחופש  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps peacefully in his blue bed, his red backpack ready by the door, soft night light in the room. An Israeli apartment and kindergarten on a winter weekday: a boy's bedroom with a blue bed, a hallway with shoes by the door, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** 07:40, אחרי חנוכה ואני שוכב על הרצפה ולא רוצה לגן ← בחנוכה ישנתי עד מאוחר ← אני לא מוכן לצאת לגן ← בשער, חיבוק ואת הולכת ← מה שקורה אחרי שהלכת ← באת בדיוק כשהבטחת ← בערב חוזרים לשעת השינה ← אמא, אני חוזר לאט לאט ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, בבוקר הראשון אחרי חנוכה אני נשכב בכניסה ולא זז.  
+תזכירי לי מה מחכה לי בגן: החברים, הקוביות והשיר של הבוקר.  
+בשער תני לי חיבוק קבוע, ״נתראה אחרי המנוחה״, ותלכי.  
+ובערב תחזירי אותי לשעת השינה של ימי הגן.  
+תשמרי את הפוסט לפעם הבאה שהוא חוזר לגן מחופש  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהוא חוזר לגן מחופש
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson): Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday.
+- [Back-to-School Tips for Families](https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx) · American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026): Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off.
+- [Your Child's Separation Anxiety and School](https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school) · Nationwide Children's Hospital: Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general.
+
+**טענות**
+
+- שקופית 3 · להזכיר מה מחכה בגן, החברים והקוביות · sourced_fact · AAP: point out the fun aspects and talk about seeing old friends so the child looks forward to the day (written for the first day of a school year).
+- שקופית 4 · טקס פרידה קבוע וקצר, ״נתראה אחרי המנוחה״, בלי לחזור · sourced_fact · AAP: quick and consistent goodbye rituals, the same ritual each day, return time in the child's terms (after nap time), don't return on a plea; Nationwide: quick goodbye rituals.
+- שקופית 5 · הגננת לידי · sourced_fact · Nationwide Children's: most teachers are experts at handling separation anxiety. The rest of the slide is this child's imagined inner voice.
+- שקופית 6 · לבוא בזמן ולהגיד שאת גאה · sourced_fact · AAP: keeping the promise of return builds trust; Nationwide: reward with praise every time they go to school and stay, keep your promises.
+- שקופית 7 · לחזור לשעת השינה הרגילה, כל ערב באותה שעה, עם מקלחת וסיפור · sourced_fact · AAP: adjust to earlier bedtimes ahead of time, a consistent bedtime every night, a calming routine with a bath and reading.
+- שקופית 8 · לוקח לי כמה ימים לחזור לקצב של הגן · lumebook_wording · The child's imagined line in the turn, no recap; Nationwide Children's: most of the time, school separation anxiety ends quickly (written about school separation in general).
+- שקופית 9 · המותג מתחת לכפתור השמירה: ספר כאחד הכלים · sourced_fact · AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text.
+- שקופית 9 · השמירה, ומתחתיה המותג שהייצוא מצייר · product_fact · The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview.
+
+</details>
+
+### kid-3 · אמא, אל תשאלי אם בא לי לגן אחרי החופש
+
+- **על מי:** (בת), לאמא
+- **זווית:** הילדה, בת 5, כותבת לאמא מכתב לפני הבוקר הראשון בגן אחרי חנוכה: לא לשאול אם בא לה, להגיד שקשה לה ושחוזרים, לספר לגננת, לדבר בערב על מה שמחכה, לחזור לשעת השינה, פרידה קצרה, ומילה טובה בצהריים.
+- **למי:** אמהות לילדת גן בת 4 עד 6 לפני החזרה לגן אחרי חופש.
 - **שלב מודעות:** מחפש פתרון
-- **פתיח:** story-unresolved
-- **מילת קוד:** לשתף
-- **למה זה עשוי להמיר:** דקה אחת שאפשר לראות בעיניים, שניות על הכותרות, ובסופה כלים קטנים שאמא יכולה לקחת מיד לגינה.
+- **פתיח:** child-dont
+- **נושא:** חוזרים לגן אחרי החופש (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדברת ועל מה: הילדה לאמא, על השאלה ״בא לך לגן?״ אחרי החופש, והפס מבטיח משפט להגיד במקום.
+
+- **מבנה:** מכתב · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**אמא, אל תשאלי**  
+**אם בא לי לגן**  
+**אחרי החופש**  
+כי אני אגיד לא. תגידי את זה במקום  
+
+#### שקופית 2 · סיפור
+
+**אמא שלי,**  
+שבוע שלם היינו ביחד בחנוכה.  
+ובבוקר הראשון את שואלת ״בא לך לגן?״  
+ואני כמובן עונה **לא**.  
+אז כתבתי לך מה עוזר לי לחזור,  
+בלי לשאול אותי.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits at a small table drawing with crayons on a big sheet of paper, her tongue sticking out in concentration. A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור
+
+תגידי לי בשקט, אבל ברור:  
+▪ ״קשה לך. היום חוזרים לגן.״  
+ותשאלי אותי מה מטריד אותי.  
+כשאת מקשיבה לי ואני יודעת מה קורה,  
+קל לי יותר **לצאת מהדלת**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother kneels in front of the girl by the front door, holding both her hands and speaking softly. A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור
+
+בערב שלפני, תספרי לי מה מחכה לי.  
+החברה שלי מהנדנדה, השיר של הבוקר,  
+הבובות בפינת הבית.  
+כשאני נזכרת במה שאני אוהבת שם,  
+הבוקר כבר פחות **מפחיד** אותי.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* On the sofa in the evening the mother and girl look at a kindergarten photo of the girl on a swing, both laughing. A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור
+
+ובערבים האחרונים של החופש,  
+תחזירי אותי לשעת השינה של הגן.  
+בחנוכה הלכתי לישון מאוחר,  
+אבל עכשיו אני צריכה מקלחת,  
+סיפור, ולישון **בזמן**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother reads a picture book to the girl in bed under a warm night lamp, the girl already sleepy. A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור
+
+ותספרי לגננת שקשה לי הבוקר.  
+הגננת שלי מכירה בקרים כאלה,  
+והיא תדע לעזור לי להיכנס.  
+אני לא צריכה להסביר לה **לבד**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the kindergarten gate the mother talks with the smiling teacher while the girl holds her hand. A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+בשער, פרידה אחת קצרה.  
+חיבוק, נשיקה, ״ביי״, ואת הולכת.  
+אם תחזרי להציץ בי מהחלון,  
+אני אצטרך להיפרד **שוב**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl waves goodbye at the gate as her mother walks away, the teacher's hand on her shoulder. A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור
+
+ובצהריים, כשאת באה לקחת אותי,  
+תגידי לי שאת גאה שנשארתי.  
+זה עוזר לי לחזור גם מחר.  
+
+**אוהבת, הבת שלך**  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At pickup the girl jumps into her mother's arms, both beaming. A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא חוזרת לגן מחופש  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother walk home together in the soft afternoon light, hand in hand, the girl skipping. A cosy Israeli living room in the evening and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers: a beige sofa, a small table with a cup of tea, warm lamp light. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, אל תשאלי אם בא לי לגן אחרי החופש ← אמא שלי, ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, אם תשאלי אם בא לי לגן אחרי החופש, ברור שאגיד לא.  
+אז אל תשאלי. תגידי לי שקשה לי, ושהיום חוזרים לגן.  
+תספרי לי בערב מה מחכה לי שם, ותחזירי אותי לשעת השינה.  
+בשער תני לי חיבוק אחד קצר, ובצהריים תגידי שאת גאה בי.  
+תשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהיא חוזרת לגן מחופש
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson): Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday.
+- [Back-to-School Tips for Families](https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx) · American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026): Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off.
+- [Your Child's Separation Anxiety and School](https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school) · Nationwide Children's Hospital: Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general.
+
+**טענות**
+
+- שקופית 3 · ״קשה לך. היום חוזרים לגן״, בשקט וברור, ולשאול מה מטריד · sourced_fact · Nationwide Children's: be supportive, yet firm, "I think you're feeling nervous, but you do have to go to school. Tell me what you're worried about." AAP: if your child seems nervous, ask them what they are worried about.
+- שקופית 4 · לספר בערב מה מחכה בגן · sourced_fact · AAP: point out the fun aspects and the friends so the child looks forward to the day.
+- שקופית 5 · לחזור לשעת השינה בערבים האחרונים של החופש, מקלחת וסיפור · sourced_fact · AAP: adjust to earlier bedtimes ahead of time, a consistent bedtime, a calming routine with a bath and reading.
+- שקופית 6 · לספר לגננת · sourced_fact · Nationwide Children's: tell the teacher about your child's worries; most teachers are experts at handling separation anxiety.
+- שקופית 7 · פרידה אחת קצרה, בלי לחזור להציץ · sourced_fact · AAP: keep the goodbye short and sweet; returning to visit extended the separation and started it over again.
+- שקופית 8 · מילה טובה בצהריים · sourced_fact · Nationwide Children's: reward your children with praise every time they go to school and stay at school.
+- שקופית 9 · המותג מתחת לכפתור השמירה: ספר כאחד הכלים · sourced_fact · AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text.
+- שקופית 9 · השמירה, ומתחתיה המותג שהייצוא מצייר · product_fact · The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview.
+
+</details>
+
+## גישה מקצועית מבוססת מקורות
+
+### expert-1 · אחרי שבוע בבית, מחר חוזרים לגן ושוב בכי בשער? 4 דברים קטנים לעשות כבר הערב
+
+- **על מי:** (בן), לאמא
+- **זווית:** הילד, בן 4, נכנס לגן לבד כבר חודשים, ואחרי שבוע בבית נצמד שוב. ארבעה דברים מבוססי מקורות: לדבר ערב לפני על מה שכיף ולשאול מה מדאיג, לחזור לשעת השינה, פרידה קצרה וקבועה, ולספר לגננת עם מילה טובה בצהריים. ומתי להתייעץ.
+- **למי:** אמהות לילד גן בן 3 עד 6 לקראת הבוקר הראשון אחרי חופשת חנוכה.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** numbered-small-things
+- **נושא:** חוזרים לגן אחרי החופש (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר: החזרה לגן אחרי שבוע בבית והחשש מבכי בשער, ומבטיחה 4 דברים קטנים שאפשר להתחיל כבר בערב. כל אחד בשקופית משלו, והאחרון אומר גם מתי להתייעץ.
+
+- **מבנה:** רשימה קצרה · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**אחרי שבוע בבית**  
+**מחר חוזרים לגן**  
+**ושוב בכי בשער?**  
+4 דברים קטנים לעשות כבר הערב  
+
+#### שקופית 2 · סיפור
+
+**הוא כבר נכנס לבד, עד החופש**  
+בן 4 נכנס לגן לבד כבר חודשים.  
+אחרי שבוע בבית, הוא שוב נצמד בשער.  
+זה מוכר, ולרוב זה עובר מהר.  
+יש 4 דברים קטנים שעוזרים,  
+והראשון מתחיל כבר **הערב**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy clings to his mother's coat at the kindergarten gate while the teacher waves at him from inside. An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 1: מדברים על הגן מראש
+
+**ערב לפני, מדברים על הגן**  
+ספרי לו מה מחכה לו בבוקר:  
+החברים, הגננת, הפינה שהוא אוהב.  
+ואם הוא נראה לחוץ,  
+תשאלי אותו מה **מדאיג** אותו.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the kitchen table in the evening the mother and boy talk over a cup of cocoa, the boy listing friends on his fingers. An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 2: חוזרים לשעת השינה
+
+**חוזרים לשעת השינה של הגן**  
+מקלחת.  
+סיפור.  
+חיבוק.  
+מכבים את האור.  
+באותה שעה בכל ערב,  
+כבר בערבים האחרונים של **החופש**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother tucks the boy into his green bed after a story, the night lamp glowing softly. An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 3: פרידה קצרה וקבועה
+
+**בשער, אותה פרידה כל בוקר**  
+חיבוק, כיף, נשיקה, והולכים.  
+בלי עוד חיבוק אחרון, ובלי לחזור לשער.  
+כשהפרידה מתארכת, גם הקושי מתארך.  
+▪ ״ביי. נתראה אחרי המנוחה.״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the gate the boy and his mother do a high five, then the mother turns to leave while the boy walks in. An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 4: מספרים לגננת
+
+**למה לספר לגננת?**  
+ספרי לה בשקט שהבוקר קשה לו.  
+רוב הגננות יודעות לעזור בפרידות כאלה.  
+ובצהריים, תגידי לו שאת גאה  
+שהוא נשאר בגן כל **הבוקר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother speaks quietly with the kindergarten teacher at the gate while the boy looks up at them. An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+**ואם זה לא עובר?**  
+לרוב הקושי בבוקר עובר מהר.  
+אבל אם הוא נמשך יותר מכמה ימים,  
+או שהוא נראה לך קשה במיוחד,  
+כדאי להתייעץ עם **רופא הילדים**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother sits on the sofa in the evening, calm and thoughtful, the boy playing with blocks on the rug nearby. An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**הוא לא שכח את הגן**  
+הוא רק צריך כמה בקרים  
+לחזור לקצב שהיה לו לפני החופש,  
+ואת יכולה להתחיל לעזור לו כבר **הערב**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy runs happily into the kindergarten yard toward his friends, his mother waving from the gate. An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא חוזר לגן מחופש  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At pickup the boy hugs his mother at the gate, both smiling in the warm afternoon light. An Israeli home and kindergarten in winter: a warm kitchen with a wooden table, a boy's bedroom with a green bed, and the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אחרי שבוע בבית מחר חוזרים לגן ושוב בכי בשער? ← הוא כבר נכנס לבד, עד החופש ← ערב לפני, מדברים על הגן ← חוזרים לשעת השינה של הגן ← בשער, אותה פרידה כל בוקר ← למה לספר לגננת? ← ואם זה לא עובר? ← הוא לא שכח את הגן ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+הוא נכנס לגן לבד כבר חודשים, ואחרי שבוע בבית הבכי בשער חזר.  
+ערב לפני, מדברים על מה שכיף בגן ושואלים מה מדאיג אותו.  
+חוזרים לשעת השינה כבר בערבים האחרונים של החופש.  
+בבוקר פרידה קצרה וקבועה, ובצהריים מילה טובה.  
+תשמרי את הפוסט לפעם הבאה שהוא חוזר לגן מחופש  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהוא חוזר לגן מחופש
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson): Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday.
+- [Back-to-School Tips for Families](https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx) · American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026): Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off.
+- [Your Child's Separation Anxiety and School](https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school) · Nationwide Children's Hospital: Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general.
+
+**טענות**
+
+- שקופית 2 · זה מוכר, ולרוב זה עובר מהר · sourced_fact · Nationwide Children's: separation anxiety is a normal part of development; most of the time, school separation anxiety ends quickly. Not specific to returning after a break.
+- שקופית 3 · לספר מה מחכה בגן, ולשאול מה מדאיג אותו · sourced_fact · AAP: point out the fun aspects of school starting; talk about how they will see old friends; if your child seems nervous, ask them what they are worried about.
+- שקופית 4 · שעת שינה קבועה עם מקלחת וסיפור, כבר לפני שחוזרים · sourced_fact · AAP: adjust to earlier bedtimes ahead of time, a consistent bedtime every night, a calming routine with a bath and reading.
+- שקופית 5 · אותה פרידה קצרה כל בוקר, כשהפרידה מתארכת גם הקושי מתארך, ״נתראה אחרי המנוחה״ · sourced_fact · AAP: create quick goodbye rituals; if you linger, the transition time does too, so will the anxiety; the same drop-off with the same ritual at the same time each day; "I'll be back after nap time".
+- שקופית 6 · לספר לגננת ולהגיד בצהריים שאת גאה · sourced_fact · Nationwide Children's: tell the teacher about your child's worries, most teachers are experts at handling separation anxiety; reward with praise every time they go to school and stay.
+- שקופית 7 · אם זה נמשך יותר מכמה ימים או נראה קשה במיוחד, להתייעץ עם רופא הילדים · sourced_fact · Nationwide Children's: most of the time it ends quickly; contact your child's healthcare provider if the behavior lasts for more than a few days or the symptoms seem severe.
+- שקופית 8 · הוא לא שכח את הגן, הוא צריך כמה בקרים · lumebook_wording · The turn in one line, back to mom; no recap. Nationwide Children's: most of the time, school separation anxiety ends quickly.
+- שקופית 9 · המותג מתחת לכפתור השמירה: ספר כאחד הכלים · sourced_fact · AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text.
+- שקופית 9 · השמירה, ומתחתיה המותג שהייצוא מצייר · product_fact · The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview.
+
+</details>
+
+### expert-2 · תפסיקי לחזור לחיבוק אחרון בשער של הגן, הוא נפרד פעמיים
+
+- **על מי:** (בן), לאמא
+- **זווית:** הילד, בן 3 וחצי, בוכה בשער בבוקר הראשון אחרי חנוכה, ואמא חוזרת לחיבוק אחרון. דקה אחת לאט: מה קורה כשחוזרים, למה הפרידה השנייה קשה יותר, ומה עובד במקום: טקס קצר וקבוע, משפט אחד, ולבוא כשהבטחת.
+- **למי:** אמהות לילד גן בן 3 עד 5 שבוכה בשער אחרי חופש.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** stop-one-thing
+- **נושא:** חוזרים לגן אחרי החופש (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר ומה הבעיה: לחזור לעוד חיבוק בשער של הגן, ושבשבילו זו פרידה שנייה. הדקה עצמה מפורקת לשניות, עם מה שעובד במקום, בלי אשמה.
 
 - **מבנה:** דקה אחת · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**גינה רגילה, ואני**  
-**לא נותנת את הדלי.**  
-**מה שעזר היה קטן**  
-מה יעזור לי לתת, בדקה אחת  
+**תפסיקי לחזור**  
+**לחיבוק אחרון**  
+**הוא נפרד פעמיים**  
+ומה עובד במקום בשער של הגן  
 
 #### שקופית 2 · סיפור · הדקה מתחילה
 
-**הדלי הכתום שלי**  
-אני בונה טירה בחול  
-עם הדלי הכתום, שרק אני אוהבת.  
-ילד חדש מגיע וממש מסתכל עליו.  
-הלב שלי אומר: **שלי**.  
+**כולנו עושות את זה בשער**  
+נפרדות, יוצאות,  
+ושומעות בכי מאחורה.  
+אז חוזרות לעוד חיבוק אחד.  
+ככה נראית הדקה הזאת **אצלו**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl builds a sandcastle with an orange bucket, hugging the bucket handle, while a boy stops nearby and looks at the bucket curiously. A sunny Israeli playground sandpit in the afternoon, soft natural light, a plain cream wall of the building far behind. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother stops on the path outside the gate and looks back over her shoulder toward the crying boy, her hand on the latch. An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור · עשר שניות
 
-**הוא מושיט יד**  
-הוא תופס את הדלי,  
-ואני תופסת מהצד השני.  
-שנינו מושכים, והקולות יוצאים.  
-אני צועקת הכי חזק **שיש לי**.  
+**הוא בוכה ליד הגננת**  
+את כבר מחוץ לשער, בדרך לאוטו.  
+הוא בוכה, אבל הגננת יושבת לידו  
+ומראה לו מגדל של קוביות.  
+והבכי מתחיל להיות **שקט** יותר.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and the boy both hold the orange bucket and pull in opposite directions, the girl with her mouth open in a loud shout. A sunny Israeli playground sandpit in the afternoon, soft natural light, a plain cream wall of the building far behind. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* Inside the yard the teacher kneels beside the boy and shows him a tower of building blocks; his tears slow down. An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור · עשרים שניות
 
-**את באה אליי**  
-את קרובה, והקול שלך שקט.  
-▪ ״שניכם רוצים את הדלי.״  
-את לא צועקת ולא לוקחת.  
-אני נושמת קצת **לאט**.  
+**את חוזרת לחיבוק אחרון**  
+*מה הוא רואה:*  
+אמא חזרה. אולי היא נשארת?  
+*מה קורה לו:*  
+הפרידה מתחילה אצלו מחדש,  
+והבכי **חוזר**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother crouches close beside the two children in the sandpit, one hand on each of the buckets' edge without pulling, speaking quietly. A sunny Israeli playground sandpit in the afternoon, soft natural light, a plain cream wall of the building far behind. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother comes back through the gate and hugs the boy, who clings to her coat and cries harder. An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור · שלושים שניות
+#### שקופית 5 · סיפור · ארבעים שניות
 
-**את אומרת מה קרה**  
-את מתארת מה קרה  
-בלי להגיד מי אשם.  
-▪ ״אגם, תפסת אותו קודם. זה קשה.״  
-ואני מרגישה שמבינים **אותי**.  
+**הפרידה השנייה ארוכה יותר**  
+עכשיו צריך להיפרד שוב.  
+לפי האקדמיה האמריקאית לרפואת ילדים,  
+כשהפרידה מתארכת, גם הקושי מתארך.  
+לכן כדאי ללכת **כשאמרת** שאת הולכת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother kneels at the girl's eye level with a kind face and an open hand while the girl looks at her with wet eyes, the boy waiting calmly a step away. A sunny Israeli playground sandpit in the afternoon, soft natural light, a plain cream wall of the building far behind. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother gently unwraps the boy's arms from her coat while the teacher reaches out a hand to him. An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור · ארבעים שניות
+#### שקופית 6 · סיפור · דקה שלמה
 
-**אני מקבלת תור ארוך**  
-את אומרת לי: ״קחי את הזמן עם הדלי.״  
-ולילד: ״בינתיים, תבנה פה מגדל.״  
-הוא מחכה עם משהו אחר ביד.  
-ואני נושמת **עמוק**.  
+**מה עובד יותר טוב בשער**  
+*מה יעזור לו:*  
+טקס קצר וקבוע, אותו דבר בכל בוקר.  
+חיבוק, נשיקה, ומשפט אחד:  
+▪ ״אני באה אחרי המנוחה.״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl fills the orange bucket with sand with a calmer face while the boy builds a small tower with a yellow shovel next to her, the mother watching. A sunny Israeli playground sandpit in the afternoon, soft natural light, a plain cream wall of the building far behind. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* Another morning at the gate: the mother gives the boy one hug and a kiss, then he takes the teacher's hand calmly. An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
-#### שקופית 7 · סיפור · חמישים שניות
+#### שקופית 7 · סיפור · בצהריים
 
-**ואז אני נותנת לו**  
-אחרי שהחול בשעון נגמר,  
-אני מושיטה לו את הדלי.  
-זה קשה, והלב שלי עדיין **דופק**.  
-את אומרת: ״קשה לחכות. עשית את זה.״  
+**את באה בדיוק כשהבטחת**  
+*מה יעזור לו מחר:*  
+שתבואי כמו שאמרת, אחרי המנוחה,  
+ושתגידי לו שאת גאה שנשאר.  
+ככה הוא לומד **לסמוך** עלייך.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl holds out the orange bucket to the boy with a small brave smile while a sand timer stands on the sandpit edge and the mother smiles proudly. A sunny Israeli playground sandpit in the afternoon, soft natural light, a plain cream wall of the building far behind. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* At pickup the boy runs to his mother at the gate and she lifts him up with a proud smile. An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · סיפור · בערב
+#### שקופית 8 · פנייה להורים
 
-**בערב נתרגל יחד**  
-בערב, כשאני רגועה,  
-*מה יעזור לי:*  
-שתתרגלי איתי לבקש תור.  
-▪ ״אפשר תור קצר, בבקשה?״  
-וגם להחביא את הדלי הכתום  
-כשיש חברים, ו**אז** אחלוק.  
+**פרידה קצרה**  
+**היא לא פרידה קרה**  
+חיבוק אמיתי, ואז הולכים בלי לחזור.  
+ואם הבכי בבקרים נמשך יותר מכמה ימים,  
+כדאי להתייעץ עם **רופא הילדים**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* At home in the evening the girl and her mother sit on the rug practising with a toy bucket, the girl holding out an open hand politely. A cosy Israeli living room in the evening, warm lamp light and a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother and boy walk home hand in hand in the afternoon, the boy jumping in a small puddle in his green boots. An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם שיתוף בצעצועים**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "לשתף"  
-ואשלח לך קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא חוזר לגן מחופש  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sleeps peacefully at home with the orange bucket on the floor by the bed, her mother sitting on the bed edge smiling softly. A cosy Israeli child bedroom in the evening with a plain warm cream wall and a small night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy naps peacefully on a soft mat at kindergarten, hugging a small plush toy, warm light through the window. An Israeli kindergarten on a winter morning: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and a sunny yard inside with a sandbox and a low table of building blocks. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** גינה רגילה, ואני לא נותנת את הדלי. מה שעזר היה קטן ← הדלי הכתום שלי ← הוא מושיט יד ← את באה אליי ← את אומרת מה קרה ← אני מקבלת תור ארוך ← ואז אני נותנת לו ← בערב נתרגל יחד ← אפשר גם לעזור להם עם שיתוף בצעצועים בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** תפסיקי לחזור לחיבוק אחרון הוא נפרד פעמיים ← כולנו עושות את זה בשער ← הוא בוכה ליד הגננת ← את חוזרת לחיבוק אחרון ← הפרידה השנייה ארוכה יותר ← מה עובד יותר טוב בשער ← את באה בדיוק כשהבטחת ← פרידה קצרה היא לא פרידה קרה ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, גינה רגילה ואני לא נותנת את הדלי, ומה שעזר היה קטן.  
-תבואי קרוב ותגידי בשקט מה קרה, בלי להגיד מי אשם.  
-תני לי תור ארוך ותציעי לו משהו אחר לעשות.  
-ובערב תתרגלי איתי לבקש תור במילים.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם שיתוף בצעצועים בעזרת ספר מותאם אישית.  
-תכתבי "לשתף" ואשלח לך קישור להכנת הספר  
+כולנו חוזרות לעוד חיבוק בשער, ואצלו הפרידה מתחילה מחדש.  
+פרידה קצרה וקבועה: חיבוק, משפט אחד, ויוצאים.  
+תגידי לו מתי את באה במילים שלו: אחרי המנוחה.  
+ובצהריים תבואי בזמן, ותגידי לו שאת גאה בו.  
+תשמרי את הפוסט לפעם הבאה שהוא חוזר לגן מחופש  
 
-**CTA:** אפשר גם לעזור להם עם שיתוף בצעצועים בעזרת ספר מותאם אישית.
-תכתבי "לשתף" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהוא חוזר לגן מחופש
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Helping Young Children With Sharing](https://www.zerotothree.org/resource/helping-young-children-with-sharing/) · ZERO TO THREE, 11 Aug 2017: Not sharing is normal for toddlers and preschoolers; a long turn, a different activity for the waiting child, a timer as the rule-keeper and naming that waiting is hard.
-- [Helping Kids Learn to Take Turns and Practice Waiting](https://www.pbs.org/parents/thrive/helping-kids-learn-to-take-turns-and-practice-waiting) · PBS KIDS for Parents (Samantha Gratton), 4 Aug 2023: Practising in advance how to ask for a turn with words, including asking for a shorter turn; a children's story (Daniel Tiger's Neighborhood) used to model taking turns. A US public media parenting article.
-- [Getting Preschoolers to Share…How Do You Do It?](https://pathways.org/getting-preschoolers-share) · Pathways.org (pediatric therapists' nonprofit, last updated 18 Jul 2025): A favorite toy can be put away before a playdate; a visual timer shows when it is time to hand over a toy.
+- [How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson): Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday.
+- [Back-to-School Tips for Families](https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx) · American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026): Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off.
+- [Your Child's Separation Anxiety and School](https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school) · Nationwide Children's Hospital: Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general.
 
 **טענות**
 
-- שקופית 1 · מה שעזר בדקה בגינה היה קטן · lumebook_wording · The imagined voice of this one child; the facts behind it are claimed on slides 4 to 8.
-- שקופית 4 · להתקרב, לדבר בשקט ולתאר מה קרה · sourced_fact · ZERO TO THREE: move in close and stop the aggression, speak in a low voice and describe what happened, naming what each child did.
-- שקופית 5 · להכיר ברגש של הילדה בלי להאשים · sourced_fact · ZERO TO THREE: acknowledge how both children feel.
-- שקופית 6 · תור ארוך ופעילות אחרת לילד שמחכה · sourced_fact · ZERO TO THREE: it is okay to let children have a long turn; help the other child wait by offering a different activity.
-- שקופית 7 · שעון חול ומילה על ההמתנה · sourced_fact · ZERO TO THREE: a timer is a helpful rule-keeper; it's OK to be upset when you have to wait. Waiting is hard.
-- שקופית 8 · לתרגל מראש לבקש תור במילים, ולהחביא את האהוב · sourced_fact · PBS KIDS: practice beforehand, showing your child how to use their words when asking for a turn. Pathways.org: put the absolute favorite toy away before the play date.
-- שקופית 9 · סיפור יכול להדגים תורות והמתנה · sourced_fact · PBS KIDS: a children's story (Daniel Tiger's Neighborhood) is used to show characters taking turns and waiting. The page is about a TV story; the personalised book is offered as one more tool. No promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד מככב · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 1 · חיבוק אחרון אחרי שיצאת, והוא נפרד פעמיים, ויש פרידה שעובדת · sourced_fact · AAP: returning to class to "visit" my son after a terrible transition: I not only extended the separation anxiety, we started all over again; if you linger, the transition time does too; create quick goodbye rituals.
+- שקופית 2 · כולנו חוזרות לעוד חיבוק אחד · sourced_fact · AAP: a pediatrician describes returning to visit her son after a hard drop off and how it started the separation over again.
+- שקופית 3 · הגננת לידו · sourced_fact · Nationwide Children's: most teachers are experts at handling separation anxiety. The quieting down is this child's imagined minute.
+- שקופית 4 · כשחוזרים, הפרידה מתחילה אצלו מחדש · sourced_fact · AAP: returning to visit, "I not only extended the separation anxiety, we started all over again in the process"; don't return to the room based on a child's plea.
+- שקופית 5 · כשהפרידה מתארכת גם הקושי מתארך, ולכן ללכת כשאמרת · sourced_fact · AAP: if you linger, the transition time does too. So will the anxiety. Be consistent; don't return to the room based on a child's plea.
+- שקופית 6 · טקס קצר וקבוע, ״אני באה אחרי המנוחה״ · sourced_fact · AAP: quick goodbye rituals, the same ritual each day, return time in the child's terms (after nap time); Nationwide: quick goodbye rituals, tell when you return in a way the child understands.
+- שקופית 7 · לבוא כשהבטחת ולהגיד שאת גאה, ככה הוא לומד לסמוך עלייך · sourced_fact · AAP: keep your promise; you'll build trust and independence when you stick to your promise of return. Nationwide Children's: keep your promises; reward your children with praise every time they go to school and stay.
+- שקופית 8 · אם זה נמשך יותר מכמה ימים, להתייעץ · sourced_fact · Nationwide Children's: contact your child's healthcare provider if the behavior lasts for more than a few days or seems severe.
+- שקופית 9 · המותג מתחת לכפתור השמירה: ספר כאחד הכלים · sourced_fact · AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text.
+- שקופית 9 · השמירה, ומתחתיה המותג שהייצוא מצייר · product_fact · The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview.
+
+</details>
+
+### expert-3 · לאמא של ילדה שבוכה בשער הגן כבר בוקר שלישי אחרי החופש
+
+- **על מי:** (בת), לאמא
+- **זווית:** הילדה, בת 4, בוכה בשער שלושה בקרים אחרי חנוכה. פעם: נצמדת ומתחננת, ואמא תוהה אם היא לא מוכנה. ואז: משפט אחד, תומך וברור. ומאז: פרידה קצרה וקבועה, זמן חזרה במילים שלה, הגננת ומילה טובה בצהריים. מה מחזיר את הבכי, ומתי כדאי להתייעץ.
+- **למי:** אמהות לילדת גן בת 3 עד 5 שבוכה בשער כמה בקרים אחרי חופש.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** parent-identity
+- **נושא:** חוזרים לגן אחרי החופש (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה פונה בדיוק לאמא שנמצאת בבוקר השלישי של בכי בשער הגן אחרי החופש, ואומרת מה מקבלים: מה עוזר, ומתי כדאי לבדוק. כל צעד נשען על AAP ועל Nationwide Children's Hospital.
+
+- **מבנה:** פעם ועכשיו · 10 שקופיות
+
+#### שקופית 1 · שער
+
+**לאמא של ילדה**  
+**שבוכה בשער הגן**  
+**כבר בוקר שלישי**  
+אחרי החופש. מה עוזר, ומתי לבדוק  
+
+#### שקופית 2 · סיפור · פעם
+
+**שלושה בקרים של בכי בשער**  
+בת 4 חזרה לגן אחרי חנוכה.  
+בכל בוקר היא נצמדת ומתחננת  
+בדיוק כשמגיעים לשער.  
+לפי בית חולים לילדים בארצות הברית,  
+זה **נפוץ** ממש לפני הפרידה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the kindergarten gate the girl clings to her mother's coat with both hands, tears on her cheeks, the teacher waiting kindly inside. An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · פעם
+
+**״אולי היא לא מוכנה לגן?״**  
+זאת המחשבה שעולה בבוקר השלישי.  
+אבל קושי בפרידה הוא חלק רגיל  
+מההתפתחות של ילדים,  
+ולרוב הוא עובר **מהר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother walks away from the gate along the path, looking back thoughtfully over her shoulder, her hand on her scarf. An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · ואז
+
+**משפט אחד, תומך וברור**  
+תגידי לה בשקט, בלי להתווכח:  
+▪ ״את לחוצה, ובכל זאת הולכים לגן.״  
+ואחר כך תשאלי אותה  
+מה הכי מדאיג אותה **בבוקר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At home before leaving, the mother crouches to the girl's eye level by the front door and speaks softly, the girl listening with her backpack on. An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · ומאז
+
+**פרידה קצרה וקבועה**  
+חיבוק אחד.  
+נשיקה על המצח.  
+״ביי, נתראה.״  
+אותו טקס, באותה שעה.  
+והולכים, בלי **להתעכב**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the gate the mother gives the girl one warm hug and a kiss on the forehead, the teacher holding out a hand to the girl. An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ומאז
+
+**מתי את באה, במילים שלה**  
+״אחרי הצהריים״ לא אומר לה הרבה.  
+תגידי לה זמן שהיא מבינה:  
+▪ ״אחרי המנוחה, לפני הפרי, אני פה.״  
+ותגיעי **בדיוק** כשאמרת.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* After nap time the mother arrives at the gate as promised and the girl runs to her with open arms across the sandy yard. An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · ומאז
+
+**מספרים לגננת**  
+**ובצהריים מפרגנים**  
+ספרי לגננת בשקט שהבקרים קשים לה.  
+רוב הגננות מכירות היטב בקרים כאלה.  
+ובצהריים, תגידי לה:  
+״נשארת בגן כל הבוקר, אני גאה בך.״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Inside the kindergarten the teacher sits with the girl at a low table of crayons, the girl smiling as she draws. An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · מה מחזיר את הבכי
+
+**עוד הצצה אחת מהחלון**  
+כשחוזרים לעוד חיבוק או הצצה,  
+הפרידה מתחילה אצלה מההתחלה.  
+*ועוד דבר:*  
+לא לוותר על הגן בגלל **הבכי**,  
+גם בבוקר קשה במיוחד.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Outside the kindergarten fence the mother pauses and turns toward the window, then keeps walking down the path. An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · פנייה להורים
+
+**מתי כדאי להתייעץ**  
+אם הבכי בבקרים נמשך יותר מכמה ימים,  
+או שהוא נראה לך קשה במיוחד,  
+כדאי לדבר על זה עם **רופא הילדים**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* A calm morning a few days later: the girl waves goodbye at the gate with a small smile, her mother waving back. An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא חוזרת לגן מחופש  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits happily in the kindergarten reading corner with a picture book, warm light through the window. An Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers, and inside a sunny room with a low table of crayons and a reading corner. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** לאמא של ילדה שבוכה בשער הגן כבר בוקר שלישי ← שלושה בקרים של בכי בשער ← ״אולי היא לא מוכנה לגן?״ ← משפט אחד, תומך וברור ← פרידה קצרה וקבועה ← מתי את באה, במילים שלה ← מספרים לגננת ובצהריים מפרגנים ← עוד הצצה אחת מהחלון ← מתי כדאי להתייעץ ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+מאז החופש היא בוכה בשער כל בוקר, ואת תוהה אם זה יעבור.  
+תגידי לה שהיא לחוצה, ובכל זאת הולכים, ותשאלי מה מדאיג אותה.  
+פרידה קצרה וקבועה, ותגידי לה מתי את באה במילים שהיא מבינה.  
+ואם זה נמשך יותר מכמה ימים, כדאי להתייעץ עם רופא הילדים.  
+תשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהיא חוזרת לגן מחופש
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [How to Ease Your Child's Separation Anxiety (Soothing Your Child's Separation Anxiety)](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 5/11/2026; source: Mama Doc Medicine, Wendy Sue Swanson): Quick, short and consistent goodbye rituals, lingering makes the transition and the distress longer, not returning on a plea and not cancelling plans, keeping the promise of return builds trust, returning to visit started the separation all over again, telling the time of return in the child's terms (after nap time). Written about drop off at child care and preschool in general, not about the first day after a holiday.
+- [Back-to-School Tips for Families](https://www.healthychildren.org/English/ages-stages/gradeschool/school/Pages/Back-to-School-Tips.aspx) · American Academy of Pediatrics Council on School Health, HealthyChildren.org (last updated 8/26/2026): Asking what worries the child, pointing out the fun parts and the friends, moving back to earlier bedtimes ahead of time, a consistent bedtime and a calming routine with a bath, reading, tucking in. Written for the start of a school year; used here for the return after a week off.
+- [Your Child's Separation Anxiety and School](https://www.nationwidechildrens.org/family-resources-education/family-resources-library/your-childs-separation-anxiety-and-school) · Nationwide Children's Hospital: Separation worries are a normal part of development and clinging just before separation is common, supportive yet firm wording that names the feeling and asks what worries the child, telling the teacher, praise every time the child stays, quick goodbye rituals, telling when you return in words the child understands, keeping promises, it usually ends quickly, and when to contact the healthcare provider. Written about school separation in general.
+
+**טענות**
+
+- שקופית 2 · היצמדות ותחינה נפוצות ממש לפני הפרידה · sourced_fact · Nationwide Children's Hospital: clingy behavior, pleading, and tantrums are common just before the separation. Written about school separation in general, not about the return after a holiday.
+- שקופית 3 · קושי בפרידה הוא חלק רגיל מההתפתחות, ולרוב עובר מהר · sourced_fact · Nationwide Children's Hospital: separation anxiety is a normal part of development; most of the time, school separation anxiety ends quickly.
+- שקופית 4 · ״את לחוצה, ובכל זאת הולכים לגן״, ולשאול מה מדאיג · sourced_fact · Nationwide Children's Hospital: be supportive, yet firm: "I think you're feeling nervous, but you do have to go to school. Tell me what you're worried about." AAP: ask them what they are worried about.
+- שקופית 5 · טקס פרידה קצר וקבוע, באותה שעה, בלי להתעכב · sourced_fact · AAP: create quick goodbye rituals, keep the goodbye short and sweet, if you linger the transition time does too; the same drop-off with the same ritual at the same time each day.
+- שקופית 6 · להגיד מתי באים במילים שהיא מבינה, ולבוא כשאמרת · sourced_fact · AAP: be specific, child style, "I'll be back after nap time and before afternoon snack"; keep your promise. NCH: tell when you will return in a way they understand, and keep your promises.
+- שקופית 7 · לספר לגננת, ובצהריים ״נשארת בגן כל הבוקר, אני גאה בך״ · sourced_fact · Nationwide Children's Hospital: tell the teacher about your child's worries; most teachers are experts at handling separation anxiety; reward your children with praise every time they go to school and stay at school without much difficulty.
+- שקופית 8 · לחזור לעוד חיבוק או הצצה מתחיל את הפרידה מחדש, ולא לוותר על הגן בגלל הבכי · sourced_fact · AAP: returning to visit, "I not only extended the separation anxiety, we started all over again"; don't return to the room based on a child's plea, and certainly don't cancel plans based on separation anxiety.
+- שקופית 9 · אם זה נמשך יותר מכמה ימים או נראה קשה במיוחד, לדבר עם רופא הילדים · sourced_fact · Nationwide Children's Hospital: contact your child's healthcare provider if the behavior lasts for more than a few days or the symptoms seem severe.
+- שקופית 10 · המותג מתחת לכפתור השמירה: ספר כאחד הכלים · sourced_fact · AAP: a calming pre-bedtime routine may involve reading with them. Supports reading together as part of the routine; the save slide only carries the brand (drawn at export), no story offer in the text.
+- שקופית 10 · השמירה, ומתחתיה המותג שהייצוא מצייר · product_fact · The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview.
 
 </details>
 
 ## עובדות מוצר שנבדקו
 
-- Creating the book is free until the preview; parents pay only after they see it and love it · [3. רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-10-31
-- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-10-31
-- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-10-31
-- Catalogue book 15 (ages 3 to 8): the birthday as a magical day, the child is king or queen for a day (internal only, never named on slides) · [הספר מציג את יום ההולדת כחוויה קסומה שבה הילד הופך למלך/מלכה ליום אחד](https://lumebook.com/IL/he/books/15) · 2026-10-31
-- Catalogue book 13 (ages 4 to 8): real heroism through empathy, generosity and everyday kindness (internal only, never named on slides) · [הספר מלמד את הילדים שגבורה אמיתית מגיעה מתוך אמפתיה, נדיבות וטוב לב](https://lumebook.com/IL/he/books/13) · 2026-10-31
+- Parents see a free preview before paying · [רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-12-01
+- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-12-01
 
 </div>

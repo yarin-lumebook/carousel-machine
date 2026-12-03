@@ -1,0 +1,1644 @@
+{
+ "schema_version": 3,
+ "date": "2026-12-17",
+ "generated_at": "2026-12-01T17:15:00+02:00",
+ "format": "one_topic_mix",
+ "copy_style": "story",
+ "cta_style": "save_for_later",
+ "voice_style": "to_parents",
+ "topic": {
+  "id": "new-babysitter",
+  "title_he": "ערב ראשון עם בייביסיטר",
+  "reason": "חודש דצמבר מוקדש לדבר חדש בחיים של הילד, יום חמישי 17 / 12 / 2026 בתוכנית. ערב ראשון עם בייביסיטר הוא רגע מוכר להורים לילדים קטנים, ויש עליו הנחיות ברורות מבית החולים נמורס (KidsHealth) ומהאקדמיה האמריקאית לרפואת ילדים (HealthyChildren), קראתי היום. אין צורך בחיבור לאירוע RTM ביום הזה."
+ },
+ "voice": {
+  "status": "calibrated",
+  "approved_samples": 44,
+  "note": "מכויל על העריכות של ירין בעמוד הסקירה: שורות קצרות ומדוברות, משפט להגיד במירכאות עם השם של הילד, ופעולה אחת ברורה בכל שקופית."
+ },
+ "product_facts": [
+  {
+   "id": "site-preview",
+   "fact": "Parents see a free preview before paying",
+   "quote": "רואים תצוגה מקדימה בחינם.",
+   "url": "https://lumebook.com/IL/he",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "site-star",
+   "fact": "The child's name appears in the text and the child stars in every illustration",
+   "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+   "url": "https://lumebook.com/IL/he",
+   "checked_at": "2026-12-01"
+  },
+  {
+   "id": "site-photo",
+   "fact": "Parents upload a photo of the child and add the name",
+   "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+   "url": "https://lumebook.com/IL/he",
+   "checked_at": "2026-12-01"
+  }
+ ],
+ "hook_slate": {
+  "kid": [
+   {
+    "id": "k1",
+    "formula": "child-letter",
+    "family": "child_pov",
+    "hook": "אמא\nרציתי להגיד לך\nמה עוזר לי בערב\nכשבאה בייביסיטר בפעם הראשונה",
+    "slide2": "אמא שלי,\nהערב את יוצאת, ואני נשארת\nעם בייביסיטר חדשה. **בפעם הראשונה**.\nאני לא בוכה כי אני לא אוהבת אותה.\nאני פשוט עוד לא מכירה אותה.",
+    "slide2_move": "scene_restart",
+    "mechanism": "perspective_shift",
+    "awareness_stage": "problem_aware",
+    "gap": "What does a four year old want her mother to know before her first babysitter evening?",
+    "payoff_slide": 3,
+    "answer": "Slides 3 to 7 give one thing per slide: meet her first, a short practice, leave after dinner, a real goodbye, be there in the morning.",
+    "factual_claim": true,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 1
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "kid-1",
+    "note": "Letter formula also used on 15 Dec; different moment."
+   },
+   {
+    "id": "k2",
+    "formula": "child-dont",
+    "family": "child_pov",
+    "hook": "אמא ואבא\nאל תצאו בשקט\nתגידו לי ביי\nומה עוד עוזר לי עם הבייביסיטר",
+    "slide2": "אתם מחכים שאשחק ואז יוצאים\nככה אני לא אבכה, נכון?\nאבל אני מרים את הראש, ואתם לא פה.\nאני יודע מה אתם חושבים,\nאז הנה **התשובות שלי**.",
+    "slide2_move": "other_side",
+    "mechanism": "honest_curiosity",
+    "awareness_stage": "solution_aware",
+    "gap": "Why say goodbye instead of slipping out, and what else helps?",
+    "payoff_slide": 3,
+    "answer": "Slide 3 answers why a goodbye beats a quiet exit; slides 4 to 7 add the rest.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "kid-2"
+   },
+   {
+    "id": "k3",
+    "formula": "moment-time",
+    "family": "moment",
+    "hook": "20:00, הדלת נסגרת\nואני עם הבייביסיטר\nומה עוזר לי\nפעם בכיתי בדלת. היום פחות",
+    "slide2": "ערב אחד, פתאום מישהי אחרת\nיצאת כשהייתי באמבטיה.\nיצאתי עטופה במגבת, ואת כבר לא היית.\nרק מישהי שלא הכרתי,\nואני עמדתי **ליד הדלת**.",
+    "slide2_move": "zoom_in",
+    "mechanism": "recognition",
+    "awareness_stage": "problem_aware",
+    "gap": "What changed between crying at the door and playing with the babysitter?",
+    "payoff_slide": 4,
+    "answer": "Slide 4 names the change (meeting her first), slides 5 to 7 what helps since.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 1
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "kid-3"
+   },
+   {
+    "id": "k4",
+    "formula": "child-question",
+    "family": "child_quote",
+    "hook": "״מתי את חוזרת?״\nאני שואלת את זה\nכל חמש דקות",
+    "slide2": "הבייביסיטר נחמדה, באמת\nאבל כל פעם שהדלת זזה\nאני רצה לבדוק אם זו את",
+    "slide2_move": "zoom_in",
+    "mechanism": "honest_curiosity",
+    "awareness_stage": "problem_aware",
+    "gap": "What answer helps a child who keeps asking when mom is coming back?",
+    "payoff_slide": 3,
+    "answer": "Slide 3 would give the morning sentence.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 1,
+     "usefulness": 1,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "",
+    "note": "Not used: the cover does not say what the viewer gets."
+   }
+  ],
+  "expert": [
+   {
+    "id": "e1",
+    "formula": "sentence-we-all-say",
+    "family": "sentences_we_say",
+    "hook": "״אני תכף חוזרת״\nכולנו אומרים בדלת\nויש משפט טוב יותר\nדקה אחת בדלת, שנייה אחרי שנייה",
+    "slide2": "הבייביסיטר בפנים, התיק ביד\nנדב מבין שאתם יוצאים, ונצמד לרגל.\nובדלת יוצא לנו מעצמו:\n״אני תכף חוזרת״.\nאבל בשביל נדב, ״תכף״ זה לא **זמן** ברור.",
+    "slide2_move": "contrast",
+    "mechanism": "reframe",
+    "awareness_stage": "solution_aware",
+    "gap": "Which sentence works better at the door than I'll be right back?",
+    "payoff_slide": 4,
+    "answer": "Slide 4 gives the sentence on a card, with the AAP source.",
+    "factual_claim": true,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "expert-1"
+   },
+   {
+    "id": "e2",
+    "formula": "numbered-small-things",
+    "family": "gentle_outcome",
+    "hook": "5 דברים קטנים\nלערב הראשון\nעם בייביסיטר\nמה עושים יום לפני, ומה בדלת",
+    "slide2": "ערב ראשון עם מישהי חדשה\nלפי בית החולים לילדים נמורס בארה״ב,\nבייביסיטר חדשה יכולה להביא\nבכי, היצמדות ו״אל תלכי״.\nזה חלק רגיל מההתפתחות.\nוהנה 5 דברים קטנים שעוזרים.",
+    "slide2_move": "promise",
+    "mechanism": "practical_utility",
+    "awareness_stage": "solution_aware",
+    "gap": "Which five small things help the first babysitter evening?",
+    "payoff_slide": 3,
+    "answer": "Slides 3 to 7 give the five things, one per slide, each with a source.",
+    "factual_claim": true,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 1,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 1
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "expert-2",
+    "note": "numbered-small-things also used on 15 Dec; new moment."
+   },
+   {
+    "id": "e3",
+    "formula": "practical-question",
+    "family": "practical_question",
+    "hook": "איך יוצאים מהבית\nבלי בכי בדלת?",
+    "slide2": "ביי קצר, משפט על הבוקר\nולא חוזרים מהדלת לעוד חיבוק",
+    "slide2_move": "first_answer",
+    "mechanism": "honest_curiosity",
+    "awareness_stage": "solution_aware",
+    "gap": "How do you leave without a scene at the door?",
+    "payoff_slide": 2,
+    "answer": "Slide 2 would start with the short goodbye.",
+    "factual_claim": false,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 1,
+     "swipe_promise": 2,
+     "usefulness": 2,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 1
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "",
+    "note": "Not used: promises no crying, which the sources do not support."
+   },
+   {
+    "id": "e4",
+    "formula": "real-reason",
+    "family": "reframe",
+    "hook": "הסיבה האמיתית\nשהוא בוכה דווקא\nכשהבייביסיטר מגיעה",
+    "slide2": "היא נחמדה, באמת\nאבל מישהי חדשה ויציאה בערב\nזה הרבה שינוי בבת אחת",
+    "slide2_move": "first_answer",
+    "mechanism": "honest_curiosity",
+    "awareness_stage": "problem_aware",
+    "gap": "Why does he cry exactly when the babysitter arrives?",
+    "payoff_slide": 3,
+    "answer": "Slide 3 would name a new caregiver as a common trigger, with KidsHealth.",
+    "factual_claim": true,
+    "score": {
+     "stopping_power": 2,
+     "specificity": 2,
+     "parent_relevance": 2,
+     "honest_curiosity": 2,
+     "emotional_truth": 2,
+     "swipe_promise": 2,
+     "usefulness": 1,
+     "topic_fit": 2,
+     "lumebook_fit": 2,
+     "freshness": 2
+    },
+    "fail_checks": {
+     "clickbait": false,
+     "unsupported_claim": false,
+     "unfulfilled_promise": false,
+     "blames_parent": false
+    },
+    "used_by": "",
+    "note": "Not used: the cover does not say what the viewer gets."
+   }
+  ]
+ },
+ "directions": [
+  {
+   "id": "kid",
+   "label_he": "הילד מספר להורים",
+   "versions": [
+    {
+     "id": "kid-1",
+     "title": "אמא, רציתי להגיד לך מה עוזר לי בערב",
+     "angle": "שירה, בת 4, כותבת לאמא מכתב ערב הבייביסיטר הראשונה: להכיר אותה כשאמא בבית, לתרגל יציאה קצרה, לצאת אחרי ארוחת ערב, ביי אמיתי עם משפט ברור, ולהיות שם בבוקר.",
+     "target_parent": "אמא לילדה בת 2 עד 5 שמשאירה אותה עם בייביסיטר בפעם הראשונה.",
+     "awareness_stage": "problem_aware",
+     "hook_family": "child_pov",
+     "hook": {
+      "formula": "child-letter",
+      "gap": "What does a four year old want her mother to know before her first evening with a babysitter?",
+      "payoff_slide": 3,
+      "score": {
+       "specific": 2,
+       "feeling": 2,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 2,
+       "not_an_ad": 2
+      },
+      "slate_id": "k1",
+      "mechanism": "perspective_shift",
+      "slide2_move": "scene_restart"
+     },
+     "structure": "letter",
+     "child_gender": "girl",
+     "addressee": "mom",
+     "child_name": "שירה",
+     "character_anchor": {
+      "child": "A 4-year-old Israeli girl with shoulder length wavy auburn hair, fair olive skin with light freckles, big green eyes; about 102 cm tall.",
+      "parent": "Her mother, early thirties, olive skin, long dark hair worn down, gold hoop earrings, a warm tired smile. The babysitter: a friendly Israeli young woman of about twenty with a high ponytail.",
+      "wardrobe": "Girl: soft pink pyjamas with little stars, holding a grey plush rabbit. Mother: a black evening top and dark jeans, a small handbag. Babysitter: a white sweatshirt and jeans."
+     },
+     "image": {
+      "beat": "hurt and worried as her mother gets ready to go out",
+      "action": "The girl faces the viewer and looks straight into the camera with huge wet eyes, raised eyebrows and a big trembling pout, squeezing her plush rabbit to her chest; her mother is small and soft in the background by the front door putting on her coat.",
+      "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm lamp light from the living room, soft on the plain wall above her.",
+      "wardrobe_objects": "A grey plush rabbit, a coat on the hook.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain pale entrance hall wall"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "אמא\nרציתי להגיד לך\nמה עוזר לי בערב",
+       "body": "כשבאה בייביסיטר בפעם הראשונה"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "headline": "אמא שלי,",
+       "body": "הערב את יוצאת, ואני נשארת\nעם בייביסיטר חדשה. **בפעם הראשונה**.\nאני לא בוכה כי אני לא אוהבת אותה.\nאני פשוט עוד לא מכירה אותה.",
+       "scene": {
+        "action": "The girl in pyjamas clings to her mother's leg in the hallway while her mother, dressed to go out, bends down to her.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "headline": "",
+       "body": "אז קודם, תזמיני אותה אלינו לפני.\nיום אחד, כשאת בבית איתנו.\n## מה יעזור לי:\nשנשחק שלושתנו על השטיח,\nואני אראה **שאת שם** כל הזמן.",
+       "scene": {
+        "action": "The girl, her mother and a smiling young babysitter build a block tower together on the rug in the afternoon.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "headline": "",
+       "body": "ואם אפשר, תצאי קודם לזמן קצר.\nרק לשעה, לקניות או לגינה,\nותחזרי. ככה אני לומדת\n**שאת באמת חוזרת**.",
+       "scene": {
+        "action": "The girl waves from the window as her mother walks out for a short errand, the babysitter kneeling beside her.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "headline": "",
+       "body": "ותצאי אחרי שאכלתי ארוחת ערב,\nלא כשאני עייפה ורעבה.\nכשאני עייפה, כל דבר קטן\nנהיה אצלי **ענק**.",
+       "scene": {
+        "action": "The girl eats a bowl of pasta at the kitchen table in her pyjamas, calm and sleepy eyed, her mother sitting next to her.",
+        "setting": "A small Israeli family kitchen in the early evening with a wooden table and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "headline": "",
+       "body": "וכשאת יוצאת, אל תתגנבי.\nתגידי לי ביי, תחבקי אותי ותלכי,\nגם אם אני בוכה.\n## מה יעזור לי לשמוע:\n> ״שירה, כשתתעוררי בבוקר, אני פה.״",
+       "scene": {
+        "action": "The mother kneels at the front door hugging the girl tightly, the babysitter standing close by with a picture book.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "headline": "",
+       "body": "ובבוקר, כשאני פותחת עיניים,\nאת שם. כמו שאמרת.\nזה הכי חשוב לי,\nככה בפעם הבאה **אני כבר יודעת**.",
+       "scene": {
+        "action": "In the soft morning light the girl wakes up in her bed and finds her mother sitting on the edge, smiling at her.",
+        "setting": "A cosy Israeli child's bedroom with a small bed, a plush rabbit and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "beat",
+       "headline": "",
+       "body": "להכיר אותה לפני, לתרגל שעה,\nלצאת אחרי ארוחת ערב, ביי אמיתי,\nולהיות פה בבוקר.\nאני גדולה, אני יכולה.\n**אוהבת, שירה**",
+       "scene": {
+        "action": "The girl sits on the sofa next to the babysitter, both laughing over a puzzle, while the front door stays quietly closed.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "story_cta",
+       "headline": "תשמרי את הפוסט",
+       "body": "לפעם הבאה שיש לה בייביסיטר",
+       "scene": {
+        "action": "The girl sleeps peacefully in her bed hugging a plush rabbit, a warm night light glowing beside her.",
+        "setting": "A cosy Israeli child's bedroom with a small bed, a plush rabbit and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "אמא, הערב באה בייביסיטר חדשה, ורציתי להגיד לך מה עוזר לי.\nתזמיני אותה אלינו לפני, כשאת בבית איתי.\nתצאי אחרי ארוחת ערב, לא כשאני עייפה.\nתגידי לי ביי אמיתי, ותהיי פה כשאני מתעוררת.\nתשמרי את הפוסט לפעם הבאה שיש לה בייביסיטר",
+     "post_text": {
+      "caption": "אמא, הערב באה בייביסיטר חדשה, ורציתי להגיד לך מה עוזר לי. 🌙\nתזמיני אותה אלינו לפני, כשאת בבית איתי.\nתצאי אחרי ארוחת ערב, לא כשאני עייפה.\nתגידי לי ביי אמיתי, ותהיי פה כשאני מתעוררת.\nתשמרי את הפוסט לפעם הבאה שיש לה בייביסיטר 🔖",
+      "fb_text": "אמא שלי, 🌙\nהערב את יוצאת, ואני נשארת\nעם בייביסיטר חדשה. בפעם הראשונה.\nאני לא בוכה כי אני לא אוהבת אותה.\nאני פשוט עוד לא מכירה אותה.\n\nאז קודם, תזמיני אותה אלינו לפני.\nיום אחד, כשאת בבית איתנו.\nמה יעזור לי:\nשנשחק שלושתנו על השטיח,\nואני אראה שאת שם כל הזמן.\n\nואם אפשר, תצאי קודם לזמן קצר.\nרק לשעה, לקניות או לגינה,\nותחזרי. ככה אני לומדת\nשאת באמת חוזרת.\n\nותצאי אחרי שאכלתי ארוחת ערב,\nלא כשאני עייפה ורעבה.\nכשאני עייפה, כל דבר קטן\nנהיה אצלי ענק.\n\nוכשאת יוצאת, אל תתגנבי.\nתגידי לי ביי, תחבקי אותי ותלכי,\nגם אם אני בוכה.\nמה יעזור לי לשמוע:\n״שירה, כשתתעוררי בבוקר, אני פה.״\n\nובבוקר, כשאני פותחת עיניים,\nאת שם. כמו שאמרת.\nזה הכי חשוב לי,\nככה בפעם הבאה אני כבר יודעת.\n\nלהכיר אותה לפני, לתרגל שעה,\nלצאת אחרי ארוחת ערב, ביי אמיתי,\nולהיות פה בבוקר.\nאני גדולה, אני יכולה.\nאוהבת, שירה\n\nתשמרי את הפוסט\nלפעם הבאה שיש לה בייביסיטר 🔖"
+     },
+     "cta": "תשמרי את הפוסט\nלפעם הבאה שיש לה בייביסיטר",
+     "sources": [
+      {
+       "id": "src-kh",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "Though separation anxiety is a perfectly normal part of childhood development, it can be unsettling. ... certain life stresses can trigger feelings of anxiety about being separated from a parent: a new childcare situation or caregiver ... Also, try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back — and explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. This is critical — this is how your child will develop the confidence that they can make it through the time apart. ... By the time you get to your car, your child is likely to have calmed down and be playing with other things. If you're caring for another person's child who's having separation anxiety, try to distract the child with an activity or toy, or with songs, games, or anything else that's fun.",
+       "supports": "Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games."
+      },
+      {
+       "id": "src-aap",
+       "title": "How to Ease Your Child's Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "Even if you have to do major-league-baseball–style hand movements, give triple kisses at the cubby, or provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. ... Try to do the same drop-off with the same ritual at the same time each day you separate ... When separating, give your child full attention, be loving and provide affection. Then say goodbye quickly despite their antics or cries for you to stay. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. ... allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour."
+      },
+      {
+       "id": "src-ztt",
+       "title": "Books About Feelings for Babies and Toddlers",
+       "publisher": "ZERO TO THREE (1 Feb 2016)",
+       "url": "https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/",
+       "accessed": "2026-12-01",
+       "quote": "Books are powerful tools that can help children make sense of difficult feelings. ... being separated from or losing a loved one ... Books About The Fear of Separation",
+       "supports": "Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 2,
+       "wording_he": "אני עוד לא מכירה אותה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: a new childcare situation or caregiver can trigger worries about being separated from a parent. Said as this girl's feeling."
+      },
+      {
+       "slide": 3,
+       "wording_he": "להזמין את הבייביסיטר לפני, כשאמא בבית",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: invite a new babysitter over in advance so they can spend time together while you're in the room."
+      },
+      {
+       "slide": 4,
+       "wording_he": "לתרגל יציאה קצרה, לשעה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh",
+        "src-aap"
+       ],
+       "supports": "KidsHealth: practice leaving your child with a caregiver for short periods; AAP: allow others to provide child care (even for an hour)."
+      },
+      {
+       "slide": 5,
+       "wording_he": "לצאת אחרי ארוחת ערב, לא כשאני עייפה ורעבה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: try not to leave when your child is tired, hungry, or restless; schedule departures for after naps and mealtimes."
+      },
+      {
+       "slide": 6,
+       "wording_he": "ביי אמיתי, ומשפט על מתי חוזרים",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh",
+        "src-aap"
+       ],
+       "supports": "KidsHealth: an exit ritual with a pleasant, loving, and firm goodbye, and explain when you'll return using concepts kids will understand; AAP: say goodbye quickly despite cries for you to stay."
+      },
+      {
+       "slide": 7,
+       "wording_he": "להיות שם בבוקר, כמו שאמרת",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: return when you have promised to; this is how the child develops the confidence to make it through the time apart."
+      },
+      {
+       "slide": 8,
+       "wording_he": "היכרות, תרגול, ארוחת ערב, ביי ובוקר",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "Our recap of slides 3 to 7 in the child's imagined voice."
+      },
+      {
+       "slide": 9,
+       "wording_he": "סיפור על ערב עם בייביסיטר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-ztt"
+       ],
+       "supports": "ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result."
+      },
+      {
+       "slide": 9,
+       "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+      }
+     ],
+     "conversion_rationale": "מכתב מהילדה לאמא ערב הבייביסיטר הראשונה, עם חמישה דברים שאמא יכולה לעשות כבר השבוע. נשמר לפני הערב הבא שיוצאים.",
+     "brand_on_cta": true
+    },
+    {
+     "id": "kid-2",
+     "title": "אמא ואבא, אל תצאו בשקט",
+     "angle": "איתן, בן 4, עונה לחמש מחשבות של ההורים בדלת: למה ביי עדיף על להתגנב, למה לא להישאר בדלת, משפט שהוא מבין, להכיר את הבייביסיטר לפני, ולחזור כמו שהבטחתם.",
+     "target_parent": "הורים לילד בן 2 עד 5 שמחכים שישחק ויוצאים בשקט כשבאה בייביסיטר.",
+     "awareness_stage": "solution_aware",
+     "hook_family": "child_pov",
+     "hook": {
+      "formula": "child-dont",
+      "gap": "Why does a four year old want a goodbye instead of a quiet exit, and what else helps him with the babysitter?",
+      "payoff_slide": 3,
+      "score": {
+       "specific": 2,
+       "feeling": 2,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 2,
+       "not_an_ad": 2
+      },
+      "slate_id": "k2",
+      "mechanism": "honest_curiosity",
+      "slide2_move": "other_side"
+     },
+     "structure": "thoughts_answers",
+     "child_gender": "boy",
+     "addressee": "parents",
+     "child_name": "איתן",
+     "character_anchor": {
+      "child": "A 4-year-old Israeli boy with short curly black hair, warm brown skin, big dark eyes and long lashes; about 104 cm tall.",
+      "parent": "His mother, early thirties, brown skin, black curly hair in a puff, warm smile; his father, mid thirties, short black hair and a neat beard, kind eyes. The babysitter: a friendly Israeli young woman of about twenty with short brown hair.",
+      "wardrobe": "Boy: navy pyjamas with little cars. Mother: a burgundy dress and a light coat. Father: a white shirt and a dark jacket. Babysitter: a yellow hoodie and jeans."
+     },
+     "image": {
+      "beat": "wide eyed alarm as his parents reach for their coats",
+      "action": "The boy faces the viewer and looks straight into the camera with an open-mouthed gasp and huge wide eyes, both hands up on his cheeks, holding a toy car; his parents are small and soft in the background by the front door in their coats.",
+      "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm lamp light from the living room, soft on the plain wall above him.",
+      "wardrobe_objects": "A small red toy car, coats on the hook.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain pale entrance hall wall"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "אמא ואבא\nאל תצאו בשקט\nתגידו לי ביי",
+       "body": "ומה עוד עוזר לי עם הבייביסיטר"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "headline": "אתם מחכים שאשחק ואז יוצאים",
+       "body": "ככה אני לא אבכה, נכון?\nאבל אני מרים את הראש, ואתם לא פה.\nאני יודע מה אתם חושבים,\nאז הנה **התשובות שלי**.",
+       "scene": {
+        "action": "The boy looks up from his toy cars on the rug toward the empty front door, his face falling, the babysitter sitting beside him.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "label": "אתם חושבים:",
+       "headline": "״אם נגיד ביי, הוא יבכה״",
+       "body": "## אני עונה:\nאולי אבכה קצת. אבל אם אתם נעלמים,\nאני מחפש אתכם כל הערב.\n## מה יעזור לי:\nביי קצר, חיבוק, נשיקה, והולכים.",
+       "scene": {
+        "action": "His parents kneel at the front door and hug the boy, both smiling, the babysitter waiting nearby.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "label": "אתם חושבים:",
+       "headline": "״נישאר עוד קצת עד שיירגע״",
+       "body": "## אני עונה:\nכשאתם נשארים בדלת, זה רק נמשך.\n## מה יעזור לי:\nאותו ביי בכל פעם, קצר וקבוע,\nכמו **לחיצת יד סודית** שלנו.",
+       "scene": {
+        "action": "The boy and his mother do a playful secret handshake at the door while his father holds the door open, coats on.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "label": "אתם חושבים:",
+       "headline": "״הוא לא מבין מתי נחזור״",
+       "body": "## אני עונה:\nאני לא מבין ״בעשר וחצי״.\n## מה יעזור לי:\nמשפט שאני כן מבין:\n> ״איתן, כשתתעורר בבוקר, אנחנו פה.״",
+       "scene": {
+        "action": "His father crouches to the boy's eye level at the door, one hand on his shoulder, speaking softly; the boy listens closely.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "label": "אתם חושבים:",
+       "headline": "״הוא לא מכיר אותה בכלל״",
+       "body": "## אני עונה:\nנכון. אז תזמינו אותה קודם,\nביום שאתם בבית, שנשחק ביחד.\n## מה יעזור לי:\nשבערב היא כבר **מוכרת** לי.",
+       "scene": {
+        "action": "On a sunny afternoon the boy, his mother and the babysitter play with toy cars together on the rug, everyone laughing.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "label": "ואחרונה:",
+       "headline": "״מה אם נחזור מאוחר?״",
+       "body": "## אני עונה:\nתחזרו מתי שאמרתם. באמת.\n## מה יעזור לי:\nלהתעורר בבוקר ולראות אתכם,\nכמו שהבטחתם. ככה אני **לומד לסמוך**.",
+       "scene": {
+        "action": "In soft morning light the boy runs into his parents' arms in the hallway, both of them in pyjamas, smiling.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "turn",
+       "headline": "ביי אמיתי, ואני אסתדר",
+       "body": "חיבוק קצר, לחיצת יד סודית,\nמשפט שאני מבין, ובוקר שאתם בו.\nככה גם כשאתם יוצאים,\nאני יודע שאתם **חוזרים**.",
+       "scene": {
+        "action": "The boy plays happily with the babysitter on the rug, a toy car in each hand, the front door quietly closed behind them.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "story_cta",
+       "headline": "תשמרו את הפוסט",
+       "body": "לפעם הבאה שיש לו בייביסיטר",
+       "scene": {
+        "action": "The boy sleeps in his bed holding a small toy car, a warm night light glowing, the room calm.",
+        "setting": "A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "אמא ואבא, כשאתם יוצאים בשקט, אני מרים את הראש ואתם לא פה.\nביי קצר, חיבוק, ואותה לחיצת יד סודית בכל פעם.\nתגידו לי מתי אתם חוזרים במילים שאני מבין.\nתזמינו אותה אלינו לפני, ותחזרו מתי שאמרתם.\nתשמרו את הפוסט לפעם הבאה שיש לו בייביסיטר",
+     "post_text": {
+      "caption": "אמא ואבא, כשאתם יוצאים בשקט, אני מרים את הראש ואתם לא פה. 🌙\nביי קצר, חיבוק, ואותה לחיצת יד סודית בכל פעם.\nתגידו לי מתי אתם חוזרים במילים שאני מבין.\nתזמינו אותה אלינו לפני, ותחזרו מתי שאמרתם.\nתשמרו את הפוסט לפעם הבאה שיש לו בייביסיטר 🔖",
+      "fb_text": "אתם מחכים שאשחק ואז יוצאים 🌙\nככה אני לא אבכה, נכון?\nאבל אני מרים את הראש, ואתם לא פה.\nאני יודע מה אתם חושבים,\nאז הנה התשובות שלי.\n\n״אם נגיד ביי, הוא יבכה״\nאני עונה:\nאולי אבכה קצת. אבל אם אתם נעלמים,\nאני מחפש אתכם כל הערב.\nמה יעזור לי:\nביי קצר, חיבוק, נשיקה, והולכים.\n\n״נישאר עוד קצת עד שיירגע״\nאני עונה:\nכשאתם נשארים בדלת, זה רק נמשך.\nמה יעזור לי:\nאותו ביי בכל פעם, קצר וקבוע,\nכמו לחיצת יד סודית שלנו.\n\n״הוא לא מבין מתי נחזור״\nאני עונה:\nאני לא מבין ״בעשר וחצי״.\nמה יעזור לי:\nמשפט שאני כן מבין:\n״איתן, כשתתעורר בבוקר, אנחנו פה.״\n\n״הוא לא מכיר אותה בכלל״\nאני עונה:\nנכון. אז תזמינו אותה קודם,\nביום שאתם בבית, שנשחק ביחד.\nמה יעזור לי:\nשבערב היא כבר מוכרת לי.\n\n״מה אם נחזור מאוחר?״\nאני עונה:\nתחזרו מתי שאמרתם. באמת.\nמה יעזור לי:\nלהתעורר בבוקר ולראות אתכם,\nכמו שהבטחתם. ככה אני לומד לסמוך.\n\nביי אמיתי, ואני אסתדר\nחיבוק קצר, לחיצת יד סודית,\nמשפט שאני מבין, ובוקר שאתם בו.\nככה גם כשאתם יוצאים,\nאני יודע שאתם חוזרים.\n\nתשמרו את הפוסט\nלפעם הבאה שיש לו בייביסיטר 🔖"
+     },
+     "cta": "תשמרו את הפוסט\nלפעם הבאה שיש לו בייביסיטר",
+     "sources": [
+      {
+       "id": "src-kh",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "Though separation anxiety is a perfectly normal part of childhood development, it can be unsettling. ... certain life stresses can trigger feelings of anxiety about being separated from a parent: a new childcare situation or caregiver ... Also, try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back — and explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. This is critical — this is how your child will develop the confidence that they can make it through the time apart. ... By the time you get to your car, your child is likely to have calmed down and be playing with other things. If you're caring for another person's child who's having separation anxiety, try to distract the child with an activity or toy, or with songs, games, or anything else that's fun.",
+       "supports": "Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games."
+      },
+      {
+       "id": "src-aap",
+       "title": "How to Ease Your Child's Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "Even if you have to do major-league-baseball–style hand movements, give triple kisses at the cubby, or provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. ... Try to do the same drop-off with the same ritual at the same time each day you separate ... When separating, give your child full attention, be loving and provide affection. Then say goodbye quickly despite their antics or cries for you to stay. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. ... allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour."
+      },
+      {
+       "id": "src-ztt",
+       "title": "Books About Feelings for Babies and Toddlers",
+       "publisher": "ZERO TO THREE (1 Feb 2016)",
+       "url": "https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/",
+       "accessed": "2026-12-01",
+       "quote": "Books are powerful tools that can help children make sense of difficult feelings. ... being separated from or losing a loved one ... Books About The Fear of Separation",
+       "supports": "Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 3,
+       "wording_he": "ביי קצר, חיבוק, נשיקה, והולכים",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh",
+        "src-aap"
+       ],
+       "supports": "KidsHealth: create an exit ritual with a pleasant, loving, and firm goodbye; AAP: keep the goodbye short and sweet."
+      },
+      {
+       "slide": 4,
+       "wording_he": "לא להישאר בדלת, ואותו ביי קבוע",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap"
+       ],
+       "supports": "AAP: if you linger, the transition time does too, so will the anxiety; the same ritual each time, special hand movements."
+      },
+      {
+       "slide": 5,
+       "wording_he": "״כשתתעורר בבוקר, אנחנו פה״",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap",
+        "src-kh"
+       ],
+       "supports": "AAP: provide specifics about your return that your child understands; KidsHealth: explain when you'll return using concepts kids will understand."
+      },
+      {
+       "slide": 6,
+       "wording_he": "להזמין את הבייביסיטר לפני, כשאתם בבית",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: invite a new babysitter over in advance so they can spend time together while you're in the room."
+      },
+      {
+       "slide": 7,
+       "wording_he": "לחזור מתי שאמרתם",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: return when you have promised to; this is how the child develops the confidence to make it through the time apart."
+      },
+      {
+       "slide": 8,
+       "wording_he": "חיבוק, לחיצת יד, משפט ובוקר",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "Our recap of slides 3 to 7 in the child's imagined voice."
+      },
+      {
+       "slide": 9,
+       "wording_he": "סיפור על ערב עם בייביסיטר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-ztt"
+       ],
+       "supports": "ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result."
+      },
+      {
+       "slide": 9,
+       "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+      }
+     ],
+     "conversion_rationale": "פותח במה שהרבה הורים עושים בדלת, ועונה מנקודת המבט של הילד, עם פעולה קטנה לכל מחשבה. נשמר לערב הבא שיוצאים.",
+     "brand_on_cta": true
+    },
+    {
+     "id": "kid-3",
+     "title": "20:00, הדלת נסגרת ואני עם הבייביסיטר",
+     "angle": "ליה, בת 3, מספרת לאמא איך היה פעם (יציאה בלי ביי, בכי עד שנרדמה) ומה השתנה מאז שהכירו את הבייביסיטר לפני: ביי קבוע, משפט על הבוקר, יציאה אחרי ארוחת ערב, ומה מחזיר אותה לדלת.",
+     "target_parent": "אמא לילדה בת 2 עד 4 שהערב הראשון עם בייביסיטר הלך קשה.",
+     "awareness_stage": "problem_aware",
+     "hook_family": "moment",
+     "hook": {
+      "formula": "moment-time",
+      "gap": "What changed between the evenings she cried at the door and the evenings she plays with the babysitter?",
+      "payoff_slide": 4,
+      "score": {
+       "specific": 2,
+       "feeling": 2,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 2,
+       "not_an_ad": 2
+      },
+      "slate_id": "k3",
+      "mechanism": "recognition",
+      "slide2_move": "zoom_in"
+     },
+     "structure": "before_after",
+     "child_gender": "girl",
+     "addressee": "mom",
+     "child_name": "ליה",
+     "character_anchor": {
+      "child": "A 3-year-old Israeli girl with a short black bob and a straight fringe, light olive skin, round dark eyes and dimples; about 96 cm tall.",
+      "parent": "Her mother, late twenties, olive skin, long black hair in a high ponytail, a gentle smile. The babysitter: a friendly Israeli young woman of about twenty with curly red hair.",
+      "wardrobe": "Girl: mint green pyjamas with little moons, a grey plush rabbit. Mother: a navy blouse and a beige coat. Babysitter: a striped long sleeve shirt and jeans."
+     },
+     "image": {
+      "beat": "hurt and stubborn at the closed front door",
+      "action": "The girl faces the viewer and looks straight into the camera with a dramatic pout, puffed cheeks and big wet eyes, hugging her plush rabbit with both arms; the closed front door and a smiling babysitter are small and soft in the background.",
+      "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm evening lamp light, soft on the plain wall above her.",
+      "wardrobe_objects": "A grey plush rabbit, a coat hook by the door.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain pale entrance hall wall"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "20:00, הדלת נסגרת\nואני עם הבייביסיטר\nומה עוזר לי",
+       "body": "פעם בכיתי בדלת. היום פחות"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "label": "פעם",
+       "headline": "ערב אחד, פתאום מישהי אחרת",
+       "body": "יצאת כשהייתי באמבטיה.\nיצאתי עטופה במגבת, ואת כבר לא היית.\nרק מישהי שלא הכרתי,\nואני עמדתי **ליד הדלת**.",
+       "scene": {
+        "action": "The girl wrapped in a bath towel stands in the hallway staring at the closed front door, an unfamiliar babysitter behind her.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "label": "פעם",
+       "headline": "בכיתי עד שנרדמתי על הספה",
+       "body": "היא ניסתה לשחק איתי, באמת.\nאבל לא רציתי משחקים.\nרציתי לדעת מתי את חוזרת,\nואף אחד **לא אמר לי**.",
+       "scene": {
+        "action": "The girl has fallen asleep on the sofa with tear marks on her cheeks, the babysitter gently covering her with a blanket.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "label": "ואז",
+       "headline": "ואז הכרנו אותה לפני",
+       "body": "ביום שישי היא באה אלינו,\nואת היית בבית כל הזמן.\nבנינו מגדל, היא צחקה מהבדיחות שלי,\nופתאום היא כבר לא **מישהי זרה**.",
+       "scene": {
+        "action": "On a bright Friday afternoon the girl, her mother and the babysitter build a block tower on the rug, all three laughing.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "label": "ומאז",
+       "headline": "ומאז יש לנו ביי קבוע",
+       "body": "חיבוק, נשיקה על האף, ״ביי ליה״,\nואת יוצאת. קצר, בלי לחזור מהדלת.\n## מה יעזור לי:\nאותו ביי, **בכל פעם**.",
+       "scene": {
+        "action": "The mother kisses the girl on the nose at the front door, the girl giggling, the babysitter holding her other hand.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "label": "ומאז",
+       "headline": "ומאז אני יודעת מתי חוזרים",
+       "body": "לא ״בעשר וחצי״, אלא במילים שלי:\n> ״ליה, כשתתעוררי בבוקר, אני פה.״\nובבוקר את באמת פה.\nככה אני **סומכת** עלייך.",
+       "scene": {
+        "action": "In soft morning light the girl opens her eyes in bed and sees her mother sitting beside her with a cup of tea, smiling.",
+        "setting": "A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "label": "ומאז",
+       "headline": "ומאז יוצאים אחרי שאכלתי",
+       "body": "לא כשאני עייפה ורעבה,\nאלא אחרי ארוחת ערב ומקלחת.\nככה יש לי כוח לשחק איתה,\nולא רק **לחכות לך** בדלת.",
+       "scene": {
+        "action": "The girl in clean pyjamas plays a board game with the babysitter on the rug, her empty dinner bowl on the table behind them.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "beat",
+       "label": "מה מחזיר את פעם",
+       "headline": "מה שמחזיר אותי לבכי בדלת",
+       "body": "כשאת יוצאת בשקט, בלי ביי.\nכשאת חוזרת מהדלת עוד פעם ועוד פעם.\nוכשאני לא יודעת מתי את חוזרת.\nאז אני שוב **ליד הדלת**.",
+       "scene": {
+        "action": "The girl stands alone by the front door in her pyjamas holding her plush rabbit, looking up at the handle.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "turn",
+       "headline": "אמא, אני כבר מכירה את הערב",
+       "body": "להכיר אותה לפני, ביי קבוע,\nמילים שאני מבינה וערב אחרי אוכל.\nככה הערב שלך הוא גם\n**ערב טוב** שלי.",
+       "scene": {
+        "action": "The girl waves goodbye cheerfully from the babysitter's arms as her mother steps out of the front door smiling back.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 10,
+       "role": "story_cta",
+       "headline": "תשמרי את הפוסט",
+       "body": "לפעם הבאה שיש לה בייביסיטר",
+       "scene": {
+        "action": "The girl sleeps peacefully in her bed hugging her plush rabbit, a warm night light glowing.",
+        "setting": "A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "אמא, בשעה 20:00 הדלת נסגרת ואני נשארת עם הבייביסיטר.\nפעם בכיתי ליד הדלת, והיום אני כבר מכירה אותה.\nתני לי להכיר אותה לפני, ותגידי לי ביי קצר וקבוע.\nתגידי לי מתי את חוזרת במילים שלי, ותצאי אחרי שאכלתי.\nתשמרי את הפוסט לפעם הבאה שיש לה בייביסיטר",
+     "post_text": {
+      "caption": "אמא, בשעה 20:00 הדלת נסגרת ואני נשארת עם הבייביסיטר. 🌙\nפעם בכיתי ליד הדלת, והיום אני כבר מכירה אותה.\nתני לי להכיר אותה לפני, ותגידי לי ביי קצר וקבוע.\nתגידי לי מתי את חוזרת במילים שלי, ותצאי אחרי שאכלתי.\nתשמרי את הפוסט לפעם הבאה שיש לה בייביסיטר 🔖",
+      "fb_text": "ערב אחד, פתאום מישהי אחרת 🌙\nיצאת כשהייתי באמבטיה.\nיצאתי עטופה במגבת, ואת כבר לא היית.\nרק מישהי שלא הכרתי,\nואני עמדתי ליד הדלת.\n\nבכיתי עד שנרדמתי על הספה\nהיא ניסתה לשחק איתי, באמת.\nאבל לא רציתי משחקים.\nרציתי לדעת מתי את חוזרת,\nואף אחד לא אמר לי.\n\nואז הכרנו אותה לפני\nביום שישי היא באה אלינו,\nואת היית בבית כל הזמן.\nבנינו מגדל, היא צחקה מהבדיחות שלי,\nופתאום היא כבר לא מישהי זרה.\n\nומאז יש לנו ביי קבוע\nחיבוק, נשיקה על האף, ״ביי ליה״,\nואת יוצאת. קצר, בלי לחזור מהדלת.\nמה יעזור לי:\nאותו ביי, בכל פעם.\n\nומאז אני יודעת מתי חוזרים\nלא ״בעשר וחצי״, אלא במילים שלי:\n״ליה, כשתתעוררי בבוקר, אני פה.״\nובבוקר את באמת פה.\nככה אני סומכת עלייך.\n\nומאז יוצאים אחרי שאכלתי\nלא כשאני עייפה ורעבה,\nאלא אחרי ארוחת ערב ומקלחת.\nככה יש לי כוח לשחק איתה,\nולא רק לחכות לך בדלת.\n\nמה שמחזיר אותי לבכי בדלת\nכשאת יוצאת בשקט, בלי ביי.\nכשאת חוזרת מהדלת עוד פעם ועוד פעם.\nוכשאני לא יודעת מתי את חוזרת.\nאז אני שוב ליד הדלת.\n\nאמא, אני כבר מכירה את הערב\nלהכיר אותה לפני, ביי קבוע,\nמילים שאני מבינה וערב אחרי אוכל.\nככה הערב שלך הוא גם\nערב טוב שלי.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לה בייביסיטר 🔖"
+     },
+     "cta": "תשמרי את הפוסט\nלפעם הבאה שיש לה בייביסיטר",
+     "sources": [
+      {
+       "id": "src-kh",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "Though separation anxiety is a perfectly normal part of childhood development, it can be unsettling. ... certain life stresses can trigger feelings of anxiety about being separated from a parent: a new childcare situation or caregiver ... Also, try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back — and explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. This is critical — this is how your child will develop the confidence that they can make it through the time apart. ... By the time you get to your car, your child is likely to have calmed down and be playing with other things. If you're caring for another person's child who's having separation anxiety, try to distract the child with an activity or toy, or with songs, games, or anything else that's fun.",
+       "supports": "Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games."
+      },
+      {
+       "id": "src-aap",
+       "title": "How to Ease Your Child's Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "Even if you have to do major-league-baseball–style hand movements, give triple kisses at the cubby, or provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. ... Try to do the same drop-off with the same ritual at the same time each day you separate ... When separating, give your child full attention, be loving and provide affection. Then say goodbye quickly despite their antics or cries for you to stay. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. ... allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour."
+      },
+      {
+       "id": "src-ztt",
+       "title": "Books About Feelings for Babies and Toddlers",
+       "publisher": "ZERO TO THREE (1 Feb 2016)",
+       "url": "https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/",
+       "accessed": "2026-12-01",
+       "quote": "Books are powerful tools that can help children make sense of difficult feelings. ... being separated from or losing a loved one ... Books About The Fear of Separation",
+       "supports": "Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 2,
+       "wording_he": "מישהי שלא הכרתי",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "The imagined memory of this one girl; no statement about children in general."
+      },
+      {
+       "slide": 4,
+       "wording_he": "להכיר את הבייביסיטר לפני, כשאמא בבית",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: invite a new babysitter over in advance so they can spend time together while you're in the room."
+      },
+      {
+       "slide": 5,
+       "wording_he": "ביי קבוע וקצר, בלי לחזור מהדלת",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap",
+        "src-kh"
+       ],
+       "supports": "AAP: a short goodbye ritual, the same each time; KidsHealth: when you say you're leaving, mean it, coming back will only make things worse."
+      },
+      {
+       "slide": 6,
+       "wording_he": "״כשתתעוררי בבוקר, אני פה״, ולהיות שם",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap",
+        "src-kh"
+       ],
+       "supports": "AAP: provide specifics about your return that your child understands; KidsHealth: return when you have promised to."
+      },
+      {
+       "slide": 7,
+       "wording_he": "לצאת אחרי ארוחת ערב, לא כשאני עייפה ורעבה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: try not to leave when your child is tired, hungry, or restless; schedule departures for after naps and mealtimes."
+      },
+      {
+       "slide": 8,
+       "wording_he": "יציאה בשקט, חזרה לדלת, ולא לדעת מתי חוזרים",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: an exit ritual with a goodbye, explain when you'll return, coming back will only make things worse. Said as what brings back this girl's crying."
+      },
+      {
+       "slide": 9,
+       "wording_he": "היכרות, ביי קבוע, מילים וערב אחרי אוכל",
+       "kind": "lumebook_wording",
+       "source_ids": [],
+       "supports": "Our recap of slides 4 to 8 in the child's imagined voice."
+      },
+      {
+       "slide": 10,
+       "wording_he": "סיפור על ערב עם בייביסיטר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-ztt"
+       ],
+       "supports": "ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result."
+      },
+      {
+       "slide": 10,
+       "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+      }
+     ],
+     "conversion_rationale": "לפני ואחרי מהעיניים של הילדה, שמראה שהערב הקשה יכול להשתנות עם כמה צעדים קטנים. אמא שעברה ערב כזה מזהה את עצמה ושומרת.",
+     "brand_on_cta": true
+    }
+   ]
+  },
+  {
+   "id": "expert",
+   "label_he": "גישה מקצועית מבוססת מקורות",
+   "versions": [
+    {
+     "id": "expert-1",
+     "title": "״אני תכף חוזרת״, ויש משפט טוב יותר",
+     "angle": "דקת הפרידה בדלת עם נדב, בן 3, שנייה אחרי שנייה, לפי האקדמיה האמריקאית לרפואת ילדים ובית החולים נמורס: תשומת לב מלאה, משפט על הבוקר במקום ״תכף״, ביי קבוע, לא לחזור מהדלת, משחק עם הבייביסיטר, ולהיות שם בבוקר.",
+     "target_parent": "הורים לילד בן 2 עד 5 שהיציאה מהבית בערב נגמרת בבכי בדלת.",
+     "awareness_stage": "solution_aware",
+     "hook_family": "sentences_we_say",
+     "hook": {
+      "formula": "sentence-we-all-say",
+      "gap": "Which sentence works better at the door than I'll be right back?",
+      "payoff_slide": 4,
+      "score": {
+       "specific": 2,
+       "feeling": 2,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 1,
+       "not_an_ad": 2
+      },
+      "slate_id": "e1",
+      "mechanism": "reframe",
+      "slide2_move": "contrast"
+     },
+     "structure": "one_minute",
+     "child_gender": "boy",
+     "addressee": "parents",
+     "child_name": "נדב",
+     "expert_frame": {
+      "type": "evidence_based_take"
+     },
+     "character_anchor": {
+      "child": "A 3-year-old Israeli boy with light brown hair in a short messy cut, fair olive skin, big blue grey eyes and a button nose; about 97 cm tall.",
+      "parent": "His mother, early thirties, olive skin, dark straight hair to her shoulders, a soft smile; his father, mid thirties, short light brown hair and glasses, calm face. The babysitter: a friendly Israeli young woman of about twenty with long dark braids.",
+      "wardrobe": "Boy: blue pyjamas with little dinosaurs, a small plush dog. Mother: a green blouse and a black coat. Father: a grey sweater and dark trousers. Babysitter: a purple hoodie and jeans."
+     },
+     "image": {
+      "beat": "shocked and clinging as the door opens",
+      "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and an open-mouthed gasp, both arms wrapped around his plush dog; his parents are small and soft in the background at the open front door with their coats on.",
+      "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm lamp light from the living room, soft on the plain wall above him.",
+      "wardrobe_objects": "A small plush dog, coats and a handbag by the door.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain pale entrance hall wall"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "״אני תכף חוזרת״\nכולנו אומרים בדלת\nויש משפט טוב יותר",
+       "body": "דקה אחת בדלת, שנייה אחרי שנייה"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "label": "הדקה מתחילה",
+       "headline": "הבייביסיטר בפנים, התיק ביד",
+       "body": "נדב מבין שאתם יוצאים, ונצמד לרגל.\nובדלת יוצא לנו מעצמו:\n״אני תכף חוזרת״.\nאבל בשביל נדב, ״תכף״ זה לא **זמן** ברור.",
+       "scene": {
+        "action": "The boy clings to his mother's leg at the front door while she holds her bag, his father and the babysitter standing nearby.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "label": "עשר שניות",
+       "headline": "יורדים לגובה שלו, רגע מלא",
+       "body": "מתכופפים, מסתכלים לו בעיניים.\nחיבוק אמיתי, בלי טלפון ביד.\nלפי האקדמיה האמריקאית לרפואת ילדים:\n**תשומת לב מלאה**, ואז ביי מהיר.",
+       "scene": {
+        "action": "The mother kneels to the boy's eye level and hugs him warmly, her phone tucked away, his father resting a hand on his back.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "label": "עשרים שניות",
+       "headline": "המשפט שבמקום ״תכף״",
+       "body": "אומרים מתי חוזרים, במילים שלו:\n> ״נדב, כשתתעורר בבוקר, אנחנו פה.״\nלא שעה, ולא ״עוד מעט״.\nמשהו שהוא **מכיר** מהיום שלו.",
+       "scene": {
+        "action": "The father crouches in front of the boy and speaks softly, the boy listening with big serious eyes.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "label": "שלושים שניות",
+       "headline": "הביי הקבוע שלכם",
+       "body": "חיבוק, נשיקה על האף, לחיצת יד סודית.\nאותו דבר בכל פעם, באותו סדר.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nביי קבוע וקצר מקל על **הפרידה**.",
+       "scene": {
+        "action": "The boy and his parents do a funny secret handshake together at the door, the boy starting to smile.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "label": "ארבעים שניות",
+       "headline": "הולכים, גם אם הוא בוכה",
+       "body": "זה החלק הכי קשה.\nלא חוזרים מהדלת לעוד חיבוק.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשמאריכים את הביי, גם **הקושי** מתארך.",
+       "scene": {
+        "action": "The parents step out through the front door waving, while the babysitter holds the crying boy's hand inside.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "label": "דקה",
+       "headline": "הבייביסיטר שולפת משחק",
+       "body": "בצד השני של הדלת, היא כבר עם קוביות,\nשיר או משחק שנדב אוהב.\nלפי בית החולים לילדים נמורס,\nהרבה פעמים הוא נרגע **עוד לפני**\nשאתם מגיעים לאוטו.",
+       "scene": {
+        "action": "The babysitter sits on the rug with the boy building a block tower, his tears drying, a small smile on his face.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "beat",
+       "label": "בבוקר",
+       "headline": "ובבוקר, אתם שם",
+       "body": "## מה יעזור לו:\nלמצוא אתכם בבוקר, כמו שאמרתם.\nלפי בית החולים נמורס, לחזור בזמן\nשהבטחתם זה מה שמלמד אותו\n**שהוא יכול** לעבור את הערב.",
+       "scene": {
+        "action": "In soft morning light the boy climbs into his parents' bed, both parents hugging him and laughing.",
+        "setting": "A calm Israeli parents' bedroom in the morning with a wide bed and soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "story_cta",
+       "headline": "תשמרו את הפוסט",
+       "body": "לפעם הבאה שיש לו בייביסיטר",
+       "scene": {
+        "action": "The boy sleeps peacefully in his bed holding a small plush dog, a warm night light glowing.",
+        "setting": "A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "״אני תכף חוזרת״, כולנו אומרים את זה בדלת, ויש משפט טוב יותר.\nיורדים לגובה שלו, חיבוק אמיתי, וביי קצר וקבוע.\nאומרים מתי חוזרים במילים שלו: ״כשתתעורר בבוקר, אנחנו פה.״\nלא חוזרים מהדלת, ובבוקר אתם שם כמו שאמרתם.\nתשמרו את הפוסט לפעם הבאה שיש לו בייביסיטר",
+     "post_text": {
+      "caption": "״אני תכף חוזרת״, כולנו אומרים את זה בדלת, ויש משפט טוב יותר. 🌙\nיורדים לגובה שלו, חיבוק אמיתי, וביי קצר וקבוע.\nאומרים מתי חוזרים במילים שלו: ״כשתתעורר בבוקר, אנחנו פה.״\nלא חוזרים מהדלת, ובבוקר אתם שם כמו שאמרתם.\nתשמרו את הפוסט לפעם הבאה שיש לו בייביסיטר 🔖",
+      "fb_text": "הבייביסיטר בפנים, התיק ביד 🌙\nנדב מבין שאתם יוצאים, ונצמד לרגל.\nובדלת יוצא לנו מעצמו:\n״אני תכף חוזרת״.\nאבל בשביל נדב, ״תכף״ זה לא זמן ברור.\n\nיורדים לגובה שלו, רגע מלא\nמתכופפים, מסתכלים לו בעיניים.\nחיבוק אמיתי, בלי טלפון ביד.\nלפי האקדמיה האמריקאית לרפואת ילדים:\nתשומת לב מלאה, ואז ביי מהיר.\n\nהמשפט שבמקום ״תכף״\nאומרים מתי חוזרים, במילים שלו:\n״נדב, כשתתעורר בבוקר, אנחנו פה.״\nלא שעה, ולא ״עוד מעט״.\nמשהו שהוא מכיר מהיום שלו.\n\nהביי הקבוע שלכם\nחיבוק, נשיקה על האף, לחיצת יד סודית.\nאותו דבר בכל פעם, באותו סדר.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nביי קבוע וקצר מקל על הפרידה.\n\nהולכים, גם אם הוא בוכה\nזה החלק הכי קשה.\nלא חוזרים מהדלת לעוד חיבוק.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשמאריכים את הביי, גם הקושי מתארך.\n\nהבייביסיטר שולפת משחק\nבצד השני של הדלת, היא כבר עם קוביות,\nשיר או משחק שנדב אוהב.\nלפי בית החולים לילדים נמורס,\nהרבה פעמים הוא נרגע עוד לפני\nשאתם מגיעים לאוטו.\n\nובבוקר, אתם שם\nמה יעזור לו:\nלמצוא אתכם בבוקר, כמו שאמרתם.\nלפי בית החולים נמורס, לחזור בזמן\nשהבטחתם זה מה שמלמד אותו\nשהוא יכול לעבור את הערב.\n\nתשמרו את הפוסט\nלפעם הבאה שיש לו בייביסיטר 🔖"
+     },
+     "cta": "תשמרו את הפוסט\nלפעם הבאה שיש לו בייביסיטר",
+     "sources": [
+      {
+       "id": "src-aap",
+       "title": "How to Ease Your Child's Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "Even if you have to do major-league-baseball–style hand movements, give triple kisses at the cubby, or provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. ... Try to do the same drop-off with the same ritual at the same time each day you separate ... When separating, give your child full attention, be loving and provide affection. Then say goodbye quickly despite their antics or cries for you to stay. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. ... allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour."
+      },
+      {
+       "id": "src-kh",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "Though separation anxiety is a perfectly normal part of childhood development, it can be unsettling. ... certain life stresses can trigger feelings of anxiety about being separated from a parent: a new childcare situation or caregiver ... Also, try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back — and explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. This is critical — this is how your child will develop the confidence that they can make it through the time apart. ... By the time you get to your car, your child is likely to have calmed down and be playing with other things. If you're caring for another person's child who's having separation anxiety, try to distract the child with an activity or toy, or with songs, games, or anything else that's fun.",
+       "supports": "Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games."
+      },
+      {
+       "id": "src-ztt",
+       "title": "Books About Feelings for Babies and Toddlers",
+       "publisher": "ZERO TO THREE (1 Feb 2016)",
+       "url": "https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/",
+       "accessed": "2026-12-01",
+       "quote": "Books are powerful tools that can help children make sense of difficult feelings. ... being separated from or losing a loved one ... Books About The Fear of Separation",
+       "supports": "Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 2,
+       "wording_he": "״תכף״ זה לא זמן ברור בשבילו",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap",
+        "src-kh"
+       ],
+       "supports": "AAP: when you discuss your return, provide specifics your child understands, define time they can understand; KidsHealth: explain when you'll return using concepts kids will understand."
+      },
+      {
+       "slide": 3,
+       "wording_he": "תשומת לב מלאה, ואז ביי מהיר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap"
+       ],
+       "supports": "AAP: when separating, give your child full attention, be loving and provide affection, then say goodbye quickly."
+      },
+      {
+       "slide": 4,
+       "wording_he": "״נדב, כשתתעורר בבוקר, אנחנו פה״",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap"
+       ],
+       "supports": "AAP: be specific, child style, for example after nap time and before afternoon snack."
+      },
+      {
+       "slide": 5,
+       "wording_he": "ביי קבוע וקצר, באותו סדר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap"
+       ],
+       "supports": "AAP: quick goodbye rituals (hand movements, kisses), the same ritual each time; a routine can diminish the heartache."
+      },
+      {
+       "slide": 6,
+       "wording_he": "לא חוזרים מהדלת, כי ביי ארוך מאריך את הקושי",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap",
+        "src-kh"
+       ],
+       "supports": "AAP: if you linger, the transition time does too, so will the anxiety; KidsHealth: coming back will only make things worse."
+      },
+      {
+       "slide": 7,
+       "wording_he": "משחק עם הבייביסיטר, והרבה פעמים נרגע עוד לפני האוטו",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: distract the child with an activity or toy, songs or games; by the time you get to your car, your child is likely to have calmed down."
+      },
+      {
+       "slide": 8,
+       "wording_he": "לחזור כמו שהבטחתם",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: return when you have promised to; this is how the child develops the confidence that they can make it through the time apart."
+      },
+      {
+       "slide": 9,
+       "wording_he": "סיפור על ערב עם בייביסיטר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-ztt"
+       ],
+       "supports": "ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result."
+      },
+      {
+       "slide": 9,
+       "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+      }
+     ],
+     "conversion_rationale": "משפט שכל הורה אומר בדלת, ודקה אחת מפורקת לשניות עם פעולה ומקור בכל שלב. קל לשמור לפני היציאה הבאה.",
+     "brand_on_cta": true
+    },
+    {
+     "id": "expert-2",
+     "title": "5 דברים קטנים לערב הראשון עם בייביסיטר",
+     "angle": "רשימה קצרה על הדר, בת 3, לפי נמורס והאקדמיה האמריקאית לרפואת ילדים: היכרות כשאמא בבית, יציאה קצרה לתרגול, לצאת אחרי ארוחת ערב, ביי קצר עם משפט ברור, ומשחק שהבייביסיטר מביאה.",
+     "target_parent": "אמא לילדה בת 2 עד 5 שמתכננת ערב ראשון עם בייביסיטר.",
+     "awareness_stage": "solution_aware",
+     "hook_family": "gentle_outcome",
+     "hook": {
+      "formula": "numbered-small-things",
+      "gap": "Which five small things make the first babysitter evening easier?",
+      "payoff_slide": 3,
+      "score": {
+       "specific": 2,
+       "feeling": 1,
+       "honest_gap": 2,
+       "short_spoken": 2,
+       "filters": 2,
+       "not_an_ad": 2
+      },
+      "slate_id": "e2",
+      "mechanism": "practical_utility",
+      "slide2_move": "promise"
+     },
+     "structure": "short_list",
+     "child_gender": "girl",
+     "addressee": "mom",
+     "child_name": "הדר",
+     "expert_frame": {
+      "type": "evidence_based_take"
+     },
+     "character_anchor": {
+      "child": "A 3-year-old Israeli girl with long straight light brown hair in two low pigtails, fair skin with rosy cheeks, big brown eyes; about 95 cm tall.",
+      "parent": "Her mother, early thirties, fair olive skin, short dark pixie hair, small earrings, a warm smile. The babysitter: a friendly Israeli young woman of about twenty with a messy bun.",
+      "wardrobe": "Girl: lilac pyjamas with little hearts, a soft cloth doll. Mother: a cream blouse and a camel coat. Babysitter: a light blue hoodie and jeans."
+     },
+     "image": {
+      "beat": "suspicious and shy as a new babysitter arrives",
+      "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and a dramatic pout, hugging her cloth doll; her mother and the new babysitter are small and soft in the background by the door.",
+      "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm evening lamp light, soft on the plain wall above her.",
+      "wardrobe_objects": "A soft cloth doll, a puzzle box on the sofa.",
+      "text_zone": {
+       "edge": "top",
+       "percent": 45,
+       "surface": "plain pale cream living room wall"
+      }
+     },
+     "slides": [
+      {
+       "number": 1,
+       "role": "hook",
+       "headline": "5 דברים קטנים\nלערב הראשון\nעם בייביסיטר",
+       "body": "מה עושים יום לפני, ומה בדלת"
+      },
+      {
+       "number": 2,
+       "role": "beat",
+       "headline": "ערב ראשון עם מישהי חדשה",
+       "body": "לפי בית החולים לילדים נמורס בארה״ב,\nבייביסיטר חדשה יכולה להביא\nבכי, היצמדות ו״אל תלכי״.\nזה חלק רגיל מההתפתחות.\nוהנה 5 דברים קטנים שעוזרים.",
+       "scene": {
+        "action": "The girl in pyjamas clings to her mother's arm on the sofa, peeking shyly at a smiling young babysitter who has just arrived.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 3,
+       "role": "beat",
+       "label": "1: היכרות כשאת בבית",
+       "headline": "היא באה קודם, ואת נשארת",
+       "body": "מזמינים אותה יום או יומיים לפני,\nכשאת בבית איתן.\nהדר מראה לה את הצעצועים,\nואת **בחדר** כל הזמן.",
+       "scene": {
+        "action": "On a sunny afternoon the girl proudly shows her toy kitchen to the babysitter while her mother sits nearby on the sofa.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 4,
+       "role": "beat",
+       "label": "2: יציאה קצרה לתרגול",
+       "headline": "אפשר לצאת קודם לשעה?",
+       "body": "כן, וזה עוזר.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nגם שעה של השגחה מאחרים היא תרגול.\nיוצאים לקניות או לגינה,\nוחוזרים **בזמן**.",
+       "scene": {
+        "action": "The mother steps back in through the front door with a shopping bag, and the girl runs to her with open arms, the babysitter smiling behind.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 5,
+       "role": "beat",
+       "label": "3: אחרי ארוחת ערב",
+       "headline": "לא כשהיא עייפה ורעבה",
+       "body": "אוכל.\nמקלחת.\nפיג׳מה.\nרק אז יוצאים.\nלפי נמורס, עדיף לא לצאת\nכשהילדה **עייפה או רעבה**.",
+       "scene": {
+        "action": "The girl in clean pyjamas eats a small bowl of soup at the kitchen table, calm and content, her mother beside her.",
+        "setting": "A small Israeli family kitchen in the early evening with a wooden table and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 6,
+       "role": "beat",
+       "label": "4: ביי קצר ומשפט ברור",
+       "headline": "ביי אחד, ומשפט שהיא מבינה",
+       "body": "חיבוק, נשיקה, ויוצאים.\nבלי לחזור מהדלת לעוד חיבוק.\n> ״הדר, כשתתעוררי בבוקר, אני פה.״\nובבוקר, את **באמת** שם.",
+       "scene": {
+        "action": "The mother kneels at the front door and kisses the girl's forehead, the babysitter holding the girl's hand.",
+        "setting": "The entrance hall of an Israeli apartment in the evening: a front door, a coat hook, a small shoe shelf and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 7,
+       "role": "beat",
+       "label": "5: משחק שמחכה לה",
+       "headline": "הבייביסיטר מגיעה עם משחק",
+       "body": "## מה עושים:\nמספרים לבייביסיטר מה הדר אוהבת:\nשיר, פאזל, בובה מסוימת.\n## למה זה עוזר:\nלפי נמורס, משחק או שיר\nעוזרים לעבור את הרגע **אחרי הדלת**.",
+       "scene": {
+        "action": "The babysitter sits on the rug with the girl doing a big animal puzzle together, the girl laughing.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 8,
+       "role": "turn",
+       "headline": "5 דברים קטנים\nלערב קצת יותר קל",
+       "body": "להכיר אותה לפני, לתרגל שעה,\nלצאת אחרי אוכל, ביי קצר,\nומשחק שמחכה. ואם יש בכי בדלת,\nלפי נמורס הוא **נרגע** הרבה פעמים מהר.",
+       "scene": {
+        "action": "The girl waves goodbye from the babysitter's lap on the sofa, holding a puzzle piece, as the front door closes softly.",
+        "setting": "A cosy Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      },
+      {
+       "number": 9,
+       "role": "story_cta",
+       "headline": "תשמרי את הפוסט",
+       "body": "לפעם הבאה שיש לה בייביסיטר",
+       "scene": {
+        "action": "The girl sleeps in her bed hugging a soft doll, a warm night light glowing, the room calm.",
+        "setting": "A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+       }
+      }
+     ],
+     "caption": "5 דברים קטנים לערב הראשון עם בייביסיטר.\nמזמינים אותה לפני, כשאת בבית, ומתרגלים יציאה של שעה.\nיוצאים אחרי ארוחת ערב, לא כשהיא עייפה.\nביי קצר, משפט ברור על הבוקר, ומשחק שמחכה לה.\nתשמרי את הפוסט לפעם הבאה שיש לה בייביסיטר",
+     "post_text": {
+      "caption": "5 דברים קטנים לערב הראשון עם בייביסיטר. 🌙\nמזמינים אותה לפני, כשאת בבית, ומתרגלים יציאה של שעה.\nיוצאים אחרי ארוחת ערב, לא כשהיא עייפה.\nביי קצר, משפט ברור על הבוקר, ומשחק שמחכה לה.\nתשמרי את הפוסט לפעם הבאה שיש לה בייביסיטר 🔖",
+      "fb_text": "ערב ראשון עם מישהי חדשה 🌙\nלפי בית החולים לילדים נמורס בארה״ב,\nבייביסיטר חדשה יכולה להביא\nבכי, היצמדות ו״אל תלכי״.\nזה חלק רגיל מההתפתחות.\nוהנה 5 דברים קטנים שעוזרים.\n\nהיא באה קודם, ואת נשארת\nמזמינים אותה יום או יומיים לפני,\nכשאת בבית איתן.\nהדר מראה לה את הצעצועים,\nואת בחדר כל הזמן.\n\nאפשר לצאת קודם לשעה?\nכן, וזה עוזר.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nגם שעה של השגחה מאחרים היא תרגול.\nיוצאים לקניות או לגינה,\nוחוזרים בזמן.\n\nלא כשהיא עייפה ורעבה\nאוכל.\nמקלחת.\nפיג׳מה.\nרק אז יוצאים.\nלפי נמורס, עדיף לא לצאת\nכשהילדה עייפה או רעבה.\n\nביי אחד, ומשפט שהיא מבינה\nחיבוק, נשיקה, ויוצאים.\nבלי לחזור מהדלת לעוד חיבוק.\n״הדר, כשתתעוררי בבוקר, אני פה.״\nובבוקר, את באמת שם.\n\nהבייביסיטר מגיעה עם משחק\nמה עושים:\nמספרים לבייביסיטר מה הדר אוהבת:\nשיר, פאזל, בובה מסוימת.\nלמה זה עוזר:\nלפי נמורס, משחק או שיר\nעוזרים לעבור את הרגע אחרי הדלת.\n\n5 דברים קטנים\nלערב קצת יותר קל\nלהכיר אותה לפני, לתרגל שעה,\nלצאת אחרי אוכל, ביי קצר,\nומשחק שמחכה. ואם יש בכי בדלת,\nלפי נמורס הוא נרגע הרבה פעמים מהר.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לה בייביסיטר 🔖"
+     },
+     "cta": "תשמרי את הפוסט\nלפעם הבאה שיש לה בייביסיטר",
+     "sources": [
+      {
+       "id": "src-kh",
+       "title": "Separation Anxiety",
+       "publisher": "Nemours KidsHealth (medically reviewed by Leah J. Orchinik, PhD)",
+       "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+       "accessed": "2026-12-01",
+       "quote": "Though separation anxiety is a perfectly normal part of childhood development, it can be unsettling. ... certain life stresses can trigger feelings of anxiety about being separated from a parent: a new childcare situation or caregiver ... Also, try not to leave when your child is tired, hungry, or restless. If at all possible, schedule your departures for after naps and mealtimes. ... If you plan to leave your child with a relative or a new babysitter, invite that person over in advance so they can spend time together while you're in the room. ... Practice leaving your child with a caregiver for short periods so that they can get used to being away from you. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. Reassure them that you'll be back — and explain when you'll return using concepts kids will understand (such as after lunch). Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to. This is critical — this is how your child will develop the confidence that they can make it through the time apart. ... By the time you get to your car, your child is likely to have calmed down and be playing with other things. If you're caring for another person's child who's having separation anxiety, try to distract the child with an activity or toy, or with songs, games, or anything else that's fun.",
+       "supports": "Separation worries are a normal part of development and a new caregiver can set them off; invite a new babysitter over in advance while the parent is in the room; practise short separations; leave after naps and meals, not tired or hungry; an exit ritual with a loving, firm goodbye; say when you return in words a child understands; do not come back once you said you are leaving; return when promised; the child is likely to calm down soon; the sitter distracts with a toy, songs or games."
+      },
+      {
+       "id": "src-aap",
+       "title": "How to Ease Your Child's Separation Anxiety",
+       "publisher": "HealthyChildren.org, American Academy of Pediatrics (Wendy Sue Swanson, MD, FAAP; last updated 11 May 2026)",
+       "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+       "accessed": "2026-12-01",
+       "quote": "Even if you have to do major-league-baseball–style hand movements, give triple kisses at the cubby, or provide a special blanket or toy as you leave, keep the goodbye short and sweet. If you linger, the transition time does too. So will the anxiety. ... Try to do the same drop-off with the same ritual at the same time each day you separate ... When separating, give your child full attention, be loving and provide affection. Then say goodbye quickly despite their antics or cries for you to stay. ... When you discuss your return, provide specifics that your child understands. ... Define time they can understand. ... allow friends and family to provide child care for you (even for an hour) on the weekend.",
+       "supports": "A short, fixed goodbye ritual (hand movements, kisses, a special toy); lingering makes it longer; full attention and affection, then a quick goodbye; saying when you return in terms the child understands; practising care by others, even for an hour."
+      },
+      {
+       "id": "src-ztt",
+       "title": "Books About Feelings for Babies and Toddlers",
+       "publisher": "ZERO TO THREE (1 Feb 2016)",
+       "url": "https://www.zerotothree.org/resource/books-about-feelings-for-babies-and-toddlers/",
+       "accessed": "2026-12-01",
+       "quote": "Books are powerful tools that can help children make sense of difficult feelings. ... being separated from or losing a loved one ... Books About The Fear of Separation",
+       "supports": "Reading picture books with a young child about separation from a loved one, as one way to make sense of the feeling. No promise of a result."
+      }
+     ],
+     "claims": [
+      {
+       "slide": 2,
+       "wording_he": "בייביסיטר חדשה יכולה להביא בכי והיצמדות, וזה חלק רגיל מההתפתחות",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: separation anxiety is a perfectly normal part of childhood development; a new childcare situation or caregiver can trigger it; children may react by crying and clinging."
+      },
+      {
+       "slide": 3,
+       "wording_he": "להזמין את הבייביסיטר לפני, כשאת בבית",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: invite a new babysitter over in advance so they can spend time together while you're in the room."
+      },
+      {
+       "slide": 4,
+       "wording_he": "יציאה של שעה לתרגול",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap",
+        "src-kh"
+       ],
+       "supports": "AAP: allow friends and family to provide child care for you (even for an hour); KidsHealth: practice leaving your child with a caregiver for short periods."
+      },
+      {
+       "slide": 5,
+       "wording_he": "לצאת אחרי אוכל, לא כשהיא עייפה או רעבה",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: try not to leave when your child is tired, hungry, or restless; schedule departures for after naps and mealtimes."
+      },
+      {
+       "slide": 6,
+       "wording_he": "ביי קצר, לא חוזרים מהדלת, ומשפט על הבוקר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-aap",
+        "src-kh"
+       ],
+       "supports": "AAP: keep the goodbye short and sweet, say goodbye quickly, define time they can understand; KidsHealth: coming back will only make things worse; return when you have promised to."
+      },
+      {
+       "slide": 7,
+       "wording_he": "משחק או שיר עם הבייביסיטר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: try to distract the child with an activity or toy, or with songs, games, or anything else that's fun."
+      },
+      {
+       "slide": 8,
+       "wording_he": "הרבה פעמים נרגעת מהר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-kh"
+       ],
+       "supports": "KidsHealth: by the time you get to your car, your child is likely to have calmed down and be playing with other things."
+      },
+      {
+       "slide": 9,
+       "wording_he": "סיפור על ערב עם בייביסיטר",
+       "kind": "sourced_fact",
+       "source_ids": [
+        "src-ztt"
+       ],
+       "supports": "ZERO TO THREE: books are powerful tools that can help children make sense of difficult feelings, with a list on the fear of separation. Supports reading a story about this moment, not a promise of a result."
+      },
+      {
+       "slide": 9,
+       "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+       "kind": "product_fact",
+       "source_ids": [
+        "site-star",
+        "site-photo",
+        "site-preview"
+       ],
+       "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+      }
+     ],
+     "conversion_rationale": "רשימה קצרה של חמישה דברים, שלושה מהם לפני הערב עצמו, כל אחד עם מקור. נשמר כצ׳קליסט לפני שמזמינים בייביסיטר.",
+     "brand_on_cta": true
+    }
+   ]
+  }
+ ]
+}

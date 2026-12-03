@@ -1,1174 +1,1050 @@
-# קרוסלות לבוקר 2026-12-06 · פרידה מהמוצץ · יום הולדת שלא הולך לפי התוכנית
+# קרוסלות לבוקר 2026-12-06 · המסיבה הראשונה בגן מול ההורים
 
 <div dir="rtl" lang="he" style="direction:rtl;text-align:right">
 
-**למה הנושא הזה:** הנושא נקבע בתוכנית השבועית של האצווה (חריץ 7 מתוך 7) ולכן נבחר בלי קשר לתאריך. יש בו חומר מעשי ברור משני עמודי בריאות שקראתי היום (הלשכה הרפואית של ויקטוריה ובית חולים לילדים בשפילד): מורידים בהדרגה, קודם רק לשינה, דובי שהילד בחר, תאריך וחגיגה קטנה. בקטלוג יש ספר על פרידה מהמוצץ (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה. / הנושא נקבע בתוכנית השבועית של האצווה (חריץ 7 מתוך 7) ולכן נבחר בלי קשר לתאריך. הכנה מראש, תוכנית ב׳ והקשבה לאכזבה מופיעות בשלושה עמודים של מכון Child Mind שקראתי היום, והן מתאימות ליום הולדת שלא יוצא כמו שהילד דמיין. בקטלוג יש ספר יום הולדת (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה.
+**למה הנושא הזה:** יום ראשון 06 / 12 / 2026 הוא היום השלישי של חנוכה (החג מתחיל בערב 04 / 12 / 2026 ונגמר 12 / 12 / 2026, shared/facts.json key_dates), השבוע של מסיבות החנוכה בגנים, שההורים באים לראות. הנושא מתוך עמודת דצמבר בבנק הנושאים: דבר חדש בחיים של הילד. המקורות (NHS, Better Health Channel של ממשלת ויקטוריה, האקדמיה האמריקאית לרפואת ילדים) נקראו היום.
 
-**סטטוס קול:** קול מכויל. קול מכויל: 40 דוגמאות מאושרות מתוך העריכות של ירין. הכתיבה לפי העריכות האחרונות: משפט קצר במירכאות, גוף קצר, והילד מבקש מההורים ישירות.
+**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין: שורות קצרות, בלי שורות מחברות, מילים יומיומיות, משפט להגיד בכרטיס.
 
 בוחרים אפשרות ואומרים לקלוד למשל `produce kid-2`. אין יצירת תמונות בתשלום לפני בחירה ואישור.
 
-## הילד מספר להורים
+## הילד מספר לאמא
 
-### kid-1 · אמא ואבא, להיפרד מהמוצץ אני צריכה 5 דברים
+### kid-2 · אמא, במסיבה בגן אני מפחד להיתקע באמצע הריקוד
 
-- **על מי:** רוני (בת), לשני ההורים
-- **זווית:** רוני, בת 3, מבקשת מההורים חמישה דברים כדי להיפרד מהמוצץ לאט: לספר לה כמה ימים לפני, קודם רק במיטה ומחוץ לעיניים ביום, הארנב שבחרה ותזכורת כשהיא מבקשת, פיה שמשאירה הפתעה ופרגון בבוקר, והורים רגועים בלילות הראשונים.
-- **למי:** הורים לילדה בת 2 עד 4 שמתחילים לחשוב איך נפרדים מהמוצץ ולא רוצים לעשות את זה בבת אחת.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-numbered-ask
-- **מילת קוד:** מוצץ
-- **למה זה עשוי להמיר:** רשימה קצרה של חמש נקודות במקום שמונה, כל נקודה שקופית מלאה, והצורות מתחלפות (כרטיס עם משפט, מונולוג, מה אתם רואים ומה קורה לי בפנים, שורות קצרות, שאלה בכותרת). הכריכה שומרת על המספר ועל הפנייה לשני ההורים.
+- **על מי:** (בן), לאמא
+- **זווית:** ילד בן 4, סופגנייה בריקוד החנוכה. מכתב לאמא: מה מפחיד אותו בבמה, ומה יעזור לו: לדעת מראש, סימן מהבית ונשימה, לא לדחוף, שמחה בנפנוף, וסיפור שלה על פחד מבמה.
+- **למי:** אמהות לבנים בני 3 עד 6 לפני מסיבת חנוכה בגן.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** child-letter
+- **נושא:** המסיבה הראשונה בגן מול ההורים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי כותב ולמי (הילד לאמא), על איזה רגע (המסיבה בגן) ומה הפחד (להיתקע באמצע הריקוד). כל שקופית במכתב נותנת לאמא דבר אחד לעשות.
 
-- **מבנה:** רשימה קצרה · 9 שקופיות
+- **מבנה:** מכתב · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא ואבא, בשביל**  
-**להיפרד מהמוצץ**  
-**אני צריכה 5 דברים**  
-צעד קטן, ועוד צעד, ועוד אחד  
+**אמא, במסיבה בגן**  
+**אני מפחד להיתקע**  
+**באמצע הריקוד**  
+כתבתי לך מה עוזר לי על הבמה  
 
 #### שקופית 2 · סיפור
 
-**אני יודעת שהגיע הזמן**  
-אתם אומרים שאני כבר בת שלוש.  
-והמוצץ? הוא איתי בכל מקום.  
-באוטו, בסלון, מתחת לכרית.  
-
-אז בבקשה, לא בבת אחת.  
-הנה חמישה דברים שיעזרו **לי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the sofa with a dummy in her mouth, hugging her plush rabbit, looking up at her parents with big serious eyes. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 1: להגיד לי מראש
-
-**תספרו לי כמה ימים לפני**  
-שאני אדע מה עומד לקרות,  
-ושיהיה לי זמן להתרגל לרעיון.  
-*מה יעזור לי לשמוע:*  
-▪ ״רוני, עוד שלושה לילות נגיד לו ביי.״  
+**אמא שלי,**  
+ביום שלישי יש מסיבת חנוכה בגן.  
+אני הסופגנייה בריקוד,  
+עם כובע עגול על הראש.  
+ואת תשבי שם, בין ההורים.  
+ואני כבר עכשיו **מפחד** להיתקע.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother and father sit on the edge of the girl's bed explaining something gently, and the girl listens holding her dummy in her hand. A cosy Israeli child bedroom in the evening: a low wooden bed, a plain warm cream wall, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 2: קודם רק במיטה
-
-**ביום הוא נשאר בארון**  
-בבוקר אני משחקת, הולכת לגן, רצה בחצר,  
-ולא צריכה אותו בפה כל הזמן.  
-כשהוא לא מול העיניים, אני שוכחת ממנו.  
-ובלילה, במיטה, הוא **עוד שלי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The father places the dummy on a high shelf of a wardrobe while the girl runs off happily to play with blocks. The girl's small Israeli bedroom in the morning: a white wardrobe, a soft rug, a plain cream wall, daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 3: חבר שאני בוחרת
-
-**הארנב שבחרתי בעצמי**  
-*מה אתם רואים:*  
-אני מבקשת מוצץ, ומתחילה לבכות.  
-*מה קורה לי בפנים:*  
-הידיים שלי מחפשות משהו להחזיק.  
-
-אז תזכירו לי את הארנב,  
-בדיוק אז, **כשאני מבקשת**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother hands the crying girl her soft plush rabbit, and the girl squeezes it tightly against her cheek. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 4: פיית המוצצים
-
-**פיה לוקחת, ומשאירה הפתעה**  
-שמים אותו ליד המיטה.  
-אני נרדמת.  
-בבוקר הוא איננו.  
-ובמקומו מחכה **משהו קטן**.  
-
-ותגידו לי ״רוני, הצלחת!״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl wakes up and finds a small wrapped gift on her bedside table where the dummy was, gasping with delight as her parents peek in. A cosy Israeli child bedroom in the evening: a low wooden bed, a plain warm cream wall, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 5: הלילות הראשונים
-
-**ומה אם אתעורר בלי מוצץ?**  
-הלילות הראשונים הכי קשים לי.  
-אני אבכה, ואולי אבקש אותו שוב.  
-*מה יעזור לי:*  
-שתהיו רגועים, ותחזיקו מעמד איתי.  
-בעדינות, אבל בלי להחזיר אותו.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* At night the mother sits calmly beside the girl's bed stroking her hair while the girl hugs her rabbit with teary eyes. A cosy Israeli child bedroom in the evening: a low wooden bed, a plain warm cream wall, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · פנייה להורים
-
-**אני עושה צעד גדול**  
-בשבילכם זה מוצץ קטן.  
-בשבילי זה הדבר הכי רך בלילה.  
-אז לאט, עם הרבה **חיבוקים**,  
-ועם הארנב ביד,  
-אני מגיעה לשם בקצב שלי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl stands between her parents holding both their hands, her plush rabbit tucked under one arm, smiling proudly. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הגמילה מהמוצץ**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "מוצץ"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sleeps peacefully hugging her plush rabbit, no dummy in sight, her parents smiling at the door. A cosy Israeli child bedroom in the evening: a low wooden bed, a plain warm cream wall, a small night light on a shelf. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא ואבא, בשביל להיפרד מהמוצץ אני צריכה 5 דברים ← אני יודעת שהגיע הזמן ← תספרו לי כמה ימים לפני ← ביום הוא נשאר בארון ← הארנב שבחרתי בעצמי ← פיה לוקחת, ומשאירה הפתעה ← ומה אם אתעורר בלי מוצץ? ← אני עושה צעד גדול ← אפשר גם לעזור להם עם הגמילה מהמוצץ בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, כדי להיפרד מהמוצץ אני צריכה מכם חמישה דברים.  
-תספרו לי כמה ימים לפני, ותשאירו אותו קודם רק למיטה.  
-תזכירו לי את הארנב שבחרתי, כשאני מבקשת מוצץ.  
-פיה שלוקחת אותו בלילה, ו״הצלחת!״ בבוקר.  
-ובלילות הראשונים, תהיו רגועים איתי.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם הגמילה מהמוצץ בעזרת ספר מותאם אישית.  
-תכתבו "מוצץ" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הגמילה מהמוצץ בעזרת ספר מותאם אישית.
-תכתבו "מוצץ" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Dummies](https://www.betterhealth.vic.gov.au/health/healthyliving/dummies) · Better Health Channel, Victorian Department of Health: Stopping gradually, limiting the dummy to sleep, preparing the child by talking for a couple of days, a chosen cuddly toy in its place and that the first few days are the hardest. An Australian state health service page, applied to Israeli families as general child health advice.
-- [Weaning off dummies and bottles](https://library.sheffieldchildrens.nhs.uk/weaning-off-dummies-and-bottles/) · Sheffield Children's NHS Foundation Trust, Resource Library: Dummy only for naps and bedtime first, a favourite toy for comfort, a dummy free date once use is down, praise, keeping it out of sight and making the goodbye fun (a Dummy Fairy). An NHS trust leaflet for UK families, used as general advice.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment.
-
-**טענות**
-
-- שקופית 1 · חמישה דברים שיעזרו לי להיפרד מהמוצץ · sourced_fact · Our grouping of advice from the Better Health Channel and Sheffield Children's NHS pages. No promise of a result.
-- שקופית 2 · לא בבת אחת · sourced_fact · Better Health Channel: avoid trying to stop dummy use suddenly.
-- שקופית 3 · תספרו לי כמה ימים לפני, עוד שלושה לילות · sourced_fact · Better Health Channel: talk about stopping the dummy for a couple of days to prepare your child; Sheffield Children's: set a date for being dummy free.
-- שקופית 4 · ביום בארון, ורק במיטה, וכשהוא לא מול העיניים · sourced_fact · Better Health Channel: limit the use of the dummy to sleep or nighttime; Sheffield Children's: only for nap times and bed time first, and remove dummies from your child's sight.
-- שקופית 5 · הארנב שבחרתי, ותזכירו לי אותו כשאני מבקשת · sourced_fact · Better Health Channel: replace it with a cuddly toy they have chosen and talk about the replacement when they are asking for the dummy; Sheffield Children's: swap it for their favourite toy for comfort.
-- שקופית 6 · פיה שלוקחת ומשאירה הפתעה, והצלחת בבוקר · sourced_fact · Sheffield Children's: a Dummy Fairy that takes it away during the night and leaves a small reward; lots of praise and positive attention.
-- שקופית 7 · הלילות הראשונים הכי קשים, רגועים ובלי להחזיר · sourced_fact · Better Health Channel: persist gently but firmly; the first few days without a dummy are likely to be the most difficult.
-- שקופית 8 · לאט, עם הארנב, בקצב שלי · lumebook_wording · Our recap of slides 3 to 7 in the child's imagined voice; no new fact.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · Zero To Three: Read stories about feelings. The page is about empathy; applied to a hard everyday moment. No promise of a result.
-- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-2 · יש לי סוד על המוצץ בשתיים בלילה
-
-- **על מי:** עומר (בן), לאמא
-- **זווית:** עומר, בן 3, מגלה לאמא סוד: ביום הוא כבר כמעט בלי מוצץ, ובלילה הוא הכי חסר לו. הוא מראה לה את הדקה של הלילה הראשון בלעדיו, שנייה אחרי שנייה, ומה עוזר: לספר לו לפני, דובי שבחר, אמא רגועה שמחזירה לו את הדובי, פרגון בבוקר, מוצץ מחוץ לעיניים, ותזכורת לפני השינה.
-- **למי:** אמהות לילד בן 3 שהמוצץ שלו קשור ללילה ושלא יודעות איך להתחיל.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** child-secret
-- **נושא:** פרידה מהמוצץ (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** הסוד מהכריכה נחשף בשקופית 2, ואז דקה אחת של הלילה הראשון בלי מוצץ, שנייה אחרי שנייה, ורק אחריה מה עוזר בבוקר ובערב. מבנה שונה מהרשימה ומהפעם ועכשיו של שתי האפשרויות האחרות בנושא.
-
-- **מבנה:** דקה אחת · 12 שקופיות
-
-#### שקופית 1 · שער
-
-**יש לי סוד**  
-**על המוצץ**  
-**בשתיים בלילה**  
-דקה אחת שלי, בחושך  
-
-#### שקופית 2 · סיפור · הסוד שלי
-
-**ביום כבר אין לי מוצץ**  
-אני משחק, רץ, אוכל, וכמעט שוכח.  
-אבל בלילה, בחושך, הוא **הכי** חסר לי.  
-
-אז הנה הדקה הכי קשה שלי, אמא.  
-הלילה הראשון בלעדיו.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy runs happily around the living room with a toy plane, no dummy in his mouth, his mother watching from the kitchen doorway. The family's Israeli living room in the afternoon: a beige sofa, a soft rug, a plain cream wall, daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · שבוע לפני
-
-**סימנו יום ביחד**  
-אמרת לי שעוד כמה לילות  
-המוצץ הולך לפיה.  
-בחרתי דובי חום שיישן איתי,  
-ושמנו אותו **על הכרית**.  
-
-והלילה, זה הלילה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his mother place a small brown plush bear on his pillow together, the boy patting it seriously. A cosy Israeli child bedroom at night: a low wooden bed, a plain pale beige wall, a rug with a soft pattern, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · הדקה מתחילה
-
-**פתאום אני ער**  
-הבית שקט. החדר חשוך.  
-היד שלי זזה לבד על הכרית,  
-מחפשת את המוצץ, כמו כל לילה.  
-אבל הוא **לא שם**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In the dim night light the boy sits up in bed, one hand patting around the pillow searching, his face puzzled. A cosy Israeli child bedroom at night: a low wooden bed, a plain pale beige wall, a rug with a soft pattern, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · עשר שניות
-
-**הלב שלי דופק**  
-אני מחפש מתחת לשמיכה,  
-בין הכרית לקיר, על הרצפה.  
-אולי נפל? אולי הפיה טעתה?  
-אני מתחיל **לבכות** בשקט.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy leans over the edge of the bed peering at the floor in the dim light, his lip trembling. A cosy Israeli child bedroom at night: a low wooden bed, a plain pale beige wall, a rug with a soft pattern, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · עשרים שניות
-
-**״אמא! המוצץ!״**  
-אני קורא לך חזק.  
-הפה שלי רוצה משהו, והגוף רוצה להירגע,  
-ואני לא יודע איך **בלעדיו**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits in the middle of his bed calling out toward the half open door, tears on his cheeks, the plush bear fallen beside him. A cosy Israeli child bedroom at night: a low wooden bed, a plain pale beige wall, a rug with a soft pattern, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · שלושים שניות
-
-**את נכנסת בשקט**  
-לא מדליקה אור גדול, לא כועסת.  
-את יושבת על הקצה של המיטה  
-ומחזירה לי את הדובי **לידיים**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother sits on the edge of the bed in the dim light and gently places the brown plush bear into the boy's arms. A cosy Israeli child bedroom at night: a low wooden bed, a plain pale beige wall, a rug with a soft pattern, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · ארבעים שניות
-
-**אני מחבק את הדובי חזק**  
-הוא רך, ויש לו ריח של הכרית שלי.  
-את מלטפת לי את הגב, לאט, לאט.  
-הבכי נהיה קטן יותר,  
-ועוד יותר **קטן**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy lies curled around the plush bear with his eyes closing while his mother strokes his back slowly. A cosy Israeli child bedroom at night: a low wooden bed, a plain pale beige wall, a rug with a soft pattern, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · סיפור · בבוקר
-
-**״עומר, ישנת בלי מוצץ!״**  
-את אומרת את זה בקול שמח,  
-ואני מרגיש **ענק**.  
-*מה יעזור לי:*  
-הרבה פרגון בבוקר,  
-ושהמוצץ לא יחכה לי על המדף.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* In the morning light the mother lifts the boy up in a big celebratory hug next to his bed, both laughing. The boy's small Israeli bedroom in the morning: a low bed, a plain pale beige wall, bright daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · סיפור · בערב
-
-**הלילה השני**  
-*מה יעזור לי:*  
-שתזכירי לי את הדובי עוד לפני השינה,  
-ותגידי שאולי אתעורר, וזה בסדר.  
-הלילות הראשונים הכי קשים לי.  
-אז תהיי **רגועה**, גם כשאני לא.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother tucks the boy into bed with the plush bear under his arm, both smiling softly before lights out. A cosy Israeli child bedroom at night: a low wooden bed, a plain pale beige wall, a rug with a soft pattern, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 11 · פנייה להורים
-
-**לאט, לילה אחרי לילה**  
-יהיו לילות שאתעורר ואבכה.  
-אל תכעסי עליהם.  
-
-עם הדובי ביד, ואיתך על הקצה של המיטה,  
-אני **לומד** להירדם בדרך חדשה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sleeps deeply hugging the plush bear while his mother quietly watches from the doorway. A cosy Israeli child bedroom at night: a low wooden bed, a plain pale beige wall, a rug with a soft pattern, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 12 · שמירה
-
-**תשמרי את הפוסט**  
-לפעם הבאה  
-שהוא נפרד מהמוצץ  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sleeps peacefully with the brown plush bear tucked under his chin, the night light glowing softly. A cosy Israeli child bedroom at night: a low wooden bed, a plain pale beige wall, a rug with a soft pattern, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** יש לי סוד על המוצץ בשתיים בלילה ← ביום כבר אין לי מוצץ ← סימנו יום ביחד ← פתאום אני ער ← הלב שלי דופק ← ״אמא! המוצץ!״ ← את נכנסת בשקט ← אני מחבק את הדובי חזק ← ״עומר, ישנת בלי מוצץ!״ ← הלילה השני ← לאט, לילה אחרי לילה ← תשמרי את הפוסט
-
-**כיתוב לפוסט**
-
-אמא, יש לי סוד: בלילה המוצץ הכי חסר לי.  
-תגידי לי כמה לילות לפני, ותני לי לבחור דובי.  
-כשאני מתעורר, תבואי בשקט ותחזירי לי אותו לידיים.  
-בבוקר תפרגני לי, ושהמוצץ לא יחכה על המדף.  
-ובלילות הראשונים, תהיי רגועה, גם כשאני לא.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-תשמרי את הפוסט לפעם הבאה שהוא נפרד מהמוצץ  
-
-**CTA:** תשמרי את הפוסט
-לפעם הבאה שהוא נפרד מהמוצץ
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Dummies](https://www.betterhealth.vic.gov.au/health/healthyliving/dummies) · Better Health Channel, Victorian Department of Health: Stopping gradually, limiting the dummy to sleep, preparing the child by talking for a couple of days, a chosen cuddly toy in its place and that the first few days are the hardest. An Australian state health service page, applied to Israeli families as general child health advice.
-- [Weaning off dummies and bottles](https://library.sheffieldchildrens.nhs.uk/weaning-off-dummies-and-bottles/) · Sheffield Children's NHS Foundation Trust, Resource Library: Dummy only for naps and bedtime first, a favourite toy for comfort, a dummy free date once use is down, praise, keeping it out of sight and making the goodbye fun (a Dummy Fairy). An NHS trust leaflet for UK families, used as general advice.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment.
-
-**טענות**
-
-- שקופית 2 · ביום כבר אין לי מוצץ, ובלילה הוא הכי חסר לי · sourced_fact · Better Health Channel: limit the use of the dummy to sleep or nighttime; Sheffield Children's: start by letting your child use the dummy only for nap times and bed time. Said as this child's own feeling.
-- שקופית 3 · אמרת לי כמה לילות לפני, ובחרתי דובי · sourced_fact · Better Health Channel: talk about stopping the dummy for a couple of days to prepare your child; a cuddly toy they have chosen; Sheffield Children's: set a date.
-- שקופית 7 · את לא כועסת ומחזירה לי את הדובי לידיים · sourced_fact · Better Health Channel: persist gently but firmly; a cuddly toy they can hold when they would be using the dummy.
-- שקופית 9 · הרבה פרגון בבוקר, והמוצץ לא על המדף · sourced_fact · Sheffield Children's: give them lots of praise and positive attention; remove dummies from your child's sight.
-- שקופית 10 · להזכיר את הדובי לפני השינה, והלילות הראשונים הכי קשים · sourced_fact · Better Health Channel: talk about the replacement; persist gently but firmly; the first few days without a dummy are likely to be the most difficult.
-- שקופית 12 · סיפורים על רגשות יכולים לעזור · sourced_fact · Zero To Three: Read stories about feelings. The page is about empathy; applied to a hard everyday moment. No promise of a result.
-- שקופית 12 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-3 · אני לא נרדמת בלי מוצץ, ומשפט אחד עוזר לי
-
-- **על מי:** אלמה (בת), לאמא
-- **זווית:** אלמה, בת 3, מספרת לאמא איך המוצץ היה פעם כל הזמן, איך משפט אחד שלה (״עוד שלושה לילות, וניפרד ממנו ביחד״) התחיל את הפרידה, ומה עוזר מאז: מוצץ רק במיטה ומחוץ לעיניים, כבשה רכה שבחרה, מסיבה קטנה עם פיה, ואמא רגועה ופרגון בבוקר.
-- **למי:** אמהות לילדה שלא נרדמת בלי מוצץ ושחוששות מהלילות הראשונים בלעדיו.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** one-sentence-changes
-- **נושא:** פרידה מהמוצץ (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** פעם המוצץ היה כל הזמן, ואז המשפט האחד מהכריכה, ומאז מה עוזר לאלמה, שקופית אחרי שקופית. הכריכה מבטיחה משפט אחד והוא מגיע כבר בשקופית 4 על כרטיס.
-
-- **מבנה:** פעם ועכשיו · 11 שקופיות
-
-#### שקופית 1 · שער
-
-**בלילה אני לא נרדמת**  
-**בלי מוצץ,**  
-**ומשפט אחד עוזר לי**  
-איך היה פעם, ומה עוזר לי מאז  
-
-#### שקופית 2 · סיפור · פעם
-
-**פעם המוצץ היה כל הזמן**  
-בבוקר באוטו, מול הטלוויזיה,  
-בגן במנוחה, ובלילה במיטה.  
-כשהייתי עייפה או משועממת,  
-הוא פשוט היה **בפה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the sofa watching something off screen with a dummy in her mouth, relaxed and sleepy-eyed. The family's Israeli living room: a grey sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · פעם
-
-**ונרדמתי תוך שנייה**  
-מוצץ, שמיכה, חושך.  
-העיניים נסגרות מעצמן.  
-
-לא הייתי צריכה לחשוב על זה בכלל,  
-כמו שלא חושבים על **לנשום**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl lies in bed with the dummy in her mouth, eyes already closing, the blanket pulled up to her chin. A cosy Israeli child bedroom at night: a low bed, a plain warm cream wall, a soft rug, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · ואז
-
-**ואז אמרת לי משפט אחד**  
-ישבת לידי על המיטה, ואמרת בשקט:  
-▪ ״עוד שלושה לילות, וניפרד ממנו ביחד.״  
-פתאום ידעתי מה **יקרה**.  
-וזה היה פחות מפחיד.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother sits on the edge of the girl's bed holding up three fingers and speaking softly, while the girl listens wide-eyed. A cosy Israeli child bedroom at night: a low bed, a plain warm cream wall, a soft rug, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · ומאז
-
-**ביום, הוא נשאר במגירה**  
-אני משחקת בלי מוצץ, הולכת לגן בלעדיו.  
-ממש לא קל. אבל אני **מתאמנת**.  
-*מה יעזור לי:*  
-שהוא לא יהיה מול העיניים שלי,  
-ורק במיטה, קודם, עוד מותר.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother closes a drawer with the dummy inside while the girl plays with a toy kitchen nearby, busy and content. The family's Israeli living room: a grey sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · ומאז
-
-**בחרתי כבשה רכה**  
-היא מחכה לי על הכרית כל ערב.  
-כשאני מבקשת מוצץ, את אומרת  
-״בואי, הכבשה רוצה חיבוק.״  
-והידיים שלי מוצאות **משהו להחזיק**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl hugs a fluffy white plush lamb tightly in bed while her mother smiles beside her. A cosy Israeli child bedroom at night: a low bed, a plain warm cream wall, a soft rug, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ומאז
-
-**בלילה השלישי, מסיבה קטנה**  
-קישטנו ביחד קופסה למוצץ, עם מדבקות.  
-שמנו אותה ליד הדלת,  
-ובבוקר, במקום המוצץ, חיכתה **הפתעה**.  
-את אמרת שזו הפיה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl and her mother decorate a small cardboard box with stickers at a low table, the dummy lying beside it, both smiling. The family's Israeli living room: a grey sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · ומאז
-
-**הלילות הראשונים קשים לי**  
-אני מתהפכת, ומבקשת אותו שוב.  
-*מה יעזור לי:*  
-שתשבי לידי עוד רגע, **רגועה**.  
-ובבוקר, שתגידי לי בקול שמח  
-▪ ״אלמה, ישנת בלעדיו!״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl tosses in bed clutching her plush lamb while her mother sits calmly beside her with a gentle hand on the blanket. A cosy Israeli child bedroom at night: a low bed, a plain warm cream wall, a soft rug, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · סיפור · מה שמחזיר לי את פעם
-
-**כבשה, שמיכה, ואת לידי**  
-אותו סדר, כל ערב.  
-אני מחבקת אותה חזק,  
-ואת מלטפת לי את המצח.  
-ואני נרדמת כמעט **כמו פעם**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother strokes the girl's forehead as she drifts off to sleep hugging her plush lamb, the room calm. A cosy Israeli child bedroom at night: a low bed, a plain warm cream wall, a soft rug, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · פנייה להורים
-
-**משפט אחד, וזה התחיל**  
-לא היית צריכה להסביר הרבה, אמא.  
-רק להגיד לי מראש מה יקרה,  
-ולתת לי את הזמן **שלי**.  
-
-ככה אני נפרדת, לאט,  
-בלי להיבהל.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on her mother's lap on the sofa holding her plush lamb, both laughing together in the afternoon light. The family's Israeli living room: a grey sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 11 · שמירה
-
-**תשמרי את הפוסט**  
-לפעם הבאה  
-שהיא נפרדת מהמוצץ  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sleeps peacefully hugging her plush lamb, no dummy in sight, a soft night light glowing. A cosy Israeli child bedroom at night: a low bed, a plain warm cream wall, a soft rug, a dim night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** בלילה אני לא נרדמת בלי מוצץ, ומשפט אחד עוזר לי ← פעם המוצץ היה כל הזמן ← ונרדמתי תוך שנייה ← ואז אמרת לי משפט אחד ← ביום, הוא נשאר במגירה ← בחרתי כבשה רכה ← בלילה השלישי, מסיבה קטנה ← הלילות הראשונים קשים לי ← כבשה, שמיכה, ואת לידי ← משפט אחד, וזה התחיל ← תשמרי את הפוסט
-
-**כיתוב לפוסט**
-
-אמא, בלי מוצץ אני לא נרדמת, ומשפט אחד שלך עזר.  
-תגידי לי כמה לילות לפני: ״עוד שלושה לילות, וניפרד ממנו ביחד״.  
-ביום, שהמוצץ יישאר במגירה, ובמיטה עוד מותר.  
-תני לי משהו רך לחבק, ותזכירי לי אותו כשאני מבקשת.  
-ובבוקר, תגידי לי שישנתי בלעדיו.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-תשמרי את הפוסט לפעם הבאה שהיא נפרדת מהמוצץ  
-
-**CTA:** תשמרי את הפוסט
-לפעם הבאה שהיא נפרדת מהמוצץ
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Dummies](https://www.betterhealth.vic.gov.au/health/healthyliving/dummies) · Better Health Channel, Victorian Department of Health: Stopping gradually, limiting the dummy to sleep, preparing the child by talking for a couple of days, a chosen cuddly toy in its place and that the first few days are the hardest. An Australian state health service page, applied to Israeli families as general child health advice.
-- [Weaning off dummies and bottles](https://library.sheffieldchildrens.nhs.uk/weaning-off-dummies-and-bottles/) · Sheffield Children's NHS Foundation Trust, Resource Library: Dummy only for naps and bedtime first, a favourite toy for comfort, a dummy free date once use is down, praise, keeping it out of sight and making the goodbye fun (a Dummy Fairy). An NHS trust leaflet for UK families, used as general advice.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment.
-
-**טענות**
-
-- שקופית 4 · עוד שלושה לילות וניפרד ממנו ביחד, ופתאום ידעתי מה יקרה · sourced_fact · Better Health Channel: talk about stopping the dummy for a couple of days to prepare your child; Sheffield Children's: set a date for being dummy free.
-- שקופית 5 · לא מול העיניים, ורק במיטה קודם · sourced_fact · Better Health Channel: limit the use of the dummy to sleep or nighttime; Sheffield Children's: nap times and bed time first, and remove dummies from your child's sight.
-- שקופית 6 · כבשה רכה, ותזכורת כשאני מבקשת · sourced_fact · Better Health Channel: a cuddly toy they have chosen, and talk about the replacement when they are asking for the dummy; Sheffield Children's: their favourite toy to hold for comfort.
-- שקופית 7 · קופסה מקושטת, פיה, והפתעה בבוקר · sourced_fact · Sheffield Children's: try creating some fun around leaving the dummy behind, a Dummy Fairy that takes it away during the night and leaves a small reward.
-- שקופית 8 · הלילות הראשונים קשים, תשבי לידי רגועה, ופרגון בבוקר · sourced_fact · Better Health Channel: persist gently but firmly; the first few days are likely to be the most difficult. Sheffield Children's: lots of praise and positive attention.
-- שקופית 10 · להגיד לי מראש ולתת לי את הזמן שלי · sourced_fact · Better Health Channel: give your child the chance to stop when they are ready, prepare them by talking for a couple of days, avoid stopping suddenly.
-- שקופית 11 · סיפורים על רגשות יכולים לעזור · sourced_fact · Zero To Three: Read stories about feelings. The page is about empathy; applied to a hard everyday moment. No promise of a result.
-- שקופית 11 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-4 · אמא, ״זה לא נורא״ כשהעוגה שלי נופלת
-
-- **על מי:** יואב (בן), לאמא
-- **זווית:** יואב, בן 4, עונה לאמא על המחשבות שלה כשהעוגה שלו נופלת ביום ההולדת: ״זה רק עוגה״, ״הוא מגזים״, ״רציתי שהכל יהיה מושלם״, ״מה עושים עכשיו״, ״זה יותר מדי בשבילו״. מה עוזר: לשמוע שזה מבאס במקום ״לא נורא״, לא לשפוט, להגיד מראש שמשהו יכול להשתבש, לחשוב יחד על רעיון אחר, פינה שקטה, ולראות איך אמא מסתדרת.
-- **למי:** אמהות לילד בן 4 עד 5 שמחכה ליום ההולדת שלו הרבה ובוכה כשמשהו לא יוצא כמו שדמיין.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** sentence-we-all-say
-- **נושא:** יום הולדת שלא הולך לפי התוכנית (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** המשפט ״זה לא נורא״ על הכריכה, ואז המחשבות של אמא אחת אחרי השנייה, ולכל אחת תשובה של יואב ומה יעזור לו. מבנה שונה מהיום לפי השעון ומהמכתב של שתי האפשרויות האחרות בנושא.
-
-- **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא, ״זה לא נורא״**  
-**כשהעוגה שלי נופלת**  
-את חושבת משהו, ואני עונה  
-
-#### שקופית 2 · סיפור
-
-**העוגה שלי על הרצפה**  
-קרם על השטיח, נרות שבורים,  
-ואני צועק כאילו נגמר העולם.  
-את מחבקת ואומרת ״זה לא נורא״.  
-
-אבל בראש שלך רצות עוד מחשבות.  
-אז הנה מה שאני **עונה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* A birthday cake lies smashed upside down on the rug, and the boy stands over it screaming with his fists clenched while his mother reaches for him. An Israeli living room set for a small birthday at home: a low table with a plain pale cream tablecloth, a few balloons, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · את חושבת:
-
-**״זה לא נורא, זו רק עוגה״**  
-בשבילך זו עוגה.  
-בשבילי זה היום שחיכיתי לו כל השנה.  
-*אני עונה:*  
-כשאומרים לי ״לא נורא״, אני מרגיש לבד.  
-*מה יעזור לי לשמוע:*  
-▪ ״יואב, אני שומעת אותך. זה מבאס.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother kneels to the boy's height and holds both his hands, looking into his teary face with full attention. An Israeli living room set for a small birthday at home: a low table with a plain pale cream tablecloth, a few balloons, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · את חושבת:
-
-**״הוא מגזים, זה סתם בכי״**  
-אני בוכה חזק, ורוקע ברגליים.  
-מבחוץ זה נראה **הרבה**.  
-*אני עונה:*  
-זה בדיוק כמה שזה מרגיש לי.  
-אל תגידי ״די, מספיק״.  
-תגידי שאת רואה שקשה לי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stamps his feet and sobs beside the balloons while his mother stays close, calm, with an open, accepting face. An Israeli living room set for a small birthday at home: a low table with a plain pale cream tablecloth, a few balloons, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · את חושבת:
-
-**״רציתי שהכל יהיה מושלם״**  
-גם אני רציתי. בראש שלי הכל היה מושלם.  
-*מה יעזור לי:*  
-שתגידי לי מראש, כמה ימים לפני,  
-שגם ביום הולדת משהו יכול להשתבש,  
-וזה **בסדר**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* Days before the party, the boy and his mother sit on the sofa talking, the mother tilting her hand as if to say things can wobble, the boy nodding. The family's Israeli living room in the afternoon: a grey sofa, a soft rug, a plain cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · את חושבת:
-
-**״ומה עושים עכשיו?״**  
-*אני עונה:*  
-בואי נחשוב ביחד, אני ואת.  
-אולי עוגיות במקום?  
-אולי נרות על פנקייק?  
-אני רוצה **רעיון משלי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy, with tear-stained cheeks, points eagerly at a plate of cookies on the table, an idea lighting up his face, his mother laughing. An Israeli living room set for a small birthday at home: a low table with a plain pale cream tablecloth, a few balloons, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · את חושבת:
-
-**״זה יותר מדי בשבילו״**  
-לפעמים זה באמת יותר מדי.  
-המון ילדים, שירים, בלונים מתפוצצים.  
-*מה יעזור לי:*  
-פינה שקטה בחדר שלי,  
-שאני יודע מראש שאפשר ללכת אליה  
-להפסקה, ואז **לחזור**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits quietly on a beanbag in his bedroom corner hugging a cushion, the party sounds far away, his mother peeking in at the door. The boy's small Israeli bedroom in the afternoon: a soft beanbag, a plain pale wall, soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · ואחרונה:
-
-**״איך הוא ילמד להסתדר?״**  
-ממך, אמא.  
-כשמשהו אצלך לא יוצא, ואת אומרת  
-״אוקיי, מה עושים במקום?״  
-אני רואה איך **מסתדרים**.  
-
-ואחר כך, תגידי לי שראית שהסתדרתי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother calmly lays candles on a stack of pancakes and the boy watches, starting to smile, as guests gather behind them. An Israeli living room set for a small birthday at home: a low table with a plain pale cream tablecloth, a few balloons, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**תשמרי את הפוסט**  
-לפעם הבאה  
-שיש לו יום הולדת  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy blows out candles on a stack of pancakes with his mother beside him, both beaming, balloons behind them. An Israeli living room set for a small birthday at home: a low table with a plain pale cream tablecloth, a few balloons, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא, ״זה לא נורא״ כשהעוגה שלי נופלת ← העוגה שלי על הרצפה ← ״זה לא נורא, זו רק עוגה״ ← ״הוא מגזים, זה סתם בכי״ ← ״רציתי שהכל יהיה מושלם״ ← ״ומה עושים עכשיו?״ ← ״זה יותר מדי בשבילו״ ← ״איך הוא ילמד להסתדר?״ ← תשמרי את הפוסט
-
-**כיתוב לפוסט**
-
-אמא, כשהעוגה שלי נופלת, ״זה לא נורא״ לא עוזר לי.  
-תגידי שאת שומעת אותי, ושזה מבאס.  
-תספרי לי מראש שגם ביום הולדת משהו יכול להשתבש.  
-תחשבי איתי מה עושים במקום, ותני לי פינה שקטה להפסקה.  
-ותראי לי איך את מסתדרת, כשמשהו לא יוצא לך.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-תשמרי את הפוסט לפעם הבאה שיש לו יום הולדת  
-
-**CTA:** תשמרי את הפוסט
-לפעם הבאה שיש לו יום הולדת
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [How to Help Your Kids Handle Disappointment](https://childmind.org/article/how-to-help-your-kids-handle-disappointment/) · Child Mind Institute (last reviewed 6 Nov 2023): Hear and support the child's feeling instead of dismissing it, do not judge the reaction, plan the day together for a sense of control, and point out the skills the child already has. A general page about disappointment, applied to a birthday that does not go to plan.
-- [Helping Kids With Flexible Thinking](https://childmind.org/article/helping-kids-with-flexible-thinking/) · Child Mind Institute (Rae Jacobson, last reviewed 8 Mar 2024): Thinking through what else to do if plans change, asking the child for ideas, and showing a calm solution focused reaction to surprises. A general page, applied to birthdays.
-- [How to Take the Stress Out of Family Gatherings](https://childmind.org/article/how-to-take-the-stress-out-of-family-gatherings/) · Child Mind Institute (Rachel Ehmke, last reviewed 7 Oct 2026): Talk before the event about what is expected, a quiet place to take a break, and that no gathering is perfect. A page about family gatherings, applied to a birthday party by analogy.
-- [Helping Young Children Who Are Socially Anxious](https://childmind.org/article/how-to-help-anxious-kids-in-social-situations/) · Child Mind Institute (Katherine Martinelli, last reviewed 1 Jul 2026): Tell the child where, who and what might happen before a social event, and rehearse it by role-play. The page is about socially anxious children; used as a general preparation tip for a birthday.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment.
-
-**טענות**
-
-- שקופית 3 · כשאומרים לא נורא אני מרגיש לבד, אני שומעת אותך, זה מבאס · sourced_fact · Child Mind Institute: invalidating the pain children are feeling, by telling them it's not a big deal, for example; instead emphasize that you hear your child and express your support.
-- שקופית 4 · תגידי שאת רואה שקשה לי, בלי די מספיק · sourced_fact · Child Mind Institute: it's also important to avoid judging their reactions; emphasize that you hear your child.
-- שקופית 5 · להגיד מראש שמשהו יכול להשתבש · sourced_fact · Child Mind Institute (family gatherings): have a conversation before about what to expect; know that no holiday is going to be perfect. Child Mind Institute (disappointment): plan out days together.
-- שקופית 6 · לחשוב ביחד על רעיון אחר, רעיון משלי · sourced_fact · Child Mind Institute: let's come up with some awesome ideas for what else we can do if that happens; invite them to help you come up with ideas.
-- שקופית 7 · פינה שקטה להפסקה ואז לחזור · sourced_fact · Child Mind Institute: if things get too overwhelming and intense, there's a place to take a break and just be quiet.
-- שקופית 8 · אני רואה ממך איך מסתדרים, ותגידי שראית · sourced_fact · Child Mind Institute: when your child sees you navigate changes or surprises in a reasonable, solution-focused way; express your support for how they're handling this.
-- שקופית 9 · סיפורים על רגשות יכולים לעזור · sourced_fact · Zero To Three: Read stories about feelings. The page is about empathy; applied to a hard everyday moment. No promise of a result.
-- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-5 · 16:45, אף אחד לא בא ואני מתפרקת
-
-- **על מי:** מיכל (בת), לשני ההורים
-- **זווית:** מיכל, בת 4, מראה להורים את יום ההולדת שלה לפי השעון: התמונה בראש בבוקר, ההכנה מי יבוא ומה יהיה, משחק ״מסיבה״, ההמתנה ליד הדלת, 16:45 כשאף אחד עוד לא בא, הפינה השקטה, החברה הראשונה, והמיטה. מה עוזר: לספר מראש ושמשהו יכול להשתבש, לשחק את זה, לשמוע אותה במקום ״זה כלום״, פינה שקטה, ופרגון על איך שחזרה.
-- **למי:** הורים לילדה בת 4 שמתרגשת מיום ההולדת ונלחצת כשהאורחים מאחרים או כשמשהו שונה ממה שדמיינה.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** moment-time
-- **מילת קוד:** עוגה
-- **למה זה עשוי להמיר:** יום ההולדת של מיכל לפי השעון, מהבוקר ועד המיטה, עם הרגע של 16:45 מהכריכה באמצע היום ומה עוזר לפניו ואחריו. מבנה שונה מהמחשבות ומהמכתב של שתי האפשרויות האחרות בנושא.
-
-- **מבנה:** יום אחד · 11 שקופיות
-
-#### שקופית 1 · שער
-
-**16:45**  
-**אף אחד לא בא**  
-**ואני מתפרקת**  
-יום ההולדת שלי, לפי השעון  
-
-#### שקופית 2 · סיפור · 07:00, במיטה
-
-**היום יום ההולדת שלי!**  
-אני קופצת למיטה שלכם עוד בחושך.  
-בראש שלי כבר יש תמונה:  
-כל החברים באים ביחד, בדיוק בארבע,  
-ואני פותחת להם את **הדלת**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl jumps onto her parents' bed at dawn in her pyjamas, grinning hugely, as her sleepy parents laugh. The parents' Israeli bedroom at dawn: a wide bed, a plain pale wall, soft first light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 08:30, במטבח
-
-**אתם מספרים לי מה יהיה**  
-מי יבוא, איפה נשב, מה נעשה קודם.  
-*מה יעזור לי:*  
-גם להגיד לי שחברים מגיעים לאט,  
-אחד אחד, ולא כולם **ביחד**.  
-ושזה בסדר אם משהו משתנה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits at the breakfast table between her parents, listening seriously as her mother counts on her fingers. The family's Israeli kitchen in the morning: a wooden table, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 11:00, בסלון
-
-**אנחנו משחקים ״מסיבה״**  
-אמא משחקת אורחת, ואני פותחת לה.  
-״שלום, תודה שבאת!״  
-ומה אם עוד אף אחד לא בא?  
-אז מחכים, ומציירים **ביחד**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother pretends to knock on the living room door holding a wrapped gift, and the girl opens it with a polite little bow while the father claps. An Israeli living room ready for a small birthday: a table with a plain pale cream tablecloth and a few paper cups, balloons in the corner, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 16:00, ליד הדלת
-
-**הכל מוכן**  
-הבלונים תלויים, הכוסות על השולחן.  
-אני בשמלה הוורודה, ליד הדלת.  
-מחכה לצלצול **הראשון**.  
-עוד רגע, עוד רגע.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl in her pink dress stands right by the front door clutching a balloon string, bouncing on her toes with excitement. An Israeli living room ready for a small birthday: a table with a plain pale cream tablecloth and a few paper cups, balloons in the corner, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 16:45, ליד הדלת
-
-**אף אחד עוד לא בא**  
-עשרים דקות, וכלום.  
-הבטן שלי מתכווצת, הדמעות באות,  
-ואני צועקת ״אף אחד לא אוהב אותי!״  
-בתמונה שבראש שלי זה **לא** היה ככה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the floor by the closed front door crying loudly, her balloon drifting to the ceiling, her parents rushing toward her. An Israeli living room ready for a small birthday: a table with a plain pale cream tablecloth and a few paper cups, balloons in the corner, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 16:50, בחדר שלי
-
-**פינה שקטה, רק לרגע**  
-אתם לא אומרים ״זה כלום״.  
-אתם אומרים ״אנחנו שומעים אותך.״  
-*מה יעזור לי:*  
-פינה שקטה עם שמיכה,  
-ואחד מכם **לידי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits wrapped in a soft blanket in a quiet corner of her bedroom, her father sitting beside her on the floor. The girl's small Israeli bedroom in the afternoon: a soft rug, a plain pale wall, gentle light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · 17:00, ליד הדלת
-
-**דינג דונג!**  
-החברה שלי מהגן הגיעה, ועוד שניים.  
-אני מנגבת את העיניים ורצה לפתוח,  
-בדיוק כמו שהתאמנו בבוקר.  
-״שלום, תודה **שבאת**!״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl opens the front door with a shy smile to a small friend holding a gift, her mother standing behind her. An Israeli living room ready for a small birthday: a table with a plain pale cream tablecloth and a few paper cups, balloons in the corner, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · סיפור · 20:00, במיטה
-
-**״מה היה הכי כיף?״**  
-אתם שואלים, ואני נזכרת בעוגה,  
-ובריקודים עם **החברה מהגן**.  
-*מה יעזור לי לשמוע:*  
-▪ ״מיכל, ראינו איך חזרת למסיבה.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl lies in bed, cheeks still flushed from the party, telling her parents about the day as they sit on either side of her. The girl's small Israeli bedroom at night: a warm bedside lamp, a plain wall above the bed. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · פנייה להורים
-
-**זה לא היה יום מושלם**  
-אמא ואבא, היו בו דמעות,  
-והיה בו רגע שחשבתי שאף אחד לא יבוא.  
-
-אבל ידעתי מה יכול לקרות,  
-וידעתי לאן ללכת **כשקשה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl hugs both parents in the living room among the leftover balloons and paper cups, all three tired and smiling. An Israeli living room ready for a small birthday: a table with a plain pale cream tablecloth and a few paper cups, balloons in the corner, a plain pale cream wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 11 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם האכזבה ביום ההולדת**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "עוגה"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sleeps holding one balloon string tied to her bedpost, a calm smile on her face. The girl's small Israeli bedroom at night: a warm night light, a plain wall above the bed. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** 16:45 אף אחד לא בא ואני מתפרקת ← היום יום ההולדת שלי! ← אתם מספרים לי מה יהיה ← אנחנו משחקים ״מסיבה״ ← הכל מוכן ← אף אחד עוד לא בא ← פינה שקטה, רק לרגע ← דינג דונג! ← ״מה היה הכי כיף?״ ← זה לא היה יום מושלם ← אפשר גם לעזור להם עם האכזבה ביום ההולדת בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, ברבע לחמש עוד אף אחד לא בא, ואני מתפרקת.  
-תספרו לי בבוקר מי יבוא ומה יהיה, ושמשהו יכול להשתבש.  
-תשחקו איתי ״מסיבה״, ומה עושים אם מחכים.  
-וכשאני בוכה, תגידו שאתם שומעים אותי, ותנו לי פינה שקטה.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם האכזבה ביום ההולדת בעזרת ספר מותאם אישית.  
-תכתבו "עוגה" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם האכזבה ביום ההולדת בעזרת ספר מותאם אישית.
-תכתבו "עוגה" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [How to Help Your Kids Handle Disappointment](https://childmind.org/article/how-to-help-your-kids-handle-disappointment/) · Child Mind Institute (last reviewed 6 Nov 2023): Hear and support the child's feeling instead of dismissing it, do not judge the reaction, plan the day together for a sense of control, and point out the skills the child already has. A general page about disappointment, applied to a birthday that does not go to plan.
-- [Helping Kids With Flexible Thinking](https://childmind.org/article/helping-kids-with-flexible-thinking/) · Child Mind Institute (Rae Jacobson, last reviewed 8 Mar 2024): Thinking through what else to do if plans change, asking the child for ideas, and showing a calm solution focused reaction to surprises. A general page, applied to birthdays.
-- [How to Take the Stress Out of Family Gatherings](https://childmind.org/article/how-to-take-the-stress-out-of-family-gatherings/) · Child Mind Institute (Rachel Ehmke, last reviewed 7 Oct 2026): Talk before the event about what is expected, a quiet place to take a break, and that no gathering is perfect. A page about family gatherings, applied to a birthday party by analogy.
-- [Helping Young Children Who Are Socially Anxious](https://childmind.org/article/how-to-help-anxious-kids-in-social-situations/) · Child Mind Institute (Katherine Martinelli, last reviewed 1 Jul 2026): Tell the child where, who and what might happen before a social event, and rehearse it by role-play. The page is about socially anxious children; used as a general preparation tip for a birthday.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment.
-
-**טענות**
-
-- שקופית 3 · מי יבוא ומה יהיה, ושזה בסדר אם משהו משתנה · sourced_fact · Child Mind Institute (socially anxious children): go over where it will be, who will be there and what might happen; (family gatherings): talk before, and know that no holiday is going to be perfect.
-- שקופית 4 · משחקים מסיבה, ומה עושים אם מחכים · sourced_fact · Child Mind Institute: scripting, role-playing and previewing are excellent tools; come up with ideas for what else we can do if that happens.
-- שקופית 7 · אנחנו שומעים אותך במקום זה כלום, ופינה שקטה · sourced_fact · Child Mind Institute: emphasize that you hear your child instead of telling them it's not a big deal; a place to take a break and just be quiet.
-- שקופית 9 · לראות איך חזרתי למסיבה אחרי שהיה קשה · sourced_fact · Child Mind Institute: express your support for how they're handling this.
-- שקופית 10 · ידעתי מה יכול לקרות ולאן ללכת כשקשה · lumebook_wording · Our recap of slides 3 to 9 in the child's imagined voice; no new fact.
-- שקופית 11 · סיפורים על רגשות יכולים לעזור · sourced_fact · Zero To Three: Read stories about feelings. The page is about empathy; applied to a hard everyday moment. No promise of a result.
-- שקופית 11 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-6 · בדמיון יום מושלם, באמת העוגה נשברת
-
-- **על מי:** ליאור (בן), לשני ההורים
-- **זווית:** ליאור, בן 5, כותב להורים מכתב לפני יום ההולדת הבא: בדמיון היה יום מושלם ובאמת ירד גשם והעוגה נשברה. מה הוא מבקש: לשמוע אותו ולא ״זה כלום״, להגיד מראש שאף יום לא מושלם, לשחק ״מה אם״ ולשאול אותו לרעיונות, לספר מה עושים ומה מבקשים ממנו, פינה שקטה, ולראות איך הם מסתדרים כשמשהו משתבש.
-- **למי:** הורים לילד בן 5 עם דמיון גדול ליום ההולדת שמתפרק כשהיום יוצא שונה.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** two-faces
-- **נושא:** יום הולדת שלא הולך לפי התוכנית (קריאה לפעולה: שמירה ושליחה)
-- **למה זה עשוי להמיר:** מכתב של ליאור להורים לפני יום ההולדת הבא, שמתחיל מהפער שעל הכריכה (בדמיון ובאמת) ומבקש מה יעזור לו, משקופית לשקופית, וחתום בשם שלו. מבנה שונה מהמחשבות ומהיום לפי השעון של שתי האפשרויות האחרות בנושא.
-
-- **מבנה:** מכתב · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא ואבא,**  
-**בדמיון: יום מושלם**  
-**באמת: העוגה נשברת**  
-מכתב ממני, לפני יום ההולדת הבא  
-
-#### שקופית 2 · סיפור
-
-**אמא ואבא שלי,**  
-ביום ההולדת שלי, בראש שלי,  
-הכל היה מושלם. שמש, חברים, עוגה גבוהה.  
-
-ובאמת? ירד גשם,  
-והעוגה נשברה **לשניים**.  
-אז לפני יום ההולדת הבא,  
-יש לי כמה דברים לבקש.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands at a rainy window looking out at the wet terrace, a cake split in two on the table behind him. The family's Israeli living room: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy stands in front of a mirror in a round doughnut costume hat, looking worried at his own reflection. The boy's Israeli bedroom in the afternoon: a small bed, a toy shelf, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור
 
-כשהעוגה נשברה, צעקתי ובכיתי.  
-אני יודע שזה נראה לכם הרבה.  
-אבל חיכיתי לזה **כל כך** הרבה זמן.  
-
-אל תגידו לי שזה כלום.  
-תגידו שאתם שומעים אותי,  
-ושאתם איתי.  
+בבית אני רוקד בסלון בלי בעיה.  
+אבל שם יש במה, מוזיקה חזקה,  
+והרבה פנים שאני לא מכיר.  
+*מה יעזור לי:*  
+שתספרי לי מה יקרה שם,  
+צעד אחרי צעד, ואיפה את יושבת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The father kneels and hugs the crying boy beside the broken cake while the mother rests a hand on his head. An Israeli backyard terrace at a small birthday: a table with a plain pale cream tablecloth, a plain pale cream wall, a few balloons tied at the side. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy dances freely on the living room rug in socks while his mother laughs on the sofa. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור
 
-ובפעם הבאה, תגידו לי מראש  
-שגם יום הולדת לא יוצא מושלם.  
-שום יום הוא לא **מושלם**, נכון?  
-
-אם אני יודע את זה לפני,  
-זה מפתיע אותי פחות.  
+ואם אני נתקע באמצע הריקוד,  
+אל תצעקי לי מהקהל ״תרקוד!״  
+*מה יעזור לי:*  
+סימן שלנו, שנתאמן עליו בבית.  
+את נוגעת באוזן,  
+ואני נושם לאט, עד 3.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits between his parents on the sofa as they talk to him calmly, his father making a wobbly gesture with his hand. The family's Israeli living room: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy and his mother practise a secret sign at home: she touches her ear, he takes a slow deep breath with his eyes closed. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור
 
-ונשחק ביחד ״מה אם״.  
-מה אם יירד גשם? נעביר את המסיבה לסלון.  
-מה אם העוגה תישבר? נאכל אותה **בכפיות**.  
-
-ותשאלו אותי מה אני חושב.  
-יש לי רעיונות טובים.  
+ואם בכלל לא אעלה לבמה,  
+ואשב עלייך עד הסוף?  
+*מה יעזור לי:*  
+שלא תדחפי אותי לשם בכוח,  
+אלא תשאלי מה מפחיד אותי,  
+ותחכי לתשובה שלי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy lies on the rug with his parents, pretending to hold an umbrella and laughing as they act out a silly plan together. The family's Israeli living room: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sits curled on his mother's lap on a small chair at the side of the gan hall, his mother bending her head to listen. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור
 
-ולפני שהחברים מגיעים,  
-תספרו לי מה עושים קודם ומה אחר כך,  
-ומה אתם מבקשים **ממני**.  
-לחלק עוגה? להגיד תודה על המתנה?  
-
-ככה אני יודע מה לעשות עם הידיים.  
+ואם רק אנופף לך מהשורה,  
+גם זה בשבילי **המון**.  
+*מה יעזור לי לשמוע:*  
+▪ ״ראיתי אותך עומד שם, ואני גאה בך״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother kneels with the boy by the front door before the party, explaining something while he listens and nods seriously. The family's Israeli hallway: cream tiled floor, a low wooden shoe bench, a plain wall, soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy stands at the end of the row of children on the stage and gives a small wave toward the audience. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-ועוד משהו:  
-אם יהיה לי יותר מדי רעש,  
-תנו לי ללכת לחדר שלי לכמה דקות.  
-לנשום, לשבת בשקט,  
-ואז לחזור **לחגוג**.  
+ועוד משהו קטן.  
+את יכולה לספר לי על פעם  
+שגם את פחדת לעלות לבמה?  
+ככה אני יודע שזה קורה גם לגדולים,  
+ושאפשר לעלות **גם עם פחד**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits alone on his bed with a cushion on his lap, breathing slowly, the party glimpsed through the half open door. The boy's small Israeli bedroom in the afternoon: a simple bed, a plain pale wall, soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother sits on the edge of the boy's bed showing him an old childhood photo album, both smiling. The boy's Israeli bedroom in the evening: a small bed, a warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · סיפור
 
-וכשמשהו משתבש לכם,  
-כשהבלונים עפים או שהפיצה מאחרת,  
-תגידו ״אוקיי, מה עושים במקום?״  
-אני מסתכל עליכם, ולומד **מכם**.  
+אני רוצה לעלות לשם, באמת.  
+רק תשבי איפה שאני יכול לראות אותך,  
+ואני אחפש אותך מהבמה.  
+**אוהב, הבן שלך**  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The father shrugs and laughs as balloons float away into the sky over the terrace, the mother already pulling out snacks, the boy watching them. An Israeli backyard terrace at a small birthday: a table with a plain pale cream tablecloth, a plain pale cream wall, a few balloons tied at the side. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy hugs his mother tightly around the neck at the gan door, the doughnut hat in his hand. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
-#### שקופית 9 · פנייה להורים
+#### שקופית 9 · שמירה
 
-אז בדמיון שלי יהיה עוד יום מושלם.  
-ובאמת, אולי שוב משהו יישבר.  
-
-אבל אם תחשבו איתי, ותהיו לידי,  
-גם יום כזה יכול להיות **שמח**.  
-
-**אוהב, ליאור**  
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לו מסיבה בגן  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy hands his parents a folded drawing of a birthday cake, and they pull him into a hug on the sofa. The family's Israeli living room: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy and his mother walk home hand in hand in the late morning, the boy wearing his doughnut hat proudly. A quiet Israeli street with low stone buildings and a few trees, soft winter sun. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
 
 </div>
 
-#### שקופית 10 · שמירה
-
-**תשמרו את הפוסט**  
-לפעם הבאה  
-שיש לו יום הולדת  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy blows out candles on a slightly wonky cake on the terrace, his parents laughing beside him, balloons swaying. An Israeli backyard terrace at a small birthday: a table with a plain pale cream tablecloth, a plain pale cream wall, a few balloons tied at the side. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא ואבא, בדמיון: יום מושלם באמת: העוגה נשברת ← אמא ואבא שלי, ← תשמרו את הפוסט
+**הכותרות בלבד:** אמא, במסיבה בגן אני מפחד להיתקע באמצע הריקוד ← אמא שלי, ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, בראש שלי יום ההולדת מושלם, ובאמת העוגה נשברת.  
-תגידו שאתם שומעים אותי, ולא שזה כלום.  
-תספרו לי מראש מה יהיה, ושגם יום הולדת לא יוצא מושלם.  
-תשחקו איתי ״מה אם״, ותנו לי פינה שקטה.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-תשמרו את הפוסט לפעם הבאה שיש לו יום הולדת  
+אמא, במסיבה בגן אני מפחד להיתקע באמצע הריקוד, מול כולם.  
+תספרי לי מה יקרה שם, צעד אחרי צעד.  
+ואם אני נתקע, תני לי את הסימן שלנו ואני אנשום.  
+אל תדחפי אותי, ותשמחי גם בנפנוף קטן.  
+תשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן  
 
-**CTA:** תשמרו את הפוסט
-לפעם הבאה שיש לו יום הולדת
+**CTA:** תשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [How to Help Your Kids Handle Disappointment](https://childmind.org/article/how-to-help-your-kids-handle-disappointment/) · Child Mind Institute (last reviewed 6 Nov 2023): Hear and support the child's feeling instead of dismissing it, do not judge the reaction, plan the day together for a sense of control, and point out the skills the child already has. A general page about disappointment, applied to a birthday that does not go to plan.
-- [Helping Kids With Flexible Thinking](https://childmind.org/article/helping-kids-with-flexible-thinking/) · Child Mind Institute (Rae Jacobson, last reviewed 8 Mar 2024): Thinking through what else to do if plans change, asking the child for ideas, and showing a calm solution focused reaction to surprises. A general page, applied to birthdays.
-- [How to Take the Stress Out of Family Gatherings](https://childmind.org/article/how-to-take-the-stress-out-of-family-gatherings/) · Child Mind Institute (Rachel Ehmke, last reviewed 7 Oct 2026): Talk before the event about what is expected, a quiet place to take a break, and that no gathering is perfect. A page about family gatherings, applied to a birthday party by analogy.
-- [How to Help Your Child Develop Empathy](https://www.zerotothree.org/resource/how-to-help-your-child-develop-empathy/) · ZERO TO THREE (Rebecca Parlakian, 1 Feb 2016): Reading stories about feelings is one of the ways Zero To Three suggests to help a child with feelings. The page is about empathy; used only as support for stories about a hard moment.
+- [Anxiety in children](https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/) · NHS (page last reviewed 5 August 2026): Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way.
+- [Children and shyness](https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children) · Better Health Channel, Department of Health, State Government of Victoria: Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps.
+- [Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine](https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024): Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result.
 
 **טענות**
 
-- שקופית 3 · אל תגידו שזה כלום, תגידו שאתם שומעים אותי · sourced_fact · Child Mind Institute: avoid invalidating the pain by telling them it's not a big deal; emphasize that you hear your child and express your support; avoid judging their reactions.
-- שקופית 4 · להגיד מראש ששום יום לא מושלם · sourced_fact · Child Mind Institute: know that no holiday is going to be perfect; have a conversation before the event.
-- שקופית 5 · לשחק מה אם, ולשאול אותי לרעיונות · sourced_fact · Child Mind Institute: let's come up with some awesome ideas for what else we can do if that happens; invite them to help you come up with ideas.
-- שקופית 6 · לספר מה עושים קודם ומה מבקשים ממני · sourced_fact · Child Mind Institute: have a conversation before about how you expect your children to behave; working with your child to plan out their days gives a sense of control.
-- שקופית 7 · ללכת לחדר לכמה דקות ואז לחזור · sourced_fact · Child Mind Institute: if things get too overwhelming, there's a place to take a break and just be quiet.
-- שקופית 8 · מה עושים במקום, ואני לומד מכם · sourced_fact · Child Mind Institute: when your child sees you navigate changes or surprises in a reasonable, solution-focused way.
-- שקופית 9 · אם תחשבו איתי ותהיו לידי · lumebook_wording · Our recap of slides 3 to 8 in the child's imagined voice; no new fact.
-- שקופית 10 · סיפורים על רגשות יכולים לעזור · sourced_fact · Zero To Three: Read stories about feelings. The page is about empathy; applied to a hard everyday moment. No promise of a result.
-- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-29: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 3 · לספר לי מה יקרה שם, צעד אחרי צעד · sourced_fact · NHS: prepare your child by talking to them about what is going to happen and why.
+- שקופית 4 · סימן שלנו שתרגלנו בבית, ולנשום לאט עד 3 · sourced_fact · NHS: practise 3 slow breaths, in for 3 and out for 3, and make a plan for the worry. The ear sign is our wording.
+- שקופית 5 · לא לדחוף בכוח, לשאול מה מפחיד ולחכות לתשובה · sourced_fact · NHS: do not force your child into a stressful situation without talking to them about what is making them anxious first.
+- שקופית 6 · ראיתי אותך עומד שם, ואני גאה בך · sourced_fact · Better Health: aim for small steps and praise them for their progress.
+- שקופית 7 · לספר לי על פעם שגם את פחדת · sourced_fact · Better Health: tell your child about times in your life when you have been shy and how you overcame it.
+- שקופית 9 · סיפור בערב, כחלק מהשגרה · sourced_fact · AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story.
+- שקופית 9 · המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview.
+
+</details>
+
+### kid-3 · ״אמא, ואם אשכח את השיר במסיבה בגן מול כולם?״ מה עוזר לי כשכל העיניים עליי
+
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 5 שואלת כל ערב מה יקרה אם תשכח את השיר. המחשבות של אמא, והתשובות שלה: לדעת מראש, לנשום, להקשיב, צעד קטן, ובלי התווית ״ביישנית״.
+- **למי:** אמהות לילדה בת 4 עד 6 ששואלת שוב ושוב על המסיבה בגן.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** child-question
+- **נושא:** המסיבה הראשונה בגן מול ההורים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה היא השאלה של הילדה לאמא, והיא אומרת על מה (השיר במסיבה בגן) ומה הפחד (לשכוח מול כולם). כל מחשבה של אמא מקבלת תשובה ודבר אחד לעשות.
+
+- **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**״אמא, ואם אשכח**  
+**את השיר במסיבה בגן**  
+**מול כולם?״**  
+ומה עוזר לי כשכל העיניים עליי  
+
+#### שקופית 2 · סיפור
+
+**אני שואלת אותך**  
+**את זה כל ערב**  
+לפני השינה, במקלחת, באוטו.  
+ואת בטח חושבת שאני סתם מתרגשת.  
+אבל מסיבת החנוכה בגן מפחידה אותי,  
+אז הנה מה שעובר לי בראש.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* In the bath the girl asks her mother something with a worried face, bubbles around her, her mother kneeling by the tub. A small Israeli bathroom in the evening: white tiles, a bath with bubbles, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור
+
+**״היא תהיה בסדר,**  
+**היא ילדה גדולה״**  
+בגן אני מסתדרת יופי.  
+אבל במה זה משהו חדש לגמרי.  
+*מה יעזור לי:*  
+שתגידי לי מה בדיוק יקרה שם,  
+מי עולה ראשון ואיפה את יושבת.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits at the kitchen table drawing the stage with her mother, who points at where she will sit. A cosy Israeli kitchen in the evening: a wooden table, a bowl of clementines, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור
+
+**״למה היא נבהלת**  
+**מסתם שיר?״**  
+זה לא השיר, זה הרגע שאני עומדת מקדימה  
+וכל העיניים עליי.  
+*מה יעזור לי:*  
+שנתאמן בבית על 3 נשימות,  
+פנימה עד 3, החוצה עד 3.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother lie on the rug side by side, both breathing in with big puffed cheeks. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור
+
+**״למה היא לא אומרת**  
+**מה מפחיד אותה?״**  
+אני עוד לא יודעת איך להגיד את זה.  
+*מה יעזור לי:*  
+שתשאלי בשקט, בלי למהר,  
+ותקשיבי לי עד הסוף.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl whispers into her mother's ear on the sofa, her mother listening with her eyes closed and a soft smile. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור
+
+**״אולי פשוט**  
+**לא נלך השנה״**  
+אני רוצה להיות שם, גם אם רק קצת.  
+*מה יעזור לי:*  
+צעד קטן, אולי רק לעמוד בשורה  
+ולשיר בשקט. וזה מספיק לשנה הזאת.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* On the low stage the girl stands in the row of children with her lips barely moving, holding a paper spinning top. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+**״את ביישנית**  
+**בדיוק כמוני״**  
+כשאומרים עליי ״ביישנית״,  
+אני מתחילה להאמין שזאת אני.  
+*מה יעזור לי:*  
+שתספרי לי על פעם שגם את פחדת,  
+ומה עשית אז.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother sits on the girl's bed showing her a photo of herself as a little girl in a school play, the girl leaning in curious. The girl's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**ביום המסיבה,**  
+**פשוט תהיי שם**  
+גם אם שכחתי מילה, וגם אם רק עמדתי.  
+אני אחפש אותך בשורה השנייה,  
+ואם תחייכי אליי,  
+אני אחייך **רק אלייך**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* From the stage the girl finds her mother in the second row and breaks into a small smile. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לה מסיבה בגן  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother share a doughnut at the kitchen table after the party, laughing, powdered sugar on the girl's nose. A cosy Israeli kitchen in the afternoon: a wooden table, a plate of doughnuts, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** ״אמא, ואם אשכח את השיר במסיבה בגן מול כולם?״ ← אני שואלת אותך את זה כל ערב ← ״היא תהיה בסדר, היא ילדה גדולה״ ← ״למה היא נבהלת מסתם שיר?״ ← ״למה היא לא אומרת מה מפחיד אותה?״ ← ״אולי פשוט לא נלך השנה״ ← ״את ביישנית בדיוק כמוני״ ← ביום המסיבה, פשוט תהיי שם ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, אני מפחדת לשכוח את השיר במסיבה בגן, מול כולם.  
+תגידי לי מה בדיוק יקרה, ותנשמי איתי עד 3.  
+תשאלי מה מפחיד אותי, ותקשיבי עד הסוף.  
+ואל תקראי לי ביישנית, גם לא בצחוק.  
+תשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Anxiety in children](https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/) · NHS (page last reviewed 5 August 2026): Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way.
+- [Children and shyness](https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children) · Better Health Channel, Department of Health, State Government of Victoria: Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps.
+- [Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine](https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024): Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result.
+
+**טענות**
+
+- שקופית 3 · להגיד לי מה בדיוק יקרה שם · sourced_fact · NHS: prepare your child by talking to them about what is going to happen and why.
+- שקופית 4 · להתאמן על 3 נשימות, פנימה עד 3 והחוצה עד 3 · sourced_fact · NHS: 3 deep, slow breaths, in for 3 and out for 3. Better Health: being on show in front of others is when a shy child is most nervous; said as this child's feeling.
+- שקופית 5 · לשאול בשקט ולהקשיב עד הסוף · sourced_fact · NHS: talk to your child about their worries and listen carefully to understand their feelings.
+- שקופית 6 · צעד קטן, לעמוד בשורה ולשיר בשקט · sourced_fact · Better Health: aim for small, incremental steps and praise progress. NHS: do not force your child into a stressful situation.
+- שקופית 7 · לא לקרוא לי ביישנית, ולספר על פעם שגם את פחדת · sourced_fact · Better Health: be careful not to label your child as shy; tell your child about times you were shy and how you overcame it.
+- שקופית 9 · סיפור בערב, כחלק מהשגרה · sourced_fact · AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story.
+- שקופית 9 · המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview.
+
+</details>
+
+### kid-4 · אמא, הבטן שלי מתכווצת כשאני חושבת על הבמה: 4 דברים שיעזרו לי במסיבה בגן
+
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 4, סביבון בשיר של מסיבת החנוכה. היא מבקשת מאמא ארבעה דברים: לספר לה מה יהיה, לנשום איתה עד 3, לא לקרוא לה ביישנית, ולשמוח גם בנפנוף קטן.
+- **למי:** הורים לילד או ילדה בני 3 עד 6 לפני מסיבת חנוכה ראשונה בגן.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** child-numbered-ask
+- **נושא:** המסיבה הראשונה בגן מול ההורים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדברת ולמי (הילדה לאמא) ומה הפחד (הבטן מתכווצת מול הבמה), והשורה שמתחת אומרת שזה במסיבה בגן. ארבעה דברים, כל אחד בשקופית משלו, ובלי רשימת סיכום בסוף.
+
+- **מבנה:** רשימה קצרה · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**אמא, הבטן שלי**  
+**מתכווצת כשאני**  
+**חושבת על הבמה**  
+4 דברים שיעזרו לי במסיבה בגן  
+
+#### שקופית 2 · סיפור
+
+**השבוע יש מסיבת חנוכה בגן**  
+אני סביבון בשיר, בשורה הראשונה.  
+בבית אני שרה את זה בקול.  
+אבל כשאני חושבת על הבמה  
+ועל ההורים שיושבים ומסתכלים,  
+הבטן שלי **מתכווצת**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl stands in a row of children on a low stage, holding a paper spinning top, her eyes searching the audience. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 1: לספר לי מה יהיה
+
+**תספרי לי מראש**  
+**איך המסיבה תיראה**  
+איפה אני עומדת, מתי אנחנו שרים,  
+ואיפה את יושבת.  
+ככה יש פחות הפתעות בבטן.  
+*מה יעזור לי:*  
+שתעברי איתי על הבוקר, צעד אחרי צעד.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits on her mother's lap on the sofa, her mother pointing to toy figures lined up on the coffee table like a little stage. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 2: לנשום איתי
+
+**תנשמי איתי**  
+**לפני שאני עולה**  
+נושמים פנימה לאט, וסופרים עד 3.  
+נושפים החוצה, וסופרים עד 3.  
+▪ ״בואי, נושמות ביחד עד 3״  
+ואז הבטן שלי קצת **נרגעת**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother sit cross-legged on the rug facing each other, both breathing in slowly with puffed cheeks and hands on their bellies. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 3: לא לקרוא לי ביישנית
+
+**אל תגידי עליי**  
+**״היא ביישנית״**  
+*מה את רואה:*  
+אני מסתתרת מאחורי הרגל שלך.  
+*מה קורה לי בפנים:*  
+אני צריכה עוד רגע להתרגל.  
+כשאומרים עליי ״ביישנית״,  
+אני מתחילה להאמין **שזאת אני**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl peeks out from behind her mother's leg at the gan entrance, holding her trouser with one hand. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 4: גם צעד קטן נחשב
+
+**ואם אני רק מנופפת לך**  
+**מהבמה?**  
+אולי לא אשיר בקול רם,  
+אולי רק אעמוד בשורה ואנופף.  
+*מה יעזור לי לשמוע:*  
+▪ ״גם צעד קטן הוא צעד, ואני גאה בך״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* On the stage the girl waves a small shy wave toward the audience while the other children sing around her. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור
+
+**אחרי המסיבה, בבית**  
+אני רוצה לספר לך מה היה,  
+גם אם לא שרתי עד הסוף.  
+*מה יעזור לי:*  
+שתשאלי מה היה לי הכי קשה,  
+ותקשיבי עד הסוף, בלי למהר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Back home, the girl sits beside her mother on the sofa still wearing her paper spinning top hat, talking with her hands while she listens. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**אמא, אני מוכנה לנסות**  
+גם עם הבטן המתכווצת.  
+אני לא צריכה להפסיק לפחד,  
+אני צריכה לדעת שאת שם,  
+גם אם רק אנופף לך **מהבמה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* From the stage the girl smiles toward her mother in the second row, who smiles back with a soft proud face. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לה מסיבה בגן  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sleeps peacefully hugging a paper spinning top, her mother tucking a blanket over her. The girl's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, הבטן שלי מתכווצת כשאני חושבת על הבמה ← השבוע יש מסיבת חנוכה בגן ← תספרי לי מראש איך המסיבה תיראה ← תנשמי איתי לפני שאני עולה ← אל תגידי עליי ״היא ביישנית״ ← ואם אני רק מנופפת לך מהבמה? ← אחרי המסיבה, בבית ← אמא, אני מוכנה לנסות ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, הבטן שלי מתכווצת כשאני חושבת על הבמה במסיבה בגן.  
+תספרי לי מה יהיה, ותנשמי איתי עד 3.  
+אל תגידי עליי ביישנית, גם כשאני נצמדת אלייך.  
+ותשמחי איתי גם בצעד קטן.  
+תשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Anxiety in children](https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/) · NHS (page last reviewed 5 August 2026): Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way.
+- [Children and shyness](https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children) · Better Health Channel, Department of Health, State Government of Victoria: Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps.
+- [Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine](https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024): Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result.
+
+**טענות**
+
+- שקופית 2 · הבטן מתכווצת כשחושבים על ההורים שמסתכלים · sourced_fact · Better Health: a shy child is most nervous when on show in front of others. Said as this child's feeling only.
+- שקופית 3 · לספר לי מראש מה יקרה, צעד אחרי צעד · sourced_fact · NHS: prepare your child by talking to them about what is going to happen and why.
+- שקופית 4 · לנשום ביחד, פנימה עד 3 והחוצה עד 3 · sourced_fact · NHS: 3 deep, slow breaths, in for a count of 3 and out for 3.
+- שקופית 5 · לא להגיד עליי ביישנית · sourced_fact · Better Health: be careful not to label your child as shy; children tend to live up to labels.
+- שקופית 6 · גם צעד קטן הוא צעד, ואני גאה בך · sourced_fact · Better Health: aim for small, incremental steps and praise them for their progress.
+- שקופית 7 · לשאול מה היה הכי קשה ולהקשיב עד הסוף · sourced_fact · NHS: talk to your child about their worries and listen carefully to understand their feelings.
+- שקופית 8 · המחשבה של הילדה בסוף, בלי רשימת סיכום · lumebook_wording · The child's imagined feeling on the turn slide; no new fact and no recap.
+- שקופית 9 · סיפור בערב, כחלק מהשגרה · sourced_fact · AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story.
+- שקופית 9 · המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview.
+
+</details>
+
+## גישה מקצועית מבוססת מקורות
+
+### expert-1 · 10:15, מסיבה בגן, ובן 4 קופא על הבמה מול כולם: מה עושים מהקהל
+
+- **על מי:** (בן), לאמא
+- **זווית:** דקה אחת על הבמה של מסיבת החנוכה, שנייה אחרי שנייה: מה אמא עושה מהקהל (לא לקרוא, לנשום, סימן קבוע, להישאר רגועים) ומה בערב (שבח על הצעד, להקשיב, בלי תווית).
+- **למי:** הורים לילד בן 3 עד 6 שהולכים לראות אותו במסיבת חנוכה בגן.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** moment-time
+- **נושא:** המסיבה הראשונה בגן מול ההורים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת באיזה רגע (10:15, המסיבה בגן), על מי (בן 4) ומה הפחד (הוא קופא על הבמה מול כולם). כל כמה שניות מהדקה נותנות לאמא דבר אחד לעשות מהקהל.
+
+- **מבנה:** דקה אחת · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**10:15, מסיבה בגן**  
+**ובן 4 קופא**  
+**על הבמה מול כולם**  
+מה עושים מהקהל בדקה הזאת  
+
+#### שקופית 2 · סיפור · רגע לפני
+
+**המוזיקה מתחילה,**  
+**והוא עומד בשורה**  
+הילדים מסביבו מתחילים לשיר.  
+הוא מסתכל על הקהל,  
+והידיים שלו נשארות למטה.  
+עמידה מול קהל היא בדיוק הרגע  
+שבו ילד ביישן נוטה להיתקע.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* A small boy stands frozen in a row of singing children on a low gan stage, his arms straight down, staring at the audience. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · הדקה מתחילה
+
+**לא לצעוק לו ״תשיר!״**  
+**מהקהל**  
+גם אם ממש בא לך.  
+*מה יעזור לו:*  
+לא לדחוף אותו לשיר בכוח.  
+פשוט לתפוס את העיניים שלו,  
+ולחייך אליו מהשורה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* In the second row his mother sits calmly, catching his eye with a warm smile, her hands resting on her knees. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · עשר שניות
+
+**לנשום איתו**  
+**מהקהל**  
+אם תרגלת איתו בבית, הוא כבר מכיר:  
+▪ ״פנימה עד 3, החוצה עד 3״  
+את נושמת לאט, שהוא יראה,  
+ולפעמים הוא נושם איתך.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother in the audience takes a slow visible breath with her hand on her chest while the boy on stage copies her, cheeks puffed. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · עשרים שניות
+
+**סימן קטן**  
+**שקבעת איתו מראש**  
+יד על הלב, אגודל למעלה, או נפנוף.  
+סימן אחד, שהוא מכיר מהבית,  
+ואומר לו בלי מילים: אני פה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother in the audience gives a small thumbs up near his chest; on stage the boy notices and his shoulders relax. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ארבעים שניות
+
+**גם לעמוד בשורה**  
+**זה צעד**  
+אולי הוא לא ישיר בכלל,  
+אולי רק יזוז קצת עם המוזיקה.  
+וזה עדיין צעד.  
+עכשיו זה לא הזמן לתקן אותו,  
+פשוט להישאר רגועה בשורה שלך.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* On stage the boy sways a little to the music, not singing, while the other children sing around him. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · בערב
+
+**בערב, לשבח את מה**  
+**שהוא כן עשה**  
+*מה יעזור לו:*  
+▪ ״ראיתי אותך עומד שם עד הסוף״  
+לשאול מה היה הכי קשה, ולהקשיב.  
+ולא לקרוא לו ״ביישן״, גם לא בצחוק.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At home the boy sits on the sofa beside his mother with a doughnut, talking, while she listens closely. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**הוא לא צריך לשיר**  
+**הכי חזק**  
+הוא צריך לראות שאת רגועה,  
+גם כשהוא עומד בלי לזוז.  
+ככה הבמה הבאה  
+יכולה להרגיש לו **קצת פחות** גדולה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother practise the thumbs up sign together on the living room rug, both laughing. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לו מסיבה בגן  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy falls asleep holding a paper spinning top while his mother switches off the lamp. The boy's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** 10:15, מסיבה בגן ובן 4 קופא על הבמה מול כולם ← המוזיקה מתחילה, והוא עומד בשורה ← לא לצעוק לו ״תשיר!״ מהקהל ← לנשום איתו מהקהל ← סימן קטן שקבעת איתו מראש ← גם לעמוד בשורה זה צעד ← בערב, לשבח את מה שהוא כן עשה ← הוא לא צריך לשיר הכי חזק ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+מסיבה בגן, כל העיניים על הבמה, והוא, בן 4, עומד בלי לזוז.  
+לא לקרוא לו מהקהל, רק לחייך ולנשום איתו עד 3.  
+סימן קבוע מהבית אומר לו שאת שם.  
+ובערב, לשבח את הצעד שעשה, גם אם קטן.  
+תשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Anxiety in children](https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/) · NHS (page last reviewed 5 August 2026): Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way.
+- [Children and shyness](https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children) · Better Health Channel, Department of Health, State Government of Victoria: Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps.
+- [Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine](https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024): Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result.
+
+**טענות**
+
+- שקופית 2 · עמידה מול קהל היא הרגע שבו ילד ביישן נוטה להיתקע · sourced_fact · Better Health: a shy child is most likely to be nervously constrained when on show, such as having to speak in front of others. NHS: some children feel shy in social situations.
+- שקופית 3 · לא לדחוף אותו לשיר בכוח · sourced_fact · NHS: do not force your child into a stressful situation without talking to them about what is making them anxious first.
+- שקופית 4 · לנשום ביחד, פנימה עד 3 והחוצה עד 3 · sourced_fact · NHS: practise 3 deep, slow breaths, in for a count of 3 and out for 3.
+- שקופית 5 · סימן אחד שקבעת איתו מראש · sourced_fact · NHS: help children find solutions to their worries, for example make a plan with a parent being there. The hand sign itself is our wording.
+- שקופית 6 · גם לעמוד בשורה זה צעד · sourced_fact · Better Health: aim for small, incremental steps and praise them for their progress.
+- שקופית 7 · לשבח, לשאול ולהקשיב, ובלי המילה ״ביישן״ · sourced_fact · Better Health: praise steps and do not label the child shy. NHS: talk and listen carefully.
+- שקופית 8 · המחשבה לאמא בסוף, בלי רשימת סיכום · lumebook_wording · Our closing line to mom; no new fact, no recap and no promise of a result.
+- שקופית 9 · סיפור בערב, כחלק מהשגרה · sourced_fact · AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story.
+- שקופית 9 · המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview.
+
+</details>
+
+### expert-2 · איך מכינים בת 4 שנבהלת מהקהל למסיבה בגן? יום המסיבה שעה אחרי שעה
+
+- **על מי:** (בת), לאמא
+- **זווית:** יום המסיבה של ילדה בת 4 לפי השעון: שגרה רגילה בבוקר, משחק מכוניות אדומות בדרך, הסבר בשער, נשימה ובלי לדחוף מול הבמה, שבח באיסוף, ושיחה במיטה.
+- **למי:** אמהות לילדה בת 3 עד 6 שיש לה מסיבת חנוכה ראשונה בגן.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** practical-question
+- **נושא:** המסיבה הראשונה בגן מול ההורים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה נשארה: היא כבר אומרת על מי (בת 4), על איזה רגע (המסיבה בגן) ומה הפחד (הקהל מבהיל אותה). בפנים, דבר אחד לעשות בכל שעה של יום המסיבה, ובלי רשימת סיכום בסוף.
+
+- **מבנה:** יום אחד · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**איך מכינים בת 4**  
+**שנבהלת מהקהל**  
+**למסיבה בגן?**  
+יום המסיבה, שעה אחרי שעה  
+
+#### שקופית 2 · סיפור · 07:30, בבוקר
+
+**בבוקר של המסיבה,**  
+**כמו בכל בוקר**  
+ארוחת בוקר ובגדים, בלי נאומים.  
+רק היום היא לובשת את חולצת הסביבון.  
+שגרה מוכרת עוזרת לה להתחיל רגוע.  
+▪ ״אחרי השיר, אני מחכה לך ליד הבמה״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl eats breakfast in her blue party shirt while her mother braids her hair from behind. A cosy Israeli kitchen in the morning: a wooden table, a bowl of clementines, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 08:00, בדרך לגן
+
+**בדרך לגן, משחקים**  
+**ולא עושים חזרות**  
+אם היא נראית לחוצה בדרך,  
+תשחקי איתה במי מוצאת ראשונה  
+שלוש מכוניות אדומות.  
+ככה הראש שלה עסוק במשהו אחר.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Walking hand in hand on the street, the girl points excitedly at a red car while her mother laughs. A quiet Israeli street in the morning with low stone buildings, trees and parked cars, soft winter sun. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 08:15, בשער
+
+**בשער, תגידי לה**  
+**איפה את יושבת**  
+*מה יעזור לה:*  
+לדעת בדיוק מה יקרה,  
+מתי מתחילים ומה היא שרה.  
+▪ ״אני בשורה השנייה, ליד החלון״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the gan gate the mother crouches to the girl's height and points toward the hall window, the girl nodding. The gate of an Israeli gan in the morning: a low green fence, a bench, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 10:30, מול הבמה
+
+**היא עומדת על הבמה**  
+**ולא שרה**  
+*מה יעזור לה:*  
+לא לקרוא לה ולא לדחוף אותה מהקהל.  
+לנשום לאט עד 3, שהיא תראה אותך.  
+כי גם לעמוד בשורה, זה צעד.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother in the second row breathes slowly with a calm smile; on stage the girl stands quietly in the row of singing children. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 13:00, באיסוף
+
+**באיסוף, לשבח את מה**  
+**שהיא כן עשתה**  
+▪ ״ראיתי אותך עומדת שם עד הסוף״  
+ובלי ״למה לא שרת?״  
+פשוט להתמקד בצעד שהיא עשתה,  
+גם אם הוא קטן ממה שקיווית.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At pickup the mother kneels and hugs the girl, who beams with a paper spinning top in her hand. The gate of an Israeli gan at noon: a low green fence, a bench, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 19:30, במיטה
+
+**בערב, לשאול אותה**  
+**מה היה הכי קשה**  
+*מה יעזור לה:*  
+לשאול, ולהקשיב לה עד הסוף.  
+ואם היא אומרת ״אני ביישנית״,  
+לא להסכים עם המילה הזאת.  
+אפשר לספר לה על פעם שגם את פחדת,  
+ומה עזר לך אז.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother lies beside the girl in bed, both looking up and talking softly, the girl hugging a stuffed bear. The girl's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**המטרה היא לא**  
+**שהיא תשיר הכי חזק**  
+אלא שהיא תזכור שהיה לה קשה,  
+ושאת היית שם בכל זאת.  
+ככה המסיבה הבאה שלה יכולה  
+להתחיל ממקום **קצת יותר** רגוע.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother sit together on the sofa looking at a photo from the party on a printed picture, both smiling. A warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לה מסיבה בגן  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sleeps with a paper spinning top on her nightstand, her mother turning off the lamp at the door. The girl's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** איך מכינים בת 4 שנבהלת מהקהל למסיבה בגן? ← בבוקר של המסיבה, כמו בכל בוקר ← בדרך לגן, משחקים ולא עושים חזרות ← בשער, תגידי לה איפה את יושבת ← היא עומדת על הבמה ולא שרה ← באיסוף, לשבח את מה שהיא כן עשתה ← בערב, לשאול אותה מה היה הכי קשה ← המטרה היא לא שהיא תשיר הכי חזק ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+בת 4, מסיבת חנוכה בגן, והקהל מבהיל אותה. איך מכינים אותה?  
+בבוקר שגרה רגילה, ובדרך משחק במכוניות אדומות.  
+בשער, תגידי לה איפה את יושבת ומה יקרה.  
+מול הבמה תנשמי איתה, ובאיסוף תשבחי את הצעד שעשתה.  
+תשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שיש לה מסיבה בגן
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Anxiety in children](https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/) · NHS (page last reviewed 5 August 2026): Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way.
+- [Children and shyness](https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children) · Better Health Channel, Department of Health, State Government of Victoria: Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps.
+- [Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine](https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024): Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result.
+
+**טענות**
+
+- שקופית 2 · שגרה מוכרת בבוקר של המסיבה · sourced_fact · NHS: children of all ages find routines reassuring, so try to stick to regular daily routines.
+- שקופית 3 · משחק מכוניות אדומות בדרך לגן · sourced_fact · NHS: distraction can help young children, for example spotting the most red cars on the way to nursery.
+- שקופית 4 · לספר לה מה יקרה ואיפה את יושבת · sourced_fact · NHS: prepare your child by talking to them about what is going to happen and why.
+- שקופית 5 · לא לדחוף, לנשום עד 3, וגם לעמוד בשורה זה צעד · sourced_fact · NHS: do not force your child into a stressful situation; 3 slow breaths counting to 3. Better Health: small steps.
+- שקופית 6 · שבח על הצעד שעשתה · sourced_fact · Better Health: aim for small, incremental steps and praise them for their progress.
+- שקופית 7 · להקשיב, לא להסכים עם המילה ״ביישנית״, ולספר על פעם שגם את פחדת · sourced_fact · NHS: talk and listen carefully. Better Health: do not label your child shy; tell your child about times you were shy.
+- שקופית 8 · המחשבה לאמא בסוף, בלי רשימת סיכום · lumebook_wording · Our closing line to mom; no new fact, no recap and no promise of a result.
+- שקופית 9 · סיפור בערב, כחלק מהשגרה · sourced_fact · AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story.
+- שקופית 9 · המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview.
+
+</details>
+
+### expert-3 · ״ואם הוא יבכה מול ההורים?״ במסיבת חנוכה בגן: מה עושים לפני, על הבמה ואחרי
+
+- **על מי:** (בן), לאמא
+- **זווית:** לפני ואחרי של ילד בן 4: במסיבת ראש השנה בכה על הבמה וירד לברכיים של אמא. ואז שיחה שקטה והקשבה, ומאז הוא יודע מה יקרה, נושם 3 נשימות ועולה לצעד קטן בלי לחץ. מה יכול להחזיר את הבכי, ומה עושים אם הוא בוכה בכל זאת.
+- **למי:** אמהות לילד בן 3 עד 5 שבכה במסיבה הקודמת בגן ושחוששות מהמסיבה של חנוכה.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** parent-worry-quote
+- **נושא:** המסיבה הראשונה בגן מול ההורים (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה היא הדאגה של אמא במילים שלה, והשורה השלישית אומרת על איזה רגע (מסיבת חנוכה בגן). הסיפור מראה מה השתנה מהמסיבה הקודמת, וכל שינוי בשקופית משלו.
+
+- **מבנה:** פעם ועכשיו · 10 שקופיות
+
+#### שקופית 1 · שער
+
+**״ואם הוא יבכה**  
+**מול ההורים?״**  
+**במסיבת חנוכה בגן**  
+מה עושים לפני, על הבמה ואחרי  
+
+#### שקופית 2 · סיפור · פעם
+
+**במסיבת ראש השנה, הוא בכה**  
+הוא בן 4, ועלה לבמה עם כל הגן.  
+המוזיקה התחילה, והוא חיפש את אמא שלו.  
+ואז הוא פשוט התחיל לבכות, מול כולם.  
+ואמא שלו ישבה שם, ולא ידעה  
+אם לרוץ אליו או לחכות.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* On the gan stage the boy stands crying with his crown slipping, while his mother half rises from her small chair in the second row. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · פעם
+
+**הוא ירד מהבמה**  
+**וישב עליה עד הסוף**  
+ובערב, מישהו אמר לידו:  
+״הוא פשוט ביישן, זה יעבור לו״  
+והוא שמע כל **מילה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sits curled on his mother's lap in the audience row, his face in her sweater, while other children sing on the stage. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · ואז
+
+**לפני חנוכה, אמא שלו**  
+**שאלה: מה הכי הפחיד אותך?**  
+היא ישבה איתו בשקט,  
+וחיכתה לתשובה, גם כשזה לקח זמן.  
+שירות הבריאות הבריטי ממליץ  
+קודם כל לדבר עם הילד, ולהקשיב לו.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Mother and boy sit close on the sofa in the evening, she listens with her head tilted while he talks and gestures. The warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · ומאז
+
+**הוא יודע מראש מה יקרה שם**  
+אמא שלו סיפרה לו צעד אחרי צעד:  
+מי עולה ראשון, מתי השיר,  
+ואיפה היא יושבת.  
+▪ ״אני בשורה השלישית, ליד הדלת״  
+ככה יש לו פחות **הפתעות** על הבמה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother crouches at the gan gate and points toward the hall door, the boy listening with a serious nod. The gate of an Israeli gan in the morning decorated for Hanukkah: a low green fence, a bench, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ומאז
+
+**כל ערב, 3 נשימות**  
+**כמו משחק**  
+פנימה עד 3, החוצה עד 3.  
+ובמסיבה, אמא שלו נושמת ככה מהשורה,  
+והוא רואה אותה ויכול לנשום איתה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* Mother and boy sit cross-legged on the rug facing each other, cheeks puffed, breathing out slowly together and laughing. The warm Israeli living room in the evening: a grey sofa, a soft rug, a low lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · ומאז
+
+**צעד קטן,**  
+**בלי לדחוף בכוח**  
+*מה עוזר:*  
+לא לדחוף אותו לבמה בכוח.  
+להסכים מראש על צעד קטן:  
+לעמוד בשורה, גם בלי לשיר.  
+ואחר כך לשבח בדיוק את הצעד הזה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* On the gan stage the boy stands quietly in the row of singing children, holding his crown, and looks toward his smiling mother. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · מה מחזיר את פעם
+
+**כשכל העיניים רק עליו,**  
+**הבכי יכול לחזור**  
+למשל כשקוראים לו לעמוד לבד מקדימה,  
+או כשכל הקהל מוחא כפיים רק לו.  
+*מה עוזר:*  
+לספר לו על פעם שגם את פחדת,  
+ומה עזר לך אז.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At bedtime the mother sits on the edge of the bed telling a story with her hands, the boy listening wide eyed under his blanket. The boy's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · פנייה להורים
+
+**ואם הוא בוכה בכל זאת?**  
+לא דוחפים אותו להמשיך.  
+מחייכים אליו מהשורה, ונושמים לאט.  
+ואחר כך, בלי המילה ״ביישן״:  
+▪ ״ראיתי אותך עולה לשם, ואני גאה בך״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* After the party the mother kneels and hugs the boy, who smiles shyly with his crown back on his head. An Israeli gan hall decorated for Hanukkah with paper spinning tops and blue and white garlands, a low wooden stage, rows of small chairs for the audience, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לו מסיבה בגן  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps peacefully with the paper crown on his nightstand, his mother turning off the lamp at the door. The boy's Israeli bedroom at night: a small bed, a warm night light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** ״ואם הוא יבכה מול ההורים?״ במסיבת חנוכה בגן ← במסיבת ראש השנה, הוא בכה ← הוא ירד מהבמה וישב עליה עד הסוף ← לפני חנוכה, אמא שלו שאלה: מה הכי הפחיד אותך? ← הוא יודע מראש מה יקרה שם ← כל ערב, 3 נשימות כמו משחק ← צעד קטן, בלי לדחוף בכוח ← כשכל העיניים רק עליו, הבכי יכול לחזור ← ואם הוא בוכה בכל זאת? ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+מסיבת חנוכה בגן, ואת חוששת שהוא שוב יבכה מול ההורים?  
+לפני המסיבה, לשאול מה היה הכי מפחיד, ולהקשיב עד הסוף.  
+לספר לו צעד אחרי צעד מה יקרה, ולתרגל 3 נשימות בבית.  
+לא לדחוף אותו בכוח, ולשבח גם צעד קטן.  
+תשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן  
+
+**CTA:** תשמרי את הפוסט לפעם הבאה שיש לו מסיבה בגן
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Anxiety in children](https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/) · NHS (page last reviewed 5 August 2026): Some children feel shy in social situations; talk and listen; do not force; routines reassure; prepare the child by talking about what will happen; three slow breaths counting to 3; distraction games on the way.
+- [Children and shyness](https://www.betterhealth.vic.gov.au/health/healthyliving/shyness-and-children) · Better Health Channel, Department of Health, State Government of Victoria: Being on show in front of others is when a shy child freezes most; do not label the child shy; tell your own story of being shy; praise small steps.
+- [Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine](https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx) · American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024): Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result.
+
+**טענות**
+
+- שקופית 2 · לעמוד מול קהל זה רגע שבו ילד ביישן נלחץ · sourced_fact · Better Health Channel: a shy child is most likely to be nervously constrained when they feel 'on show', such as speaking in front of others. The scene itself is this one child's story.
+- שקופית 3 · ״הוא פשוט ביישן״ שנאמר לידו · sourced_fact · Better Health Channel: be careful not to label your child as shy; children tend to live up to the labels others give them.
+- שקופית 4 · קודם לדבר עם הילד ולהקשיב, לשאול מה הכי הפחיד · sourced_fact · NHS: talk to your child about their worries and listen carefully to understand their feelings.
+- שקופית 5 · לספר לו מראש מה יקרה, צעד אחרי צעד · sourced_fact · NHS: prepare your child by talking to them about what is going to happen and why.
+- שקופית 6 · 3 נשימות, פנימה עד 3 והחוצה עד 3 · sourced_fact · NHS: practise taking 3 deep, slow breaths, in for a count of 3 and out for 3.
+- שקופית 7 · לא לדחוף בכוח, צעד קטן ושבח עליו · sourced_fact · NHS: do not force your child into a stressful situation; Better Health Channel: small, incremental steps and praise for progress.
+- שקופית 8 · כשכל העיניים עליו הבכי יכול לחזור, ולספר על פעם שגם את פחדת · sourced_fact · Better Health Channel: being 'on show' is when a shy child is most constrained; tell your child about times you were shy and how you overcame it.
+- שקופית 9 · לא לדחוף, בלי המילה ״ביישן״, ושבח על מה שעשה · sourced_fact · NHS: do not force; Better Health Channel: do not label the child shy, praise them when they handle an unfamiliar situation.
+- שקופית 10 · סיפור בערב, כחלק מהשגרה · sourced_fact · AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story.
+- שקופית 10 · המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview.
 
 </details>
 
 ## עובדות מוצר שנבדקו
 
-- Creating the book is free until the preview; parents pay only after they see it and love it · [3. רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-10-29
-- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-10-29
-- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-10-29
-- Catalogue book 41 (ages 2 to 5): the child and the parents make a goodbye ceremony for the pacifier (internal only, never named on slides) · [ילד/ה וההורים יוצרים יחד טקס פרידה מיוחד, מקשטים את המוצץ בפרחים וסרטים צבעוניים](https://lumebook.com/IL/he/books/41) · 2026-10-29
-- Catalogue book 15 (ages 3 to 8): the birthday as a magical day where the child is king or queen for a day (internal only, never named on slides) · [הספר מציג את יום ההולדת כחוויה קסומה שבה הילד הופך למלך/מלכה ליום אחד](https://lumebook.com/IL/he/books/15) · 2026-10-29
+- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-12-01
+- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-12-01
+- Parents see a free preview before paying · [רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-12-01
 
 </div>

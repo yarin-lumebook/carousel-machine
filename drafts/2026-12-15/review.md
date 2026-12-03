@@ -1,1085 +1,1013 @@
-# קרוסלות לבוקר 2026-12-15 · מקנא בתינוק החדש · המילים הראשונות
+# קרוסלות לבוקר 2026-12-15 · התספורת הראשונה
 
 <div dir="rtl" lang="he" style="direction:rtl;text-align:right">
 
-**למה הנושא הזה:** הנושא נקבע בתוכנית השבועית של האצווה (חריץ 5 מתוך 12) ולכן נבחר בלי קשר לתאריך. יש בו חומר מעשי ברור משני עמודים שקראתי היום (האקדמיה האמריקאית לרפואת ילדים ו־KidsHealth של נמורס): קנאה והתנהגות של ילד גדול אחרי לידה היא נפוצה, ומה שעוזר הוא זמן רק איתו כל יום, לתת לו לעזור, לא להגיד לו להתנהג כמו גדול ולשמוע את הרגש. בקטלוג יש ספר על אח חדש (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה. / הנושא נקבע בתוכנית השבועית של האצווה (חריץ 5 מתוך 12) ולכן נבחר בלי קשר לתאריך. יש בו חומר מעשי ברור משני עמודים שקראתי היום (האקדמיה האמריקאית לרפואת ילדים ושירות הבריאות הבריטי): לדבר עם הילד בשגרה, ספר עם תמונות, שירים עם תנועות, לתת לו זמן ולהגיד את המילה נכון בלי לצחוק, וילדים לומדים לדבר בגילים שונים. בקטלוג יש ספר חיות וצבעים לבני שנה (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה.
+**למה הנושא הזה:** חודש דצמבר מוקדש לדבר חדש בחיים של הילד, יום שלישי 15 / 12 / 2026 בתוכנית. התספורת הראשונה היא רגע שכמעט כל משפחה עוברת, ויש עליו עצות מעשיות ממרפאות בעיסוק במערכת הבריאות הבריטית (NHS Wales, Whittington Health, קראתי היום). אין צורך בחיבור לאירוע RTM ביום הזה.
 
-**סטטוס קול:** קול מכויל. קול מכויל: 40 דוגמאות מאושרות מתוך העריכות של ירין. הכתיבה לפי העריכות האחרונות: משפט קצר במירכאות, גוף קצר, והילד מבקש מההורים ישירות.
+**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין בעמוד הסקירה: שורות קצרות ומדוברות, משפט להגיד במירכאות, ופעולה אחת ברורה בכל שקופית.
 
 בוחרים אפשרות ואומרים לקלוד למשל `produce kid-2`. אין יצירת תמונות בתשלום לפני בחירה ואישור.
 
-## הילד מספר להורים
+## הילד מספר לאמא
 
-### kid-1 · אמא, 17:40 ואני נהיה שקוף
+### kid-1 · אמא, מחר אני מסתפרת פעם ראשונה ומפחדת מהמספריים
 
-- **על מי:** אורי (בן), לאמא
-- **זווית:** אורי, בן 4, מספר לאמא על יום שלם עם אח חדש בבית, לפי השעון: זמן רק איתה בבוקר, לעזור עם התינוק, לשאול אותו על הגן, הרגע של 17:40 שבו הוא מרגיש שקוף, לא להגיד לו להתנהג כמו גדול ועשר דקות לפני השינה.
-- **למי:** אמא לילד בן 3 עד 5 שיש לו אח חדש בבית והוא נעלם, בונה לבד או מבקש בקבוק בשעות הערב.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** moment-time
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** מבנה שונה לכל אופציה בנושא, שקופיות מלאות שמתחלפות בצורה (כרטיס עם משפט, מונולוג, מה את רואה ומה קורה לי בפנים, שורות קצרות), והילד מבקש מההורים ישירות. הכריכה אומרת מה מקבלים.
-
-- **מבנה:** יום אחד · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**17:40**  
-**אמא מרימה אותו**  
-**ואני נהיה שקוף**  
-יום שלם שלי, ומה עוזר לי בו  
-
-#### שקופית 2 · סיפור · 07:30, בבוקר
-
-**התינוק ישן, ואת איתי**  
-אני אוכל קורנפלקס, ואת יושבת לידי.  
-רק אני, את והשולחן.  
-*מה יעזור לי:*  
-עוד רגעים כאלה, רק שלנו,  
-כל יום, גם כשקשה **לך**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy eats cereal at the kitchen table while his mother sits beside him smiling, the baby is not in the scene. The family's Israeli kitchen in the morning: cream tiles, a wooden table, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 10:00, בסלון
-
-**אני עוזר לך עם התינוק**  
-אני מביא חיתול, ואת אומרת תודה.  
-זה לוקח יותר זמן, אני יודע.  
-אבל כשאני **עוזר**,  
-הוא כבר לא רק שלך, הוא גם שלי.  
-▪ ״אורי, תביא לי את המגבון, בבקשה.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy proudly carries a folded cloth diaper to his mother, who sits on the sofa with the swaddled baby and reaches out for it. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 13:30, בשער הגן
-
-**קודם תשאלי אותי על הגן**  
-גם עכשיו אני הולך לגן, וזה **שלי**.  
-*מה יעזור לי:*  
-שתשאלי אותי קודם על הגן,  
-לפני שמדברים על התינוק.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy runs out of the kindergarten gate toward his mother, who crouches to greet him, with the baby asleep in a carrier on her chest. The gate of an Israeli kindergarten with a bougainvillea bush in the afternoon, a plain pale warm sky above. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 17:40, בסלון
-
-**אמא מרימה אותו, ואני נעלם**  
-*מה את רואה:*  
-אני שותק, ובונה מגדל לבד.  
-*מה קורה לי בפנים:*  
-הוא בוכה, ואת רצה אליו.  
-ואני מרגיש **שקוף**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits alone on the rug building a block tower with a quiet face while his mother in the background lifts the crying baby from a bouncer. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 18:10, במטבח
-
-**בא לי להיות תינוק**  
-אני מדבר בקול של תינוק, ורוצה בקבוק.  
-*מה יעזור לי:*  
-שלא תגידי ״תתנהג כמו גדול״.  
-▪ ״אורי, אני כאן גם בשבילך.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands by his mother's knee asking for a baby bottle in a tiny voice while she kneels to his level and opens her arms. The family's Israeli kitchen in the morning: cream tiles, a wooden table, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 19:00, ליד הכיור
-
-**אני מצחצח שיניים לבד**  
-לבד, בלי שביקשת, ועם הרבה קצף.  
-תסתכלי עליי רגע, אמא.  
-▪ ״אורי, ראיתי איך צחצחת **לבד**.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands on a small step stool at a bathroom sink holding a toothbrush and grinning while his mother watches from the doorway, impressed. A small bright Israeli bathroom with a white sink and a plain warm cream wall, soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · 20:00, במיטה
-
-**עשר דקות רק שלי**  
-*מה יעזור לי:*  
-עשר דקות לפני השינה, רק איתי.  
-ספר אחד, בזמן שהתינוק ישן.  
-זה **שלי**, וזה מרגיע אותי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy lies in bed under a blanket while his mother sits on the edge of the bed reading him a picture book, the baby is not in the scene. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf, soft evening light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**אני אוהב אותו, וגם קשה לי**  
-אני יודע שהוא קטן, ושהוא צריך אותך.  
-אני אוהב אותו, גם כשאני כועס עליו.  
-אז תזכירי לי שיש מקום גם **בשבילי**,  
-כל יום, בשעות שלי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his mother sit close together on the sofa, her arm around him, looking down at the sleeping baby in a bassinet beside them. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הקנאה בתינוק**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "אח"  
-ואשלח לך קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The child sleeps peacefully with a soft toy, the parents smiling quietly at the door of the room. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf, soft evening light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** 17:40 אמא מרימה אותו ואני נהיה שקוף ← התינוק ישן, ואת איתי ← אני עוזר לך עם התינוק ← קודם תשאלי אותי על הגן ← אמא מרימה אותו, ואני נעלם ← בא לי להיות תינוק ← אני מצחצח שיניים לבד ← עשר דקות רק שלי ← אני אוהב אותו, וגם קשה לי ← אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא, בשעה 17:40 את מרימה אותו ואני נהיה שקוף.  
-תשבי איתי בבוקר, רק אנחנו, ליד השולחן.  
-תשאלי אותי על הגן לפני שמדברים על התינוק.  
-תגידי לי ״אני כאן גם בשבילך״ כשבא לי להיות תינוק.  
-ותקדישי לי עשר דקות לפני השינה.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.  
-תכתבי "אח" ואשלח לך קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.
-תכתבי "אח" ואשלח לך קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Preparing Your Older Child for a New Baby: How to Help Siblings Adjust](https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 2/10/2026): Regression is normal and not to be answered with act your age, praise for grown-up behaviour, special one on one time each day, inviting the child to help, baby pictures, explaining that baby sometimes comes first, and reading books about siblings. An American Academy of Pediatrics page applied to Israeli families as general child health advice.
-- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy and acting out are common, kids often want to help, daily one on one time, relatives asking about something other than the baby, and understanding the feeling behind the behaviour. A Nemours KidsHealth page applied to Israeli families as general advice.
-
-**טענות**
-
-- שקופית 2 · עוד רגעים רק שלנו, כל יום · sourced_fact · KidsHealth: set aside time each day for older kids to get one parent's undivided attention; HealthyChildren: make an effort to spend some time alone with them each day.
-- שקופית 3 · אני עוזר עם התינוק, זה לוקח יותר זמן · sourced_fact · KidsHealth: many kids want to help; the help may mean each task takes longer but gives a positive interaction; HealthyChildren: find ways to invite your child to help.
-- שקופית 4 · קודם תשאלי אותי על הגן · sourced_fact · KidsHealth: remind relatives and friends that the older child might want to talk about something other than the new baby; keep normal routines such as childcare.
-- שקופית 5 · אני מרגיש שקוף, והוא בוכה ואת רצה אליו · sourced_fact · KidsHealth: it is common for older siblings to feel jealousy toward the newborn and to act out. Said as this one boy's own feeling.
-- שקופית 6 · שלא תגידי תתנהג כמו גדול · sourced_fact · HealthyChildren: expect your child to regress a little (wanting a bottle); instead of telling them to act their age, let them have the attention they need.
-- שקופית 7 · תסתכלי עליי, ראיתי איך צחצחת לבד · sourced_fact · HealthyChildren: praise them when they act more grown-up.
-- שקופית 8 · עשר דקות לפני השינה, רק איתי · sourced_fact · HealthyChildren: set aside special time for your child, read, play; KidsHealth: spend time together while the baby is sleeping.
-- שקופית 10 · סיפורים על אח או אחות חדשים יכולים לעזור · sourced_fact · HealthyChildren: read children's books about newborns and siblings with your child; this can help them become familiar with the words. No promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-2 · אמא ואבא, אני אוהבת אותו אבל קשה לי
-
-- **על מי:** תמר (בת), לשני ההורים
-- **זווית:** תמר, בת 3, כותבת להורים מכתב על התינוק: שישאלו גם אותה כשבאים אורחים, שיראו לה תמונות מהתקופה שהייתה תינוקת, שיעזרו לה להגיד כעס במילים, שיתנו לה לעזור, זמן רק שלה כשהוא ישן ושלא יגידו לה להתנהג כמו גדולה.
-- **למי:** הורים לילדה בת 2 עד 4 שהיא אוהבת את התינוק ועדיין זורקת צעצועים או חוזרת להיות קטנה.
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 3 כותבת לאמא מכתב ערב התספורת הראשונה: משחק מספרה בבית עם בובה, הצצה במספרה יום לפני, לשמוע מה הכלי הבא, מראה מולה, הפסקה לזוז וגלידה בסוף.
+- **למי:** אמא לילדה בת 2 עד 4 לפני התספורת הראשונה במספרה.
 - **שלב מודעות:** מכיר את הבעיה
 - **פתיח:** child-letter
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** מבנה שונה לכל אופציה בנושא, שקופיות מלאות שמתחלפות בצורה (כרטיס עם משפט, מונולוג, מה את רואה ומה קורה לי בפנים, שורות קצרות), והילד מבקש מההורים ישירות. הכריכה אומרת מה מקבלים.
+- **נושא:** התספורת הראשונה (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדבר ועל מה: הילדה לאמא, ערב התספורת הראשונה, והפחד מהמספריים. אחר כך מכתב עם דבר אחד בכל שקופית, בלי רשימת סיכום.
 
-- **מבנה:** מכתב · 10 שקופיות
+- **מבנה:** מכתב · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**אמא ואבא,**  
-**אני אוהבת אותו,**  
-**אבל קשה לי איתו**  
-מכתב על התינוק, ומה אני מבקשת  
+**אמא, מחר אני**  
+**מסתפרת פעם ראשונה**  
+**ומפחדת מהמספריים**  
+מה עוזר לי לשבת בכיסא  
 
 #### שקופית 2 · סיפור
 
-**אמא ואבא שלי,**  
-כתבתי לכם מכתב, כי קשה לי להגיד.  
-אני אוהבת את התינוק, באמת.  
-אבל מאז שהוא בבית, הכל השתנה.  
-אז הנה מה שאני **מבקשת**.  
+**אמא שלי,**  
+מחר אני מסתפרת בפעם הראשונה.  
+את אומרת ״זה כיף, זה כלום״,  
+אבל אני עוד לא יודעת מה זה מספרה.  
+אז כתבתי לך מה יעזור לי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits on the sofa holding a small notebook and a crayon, her plush bunny beside her, looking up at the camera with a serious face. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sits on the rug hugging her doll, looking up at her mother with a worried little frown while her mother smiles at her. A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור
 
-כשכולם באים לראות אותו,  
-אני עומדת בצד עם הארנב שלי.  
-אני לא רוצה שישכחו שגם אני כאן.  
-*מה יעזור לי:*  
-שהאורחים ישאלו גם **אותי** מה שלומי.  
+קודם, תשחקי איתי מספרה בבית.  
+את המספרת, אני מחזיקה מסרק,  
+והבובה שלי יושבת על הכיסא.  
+ככה המספרה כבר **משחק** שאני מכירה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl stands to one side holding her plush bunny while two blurred visitors lean over the baby in her mother's arms in the background. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl combs her doll's hair on a small stool while her mother pretends to snip with her fingers, both laughing. A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור
 
-תספרו לי איך הייתי כשהייתי תינוקת.  
-תראו לי תמונות שלי, ותגידו:  
-▪ ״גם את היית קטנה כזו, ואהבנו אותך.״  
-אני אוהבת לשמוע את **זה**.  
+ואם אפשר, נעבור שם יום לפני.  
+רק להציץ ולראות את הכיסא הגבוה,  
+ולשמוע איך המייבש עושה רעש.  
+ככה מחר זה כבר מקום **שאני מכירה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits between her parents on the sofa looking at a photo album with large soft pictures, the father pointing gently at one page. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl holds her mother's hand at the open door of a small hair salon, peeking in curiously at the empty child chair. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור
 
-לפעמים אני כועסת, ודוחפת צעצוע.  
-זה לא כי אני לא אוהבת אותו.  
-זה כי אני צריכה אתכם **קרוב**.  
-*מה יעזור לי:*  
-▪ ״אפשר לכעוס, אבל תגידי לי במילים.״  
+ומחר בכיסא, תגידי לי מה בא:  
+▪ ״עכשיו מסרק, ואחר כך מספריים.״  
+כשאני יודעת מה עומד לקרות,  
+אני לא צריכה **לנחש**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl stands with her arms crossed and a pout next to a toy that fell on the rug, while her father kneels down to her level with a calm face. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sits in the child chair wrapped in a soft cape while her mother crouches beside her and holds up a comb to show her. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור
 
-תנו לי לעזור לכם איתו.  
-אני יכולה להביא חיתול, או לשיר לו.  
-כשאתם אומרים לי שאני עוזרת,  
-אני מרגישה אחות **גדולה**.  
+ותשימי אותי מול המראה.  
+אני רוצה לראות מה קורה לשיער שלי,  
+ולא רק להרגיש משהו מאחורה.  
+במראה אני רואה **שזה רק שיער**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl proudly hands a folded cloth diaper to her mother, who sits on the sofa with the baby and smiles at her. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl looks into the big mirror with curious eyes as the hairdresser trims the ends of her hair, her mother smiling behind her. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-ואמא, בבקשה, פעם ביום,  
-תהיי רק שלי, כשהוא ישן.  
-נשחק, נקרא, או סתם נשב ביחד.  
-זה ממלא לי את **הלב**.  
+ואם אני מתחילה לזוז ולבכות בכיסא,  
+תני לי לקום רגע ולקפוץ קצת.  
+אחר כך אני חוזרת לכיסא,  
+ואפשר **להמשיך** מאיפה שעצרנו.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl and her mother sit on the rug building a block tower together, the baby sleeping in a bassinet far in the background. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl hops down from the chair and jumps on the spot holding her mother's hands, half crying and half laughing. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · סיפור
 
-אני בת שלוש, ועוד לומדת.  
-אם אני חוזרת להיות קטנה ומבקשת בקבוק,  
-אל תגידו לי ״תתנהגי כמו גדולה״.  
-תחבקו אותי, ואחר כך נשחק.  
-אני **גדלה**, בקצב שלי.  
+ותגידי לי כבר בבוקר מה נעשה אחרי:  
+גלידה בגינה, רק את ואני.  
+ככה יש לי **למה לחכות**,  
+גם כשהמספריים ליד האוזן.  
+**אוהבת, הבת שלך**  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits curled in her father's lap with a baby bottle in her hands while her mother strokes her hair, soft and calm. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl proudly shows her new short haircut in the mirror, hugging her doll, her mother kneeling beside her. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 9 · פנייה להורים
+#### שקופית 9 · שמירה
 
-אני אוהבת אותו, ואתם יודעים.  
-אני רק צריכה לדעת שיש גם מקום בשבילי.  
-תגידו לי את זה בערב, לפני השינה,  
-ואני אשמור עליו, ועליכם.  
-
-**אוהבת, תמר**  
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא מסתפרת  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl stands between her parents beside the baby's bassinet, one hand gently resting on its edge, all three adults and the girl smiling softly. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl and her mother sit on a park bench eating ice cream in warm afternoon light, the girl touching her new haircut. A small leafy Israeli neighbourhood park with a wooden bench and soft trees. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הקנאה בתינוק**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "אח"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The child sleeps peacefully with a soft toy, the parents smiling quietly at the door of the room. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf, soft evening light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא ואבא, אני אוהבת אותו, אבל קשה לי איתו ← אמא ואבא שלי, ← אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** אמא, מחר אני מסתפרת פעם ראשונה ומפחדת מהמספריים ← אמא שלי, ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, אני אוהבת אותו, אבל קשה לי איתו.  
-תבקשו מהאורחים לשאול גם אותי מה שלומי.  
-תראו לי תמונות מהתקופה שהייתי תינוקת.  
-תגידו לי ״אפשר לכעוס, אבל תגידי לי במילים״.  
-ותקדישו לי זמן רק שלי, כשהוא ישן.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.  
-תכתבו "אח" ואשלח לכם קישור להכנת הספר  
+אמא, מחר אני מסתפרת בפעם הראשונה, והמספריים יהיו ממש ליד הראש שלי.  
+תשחקי איתי מספרה בבית, ואם אפשר, נעבור שם יום לפני.  
+בכיסא, תגידי לי מה בא עכשיו, ותשימי אותי מול המראה.  
+ואם קשה לי, תני לי לקום רגע ולחזור.  
+ותגידי לי כבר בבוקר שאחרי נלך לגלידה.  
+תשמרי את הפוסט לפעם הבאה שהיא מסתפרת  
 
-**CTA:** אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.
-תכתבו "אח" ואשלח לכם קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהיא מסתפרת
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Preparing Your Older Child for a New Baby: How to Help Siblings Adjust](https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 2/10/2026): Regression is normal and not to be answered with act your age, praise for grown-up behaviour, special one on one time each day, inviting the child to help, baby pictures, explaining that baby sometimes comes first, and reading books about siblings. An American Academy of Pediatrics page applied to Israeli families as general child health advice.
-- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy and acting out are common, kids often want to help, daily one on one time, relatives asking about something other than the baby, and understanding the feeling behind the behaviour. A Nemours KidsHealth page applied to Israeli families as general advice.
+- [Hair Care (Self-care advice for parents and carers)](https://www.whittington.nhs.uk/default.asp?c=48405) · Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS): A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them.
+- [Helping your child get their hair cut (Occupational Therapy for Children)](https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/) · Cwm Taf Morgannwg University Health Board, NHS Wales: Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard.
 
 **טענות**
 
-- שקופית 3 · שהאורחים ישאלו גם אותי · sourced_fact · KidsHealth: remind relatives and friends that your older child might want to talk about something other than the new baby.
-- שקופית 4 · תראו לי תמונות מהתקופה שהייתי תינוקת · sourced_fact · HealthyChildren: remind your child about when they were a baby; show your child their baby pictures.
-- שקופית 5 · אפשר לכעוס, אבל להגיד במילים · sourced_fact · KidsHealth: understand what feelings may be motivating the behaviour, but make it clear that feelings have to be expressed in appropriate ways.
-- שקופית 6 · תנו לי לעזור, הכי כיף כשמפרגנים · sourced_fact · HealthyChildren: find ways to invite your child to help, which helps reduce jealousy; KidsHealth: many kids want to help with a new baby.
-- שקופית 7 · זמן רק שלי כשהוא ישן · sourced_fact · HealthyChildren: set aside special time for your child; KidsHealth: spend time together while the baby is sleeping.
-- שקופית 8 · אל תגידו לי תתנהגי כמו גדולה · sourced_fact · HealthyChildren: expect your child to regress a little (for example wanting a bottle); instead of telling them to act their age, let them have the attention they need.
-- שקופית 10 · סיפורים על אח או אחות חדשים יכולים לעזור · sourced_fact · HealthyChildren: read children's books about newborns and siblings with your child; this can help them become familiar with the words. No promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 2 · מחר אני מסתפרת בפעם הראשונה ועוד לא יודעת מה זה מספרה · lumebook_wording · The imagined voice of this one girl; no statement about children in general.
+- שקופית 3 · לשחק מספרה בבית עם הבובה · sourced_fact · Whittington Health: role play haircuts at home prior to the appointment, using dolls, making it fun.
+- שקופית 4 · להציץ במספרה יום לפני · sourced_fact · Whittington Health: visiting the environment before (and pictures of the salon and hairdresser).
+- שקופית 5 · להגיד מה הכלי הבא: ״עכשיו מסרק, ואחר כך מספריים.״ · sourced_fact · NHS Wales: tell your child what tool will be used next (brush, scissors, or clippers).
+- שקופית 6 · מראה מולי כדי לראות מה קורה · sourced_fact · NHS Wales: use a mirror so your child can see what is happening.
+- שקופית 7 · לקום רגע ולקפוץ, ולחזור לכיסא · sourced_fact · NHS Wales: allow movement breaks if needed.
+- שקופית 8 · לספר כבר בבוקר מה עושים אחרי: גלידה בגינה · sourced_fact · NHS Wales: plan a fun activity afterwards so they have something to look forward to. Replaces the recap of slides 3 to 7.
+- שקופית 9 · סיפור על התספורת, לפני שהולכים · sourced_fact · Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
 
 </details>
 
-### kid-3 · איתך לבד אני מלאך, כשהוא בחדר אני הר געש
+### kid-2 · אמא, 16:00 במספרה ומשהו מזמזם לי ליד האוזן
 
-- **על מי:** יונתן (בן), לאמא
-- **זווית:** יונתן, בן 3, מספר לאמא על הדקה שבה התינוק בוכה והיא רצה אליו, ומה יעזור לו בה: משפט קצר לפני שהיא קמה, משהו קטן לעשות, שתגיד מה הוא מרגיש וזמן רק שלהם בערב.
-- **למי:** אמא לילד בן 2 עד 4 שנפרד ממנה כשהתינוק בוכה, ואז זורק צעצועים או צועק.
+- **על מי:** (בן), לאמא
+- **זווית:** ילד בן 3, בדקה הראשונה בכיסא: הסינר, המכונה שמזמזמת, להחזיק אותה ביד לפני, לשמוע מה בא, שיר שהוא אוהב והפסקה לקפוץ.
+- **למי:** אמא לילד בן 2 עד 4 שבוכה או מתפתל בכיסא של המספרה.
 - **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** two-faces
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** מבנה שונה לכל אופציה בנושא, שקופיות מלאות שמתחלפות בצורה (כרטיס עם משפט, מונולוג, מה את רואה ומה קורה לי בפנים, שורות קצרות), והילד מבקש מההורים ישירות. הכריכה אומרת מה מקבלים.
+- **פתיח:** moment-time
+- **נושא:** התספורת הראשונה (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדבר ואיפה: הילד לאמא, בכיסא של המספרה, משהו מזמזם ליד האוזן, והפס אומר שזאת התספורת הראשונה. אחר כך דקה אחת, דבר אחד בכל עשר שניות.
 
-- **מבנה:** דקה אחת · 10 שקופיות
+- **מבנה:** דקה אחת · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**איתך לבד אני מלאך**  
-**כשהוא בחדר**  
-**אני הר געש**  
-הדקה הכי קשה שלי, ומה עוזר  
+**אמא, 16:00 במספרה**  
+**ומשהו מזמזם לי**  
+**ליד האוזן**  
+מה עוזר לי בתספורת הראשונה  
 
 #### שקופית 2 · סיפור · הדקה מתחילה
 
-**אנחנו רק אני ואת**  
-אני מצייר, ואת יושבת לידי.  
-אני מלאך, את אומרת, ואני יודע.  
-ואז התינוק **בוכה**.  
-זו הדקה הכי קשה שלי, אמא.  
+**במספרה שמים עליי סינר**  
+הכיסא גבוה, והסינר מגרד לי בצוואר.  
+יש פה ריח של שמפו ורעש של מייבש.  
+ואת עומדת מאחוריי, אמא,  
+אז אני רואה אותך רק **במראה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy draws with markers at a low table while his mother sits beside him smiling, the baby is not yet in the scene. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sits stiffly in the child chair under a big cape, eyes darting to his mother's reflection in the mirror. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור · עשר שניות
 
-**את קמה אליו**  
-את אומרת ״רגע, יונתן״ ורצה אליו.  
-אני מחזיק את הטוש באוויר.  
-והלב שלי **קופץ**.  
+**משהו מזמזם לי ליד האוזן**  
+*מה את רואה:*  
+שאני מסובב את הראש ובוכה.  
+*מה קורה לי בפנים:*  
+אני לא יודע מה זה הדבר הזה,  
+והוא עושה רעש **ממש קרוב** אליי.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother rises from the rug and walks toward the baby in a bouncer while the boy stays frozen with a marker raised in the air. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy twists away from the buzzing clippers in the hairdresser's hand, his face scrunched, tears starting. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור · עשרים שניות
 
-**אני זורק את הטושים**  
-*מה את רואה:*  
-אני זורק את הטושים על השטיח.  
-*מה קורה לי בפנים:*  
-אני רוצה שתסתכלי **עליי**.  
+**תני לי להחזיק את המכונה**  
+לפני שהיא נוגעת לי בראש,  
+תני לי להחזיק אותה ביד רגע.  
+ככה אני מרגיש שהיא רק רועדת,  
+ואז זה כבר לא רעש מוזר,  
+זה **רק דגדוג**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy throws a handful of markers onto the rug, his face scrunched, while his mother in the background lifts the baby. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy holds the switched on clippers in both hands with a surprised smile, his mother crouching beside him. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור · שלושים שניות
 
-**אני צועק ״גם אני!״**  
-את אומרת ״יונתן, די״.  
-אבל אני לא רוצה ״די״, אני רוצה אותך.  
-*מה יעזור לי:*  
-שתגידי מה אני מרגיש:  
-▪ ״יונתן, כעסת שהלכתי אליו. אני כאן.״  
+**תגידי לי כל פעם מה בא**  
+*מה יעזור לי לשמוע:*  
+▪ ״עכשיו מסרק, ואחר כך מספריים.״  
+ככה שום דבר לא מפתיע אותי מאחורה,  
+ואני יודע מה **מחכה לי**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy stands with his fists at his sides and his mouth open in a shout while his mother kneels beside him with the baby on her shoulder, listening calmly. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* His mother leans in and shows the boy a comb before the hairdresser uses it, the boy watching and listening. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור · ארבעים שניות
 
-**תני לי משהו קטן לעשות**  
-*מה יעזור לי:*  
-להביא כרית, או להחזיק לו את הצעצוע.  
-להרגיש שאני **חלק**, ולא בחוץ.  
-▪ ״יונתן, תוכל להביא לו את השמיכה?״  
+**שימי לי שיר שאני אוהב**  
+בטלפון שלך, או פשוט תשירי איתי.  
+אני מסתכל עלייך ושר את המילים,  
+ושוכח לרגע את המספריים.  
+ככה **הזמן עובר** לי מהר יותר.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy carries a small soft blanket toward his mother and the baby, proud and concentrated, while she smiles at him. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sings along happily looking at his mother, who sings with him, while the hairdresser trims the back of his hair. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 7 · סיפור · חמישים שניות
+#### שקופית 7 · סיפור · דקה
 
-**תגידי לי לפני שאת קמה**  
-*מה יעזור לי:*  
-משפט קצר, לפני שאת רצה אליו:  
-▪ ״יונתן, אני שומעת אותך, ואחזור אליך.״  
-ואז אני יודע שלא **נעלמתי**.  
+**תני לי לקום רגע מהכיסא**  
+אם אני מתחיל לזוז ולבכות,  
+לא חייבים לגמור הכול עכשיו.  
+תני לי לקום, לקפוץ שלוש קפיצות,  
+ואז לחזור לכיסא **כשאני מוכן**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother crouches in front of the boy with a warm look and a hand on his shoulder just before turning toward the baby, who is waiting in the bouncer. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy hops on the salon floor holding his mother's hands, the cape still on, the empty chair waiting behind him. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 8 · סיפור · בערב
 
-**עשר דקות רק שלי**  
-*מה יעזור לי:*  
-עשר דקות על הספה, רק אני ואת.  
-נצייר ביחד, בזמן שהתינוק ישן.  
-ככה אני חוזר להיות **מלאך**.  
+**בערב אני מראה לכולם**  
+**את השיער החדש**  
+״תראו איזה שיער של ילד גדול!״  
+*מה יעזור לי בפעם הבאה:*  
+ללכת ברגל עד המספרה,  
+ולקפוץ ולרוץ קצת בדרך.  
+אולי ככה יהיה לי **קל יותר** לשבת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy and his mother sit on the sofa drawing together on a large sheet of paper in the evening lamp light, the baby sleeping in a bassinet far in the background. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**אני לא הר געש כל הזמן**  
-הדקה הזאת קשה לי, ואני לומד.  
-אני גם מלאך, ואני גם קצת קנאי.  
-תעזרי לי לעבור אותה, **ביחד**,  
-גם כשהוא בוכה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits in his mother's lap on the sofa while she holds the baby in her other arm, all three calm and close. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הקנאה בתינוק**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "אח"  
-ואשלח לך קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The child sleeps peacefully with a soft toy, the parents smiling quietly at the door of the room. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf, soft evening light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** איתך לבד אני מלאך כשהוא בחדר אני הר געש ← אנחנו רק אני ואת ← את קמה אליו ← אני זורק את הטושים ← אני צועק ״גם אני!״ ← תני לי משהו קטן לעשות ← תגידי לי לפני שאת קמה ← עשר דקות רק שלי ← אני לא הר געש כל הזמן ← אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא, איתך לבד אני מלאך, וכשהוא בחדר אני הר געש.  
-תגידי לי משפט קצר לפני שאת רצה אליו.  
-תני לי משהו קטן לעשות כשהוא בוכה.  
-תגידי לי ״כעסת שהלכתי אליו״.  
-ותקדישי לי עשר דקות רק שלנו בערב.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.  
-תכתבי "אח" ואשלח לך קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הקנאה בתינוק בעזרת ספר מותאם אישית.
-תכתבי "אח" ואשלח לך קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Preparing Your Older Child for a New Baby: How to Help Siblings Adjust](https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Preparing-Your-Family-for-a-New-Baby.aspx) · HealthyChildren.org, American Academy of Pediatrics (last updated 2/10/2026): Regression is normal and not to be answered with act your age, praise for grown-up behaviour, special one on one time each day, inviting the child to help, baby pictures, explaining that baby sometimes comes first, and reading books about siblings. An American Academy of Pediatrics page applied to Israeli families as general child health advice.
-- [Preparing Your Child for a New Sibling](https://kidshealth.org/en/parents/sibling-prep.html) · Nemours KidsHealth (medically reviewed by KidsHealth Medical Experts): Jealousy and acting out are common, kids often want to help, daily one on one time, relatives asking about something other than the baby, and understanding the feeling behind the behaviour. A Nemours KidsHealth page applied to Israeli families as general advice.
-
-**טענות**
-
-- שקופית 3 · ההורה קם אליו והילד מרגיש שנעלם · sourced_fact · KidsHealth: it is common for older siblings to feel jealousy toward the newborn and to act out. Said as this one boy's own feeling.
-- שקופית 5 · לא להתעלם מהרגש, להגיד אותו במילים · sourced_fact · KidsHealth: if your child acts up, understand what feelings may be motivating that behaviour; encourage older kids to talk about their feelings.
-- שקופית 6 · תני לי משהו קטן לעשות · sourced_fact · KidsHealth: many kids want to help take care of a new baby; HealthyChildren: find ways to invite your child to help.
-- שקופית 7 · משפט קצר לפני שאת קמה · sourced_fact · HealthyChildren: explain to your child that sometimes you need to take care of baby first.
-- שקופית 8 · עשר דקות רק שלי כשהתינוק ישן · sourced_fact · HealthyChildren: set aside special time for your child; KidsHealth: spend time together while the baby is sleeping.
-- שקופית 10 · סיפורים על אח או אחות חדשים יכולים לעזור · sourced_fact · HealthyChildren: read children's books about newborns and siblings with your child; this can help them become familiar with the words. No promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
-
-</details>
-
-### kid-4 · אמא ואבא, 5 דברים שיעזרו לי להגיד מילים
-
-- **על מי:** מאיה (בת), לשני ההורים
-- **זווית:** מאיה, בת שנתיים, מבקשת מההורים חמישה דברים קטנים: לדבר איתי בזמן שמלבישים, לחכות שאסיים להגיד, לשבת איתי עם ספר, שיר עם תנועות ולהגיד את המילה נכון בלי לתקן בכוח.
-- **למי:** הורים לילדה בת שנה וחצי עד שלוש שמחכים למילים הראשונות ורוצים לדעת מה אפשר לעשות ביום יום.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-numbered-ask
-- **מילת קוד:** מילים
-- **למה זה עשוי להמיר:** מבנה שונה לכל אופציה בנושא, שקופיות מלאות שמתחלפות בצורה (כרטיס עם משפט, מונולוג, מה את רואה ומה קורה לי בפנים, שורות קצרות), והילד מבקש מההורים ישירות. הכריכה אומרת מה מקבלים.
-
-- **מבנה:** רשימה קצרה · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא ואבא,**  
-**5 דברים שיעזרו לי**  
-**להגיד מילים**  
-הכי פשוטים שיש, מהבית שלנו  
-
-#### שקופית 2 · סיפור
-
-**אני מקשיבה, גם כשאני שותקת**  
-אני מבינה הרבה יותר ממה שאני אומרת.  
-המילים שלי בדרך, ואתם לידי.  
-אז הנה חמישה דברים  
-שעוזרים לי **לאסוף** אותן.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the rug between her parents holding a plush rabbit and listening with wide curious eyes as her mother talks to her. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 1: לדבר איתי
-
-**תספרו לי מה אתם עושים**  
-כשאתם מלבישים אותי, תגידו  
-״יד אחת, יד שנייה״.  
-ככה אני שומעת את אותן מילים  
-כל יום, ומתחילה **להבין** אותן.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother helps the girl put on a sweater in her bedroom while smiling and talking, the father holds a folded shirt nearby. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf, soft evening light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 2: לתת לי זמן
-
-**חכו שאסיים להגיד**  
-אני מצביעה ואומרת ״כד...״.  
-זה לוקח לי זמן.  
-אל תמהרו להשלים בשבילי.  
-אני **כמעט** שם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl points at a ball on the rug with a concentrating face while her father waits patiently on his knees beside her. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 3: ספר ביחד
-
-**שבו איתי עם ספר**  
-*מה את רואה:*  
-אני מצביעה על הכלב שבתמונה.  
-*מה קורה לי בפנים:*  
-אני רוצה לדעת איך קוראים **לו**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits in her mother's lap pointing at an animal picture in a large book while her father sits beside them. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 4: לשיר איתי
-
-**שיר עם תנועות**  
-שיר עם תנועות, ואני מחקה אתכם.  
-אני מסתכלת עליכם ומנסה גם.  
-לפעמים יוצא רק צליל, וזה **בסדר**.  
-ואני מחכה שתשירו עוד.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the rug clapping her hands while both parents sing and clap in front of her, all smiling. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 5: בלי לתקן
-
-**תגידו את המילה נכון**  
-אם אני אומרת ״בלון״ ומתכוונת לכדור,  
-אל תצחקו, ואל תתקנו בכוח.  
-*מה יעזור לי:*  
-להגיד חזרה, ברוגע ובשמחה:  
-▪ ״כן, מאיה, זה כדור!״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl holds up a red ball toward her mother with a proud face while her mother smiles warmly and nods. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · פנייה להורים
-
-**כל פעם שתדברו אליי**  
-בשבילכם זו מילה אחת, ״כדור״.  
-בשבילי זה הר שטיפסתי עליו.  
-אז תמשיכו לדבר איתי, לשיר ולחכות.  
-אני **בדרך**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl stands on the rug between her parents holding both their hands, beaming, a ball and a picture book at their feet. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* At home in the evening the boy grins at himself in the bathroom mirror, touching his short hair, his mother smiling in the doorway. A small Israeli home bathroom with a round mirror and soft towels. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם המילים הראשונות**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "מילים"  
-ואשלח לכם קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא מסתפר  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The child sits happily in a parent's lap looking at a simple picture book together, the other parent smiling beside them. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sits beside his mother on the sofa in warm evening light, his mother stroking his short new haircut. A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall, evening. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** אמא ואבא, 5 דברים שיעזרו לי להגיד מילים ← אני מקשיבה, גם כשאני שותקת ← תספרו לי מה אתם עושים ← חכו שאסיים להגיד ← שבו איתי עם ספר ← שיר עם תנועות ← תגידו את המילה נכון ← כל פעם שתדברו אליי ← אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** אמא, 16:00 במספרה ומשהו מזמזם לי ליד האוזן ← במספרה שמים עליי סינר ← משהו מזמזם לי ליד האוזן ← תני לי להחזיק את המכונה ← תגידי לי כל פעם מה בא ← שימי לי שיר שאני אוהב ← תני לי לקום רגע מהכיסא ← בערב אני מראה לכולם את השיער החדש ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, אני מבינה הרבה יותר ממה שאני אומרת.  
-תספרו לי מה אתם עושים כשאתם מלבישים אותי.  
-חכו שאסיים להגיד, ואל תמהרו להשלים בשבילי.  
-שבו איתי עם ספר, ושירו איתי שירים עם תנועות.  
-ותגידו את המילה נכון, ברוגע ובשמחה.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.  
-תכתבו "מילים" ואשלח לכם קישור להכנת הספר  
+אמא, בתספורת הראשונה משהו מזמזם לי באוזן, ואני לא יודע מה זה.  
+תני לי להחזיק את המכונה ביד לפני שהיא נוגעת בי.  
+תגידי לי מה בא עכשיו, ותשימי לי שיר שאני אוהב.  
+ואם קשה לי, תני לי לקום רגע ולחזור כשאני מוכן.  
+ובפעם הבאה, נלך ברגל עד המספרה ונקפוץ קצת בדרך.  
+תשמרי את הפוסט לפעם הבאה שהוא מסתפר  
 
-**CTA:** אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
-תכתבו "מילים" ואשלח לכם קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהוא מסתפר
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Language Development: 1 Year Olds](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Language-Development-1-Year-Olds.aspx) · HealthyChildren.org, American Academy of Pediatrics (from Caring for Your Baby and Young Child, 2009): Toddlers seem to understand more than they say, differences among children, giving time, answering with the correct word without ridicule, and pointing with a single word as an early sentence. An American Academy of Pediatrics page (2009) applied to Israeli families as general advice.
-- [First words and little sentences: 1 to 2 years](https://www.nhs.uk/best-start-in-life/toddler/learning-to-talk/first-words-and-little-sentences-1-to-2-years/) · NHS Best Start in Life: Talking through routines such as getting dressed, picture books and time to point, offering choices, songs with actions, and that children learn to talk at different ages. An NHS page for English families applied to Israeli families as general advice.
+- [Helping your child get their hair cut (Occupational Therapy for Children)](https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/) · Cwm Taf Morgannwg University Health Board, NHS Wales: Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard.
+- [Hair Care (Self-care advice for parents and carers)](https://www.whittington.nhs.uk/default.asp?c=48405) · Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS): A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them.
 
 **טענות**
 
-- שקופית 2 · אני מבינה יותר ממה שאני אומרת · sourced_fact · HealthyChildren: early in the second year your toddler will suddenly seem to understand everything you say. Said as this child's own feeling, no promise.
-- שקופית 3 · לדבר איתי בזמן שמלבישים · sourced_fact · NHS Best Start in Life: chatting about your daily routine, like getting dressed, is a great way for your child to hear the same words every day.
-- שקופית 4 · חכו שאסיים להגיד · sourced_fact · HealthyChildren: give him as much time as he needs to finish what he wants to say without hurrying.
-- שקופית 5 · ספר ביחד, ולתת לי להצביע · sourced_fact · NHS Best Start in Life: look at picture books together and give your child time to point things out and talk about what they can see.
-- שקופית 6 · שיר עם תנועות · sourced_fact · NHS Best Start in Life: explore fun songs and rhymes with actions; singing together is a great way to connect.
-- שקופית 7 · להגיד את המילה נכון, בלי לצחוק · sourced_fact · HealthyChildren: don't ridicule his language mistakes, answer with a correct pronunciation of the word.
-- שקופית 9 · לעיין ביחד בספר עם תמונות · sourced_fact · NHS Best Start in Life: look at picture books together and give your child time to point things out and talk. No promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 2 · הסינר מגרד, ריח של שמפו ורעש של מייבש · sourced_fact · NHS Wales: some children find haircuts upsetting because of the feel of the tools or hair on their skin and the salon environment (noise, bright lights, strong smells). Said as this boy's feeling.
+- שקופית 4 · להחזיק את המכונה ביד לפני שהיא נוגעת · sourced_fact · NHS Wales: if using clippers, let your child hold them first to feel the vibration.
+- שקופית 5 · להגיד מה הכלי הבא: ״עכשיו מסרק, ואחר כך מספריים.״ · sourced_fact · NHS Wales: tell your child what tool will be used next.
+- שקופית 6 · שיר שאני אוהב בטלפון, או לשיר איתי · sourced_fact · NHS Wales: use distractions that work for your child (tablet, toy, video) and music they like.
+- שקופית 7 · לקום רגע ולחזור לכיסא · sourced_fact · NHS Wales: allow movement breaks if needed.
+- שקופית 8 · ללכת ברגל עד המספרה ולקפוץ קצת בדרך · sourced_fact · NHS Wales: encourage your child to move their body beforehand (for example, walking to the hairdresser). Said as a maybe for this one boy; replaces the recap of slides 4 to 7.
+- שקופית 9 · סיפור על התספורת, לפני שהולכים · sourced_fact · Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
 
 </details>
 
-### kid-5 · ״מה אומרים?״ שואלים אותי כל יום ואני רק מקשיב
+### kid-3 · אמא, אני לא זזה בתספורת כדי לעצבן, השערות עוקצות לי
 
-- **על מי:** עידו (בן), לאמא
-- **זווית:** עידו, בן שנתיים, עונה לאמא על מה שהיא חושבת כשהוא לא מדבר: שהוא מבין, שדחיפה לא עוזרת, שההצבעה היא השפה שלו, שהוא לא חוזר אחריה, שאפשר לשאול באחות ושילדים לומדים לדבר בגילים שונים.
-- **למי:** אמא לילד בן שנה וחצי עד שלוש שכולם שואלים אותו ״מה אומרים?״ והיא מתחילה לדאוג שהוא לא מדבר.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** sentence-we-all-say
-- **מילת קוד:** מילים
-- **למה זה עשוי להמיר:** מבנה שונה לכל אופציה בנושא, שקופיות מלאות שמתחלפות בצורה (כרטיס עם משפט, מונולוג, מה את רואה ומה קורה לי בפנים, שורות קצרות), והילד מבקש מההורים ישירות. הכריכה אומרת מה מקבלים.
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 4 עונה למחשבות של אמא בזמן התספורת: הסינר מגרד, היא לא יודעת כמה זמן נשאר, המכונה זרה לה, היא צריכה למה לחכות ומה בא עכשיו.
+- **למי:** אמא לילדה בת 3 עד 5 שבוכה במספרה ואמא לא מבינה למה.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** child-not-because
+- **נושא:** התספורת הראשונה (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת מי מדבר ועל מה: הילדה לאמא, בתספורת, ולמה היא זזה ליד המספריים. אחר כך ארבע מחשבות של אמא ותשובה עם פתרון קטן לכל אחת.
 
 - **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
 
 #### שקופית 1 · שער
 
-**״מה אומרים?״**  
-**שואלים אותי כל יום**  
-**ואני רק מקשיב**  
-מה את חושבת, ומה אני עונה  
+**אמא, אני לא זזה**  
+**בתספורת כדי לעצבן**  
+**השערות עוקצות לי**  
+ומה עוזר לי לשבת מול המספריים  
 
 #### שקופית 2 · סיפור
 
-**אני רואה איך את מסתכלת**  
-כשמישהו שואל אותי ״מה אומרים?״,  
-את מחכה שאגיד משהו.  
-אני יודע שאת חושבת הרבה דברים.  
-אז הנה מה שאני **עונה**.  
+**במספרה את מחייכת אליי**  
+ואני בכיסא, מחפשת איך לרדת ממנו.  
+אני רואה איך את מסתכלת עליי במראה,  
+ואני יודעת מה את חושבת.  
+אז הנה מה **קורה לי** באמת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy stands on the rug holding a red ball while his mother kneels in front of him with a hopeful, waiting expression. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sits in the child chair looking at her mother's smiling reflection in the mirror, her own face tense and her hands gripping the armrests. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 3 · סיפור · את חושבת:
+#### שקופית 3 · סיפור
 
-**״למה הוא לא מדבר?״**  
-*אני עונה:*  
-אני מבין כמעט הכל, אמא.  
-המילים יוצאות לי לאט.  
+**״זה רק שיער, מה הסיפור?״**  
+הסינר מגרד, והשערות נופלות לי  
+על הצוואר ועוקצות כמו **נמלים** קטנות.  
 *מה יעזור לי:*  
-שתמשיכי לדבר אליי **כל היום**.  
+מגבת רכה שלנו מהבית, במקום הסינר.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits on the rug listening with a thoughtful face while his mother talks to him cheerfully, holding up a stuffed dog. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl wriggles and scratches her neck under the stiff cape while her mother pulls a soft pink towel from her bag. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 4 · סיפור · את חושבת:
+#### שקופית 4 · סיפור
 
-**״אולי צריך לדחוף אותו״**  
-*אני עונה:*  
-כשדוחפים אותי, אני נתקע.  
+**״למה היא לא יושבת בשקט?״**  
+כי אני לא יודעת כמה זה עוד ייקח.  
 *מה יעזור לי:*  
-שתשאלי ״תפוח או בננה?״  
-ואני **מצביע** ומנסה.  
+שעון חול קטן מול העיניים.  
+ככה אני רואה **כמה נשאר**, וקל לי לשבת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* At the kitchen table the mother holds up an apple in one hand and a banana in the other, and the boy points at one with a happy face. The family's Israeli kitchen in the morning: cream tiles, a wooden table, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl watches a small sand timer on the counter in front of her, calmer now, while the hairdresser combs her hair. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור · את חושבת:
+#### שקופית 5 · סיפור
 
-**״הוא רק מצביע על הכל״**  
-*אני עונה:*  
-זו השפה שלי, בינתיים.  
-אני מצביע, ואת מבינה.  
+**״אולי נחכה עוד שנה?״**  
+לא צריך לחכות.  
+אני רק צריכה להכיר את המכונה.  
 *מה יעזור לי:*  
-שתגידי את המילה בשמחה:  
-▪ ״כן, עידו, זה כדור!״  
+להחזיק אותה ביד רגע לפני,  
+ולהרגיש שהיא **רק רועדת**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy points at a red ball on the rug while his mother smiles and holds the ball out to him, delighted. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl holds the buzzing clippers in her hands with a surprised giggle, her mother leaning in beside her. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור · את חושבת:
+#### שקופית 6 · סיפור
 
-**״הוא לא חוזר אחריי״**  
-*אני עונה:*  
-אני כן שומע, רק לא תמיד חוזר.  
+**״בטח תהיה דרמה בכל מקרה״**  
+קל לי יותר כשיש לי למה לחכות.  
 *מה יעזור לי:*  
-שיר עם תנועות, ושמות של אוכל.  
-אני אוהב לשמוע ״מתוק״ ו״קר״.  
+שתגידי לי מראש מה נעשה אחרי:  
+גן שעשועים, או **גלידה בכוס**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother and the boy sit at the kitchen table, she is slicing a banana and the boy holds a spoon, both smiling. The family's Israeli kitchen in the morning: cream tiles, a wooden table, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl in the chair listens wide eyed and smiling as her mother whispers in her ear and points out the window toward a playground. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 7 · סיפור · את חושבת:
+#### שקופית 7 · סיפור
 
-**״אולי כדאי לבדוק״**  
-*אני עונה:*  
-אפשר לשאול את האחות בטיפת חלב.  
-זה לא אומר שמשהו לא בסדר.  
-ילדים לומדים לדבר בגילים שונים,  
-ואני **בדרך**.  
+**״איך היא תירגע עכשיו?״**  
+*מה יעזור לי:*  
+שתגידי לי מה בא, כל פעם מחדש:  
+▪ ״עכשיו מסרק, ועוד מעט מספריים.״  
+ככה אני **מוכנה** לכל רגע.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits on his mother's lap in a bright clinic waiting area holding a small toy while a blurred nurse smiles at them from the side. A bright, friendly Israeli family clinic waiting area with a plain warm cream wall and soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* Her mother crouches beside the chair holding up a comb for the girl to see, the girl nodding seriously. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · סיפור · ואחרונה:
+#### שקופית 8 · פנייה להורים
 
-**״מתי כבר ישמעו אותו?״**  
-*אני עונה:*  
-אני כבר מדבר, בדרך שלי.  
-בצליל, ביד, בעיניים.  
-כשאת עונה לי, אני רוצה **לנסות** עוד.  
+**אני לא בוכה סתם, אמא**  
+אני פשוט עוד לא מכירה את המספרה.  
+וכשאת רגועה ומסבירה לי מה קורה,  
+גם אני נרגעת,  
+ויוצאת עם **תספורת חדשה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy and his mother sit on the rug face to face, he is pointing at her smiling mouth and she laughs warmly. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl jumps down from the chair grinning, touching her new shoulder length haircut, and runs into her mother's arms. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם המילים הראשונות**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "מילים"  
-ואשלח לך קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא מסתפרת  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The child sits happily in a parent's lap looking at a simple picture book together, the other parent smiling beside them. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl and her mother walk hand in hand out of the salon into warm afternoon light, the girl swinging her new haircut. A quiet Israeli street outside a small hair salon, soft trees and a plain pale building wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** ״מה אומרים?״ שואלים אותי כל יום ואני רק מקשיב ← אני רואה איך את מסתכלת ← ״למה הוא לא מדבר?״ ← ״אולי צריך לדחוף אותו״ ← ״הוא רק מצביע על הכל״ ← ״הוא לא חוזר אחריי״ ← ״אולי כדאי לבדוק״ ← ״מתי כבר ישמעו אותו?״ ← אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** אמא, אני לא זזה בתספורת כדי לעצבן השערות עוקצות לי ← במספרה את מחייכת אליי ← ״זה רק שיער, מה הסיפור?״ ← ״למה היא לא יושבת בשקט?״ ← ״אולי נחכה עוד שנה?״ ← ״בטח תהיה דרמה בכל מקרה״ ← ״איך היא תירגע עכשיו?״ ← אני לא בוכה סתם, אמא ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, ״מה אומרים?״ שואלים אותי כל יום ואני רק מקשיב.  
-תמשיכי לדבר אליי כל היום, גם כשאני שותק.  
-תשאלי אותי ״תפוח או בננה?״ ותני לי להצביע.  
-תגידי את המילה בשמחה כשאני מצביע על כדור.  
-ותשירי איתי שירים עם תנועות.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.  
-תכתבי "מילים" ואשלח לך קישור להכנת הספר  
+אמא, כשהשערות נופלות לי על הצוואר הן עוקצות, אז אני זזה בכיסא.  
+תביאי לי מגבת רכה מהבית, ותשימי מולי שעון חול קטן.  
+תני לי להחזיק את המכונה לפני, ותגידי לי מה נעשה אחרי.  
+ובכיסא, תגידי לי מה בא עכשיו, כל פעם מחדש.  
+תשמרי את הפוסט לפעם הבאה שהיא מסתפרת  
 
-**CTA:** אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
-תכתבי "מילים" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהיא מסתפרת
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Language Development: 1 Year Olds](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Language-Development-1-Year-Olds.aspx) · HealthyChildren.org, American Academy of Pediatrics (from Caring for Your Baby and Young Child, 2009): Toddlers seem to understand more than they say, differences among children, giving time, answering with the correct word without ridicule, and pointing with a single word as an early sentence. An American Academy of Pediatrics page (2009) applied to Israeli families as general advice.
-- [First words and little sentences: 1 to 2 years](https://www.nhs.uk/best-start-in-life/toddler/learning-to-talk/first-words-and-little-sentences-1-to-2-years/) · NHS Best Start in Life: Talking through routines such as getting dressed, picture books and time to point, offering choices, songs with actions, and that children learn to talk at different ages. An NHS page for English families applied to Israeli families as general advice.
+- [Helping your child get their hair cut (Occupational Therapy for Children)](https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/) · Cwm Taf Morgannwg University Health Board, NHS Wales: Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard.
+- [Hair Care (Self-care advice for parents and carers)](https://www.whittington.nhs.uk/default.asp?c=48405) · Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS): A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them.
 
 **טענות**
 
-- שקופית 3 · אני מבין כמעט הכל, המילים יוצאות לאט · sourced_fact · HealthyChildren: early in the second year your toddler will suddenly seem to understand everything you say; most toddlers master at least fifty spoken words by the end of the second year, although there are differences among children.
-- שקופית 4 · לשאול תפוח או בננה ולתת לי להצביע · sourced_fact · NHS Best Start in Life: name objects and offer your child choices, for example, do you want an apple or an orange.
-- שקופית 5 · אני מצביע, ואת אומרת את המילה · sourced_fact · HealthyChildren: he might point and say ball, his way of telling you he wants you to roll him the ball; answer with a correct pronunciation of the word.
-- שקופית 6 · שיר עם תנועות ושמות של אוכל · sourced_fact · NHS Best Start in Life: explore fun songs and rhymes with actions; say the names of the foods your child is eating and talk about what they're like.
-- שקופית 8 · כשאת עונה לי נכון, אני רוצה לנסות עוד · sourced_fact · HealthyChildren: give him as much time as he needs without hurrying and then answer with a correct pronunciation of the word; be patient and responsive.
-- שקופית 7 · ילדים לומדים לדבר בגילים שונים · sourced_fact · NHS Best Start in Life: children learn to talk at different ages, if you are worried speak to your health visitor; HealthyChildren: there are differences among children.
-- שקופית 9 · לעיין ביחד בספר עם תמונות · sourced_fact · NHS Best Start in Life: look at picture books together and give your child time to point things out and talk. No promise of a result.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 3 · השערות על הצוואר מגרדות, ומגבת רכה מהבית במקום הסינר · sourced_fact · NHS Wales: hair falling on the skin can make haircuts upsetting; Whittington Health: bring the child's own towel or cape from home if they are sensitive to textures.
+- שקופית 4 · שעון חול קטן שמראה כמה נשאר · sourced_fact · NHS Wales: use a visual timer to show how long each part will take.
+- שקופית 5 · להחזיק את המכונה רגע לפני · sourced_fact · NHS Wales: if using clippers, let your child hold them first to feel the vibration.
+- שקופית 6 · לספר מראש מה עושים אחרי · sourced_fact · NHS Wales: plan a fun activity afterwards so they have something to look forward to.
+- שקופית 7 · להגיד מה בא עכשיו: ״עכשיו מסרק, ועוד מעט מספריים.״ · sourced_fact · NHS Wales: tell your child what tool will be used next.
+- שקופית 8 · אני לא בוכה סתם, אני עוד לא מכירה את המספרה · lumebook_wording · The girl's imagined feeling on the turn slide, no fact and no recap.
+- שקופית 9 · סיפור על התספורת, לפני שהולכים · sourced_fact · Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
 
 </details>
 
-### kid-6 · פעם רק הצבעתי, ואז אמרתי ״כדור״
+## גישה מקצועית מבוססת מקורות
 
-- **על מי:** שירה (בת), לשני ההורים
-- **זווית:** שירה, בת שנתיים, מספרת להורים מה היה פעם (רק הצבעה), איך יצאה המילה הראשונה ומה עוזר לה מאז: לדבר איתה בזמן שמלבישים, ספר עם תמונות, לחכות שתסיים, ולהגיד את המילה במקומה כשהיא עייפה.
-- **למי:** הורים לילדה בת שנה וחצי עד שלוש שהצביעה על הכל ועכשיו מתחילה להגיד מילים, ורוצים לדעת איך להמשיך.
-- **שלב מודעות:** לא מודע
-- **פתיח:** milestone-week
-- **מילת קוד:** מילים
-- **למה זה עשוי להמיר:** מבנה שונה לכל אופציה בנושא, שקופיות מלאות שמתחלפות בצורה (כרטיס עם משפט, מונולוג, מה את רואה ומה קורה לי בפנים, שורות קצרות), והילד מבקש מההורים ישירות. הכריכה אומרת מה מקבלים.
+### expert-1 · תספורת ראשונה לבן 3 שלא יושב רגע, ומספריים ליד הראש?
+
+- **על מי:** (בן), לאמא
+- **זווית:** רשימה קצרה של חמישה דברים מעשיים מעצות של מרפאות בעיסוק במערכת הבריאות הבריטית, על בן 3: משחק מספרה עם בובות, הצצה לפני, להחזיק את המכונה, להגיד מה הכלי הבא עם מראה, ומשהו כיף לאחרי.
+- **למי:** אמא לילד בן 2 עד 4 לפני התספורת הראשונה, או אחרי תספורת שהלכה קשה.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** numbered-small-things
+- **נושא:** התספורת הראשונה (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר במילים פשוטות: תספורת ראשונה, בן 3 שלא יושב, מספריים ליד הראש, וחמישה דברים קטנים, כל אחד בשקופית משלו.
+
+- **מבנה:** רשימה קצרה · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**תספורת ראשונה**  
+**לבן 3 שלא יושב רגע**  
+**ומספריים ליד הראש?**  
+5 דברים קטנים שאפשר לעשות  
+
+#### שקופית 2 · סיפור
+
+**יש ילדים שתספורת קשה להם**  
+לפי שירות הבריאות הבריטי,  
+זה יכול להיות בגלל המגע של המספריים,  
+השערות שנופלות על העור,  
+או הרעש, האורות והריחות במספרה.  
+אז הנה 5 דברים קטנים שאפשר לעשות.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* A little boy sits stiffly in a big salon chair, his mother watching from the side with a gentle, slightly worried face. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 1: משחקים מספרה בבית
+
+**יומיים לפני, משחקים מספרה**  
+הוא מסרק את הדובי, את מרססת מים,  
+והדובי יושב על הכיסא עם מגבת.  
+ככה כשמגיעים למספרה,  
+זה כבר **משחק שהוא מכיר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy combs a teddy bear's fur on a small stool while his mother sprays water from a little bottle, both laughing on the rug. A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 2: מציצים במספרה לפני
+
+**אפשר לעבור במספרה**  
+**יום לפני?**  
+כן, רק להגיד שלום ולראות את הכיסא.  
+ואפשר גם לצלם את המספרה,  
+ולהסתכל בתמונות בבית **בערב**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother stand at the open door of a small hair salon, the boy waving shyly at the friendly hairdresser inside. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 3: להחזיק את המכונה
+
+**קודם ביד, ורק אז בראש**  
+יש מכונת תספורת?  
+קודם תני לו להחזיק אותה.  
+שירגיש איך היא רועדת.  
+אפשר גם צעצוע **שרוטט**.  
+ורק אחר כך בראש.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy holds the buzzing clippers in both hands with wide delighted eyes while the hairdresser kneels beside him. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 4: מה בא עכשיו
+
+**בכיסא, אומרים לו מה בא**  
+לפני כל כלי, משפט אחד קצר:  
+▪ ״עכשיו מסרק, ואחר כך מספריים.״  
+ושמים אותו מול המראה,  
+כדי **שיראה** מה קורה לשיער שלו.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sits in the chair facing a big mirror, watching closely as his mother shows him a comb before the hairdresser uses it. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 5: משהו כיף לאחרי
+
+**מספרים לו מה יהיה אחרי**  
+גן שעשועים, גלידה בכוס,  
+או ביקור אצל סבתא.  
+כשהוא יודע מה מחכה לו בסוף,  
+יש לו **למה לחכות**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy in the salon chair listens with a big hopeful smile as his mother mimes licking an ice cream cone. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**ואם הוא קם מהכיסא באמצע?**  
+זה בסדר. נותנים לו לקום רגע,  
+לקפוץ קצת, ולחזור לכיסא.  
+לא צריך לגמור הכול בבת אחת,  
+**ממשיכים** כשהוא מוכן.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy hops off the chair for a short break, holding his mother's hands and laughing, the hairdresser waiting patiently. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא מסתפר  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sits beside his mother on a park bench eating ice cream, proudly touching his short new haircut in warm light. A small leafy Israeli neighbourhood park with a wooden bench and soft trees. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** תספורת ראשונה לבן 3 שלא יושב רגע ומספריים ליד הראש? ← יש ילדים שתספורת קשה להם ← יומיים לפני, משחקים מספרה ← אפשר לעבור במספרה יום לפני? ← קודם ביד, ורק אז בראש ← בכיסא, אומרים לו מה בא ← מספרים לו מה יהיה אחרי ← ואם הוא קם מהכיסא באמצע? ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+בן 3 בכיסא של המספרה, זז כל הזמן, והמספריים ממש ליד הראש?  
+יומיים לפני, משחקים מספרה בבית עם הדובי.  
+מציצים במספרה יום לפני, רק להגיד שלום.  
+נותנים לו להחזיק את המכונה ולהרגיש איך היא רועדת.  
+בכיסא אומרים לו מה בא, ומספרים מראש מה מחכה אחרי.  
+תשמרי את הפוסט לפעם הבאה שהוא מסתפר  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהוא מסתפר
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Helping your child get their hair cut (Occupational Therapy for Children)](https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/) · Cwm Taf Morgannwg University Health Board, NHS Wales: Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard.
+- [Hair Care (Self-care advice for parents and carers)](https://www.whittington.nhs.uk/default.asp?c=48405) · Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS): A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them.
+
+**טענות**
+
+- שקופית 2 · זה יכול להיות בגלל מגע, שערות על העור, רעש, אורות וריחות · sourced_fact · NHS Wales: some children find haircuts uncomfortable or upsetting because of the feel of the tools or hair on the skin and the salon environment (noise, bright lights, strong smells).
+- שקופית 3 · משחק מספרה בבית עם בובות · sourced_fact · Whittington Health: role play haircuts at home prior to the appointment, using dolls, making it fun.
+- שקופית 4 · ביקור קצר במספרה לפני, ותמונות שלה · sourced_fact · Whittington Health: take pictures of the salon and hairdresser before and visit the environment before.
+- שקופית 5 · להחזיק את המכונה ולהרגיש את הרטט, או צעצוע שרוטט · sourced_fact · NHS Wales: if using clippers, let your child hold them first to feel the vibration, or use a vibrating toy.
+- שקופית 6 · להגיד מה הכלי הבא, ומראה מולו · sourced_fact · NHS Wales: tell your child what tool will be used next; use a mirror so your child can see what is happening.
+- שקופית 7 · משהו כיף לאחרי, כדי שיהיה למה לחכות · sourced_fact · NHS Wales: plan a fun activity afterwards so they have something to look forward to.
+- שקופית 8 · אם הוא קם באמצע, נותנים לו לזוז רגע וממשיכים כשהוא מוכן · sourced_fact · NHS Wales: allow movement breaks if needed. The turn slide now gives this one tip instead of a recap.
+- שקופית 9 · סיפור על התספורת, לפני שהולכים · sourced_fact · Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
+
+</details>
+
+### expert-2 · תספורת ראשונה ויד זרה על הראש: איך מכינים בן 3?
+
+- **על מי:** (בן), לאמא
+- **זווית:** יום התספורת הראשונה של בן 3, לפי השעון: מספרים בבוקר, משחק בובות, הליכה ברגל, מראה ומילים בכיסא, הפסקה, גלידה וערב גאה. כל שעה עם עצה ממערכת הבריאות הבריטית.
+- **למי:** אמא לילד בן 2 עד 4 שמתכננת תספורת ראשונה ורוצה תוכנית ליום.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** practical-question
+- **נושא:** התספורת הראשונה (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר: תספורת ראשונה, יד זרה על הראש של בן 3, ואיך מכינים אותו. אחר כך יום אחד לפי השעון, פעולה אחת בכל שעה.
+
+- **מבנה:** יום אחד · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**תספורת ראשונה**  
+**ויד זרה על הראש**  
+**איך מכינים בן 3?**  
+יום התספורת, שעה אחרי שעה  
+
+#### שקופית 2 · סיפור · 08:00, בבוקר
+
+**מספרים לו מה יקרה היום**  
+בארוחת הבוקר, במילים פשוטות:  
+▪ ״היום בצהריים הולכים להסתפר.״  
+וגם מה יהיה **אחרי**:  
+גלידה בגינה, רק את והוא.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy eats breakfast at the kitchen table while his mother sits beside him, smiling and showing with her fingers a little snip in the air. A bright Israeli home kitchen with a wooden table and a plain pale wall, morning. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 10:00, בסלון
+
+**משחקים מספרה עם הדובי**  
+הוא מסרק את הדובי, את מרססת מים,  
+ושמה עליו מגבת כמו סינר.  
+לפי שירות הבריאות הבריטי,  
+משחק תספורת בבית, עם בובות,  
+הוא אחת הדרכים להתכונן, **בכיף**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother kneel on the rug giving a teddy bear a pretend haircut, a small towel over the bear's shoulders. A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 11:30, בדרך
+
+**הולכים למספרה ברגל**  
+קופצים על המדרכה, רצים עד הפינה.  
+כדאי לתת לו להזיז את הגוף  
+**לפני** שהוא יושב בכיסא.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy hops along a sunny Israeli sidewalk holding his mother's hand, both laughing, on the way to the salon. A sunny Israeli neighbourhood sidewalk with low trees and pale building walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 12:00, בכיסא
+
+**מושיבים אותו מול המראה**  
+שיראה מה קורה לשיער שלו.  
+ולפני כל כלי, אומרים לו מה בא:  
+▪ ״עכשיו מסרק, ועכשיו מספריים.״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sits in the child chair facing a big mirror, his mother beside him holding up a comb so he can see it first. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 12:10, באמצע
+
+**התחיל לזוז ולבכות?**  
+עוצרים לרגע. הוא קם, קופץ קצת,  
+וחוזר לכיסא.  
+ואפשר גם לשים לו בטלפון  
+שיר שהוא **אוהב**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy stands next to the salon chair taking a sip of water, his mother holding the cup, the hairdresser waiting with a smile. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 12:30, אחרי
+
+**אחרי התספורת, גלידה**  
+עכשיו מגיע מה שסיפרת לו בבוקר:  
+גלידה בגינה, רק את והוא.  
+ככה לתספורת יש סוף ברור,  
+וסוף **מתוק**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sits on a park bench next to his mother licking an ice cream, his short new haircut shining in the sun. A small leafy Israeli neighbourhood park with a wooden bench. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · 19:00, באמבטיה
+
+**בערב הוא מסתכל במראה**  
+״אמא, תראי איזה שיער של ילד גדול!״  
+ובפעם הבאה, הוא כבר יודע  
+מה מחכה לו **במספרה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* In the evening the boy stands on a step stool grinning at himself in the bathroom mirror, his mother laughing behind him. A small Israeli home bathroom with a round mirror and soft towels, evening. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שהוא מסתפר  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy is tucked into bed in soft pyjamas, his mother stroking his short new hair, warm night light. A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** תספורת ראשונה ויד זרה על הראש איך מכינים בן 3? ← מספרים לו מה יקרה היום ← משחקים מספרה עם הדובי ← הולכים למספרה ברגל ← מושיבים אותו מול המראה ← התחיל לזוז ולבכות? ← אחרי התספורת, גלידה ← בערב הוא מסתכל במראה ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+מישהי זרה נוגעת לו בראש בפעם הראשונה? ככה מכינים אותו.  
+בבוקר מספרים לו מה יקרה, ומה מחכה אחרי.  
+משחקים מספרה עם הדובי, והולכים ברגל עד המספרה.  
+בכיסא, מראה מולו, ומשפט קצר לפני כל כלי.  
+ואם קשה לו, הפסקה קטנה, ובסוף גלידה כמו שאמרת.  
+תשמרי את הפוסט לפעם הבאה שהוא מסתפר  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהוא מסתפר
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Helping your child get their hair cut (Occupational Therapy for Children)](https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/) · Cwm Taf Morgannwg University Health Board, NHS Wales: Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard.
+- [Hair Care (Self-care advice for parents and carers)](https://www.whittington.nhs.uk/default.asp?c=48405) · Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS): A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them.
+
+**טענות**
+
+- שקופית 2 · לספר מראש מה מחכה אחרי · sourced_fact · NHS Wales: plan a fun activity afterwards so they have something to look forward to.
+- שקופית 3 · משחק תספורת בבית עם בובות, דרך להתכונן בכיף · sourced_fact · Whittington Health: role play haircuts at home prior to the appointment, using dolls, making it fun.
+- שקופית 4 · ללכת ברגל ולהזיז את הגוף לפני הכיסא · sourced_fact · NHS Wales: encourage your child to move their body beforehand (for example, walking to the hairdresser). No outcome promised.
+- שקופית 5 · מראה מולו, ולהגיד מה הכלי הבא · sourced_fact · NHS Wales: use a mirror so your child can see what is happening; tell your child what tool will be used next.
+- שקופית 6 · הפסקה לקום ולקפוץ, ושיר שהוא אוהב · sourced_fact · NHS Wales: allow movement breaks if needed; use distractions that work for your child and music they like.
+- שקופית 7 · גלידה אחרי, כמו שאמרת · sourced_fact · NHS Wales: plan a fun activity afterwards.
+- שקופית 8 · בערב הוא מסתכל במראה, ובפעם הבאה יודע מה מחכה לו · lumebook_wording · This one boy's evening, no fact and no recap.
+- שקופית 9 · סיפור על התספורת, לפני שהולכים · sourced_fact · Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result.
+- שקופית 9 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
+
+</details>
+
+### expert-3 · מה שלא מספרים לך על תספורת ראשונה של בת 3
+
+- **על מי:** (בת), לאמא
+- **זווית:** ילדה בת 3 בכתה כבר בדלת של המספרה: רעש, אור חזק וריחות. לפני התספורת השנייה אמא שלה עשתה כמה דברים קטנים מעצות של שירות הבריאות הבריטי: תמונות והצצה לפני, אוזניות עם שיר, שעון חול, מילים לפני כל כלי והפסקה לזוז.
+- **למי:** אמא לילדה בת 2 עד 5 שהתספורת הראשונה שלה נגמרה בבכי, או שעוד לפניה.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** nobody-tells
+- **נושא:** התספורת הראשונה (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר: תספורת ראשונה של בת 3, ומה שלא מספרים, שהרעש והאורות במספרה יכולים להלחיץ אותה. אחר כך פעם, ואז, ומאז, ודבר אחד להתחיל ממנו.
 
 - **מבנה:** פעם ועכשיו · 10 שקופיות
 
 #### שקופית 1 · שער
 
-**פעם רק הצבעתי**  
-**ואז אמרתי ״כדור״**  
-מה היה פעם, ומה עוזר לי מאז  
+**מה שלא מספרים לך**  
+**על תספורת ראשונה**  
+**של בת 3**  
+הרעש והאורות יכולים להלחיץ אותה  
 
 #### שקופית 2 · סיפור · פעם
 
-**פעם רק הצבעתי**  
-על הכדור, על הכלב, על המים.  
-אתם הבנתם, ונתתם לי הכל.  
-לא הייתי צריכה מילים.  
-ההצבעה הספיקה **לי**.  
+**בתספורת הראשונה**  
+**היא בכתה כבר בדלת**  
+מכונה מזמזמת, אור חזק מעל המראה,  
+וריח חריף של ספריי לשיער.  
+לפי שירות הבריאות הבריטי,  
+יש ילדים שהמספרה עצמה **קשה להם**:  
+הרעש, האורות החזקים והריחות.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl points at a ball, a dog and a glass of water in turn in her family's kitchen while her parents hand her whatever she points to. The family's Israeli kitchen in the morning: cream tiles, a wooden table, a plain warm cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl stops in the salon doorway holding her mother's hand, her face crumpling into tears, the hair dryer roaring at the counter. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור · פעם
 
-**ואתם שאלתם ״מה זה?״**  
-עניתי ״אה!״ והצבעתי חזק יותר.  
-הרגשתי שאני מדברת, ואתם הבנתם.  
-אבל מאחורי ה״אה״ היו מילים  
-שעוד לא **יצאו**.  
+**בכיסא היא רק רצתה לרדת**  
+הסינר מגרד, השערות נופלות על הצוואר,  
+ומישהי שהיא לא מכירה  
+נוגעת לה בראש מאחורה.  
+היא לא יודעת **כמה זמן** זה עוד ייקח,  
+אז היא זזה ובוכה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl points hard at a toy shelf with her mouth open while her mother holds up a toy and her father watches with a smile. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl twists in the high salon chair under a big cape, reaching towards her mother, the hairdresser waiting with a comb. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור · ואז
 
-**ואז אמרתי ״כדור״**  
-ביום שלישי, בגינה, יצאה לי מילה.  
-אתם קפצתם ממקום.  
-▪ ״כן, שירה, זה כדור! כדור גדול!״  
-ואז אמרתי אותה **שוב**.  
+**לפני התספורת השנייה**  
+אמא שלה התחילה להכין אותה שבוע לפני,  
+עם כמה עצות קטנות  
+של שירות הבריאות הבריטי.  
+והפעם, היא כבר **ידעה** מה מחכה לה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* In the garden the girl holds a red ball up high with a stunned happy face while her parents jump up from a bench with delighted smiles. A small Israeli neighbourhood garden in the afternoon with a low hedge, a plain pale warm sky above. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother sits on the sofa with the girl on her lap, both looking at a tablet together, the girl curious. A small Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור · ומאז
 
-**אתם מדברים, אני שומעת**  
-*מה יעזור לי:*  
-שתגידו מה אתם עושים, בקול רגוע:  
-״עכשיו מלבישים, יד אחת, יד שנייה.״  
-אותן מילים, כל יום, ואני **אוספת** אותן.  
+**קודם מכירים את המספרה**  
+מצלמים את המספרה ואת הספרית,  
+ומסתכלים בתמונות בבית בערב.  
+ויום לפני עוברים שם, רק להציץ.  
+ככה מחר זה כבר **מקום מוכר**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother helps the girl into a sweater in the bedroom, talking calmly and smiling, while the girl looks at her face. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf, soft evening light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl and her mother peek in through the salon's glass door from the street, the girl waving shyly at the hairdresser inside. The street outside a small neighbourhood hair salon in Israel: a glass door, a potted plant, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור · ומאז
 
-**ספר עם תמונות, כל ערב**  
-אני מצביעה, ואתם אומרים מה זה.  
-״כלב.״ ״ציפור.״ ״אדום.״  
-ואני מנסה להגיד אחריכם.  
-אין לחץ, זה **משחק**.  
+**אוזניות עם שיר שהיא אוהבת**  
+ככה הרעש של המכונה ושל המייבש  
+מגיע אליה חלש יותר.  
+▪ ״שמים אוזניות. איזה שיר?״  
+והזמזום נבלע **בשיר שלה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sits between her parents on the bed in the evening pointing at an animal picture in a big book while the father reads. A cosy Israeli child bedroom: a low wooden bed, a plain warm cream wall, a small night light on a shelf, soft evening light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl sits in the salon chair wearing big soft headphones, swinging her feet and smiling, while the hairdresser trims behind her. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור · ומאז
 
-**אתם מחכים שאסיים**  
-לפעמים אני אומרת ״כ...״ ועוצרת.  
-אתם לא ממהרים להשלים.  
-אתם מחכים, ואז עונים נכון:  
-▪ ״כן, זה כדור!״  
+**שעון חול ליד המראה**  
+שעון חול קטן על השיש  
+מראה לה כמה זמן לוקח כל חלק.  
+היא רואה את החול יורד,  
+ויודעת **כמה נשאר**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl reaches toward a ball with a concentrating expression while her father waits beside her with a patient smile. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl watches a small sand timer on the counter in front of the mirror, her mother pointing at it, the hairdresser combing. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · סיפור · מה שמחזיר לי את פעם
+#### שקופית 8 · סיפור · ואם זה חוזר
 
-**כשאני עייפה, אני מצביעה**  
-וזה בסדר גמור.  
-*מה יעזור לי:*  
-שתגידו את המילה בשבילי,  
-בלי ״תגידי!״ בלי סוף.  
-ומחר אני מנסה **שוב**.  
+**מה יכול להחזיר את הבכי?**  
+אצלה זה חזר כשהפתיעו אותה מאחורה.  
+אז לפני כל כלי אומרים לה:  
+▪ ״עכשיו מסרק, ועכשיו מספריים.״  
+ואם היא בכל זאת זזה,  
+עוצרים רגע, והיא קמה **לזוז** קצת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The tired girl rubs her eyes in her mother's arms on the sofa and points weakly at a cup while her mother smiles and names it. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl hops on the salon floor holding her mother's hands in a short break, laughing, the empty chair waiting behind. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 9 · פנייה להורים
 
-**אני מדברת בקצב שלי**  
-בשבילכם זו מילה אחת, ״כדור״.  
-בשבילי זה הר שטיפסתי עליו.  
-אז תמשיכו לדבר איתי, לשיר ולחכות.  
-אני **בדרך**.  
+**את לא צריכה הכול בפעם אחת**  
+תבחרי מכאן דבר אחד,  
+את מה שהכי קל לך,  
+ותתחילי איתו בתספורת הבאה **שלה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl stands in the garden between her parents holding both their hands and the red ball under one arm, all of them smiling. A small Israeli neighbourhood garden in the afternoon with a low hedge, a plain pale warm sky above. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl admires her new short curls in the salon mirror, beaming, her mother hugging her from behind. A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 10 · שמירה
 
-**אפשר גם לעזור להם**  
-**עם המילים הראשונות**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "מילים"  
-ואשלח לכם קישור להכנת הספר  
+**תשמרי את הפוסט**  
+לפעם הבאה שהיא מסתפרת  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The child sits happily in a parent's lap looking at a simple picture book together, the other parent smiling beside them. The family's Israeli living room: a beige sofa, a soft rug, a plain warm cream wall, warm soft light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl walks home holding her mother's hand and an ice cream cone, both smiling in the warm afternoon light. A quiet tree-lined Israeli street in the late afternoon, a low stone wall and a plain pale building wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** פעם רק הצבעתי ואז אמרתי ״כדור״ ← פעם רק הצבעתי ← ואתם שאלתם ״מה זה?״ ← ואז אמרתי ״כדור״ ← אתם מדברים, אני שומעת ← ספר עם תמונות, כל ערב ← אתם מחכים שאסיים ← כשאני עייפה, אני מצביעה ← אני מדברת בקצב שלי ← אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
+**הכותרות בלבד:** מה שלא מספרים לך על תספורת ראשונה של בת 3 ← בתספורת הראשונה היא בכתה כבר בדלת ← בכיסא היא רק רצתה לרדת ← לפני התספורת השנייה ← קודם מכירים את המספרה ← אוזניות עם שיר שהיא אוהבת ← שעון חול ליד המראה ← מה יכול להחזיר את הבכי? ← את לא צריכה הכול בפעם אחת ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא ואבא, פעם רק הצבעתי, ואז אמרתי ״כדור״.  
-תדברו אליי כשאתם מלבישים אותי, ותגידו מה אתם עושים.  
-תשבו איתי עם ספר עם תמונות, ותנו לי להצביע.  
-תחכו שאסיים להגיד, ותענו לי נכון ובשמחה.  
-וכשאני עייפה, תגידו את המילה בשבילי.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.  
-תכתבו "מילים" ואשלח לכם קישור להכנת הספר  
+רעש, אור חזק וריח חריף, ובת 3 בוכה כבר בדלת של המספרה.  
+מצלמים את המספרה ואת הספרית, ומציצים שם יום לפני.  
+אוזניות עם שיר שהיא אוהבת, נגד הרעש של המכונה.  
+שעון חול ליד המראה, ומשפט קצר לפני כל כלי.  
+ואם קשה לה, עוצרים רגע וקמים לזוז.  
+תשמרי את הפוסט לפעם הבאה שהיא מסתפרת  
 
-**CTA:** אפשר גם לעזור להם עם המילים הראשונות בעזרת ספר מותאם אישית.
-תכתבו "מילים" ואשלח לכם קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שהיא מסתפרת
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Language Development: 1 Year Olds](https://www.healthychildren.org/English/ages-stages/toddler/Pages/Language-Development-1-Year-Olds.aspx) · HealthyChildren.org, American Academy of Pediatrics (from Caring for Your Baby and Young Child, 2009): Toddlers seem to understand more than they say, differences among children, giving time, answering with the correct word without ridicule, and pointing with a single word as an early sentence. An American Academy of Pediatrics page (2009) applied to Israeli families as general advice.
-- [First words and little sentences: 1 to 2 years](https://www.nhs.uk/best-start-in-life/toddler/learning-to-talk/first-words-and-little-sentences-1-to-2-years/) · NHS Best Start in Life: Talking through routines such as getting dressed, picture books and time to point, offering choices, songs with actions, and that children learn to talk at different ages. An NHS page for English families applied to Israeli families as general advice.
+- [Helping your child get their hair cut (Occupational Therapy for Children)](https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/) · Cwm Taf Morgannwg University Health Board, NHS Wales: Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard.
+- [Hair Care (Self-care advice for parents and carers)](https://www.whittington.nhs.uk/default.asp?c=48405) · Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS): A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them.
 
 **טענות**
 
-- שקופית 4 · פעם רק הצבעתי, ואחר כך יצאה מילה · sourced_fact · HealthyChildren: at first he'll make his own version of a whole sentence by combining a single word with a gesture; he might point and say ball. Said as this child's own story.
-- שקופית 5 · לדבר איתי בזמן שמלבישים · sourced_fact · NHS Best Start in Life: chatting about your daily routine, like getting dressed, helps your child to hear the same words every day.
-- שקופית 6 · ספר עם תמונות, לתת לי להצביע · sourced_fact · NHS Best Start in Life: look at picture books together and give your child time to point things out.
-- שקופית 7 · לחכות שאסיים, ולענות נכון · sourced_fact · HealthyChildren: give him as much time as he needs to finish without hurrying, then answer with a correct pronunciation of the word.
-- שקופית 8 · להגיד את המילה בשבילי, בלי לחץ · sourced_fact · HealthyChildren: don't ridicule language mistakes; answer with the correct word (that's right, it's a ball).
-- שקופית 10 · לעיין ביחד בספר עם תמונות · sourced_fact · NHS Best Start in Life: look at picture books together and give your child time to point things out and talk. No promise of a result.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo of the child and add the name; the name is in the text and the child stars in every illustration; the preview is free.
+- שקופית 2 · יש ילדים שהמספרה עצמה קשה להם: הרעש, האורות החזקים והריחות · sourced_fact · NHS Wales children's occupational therapists: some children find haircuts uncomfortable or upsetting, among the reasons the salon environment (noise, bright lights, strong smells).
+- שקופית 3 · הסינר מגרד והשערות נופלות על הצוואר · sourced_fact · NHS Wales: the feel of hair falling on their skin; Whittington Health: sensitivity to certain textures or materials. Told here as this one child's story.
+- שקופית 5 · מצלמים את המספרה ואת הספרית, ומציצים שם יום לפני · sourced_fact · Whittington Health: take pictures of the salon and hairdresser before and visiting the environment before.
+- שקופית 6 · אוזניות עם שיר שהיא אוהבת, נגד הרעש · sourced_fact · NHS Wales: use headphones with music they like or to reduce noise.
+- שקופית 7 · שעון שרואים מראה כמה זמן לוקח כל חלק · sourced_fact · NHS Wales: use a visual timer to show how long each part will take.
+- שקופית 8 · לפני כל כלי אומרים מה בא, ועוצרים רגע לזוז · sourced_fact · NHS Wales: tell your child what tool will be used next; allow movement breaks if needed.
+- שקופית 9 · לבחור דבר אחד ולהתחיל איתו בתספורת הבאה · lumebook_wording · LumeBook wording: start with one of the tips above, no new fact and no recap.
+- שקופית 10 · סיפור על התספורת, לפני שהולכים · sourced_fact · Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result.
+- שקופית 10 · השמירה, והמותג שמצויר מתחת לכפתור · product_fact · Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it.
 
 </details>
 
 ## עובדות מוצר שנבדקו
 
-- Creating the book is free until the preview; parents pay only after they see it and love it · [3. רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-10-31
-- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-10-31
-- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-10-31
-- Catalogue book 2 (ages 3 to 6): preparing and welcoming a new brother or sister, the older child's role as a big brother (internal only, never named on slides) · [הספר מלווה את הילד בתהליך ההכנה והקבלה של אח חדש למשפחה, מעודד אחריות, אהבה וגאווה אחאית דרך סיפור מרגש](https://lumebook.com/IL/he/books/2) · 2026-10-31
-- Catalogue book 29 (ages 1 to 2): colours and animals through simple repeating text that helps early language skills (internal only, never named on slides) · [הספר יוצר דפוס צפוי שעוזר לפתח כישורי שפה מוקדמים תוך לימוד צבעים בסיסיים](https://lumebook.com/IL/he/books/29) · 2026-10-31
+- Parents see a free preview before paying · [רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-12-01
+- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-12-01
+- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-12-01
 
 </div>

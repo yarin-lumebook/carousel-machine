@@ -79,7 +79,9 @@ def texts(run_dir):
     fb = lib.fb_post_path(run_dir)
     if fb.exists():
         out["fb_text"] = fb.read_text(encoding="utf-8").strip()
-    return {k: lib.strip_disclaimer(v) for k, v in out.items()}
+    out = {k: lib.strip_disclaimer(v) for k, v in out.items()}
+    out["caption"] = lib.with_disclaimer(out["caption"])   # the Instagram caption carries the disclaimer since 03 Dec 2026, not the slides
+    return out
 
 
 def fb_text(run_dir):
@@ -308,17 +310,23 @@ def _send(run_dir, when=None, draft=False, dry_run=False, replacing=()):
     return record
 
 
-def replace(run_dir, at=None):
+def replace(run_dir, at=None, when=None, draft=None):
     """Send the carousel again with the date and status of the post already in Postiz (at: "HH:MM" keeps the day and gives it a new
     time, 11 Nov 2026: the weekly plan of the content calendar), then delete the old post (Postiz cannot edit a post's text or
     pictures). The old record is kept in postiz.json under "replaced"."""
     run_dir = Path(run_dir).resolve()
     old = lib.read_json(run_dir / "postiz.json")
     old_ids = sorted({r["postId"] for r in (old.get("result") or []) if isinstance(r, dict) and r.get("postId")})
-    when = dt.datetime.fromisoformat(old["date"])
-    if at:
-        when = when.replace(hour=int(at[:2]), minute=int(at[3:5]), second=0, microsecond=0)
-    record = send(run_dir, when=when.isoformat(), draft=old.get("status") == "draft", again=True, replacing=old_ids)
+    if old.get("status") != "draft" and dt.datetime.fromisoformat(old["date"]) <= lib.now_local():
+        raise ValueError("הפוסט כבר אמור היה לעלות, אז לא מחליפים אותו (הפוסט המקורי נשאר). לתזמן קרוסלה חדשה במקומו")
+    if when:   # a new date and time (the reschedule button in Carousel Machine and in the content calendar, 03 Dec 2026)
+        new_when = parse_when(when)
+    else:
+        new_when = dt.datetime.fromisoformat(old["date"])
+        if at:
+            new_when = new_when.replace(hour=int(at[:2]), minute=int(at[3:5]), second=0, microsecond=0)
+    as_draft = (old.get("status") == "draft") if draft is None else bool(draft)
+    record = send(run_dir, when=new_when.isoformat(), draft=as_draft, again=True, replacing=old_ids)
     deleted = []
     for pid in old_ids:
         exe = shutil.which("postiz", path=_env()["PATH"])

@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-08",
+  "topic": {
+    "id": "big-kid-bed",
+    "title_he": "עוברים ממיטת תינוק למיטה של גדולים",
+    "reason": "יום שלישי 08 / 12 / 2026, בלי קשר לתאריך בלוח. נושא מעמודת דצמבר בבנק הנושאים: דבר חדש בחיים של הילד. המעבר למיטה הוא רגע שהורים לפעוטות מתכננים, והבעיה שחוזרת היא יציאה מהמיטה בלילה. המקורות (האקדמיה האמריקאית לרפואת ילדים, Cleveland Clinic) נקראו היום."
+  },
+  "direction": "expert",
+  "option_id": "expert-3",
+  "source_pack": "/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/2026-12-08/pack.json",
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין: שורות קצרות, בלי שורות מחברות, מילים יומיומיות, משפט להגיד בכרטיס."
+  },
+  "product_facts": [
+    {
+      "id": "site-star",
+      "fact": "The child's name appears in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-photo",
+      "fact": "Parents upload a photo of the child and add the name",
+      "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-preview",
+      "fact": "Parents see a free preview before paying",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "option": {
+    "id": "expert-3",
+    "title": "״ואם היא תיפול מהמיטה החדשה בלי הסורגים?״ מה בודקים בחדר לפני הלילה הראשון",
+    "angle": "לפני ואחרי של פעוטה בת שנתיים וחצי: פעם טיפסה מעל המעקה של מיטת התינוק, ואז מזרן על הרצפה ומיטה נמוכה, ומאז חדר שנבדק מהגובה שלה, רהיטים מחוברים לקיר ושער במדרגות. מה מחזיר את הסכנה של פעם, ומה עושים אז.",
+    "target_parent": "אמהות לפעוטה בת שנתיים עד 3 שעוברת עכשיו למיטה בלי סורגים ופוחדות שתיפול או תסתובב בלילה.",
+    "awareness_stage": "problem_aware",
+    "hook_family": "objection",
+    "hook": {
+      "formula": "parent-worry-quote",
+      "gap": "What if she falls out of the new bed with no bars, and what do you check in her room before the first night?",
+      "payoff_slide": 4,
+      "score": {
+        "specific": 2,
+        "feeling": 2,
+        "honest_gap": 2,
+        "short_spoken": 2,
+        "filters": 2,
+        "not_an_ad": 2
+      },
+      "slate_id": "e4",
+      "mechanism": "reassurance",
+      "slide2_move": "other_side"
+    },
+    "expert_frame": {
+      "type": "evidence_based_take"
+    },
+    "structure": "before_after",
+    "child_gender": "girl",
+    "addressee": "mom",
+    "child_name": "",
+    "character_anchor": {
+      "child": "A 2-and-a-half-year-old Israeli girl with fine straight light brown hair in two tiny pigtails, fair skin, round hazel eyes and chubby cheeks; about 92 cm tall.",
+      "parent": "Her mother, mid thirties, light olive skin, dark curly hair in a loose bun, round glasses; calm and warm.",
+      "wardrobe": "Girl: lilac pyjamas with little moons and socks with grips. Mother: a grey hoodie and soft dark trousers."
+    },
+    "image": {
+      "beat": "caught mid-climb, delighted and daring",
+      "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and an open-mouthed gasp of delight, one leg hooked over the top rail of her white crib; behind her, soft and small, her mother appears at the doorway.",
+      "setting": "The girl's small Israeli bedroom at night: a white wooden crib, a small dresser, a night light shaped like a moon, a plain pale wall.",
+      "camera": "Child eye level, close shot of her face and shoulders over the crib rail, the face large in the lower half of the frame.",
+      "lighting": "Warm soft glow of the night light and the hallway light from the door, the wall above calm.",
+      "wardrobe_objects": "A small stuffed rabbit on the crib mattress.",
+      "text_zone": {
+        "edge": "top",
+        "percent": 42,
+        "surface": "plain pale bedroom wall above the crib"
+      }
+    },
+    "slides": [
+      {
+        "number": 1,
+        "role": "hook",
+        "headline": "״ואם היא תיפול\nמהמיטה החדשה\nבלי הסורגים?״",
+        "body": "מה עושים בחדר לפני הלילה הראשון"
+      },
+      {
+        "number": 2,
+        "role": "beat",
+        "label": "פעם",
+        "headline": "היא טיפסה מעל המעקה",
+        "body": "בת שנתיים וחצי גילתה איך\nמטפסים החוצה ממיטת התינוק.\nלפי קליבלנד קליניק,\nנפילה מהמעקה העליון של מיטת תינוק\nהיא בערך מטר ושלושים וחמישה.",
+        "scene": {
+          "action": "The girl swings one leg over the top rail of her crib, grinning, while her mother rushes in through the doorway with open arms.",
+          "setting": "The girl's small Israeli bedroom at night: a white wooden crib, a small dresser, a night light shaped like a moon, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 3,
+        "role": "beat",
+        "label": "פעם",
+        "headline": "ערב אחד, חבטה מהחדר",
+        "body": "רצת לחדר, והיא ישבה על השטיח וצחקה.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשפעוט יודע לטפס החוצה מהמיטה,\nאולי הגיע הזמן **למיטה של גדולים**.",
+        "scene": {
+          "action": "The girl sits on the rug beside the crib laughing, while her mother kneels next to her with a hand on her chest, relieved.",
+          "setting": "The girl's small Israeli bedroom at night: a white wooden crib, a soft rug, a night light shaped like a moon, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 4,
+        "role": "beat",
+        "label": "ואז",
+        "headline": "בינתיים, המזרן על הרצפה",
+        "body": "עד שהמיטה החדשה מגיעה,\nהמזרן של מיטת התינוק יורד לרצפה.\nואז מיטה נמוכה, בלי סורגים.\nוגם אם היא מתגלגלת החוצה ממיטה כזאת,\nזה בערך 60 סנטימטר, לא **מטר ושלושים**.",
+        "scene": {
+          "action": "The girl lies happily on the crib mattress placed directly on the floor, hugging her rabbit, while her mother tucks a blanket around her.",
+          "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 5,
+        "role": "beat",
+        "label": "ומאז",
+        "headline": "בודקים את החדר מהגובה שלה",
+        "body": "יורדים על הברכיים באמצע החדר,\nומסתכלים מה היא רואה מלמטה.\n## מה בודקים:\nשקעים פתוחים,\nוילונות וחוטים שהיא יכולה להסתבך בהם,\nוחלון שלא נעול.",
+        "scene": {
+          "action": "The mother kneels in the middle of the room at the girl's height, looking around toward the window and the socket, the girl copying her on her knees.",
+          "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 6,
+        "role": "beat",
+        "label": "ומאז",
+        "headline": "ומה עם השידה והארון?",
+        "body": "מחברים לקיר את השידה והארון,\nושמים נעילת ילדים על המגירות,\nכדי שלא תטפס עליהן כמו על מדרגות.\n## ועוד דבר:\nמפנים רהיטים וצעצועים גדולים\nשהיא יכולה ליפול עליהם.",
+        "scene": {
+          "action": "The mother fixes a small dresser to the wall with a strap while the girl hands her the screwdriver handle, both focused.",
+          "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 7,
+        "role": "beat",
+        "label": "ומאז",
+        "headline": "שער בראש המדרגות",
+        "body": "אם היא קמה בלילה ויוצאת מהחדר,\nצריך שער בראש המדרגות.\nויש משפחות ששמות שער גם בדלת החדר.\n> ״בלילה נשארים בחדר שלך״",
+        "scene": {
+          "action": "In the hallway at night the girl stands in her pyjamas behind a closed white safety gate at the top of the stairs, her mother crouching on the other side smiling.",
+          "setting": "The hallway of an Israeli home at night: the top of a short staircase with a white safety gate, a soft hallway light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 8,
+        "role": "beat",
+        "label": "מה מחזיר את פעם",
+        "headline": "כל מה שאפשר לטפס עליו",
+        "body": "כיסא קטן ליד החלון, ארגז צעצועים,\nערימת כריות.\nכל אחד מהם הוא כמו המעקה של פעם.\n## מה עוזר:\nבכל פעם שמשהו זז בחדר,\nלרדת שוב על הברכיים ולבדוק.",
+        "scene": {
+          "action": "The girl stands on a small chair by the window reaching for the curtain, and her mother gently lifts her down.",
+          "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 9,
+        "role": "turn",
+        "headline": "בלי סורגים\nהשמירה עוברת לחדר",
+        "body": "מה שהמעקה עשה פעם,\nעושים עכשיו מיטה נמוכה\nוחדר שבדקת מהגובה **שלה**.",
+        "scene": {
+          "action": "The girl sleeps peacefully in the low toddler bed hugging her rabbit, the mother watching from the doorway with a calm smile.",
+          "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 10,
+        "role": "story_cta",
+        "headline": "תשמרי את הפוסט",
+        "body": "לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+        "scene": {
+          "action": "The mother reads a picture book to the girl tucked in the low bed, the moon night light glowing.",
+          "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      }
+    ],
+    "caption": "את חוששת שהיא תיפול מהמיטה, עכשיו כשאין לה סורגים?\nבינתיים המזרן על הרצפה, ואז מיטה נמוכה.\nשידה וארון מחוברים לקיר, ושער בראש המדרגות.\nולבדוק את החדר מהגובה שלה, על הברכיים.\nתשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+    "cta": "תשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה",
+    "sources": [
+      {
+        "id": "src-cc",
+        "title": "When and How To Transition to a Toddler Bed",
+        "publisher": "Cleveland Clinic Health Essentials, with pediatrician Laura O'Connor, MD (October 1, 2025)",
+        "url": "https://health.clevelandclinic.org/from-crib-to-toddler-bed",
+        "accessed": "2026-12-01",
+        "quote": "Falling from the top of a crib rail can mean a drop of about 4.5 feet. ... Rolling out of a toddler bed, on the other hand, is more like 2 feet. ... Most toddlers switch from a crib to a bed between 18 months and 3 years old. ... It might sound silly, but get down on your knees to make yourself closer to their height ... Open electrical sockets ... Drapes or cords they could get wrapped up in ... Furniture that's not attached to a wall ... Unlocked windows ... Anything they can climb on top of that could pose a safety risk ... It's also a good time to put a gate at the top of the stairs, if you don't already have one there. ... Dr. O'Connor notes that some families prefer a gate right at their toddler's door for extra protection against sneaking out.",
+        "supports": "A fall from the top crib rail is about 4.5 feet (about 1.4 m), rolling out of a toddler bed about 2 feet (about 60 cm); the switch usually comes between 18 months and 3 years; check the room on your knees from the child's height for sockets, cords, furniture not attached to the wall, unlocked windows and things to climb on; a gate at the top of the stairs, some families one at the child's door."
+      },
+      {
+        "id": "src-aap-bed",
+        "title": "Big Kid Beds: When to Make the Switch",
+        "publisher": "American Academy of Pediatrics, HealthyChildren.org, by Rachel Y. Moon, MD, FAAP (last updated 8/1/2022)",
+        "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/Big-Kid-Beds-When-To-Make-the-Switch.aspx",
+        "accessed": "2026-12-01",
+        "quote": "Once your toddler can climb out of their crib, it may be time to transition to a \"big kid\" bed. ... While you are waiting to get a new bed, place the crib mattress on the floor. ... Clear away furniture and large toys, like rocking horses, that could injure your child if they fell against them. ... You will also need a gate at the top of the stairs to prevent possible injury when your toddler gets out of bed. ... Also, take steps to prevent dressers and other furniture from tipping over and injuring your child. ... Install childproof latches on chests of drawers or tape drawers shut so they can't be pulled out and used as steps.",
+        "supports": "Climbing out of the crib as the sign; the crib mattress on the floor while waiting; clearing furniture and large toys she could fall against; a gate at the top of the stairs; dressers secured against tipping; drawer latches so drawers are not used as steps."
+      },
+      {
+        "id": "src-aap-bbb",
+        "title": "Brush, Book, Bed: How to Structure Your Child’s Nighttime Routine",
+        "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 2/2/2024)",
+        "url": "https://www.healthychildren.org/English/healthy-living/oral-health/Pages/Brush-Book-Bed.aspx",
+        "accessed": "2026-12-01",
+        "quote": "Having a predictable nighttime routine can help your child understand and learn to expect what comes next. ... find a comfortable spot to sit and read with your child. Spending some time, even just 15 minutes each day, to read aloud together will help improve your child's language development and social-emotional skills.",
+        "supports": "Reading together at bedtime as part of a predictable routine, supporting social and emotional skills; the evening story is one more way, no promise of a result."
+      }
+    ],
+    "claims": [
+      {
+        "slide": 2,
+        "wording_he": "נפילה מהמעקה העליון של מיטת תינוק היא בערך מטר ושלושים וחמישה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-cc"
+        ],
+        "supports": "Cleveland Clinic: falling from the top of a crib rail can mean a drop of about 4.5 feet (about 137 cm)."
+      },
+      {
+        "slide": 3,
+        "wording_he": "כשפעוט יודע לטפס החוצה מהמיטה, אולי הגיע הזמן למיטה של גדולים",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap-bed"
+        ],
+        "supports": "AAP: once your toddler can climb out of their crib, it may be time to transition to a big kid bed."
+      },
+      {
+        "slide": 4,
+        "wording_he": "בינתיים המזרן על הרצפה, וגלגול ממיטה נמוכה הוא בערך 60 סנטימטר",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap-bed",
+          "src-cc"
+        ],
+        "supports": "AAP: while you are waiting to get a new bed, place the crib mattress on the floor. Cleveland Clinic: rolling out of a toddler bed, on the other hand, is more like 2 feet (about 60 cm)."
+      },
+      {
+        "slide": 5,
+        "wording_he": "לרדת על הברכיים ולבדוק שקעים, וילונות וחוטים וחלון לא נעול",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-cc"
+        ],
+        "supports": "Cleveland Clinic: get down on your knees to make yourself closer to their height; open electrical sockets; drapes or cords they could get wrapped up in; unlocked windows."
+      },
+      {
+        "slide": 6,
+        "wording_he": "שידה וארון מחוברים לקיר, נעילה למגירות, ולפנות רהיטים וצעצועים גדולים",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap-bed",
+          "src-cc"
+        ],
+        "supports": "AAP: take steps to prevent dressers and other furniture from tipping over; install childproof latches on chests of drawers so they can't be pulled out and used as steps; clear away furniture and large toys that could injure your child if they fell against them. Cleveland Clinic: furniture that's not attached to a wall."
+      },
+      {
+        "slide": 7,
+        "wording_he": "שער בראש המדרגות, ויש ששמים שער בדלת החדר",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap-bed",
+          "src-cc"
+        ],
+        "supports": "AAP: you will also need a gate at the top of the stairs. Cleveland Clinic: some families prefer a gate right at their toddler's door for extra protection against sneaking out."
+      },
+      {
+        "slide": 8,
+        "wording_he": "כל דבר שאפשר לטפס עליו, ולבדוק שוב מהגובה שלה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-cc"
+        ],
+        "supports": "Cleveland Clinic: anything they can climb on top of that could pose a safety risk; get down on your knees to make yourself closer to their height."
+      },
+      {
+        "slide": 9,
+        "wording_he": "מיטה נמוכה וחדר שנבדק מהגובה שלה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap-bed",
+          "src-cc"
+        ],
+        "supports": "The turn in one line, from slides 4 and 5: a low bed (AAP: crib mattress on the floor; Cleveland Clinic: rolling out of a toddler bed is more like 2 feet) and a room checked from her height (Cleveland Clinic: get down on your knees)."
+      },
+      {
+        "slide": 10,
+        "wording_he": "סיפור בערב, כחלק מהשגרה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap-bbb"
+        ],
+        "supports": "AAP Brush, Book, Bed: read with your child before bed as part of a predictable routine. The save slide only asks to keep the post; the brand drawn under it points to a personalised story."
+      },
+      {
+        "slide": 10,
+        "wording_he": "המותג מתחת לכפתור השמירה: סיפור שבו הילד הוא הגיבור",
+        "kind": "product_fact",
+        "source_ids": [
+          "site-star",
+          "site-photo",
+          "site-preview"
+        ],
+        "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; free preview."
+      }
+    ],
+    "conversion_rationale": "הכריכה היא החשש של אמא במילים שלה: נפילה מהמיטה החדשה בלי הסורגים, והפס אומר מה מקבלים: מה בודקים בחדר לפני הלילה הראשון, עם המספרים האמיתיים של הנפילה.",
+    "brand_on_cta": true,
+    "post_text": {
+      "caption": "את חוששת שהיא תיפול מהמיטה, עכשיו כשאין לה סורגים? 🌙\nבינתיים המזרן על הרצפה, ואז מיטה נמוכה.\nשידה וארון מחוברים לקיר, ושער בראש המדרגות.\nולבדוק את החדר מהגובה שלה, על הברכיים.\nתשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖",
+      "fb_text": "היא טיפסה מעל המעקה 🌙\nבת שנתיים וחצי גילתה איך\nמטפסים החוצה ממיטת התינוק.\nלפי קליבלנד קליניק,\nנפילה מהמעקה העליון של מיטת תינוק\nהיא בערך מטר ושלושים וחמישה.\n\nערב אחד, חבטה מהחדר\nרצת לחדר, והיא ישבה על השטיח וצחקה.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשפעוט יודע לטפס החוצה מהמיטה,\nאולי הגיע הזמן למיטה של גדולים.\n\nבינתיים, המזרן על הרצפה\nעד שהמיטה החדשה מגיעה,\nהמזרן של מיטת התינוק יורד לרצפה.\nואז מיטה נמוכה, בלי סורגים.\nוגם אם היא מתגלגלת החוצה ממיטה כזאת,\nזה בערך 60 סנטימטר, לא מטר ושלושים.\n\nבודקים את החדר מהגובה שלה\nיורדים על הברכיים באמצע החדר,\nומסתכלים מה היא רואה מלמטה.\nמה בודקים:\nשקעים פתוחים,\nוילונות וחוטים שהיא יכולה להסתבך בהם,\nוחלון שלא נעול.\n\nומה עם השידה והארון?\nמחברים לקיר את השידה והארון,\nושמים נעילת ילדים על המגירות,\nכדי שלא תטפס עליהן כמו על מדרגות.\nועוד דבר:\nמפנים רהיטים וצעצועים גדולים\nשהיא יכולה ליפול עליהם.\n\nשער בראש המדרגות\nאם היא קמה בלילה ויוצאת מהחדר,\nצריך שער בראש המדרגות.\nויש משפחות ששמות שער גם בדלת החדר.\n״בלילה נשארים בחדר שלך״\n\nכל מה שאפשר לטפס עליו\nכיסא קטן ליד החלון, ארגז צעצועים,\nערימת כריות.\nכל אחד מהם הוא כמו המעקה של פעם.\nמה עוזר:\nבכל פעם שמשהו זז בחדר,\nלרדת שוב על הברכיים ולבדוק.\n\nבלי סורגים\nהשמירה עוברת לחדר\nמה שהמעקה עשה פעם,\nעושים עכשיו מיטה נמוכה\nוחדר שבדקת מהגובה שלה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖"
+    }
+  },
+  "copy_style": "story",
+  "frozen_at": "2026-12-03T00:41:18+02:00"
+}

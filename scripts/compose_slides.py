@@ -367,22 +367,21 @@ ARROW = '<div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 2
 # machine and November batch to match it"). Ported from media/projects/2026-10-29-lotem-format-carousels/render.py
 # (final-v4 is the reference): Lotem Lerner's text treatment in lumebook.com's palette and font. An ink #0B0518 veil over
 # each slide's own picture, cream #F8F0E1 type in Varela Round (one weight, so a thin stroke in the type's own colour reads
-# heavier), gold #E6B762 tags, labels, emphasis, cover pill and save button, soft gold #F3D9A1 for quoted speech, a cream
+# heavier), red #FE0103 tags, labels, emphasis, cover pill and save button (was gold #E6B762 until 03 Dec 2026, Yarin:
+# "make the yellow parts red, and the highlight squircle and not rounded"; pill and button are squircles), soft gold #F3D9A1 for quoted speech, a cream
 # card for "> " lines, the letter structure on a cream sheet in ink. No logo, handle or swipe arrow. Body lines are broken
 # by hand (white-space nowrap) and the whole copy block shrinks in steps only when it does not fit.
 # ---------------------------------------------------------------------------------------------------------------------
 STORY_CSS = """
-@font-face{font-family:"Varela Round";src:url("{he}") format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F;font-display:block}
-@font-face{font-family:"Varela Round";src:url("{la}") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:block}
-:root{--ink:#0B0518;--ink-2:#1D1039;--gold:#E6B762;--gold-soft:#F3D9A1;--cream:#F8F0E1}
+@font-face{font-family:"Heebo";src:url("{heebo}") format("truetype");font-weight:100 900;font-display:block}
+:root{--ink:#0B0518;--ink-2:#1D1039;--gold:#FFEA00;--gold-soft:#F3D9A1;--cream:#FFFFFF;--hl:#FFEA00}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{direction:rtl;background:#0B0518}
 body.single .slide:not(.on){display:none}
-.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--ink);font-family:"Varela Round",sans-serif;color:var(--cream);text-align:center;direction:rtl}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--ink);font-family:"Heebo",sans-serif;font-weight:900;color:var(--cream);text-align:center;direction:rtl}
 .art{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}
-.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,5,24,.88) 0,rgba(11,5,24,.8) 45%,rgba(11,5,24,.55) 66%,rgba(11,5,24,.22) 84%,rgba(11,5,24,.38) 100%)}
-.cover .veil{background:linear-gradient(180deg,rgba(11,5,24,.88) 0,rgba(11,5,24,.66) 30%,rgba(11,5,24,0) 52%)}
-.cta .veil{background:linear-gradient(180deg,rgba(11,5,24,.9) 0,rgba(11,5,24,.78) 40%,rgba(11,5,24,.45) 70%,rgba(11,5,24,.55) 100%)}
+.veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,5,24,.62) 0,rgba(11,5,24,.56) 18%,rgba(11,5,24,.42) 32%,rgba(11,5,24,.26) 42%,rgba(11,5,24,.12) 51%,rgba(11,5,24,.04) 58%,rgba(11,5,24,0) 64%)} /* 03 Dec 2026, Yarin: more translucent, only the top half, fading smoothly */
+.cover .veil{background:linear-gradient(180deg,rgba(11,5,24,.6) 0,rgba(11,5,24,.5) 15%,rgba(11,5,24,.34) 27%,rgba(11,5,24,.18) 38%,rgba(11,5,24,.07) 47%,rgba(11,5,24,0) 55%)}
 .copy{position:absolute;top:70px;left:70px;right:70px;direction:rtl;text-align:center}
 .h,.t{text-wrap:balance;-webkit-text-stroke:.022em currentColor;paint-order:stroke fill;text-shadow:0 2px 22px rgba(11,5,24,.7)}
 .h{line-height:1.16;letter-spacing:-.005em}
@@ -390,11 +389,12 @@ body.single .slide:not(.on){display:none}
 .t{font-size:.74em;line-height:1.3;margin-top:.15em;-webkit-text-stroke-width:.014em}
 .part{margin-top:.5em}
 .lab{display:block;color:var(--gold);font-size:.56em;letter-spacing:.01em;margin-bottom:.15em;-webkit-text-stroke:.012em currentColor;text-shadow:0 2px 16px rgba(11,5,24,.8)}
-.q{color:var(--gold-soft)}
+.q{color:var(--cream)}
 .num{display:inline-flex;align-items:center;justify-content:center;width:84px;height:84px;border-radius:50%;background:var(--gold);color:var(--ink);font-size:46px;margin-bottom:26px;box-shadow:0 8px 24px rgba(11,5,24,.45)}
-.pill{display:inline-block;margin-top:34px;background:var(--gold);color:var(--ink);border-radius:999px;padding:.22em .9em .3em;font-size:.5em;line-height:1.2;box-shadow:0 10px 28px rgba(11,5,24,.45)}
-.btn{display:inline-flex;white-space:nowrap;align-items:center;gap:.35em;background:var(--gold);color:var(--ink);border-radius:999px;padding:.16em .8em .24em;-webkit-text-stroke:.02em currentColor;text-shadow:none;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.pill{display:inline-block;margin-top:34px;background:var(--hl);color:var(--ink);border-radius:.22em;padding:.22em .9em .3em;font-size:.5em;line-height:1.2;box-shadow:0 10px 28px rgba(11,5,24,.45)}
+.btn{display:inline-flex;white-space:nowrap;align-items:center;gap:.35em;background:var(--hl);color:var(--ink);border-radius:.22em;padding:.16em .8em .24em;-webkit-text-stroke:.02em currentColor;text-shadow:none;box-shadow:0 12px 30px rgba(0,0,0,.45)}
 .btn svg{width:.8em;height:.8em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.cta .brand{margin-top:1.1em;font-size:.5em;letter-spacing:.04em;color:var(--gold);opacity:.95}
 .tag{display:inline-flex;align-items:center;gap:.3em;color:var(--gold);font-size:.46em;margin-bottom:.45em;-webkit-text-stroke:.012em currentColor;text-shadow:0 2px 16px rgba(11,5,24,.8)}
 .tag .num{width:1.55em;height:1.55em;margin:0;font-size:1em;box-shadow:0 6px 18px rgba(11,5,24,.45);-webkit-text-stroke:0}
 .body{font-size:.6em;margin-top:.55em}
@@ -404,15 +404,11 @@ body.single .slide:not(.on){display:none}
 .body .gap{height:.55em}
 .body .lab{font-size:.8em;margin:.55em 0 .05em}
 .body .lab:first-child{margin-top:0}
-.em{color:var(--gold);-webkit-text-stroke:.03em currentColor}
-.say{display:inline-block;margin-top:.15em;background:var(--cream);color:var(--ink);border-radius:.7em;padding:.28em .8em .36em;line-height:1.3;-webkit-text-stroke:.012em currentColor;text-shadow:none;box-shadow:0 10px 28px rgba(11,5,24,.5);white-space:nowrap}
-.say .q{color:var(--ink)}
+.em{color:var(--ink);background:var(--hl);border-radius:.22em;padding:0 .18em .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:none}
+.say{display:inline-block;margin-top:.15em;color:var(--cream);padding:.1em 0;line-height:1.3;text-shadow:0 2px 22px rgba(11,5,24,.7);white-space:nowrap}
+.say .q{color:var(--cream)}
 .tag.plain{font-size:.5em}
-.letter .copy{background:var(--cream);color:var(--ink);border-radius:34px;padding:56px 58px 60px;transform:rotate(-1.2deg);box-shadow:0 24px 60px rgba(11,5,24,.55)}
-.letter .h,.letter .t,.letter .lab{text-shadow:none}
 .letter .h{font-size:.92em}
-.letter .em,.letter .q{color:#8A5A14}
-.letter .veil{background:linear-gradient(180deg,rgba(11,5,24,.55) 0,rgba(11,5,24,.3) 60%,rgba(11,5,24,.2) 100%)}
 /* the medical disclaimer at the foot of every slide from slide 2 (Yarin, 31 Oct 2026: "only from the second slide") */
 .disc-bg{position:absolute;left:0;right:0;bottom:0;height:190px;background:linear-gradient(180deg,rgba(11,5,24,0),rgba(11,5,24,.62))}
 .disc{position:absolute;left:150px;right:150px;bottom:30px;font-size:20px;line-height:1.38;color:rgba(255,255,255,.82);text-align:center;direction:rtl;text-wrap:balance;text-shadow:0 1px 6px rgba(0,0,0,.75)}
@@ -432,6 +428,36 @@ BOOKLET_CSS = """
 .bk3-kid{position:absolute;left:830px;top:505px;width:230px;height:230px;border-radius:50%;border:7px solid #fff;box-shadow:0 8px 22px rgba(0,0,0,.35);background-size:cover;background-position:50% 38%}
 """
 STORY_CSS = STORY_CSS.replace("/*BOOKLET*/", BOOKLET_CSS.strip())
+# Heebo Black since 03 Dec 2026 (Yarin: "Also use heebo font on black weight"; Varela Round until then). Heebo Black is
+# heavy on its own, so the text strokes that thickened Varela Round's single weight are switched off.
+# Also 03 Dec 2026 (Yarin): "use the rounded corner rectangles when you highlight a word inside the slides" (.em is a red
+# rounded box with cream text; later that day a bright yellow #FFEA00 highlighter box with ink text, Yarin: "I want it to
+# be bright yellow highlighter and rounded rectangle"; then "I want the text in white ... the highlighter to always be a
+# rectangle with rounded corners": all text white #FFFFFF, and every highlight, the words, the cover pill and the save button,
+# is a bright yellow #FFEA00 rounded rectangle with ink text; then "Don't use the red anymore": labels and numbers in the same
+# yellow, no red left) and "don't use the white background for the text. Just put the text on top of the images
+# with the purplish fade" (no cream card for "> " lines and no cream sheet for letters; all text sits on the ink veil).
+STORY_CSS += """
+.slide,.slide *{font-family:"Heebo",sans-serif;-webkit-text-stroke-width:0!important}
+.h,.h .ln,.em,.num{font-weight:900}
+.t,.t .ln,.say,.letter .t{font-weight:500}
+.lab,.tag,.cta .brand,.q{font-weight:700}
+.pill,.btn{font-weight:800}
+.disc{font-weight:400}
+/* the swipe arrow, back on every slide but the last (Yarin, 03 Dec 2026: "add arrows like we used to to all of them"): a yellow round
+   button at the bottom left, clear of the centred disclaimer */
+.slide .arrow{position:absolute;left:50%;transform:translateX(-50%);bottom:40px;width:88px;height:88px;border-radius:50%;background:#FFEA00;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(11,5,24,.35)}
+.slide .arrow svg{width:44px;height:44px}
+.slide .arrow path{fill:none;stroke:#0B0518;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+"""
+# Various weights since 03 Dec 2026 (Yarin: "use various weights"): the variable Heebo (shared/brand/identity-3d/fonts).
+# A bright yellow highlighter variant (Yarin, same day: "show me an option with bright yellow, like a Highlighter"), only
+# when LB_STORY_ACCENT=highlighter: the pill and save button in highlighter yellow, emphasis words marked like a marker pen.
+HIGHLIGHTER_CSS = """
+:root{--gold:#FFEA00}
+.pill,.btn{background:#FFEA00;color:#0B0518}
+.em{color:#0B0518;background:#FFEA00}
+"""
 
 STORY_JS = """
 const q = new URLSearchParams(location.search), one = q.get('s');
@@ -452,7 +478,7 @@ function fit(s) {
   try { document.querySelectorAll('.slide').forEach(fit); }
   catch (e) { document.getElementById('rtl-report').textContent = 'JSERROR ' + e + ' ' + e.stack; document.body.dataset.ready = '1'; return; }
   if (q.get('check')) {
-    const font = document.fonts.check('40px "Varela Round"', 'אב');
+    const font = document.fonts.check('500 40px "Heebo"', 'אב');
     const rep = [...document.querySelectorAll('.slide')].map(s => {
       const c = s.querySelector('.copy'), cs = getComputedStyle(c), k = Number(c.dataset.size);
       const blocks = [...s.querySelectorAll('.copy .ln, .copy .lab, .copy .tag, .copy .say, .copy .pill, .copy .btn, .cta .t')].map(el => ({
@@ -692,7 +718,29 @@ def booklet_html(booklet, files, uid=""):
             f'<div class="bk3">{top}</div>')
 
 
-def story_slide_html(v, s, img_src, last, booklet_files=None):
+def cover_face_limit(path):
+    """The y in slide pixels (of 1350) that every text block and graphic on the cover must end above, so nothing covers the
+    child's head (Yarin, 03 Dec 2026: "Never let graphics hide the kid's face on the first slide", then "Never let text or
+    graphics hide the kid's head"). The child is the biggest face Apple Vision finds (scripts/face_boxes.swift); the head top
+    is the higher of the person outline over that face and a safe estimate of 0.55 face heights above the brows (the outline
+    misses some curly hair), minus a small gap. None when no face is found or Vision is not available."""
+    try:
+        out = subprocess.run(["swift", str(Path(__file__).with_name("face_boxes.swift")), str(path)],
+                             capture_output=True, text=True, timeout=180).stdout
+        info = next(iter(json.loads(out).values()), {})
+    except Exception:
+        return None
+    faces = info.get("faces") or []
+    if not faces:
+        return None
+    kid = max(faces, key=lambda f: f["w"] * f["h"])
+    top = kid["y"] - kid["h"] * 0.55
+    if info.get("head_top") is not None:
+        top = min(top, info["head_top"])
+    return int(top * 1350) - 16
+
+
+def story_slide_html(v, s, img_src, last, booklet_files=None, face_limit=None):
     n = s["number"]
     head, body = s.get("headline", ""), (s.get("body") or "").strip()
     cls, inner = "", []
@@ -712,6 +760,8 @@ def story_slide_html(v, s, img_src, last, booklet_files=None):
             inner.append(f'<div class="part"><div class="t" style="font-size:.9em">{body_html}</div></div>')
         else:
             inner.append('<div class="part"><div class="t" style="font-size:.9em">' + _story_rich(lib.collapse(body)) + "</div></div>")
+            # no brand name on the save slide since 03 Dec 2026 (Yarin: "don't write our name on the last slide"); from 30 Nov
+            # to 03 Dec 2026 brand_on_cta drew it there
     else:
         kind = "slide"
         label = (s.get("label") or "").strip()
@@ -726,20 +776,27 @@ def story_slide_html(v, s, img_src, last, booklet_files=None):
             cls = "letter"
         inner.append(story_body_html(body))
     mx, mn, max_h = STORY_SIZES[kind]
+    veil_style = ""
+    if n == 1 and face_limit:   # the cover's copy (top 70px) and its dark fade both end above the child's head
+        max_h = min(max_h, max(face_limit - 70, 200))
+        veil_style = (f' style="background:linear-gradient(180deg,rgba(11,5,24,.88) 0,rgba(11,5,24,.66) {int(face_limit * .7)}px,'
+                      f'rgba(11,5,24,0) {face_limit}px)"')
     extra = ""
     if n == last and booklet_files and v.get("booklet"):   # the copy ends above the photo circle, the booklet below it
         mx, mn, max_h = STORY_SIZES["cta_booklet"]
         extra = booklet_html(v["booklet"], booklet_files)
-    disc = (f'<div class="disc-bg"></div>', f'<div class="disc">{esc(lib.SLIDE_DISCLAIMER)}</div>') if n > 1 else ("", "")   # slide 1, the thumbnail, has none
-    return (f'<section class="slide {cls}" data-n="{n}"><img class="art" src="{img_src}" alt=""><div class="veil"></div>'
+    disc = ("", "")   # no disclaimer on the slides since 03 Dec 2026: it is the last paragraph of the Instagram caption
+    arrow = ARROW if n < last else ""   # the swipe arrow is back on every slide but the last (Yarin, 03 Dec 2026)
+    return (f'<section class="slide {cls}" data-n="{n}"><img class="art" src="{img_src}" alt=""><div class="veil"{veil_style}></div>'
             f'{disc[0]}<div class="copy" data-max="{mx}" data-min="{mn}" data-maxh="{max_h}" style="font-size:{mx}px">'
-            + "".join(inner) + "</div>" + extra + f'{disc[1]}</section>')
+            + "".join(inner) + "</div>" + extra + f'{disc[1]}{arrow}</section>')
 
 
 def build_story_html(frozen, images, out_dir):
     v = frozen["option"]
-    css = (STORY_CSS.replace("{he}", rel(FONTS / "VarelaRound-hebrew.woff2", out_dir))
-                    .replace("{la}", rel(FONTS / "VarelaRound-latin.woff2", out_dir)))
+    css = STORY_CSS.replace("{heebo}", rel(FONTS / "Heebo-Variable.ttf", out_dir))
+    if os.environ.get("LB_STORY_ACCENT") == "highlighter":
+        css += HIGHLIGHTER_CSS
     last = len(v["slides"])
     files = None
     if v.get("booklet"):   # RUN_DIR/booklet/ (scripts/booklet_cta.py)
@@ -747,7 +804,8 @@ def build_story_html(frozen, images, out_dir):
         if not (bdir / "booklet.png").exists() or not (bdir / "kid.png").exists():
             raise SystemExit(f"the option has a booklet but {bdir} lacks booklet.png or kid.png (scripts/booklet_cta.py)")
         files = {"booklet": rel(bdir / "booklet.png", out_dir), "kid": rel(bdir / "kid.png", out_dir), "booklet_path": bdir / "booklet.png"}
-    sections = "".join(story_slide_html(v, s, rel(images[s["number"]], out_dir), last, files) for s in v["slides"])
+    face_limit = cover_face_limit(images[1]) if images.get(1) else None
+    sections = "".join(story_slide_html(v, s, rel(images[s["number"]], out_dir), last, files, face_limit) for s in v["slides"])
     return ('<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">'
             f'<title>{esc(frozen["date"])} {esc(v["id"])}</title><style>{css}</style></head>'
             f'<body dir="rtl" class="look-story structure-{esc(v.get("structure") or "story")}">{sections}'
@@ -939,7 +997,7 @@ def rtl_report(html_path):
         elif s["fit"] != "ok":
             problems.append(f"slide {s['n']}: text does not fit the reserved zone even at the smallest size")
         if s.get("font") is False:   # the story look's Varela Round (assets/fonts/VarelaRound-*.woff2) did not load
-            problems.append(f"slide {s['n']}: Varela Round did not load (assets/fonts/VarelaRound-*.woff2, lumebook.py sync)")
+            problems.append(f"slide {s['n']}: Heebo did not load (assets/fonts/Heebo-Variable.ttf, lumebook.py sync)")
         for b in s["blocks"]:
             if b["direction"] != "rtl":
                 problems.append(f"slide {s['n']}: «{b['text']}» renders {b['direction']}")
@@ -988,7 +1046,7 @@ def contact_sheet(out_dir, count):
 def write_texts(frozen, out_dir):
     v = frozen["option"]
     story = is_story(frozen)
-    (out_dir / "caption.txt").write_text(lib.strip_disclaimer(v["caption"].strip()) + "\n", encoding="utf-8")   # no caption disclaimer since 26 Nov 2026
+    (out_dir / "caption.txt").write_text(lib.with_disclaimer(v["caption"].strip()) + "\n", encoding="utf-8")   # the disclaimer is in the caption again since 03 Dec 2026 (not on the slides)
     src = [f"# Sources · {v['id']} · {frozen['date']}", ""]
     for s in v["sources"]:
         src += [f"- [{s['title']}]({s['url']}) · {s['publisher']} · read {s['accessed']}", f"  - supports: {s['supports']}", f"  - quote: \"{s['quote']}\""]

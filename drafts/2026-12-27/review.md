@@ -1,1084 +1,1092 @@
-# קרוסלות לבוקר 2026-12-27 · מכינים את הגדול לתינוק שבדרך · תינוק שלא יושב רגע עם ספר ביד
+# קרוסלות לבוקר 2026-12-27 · השן הראשונה שמתנדנדת
 
 <div dir="rtl" lang="he" style="direction:rtl;text-align:right">
 
-**למה הנושא הזה:** הנושא נקבע בתוכנית האצווה (חריץ 10 מתוך 12) ולכן נבחר בלי קשר לתאריך. יש בו חומר מעשי ברור משני עמודים שקראתי היום (Cleveland Clinic ו־Child Mind Institute): תמונות מהתקופה שהילד היה תינוק, מתנה מהתינוק, משימה קטנה, זמן רק עם ההורה ואהבה לשניים. בקטלוג יש ספר על קבלת אח או אחות (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה. / הנושא נקבע בתוכנית האצווה (חריץ 10 מתוך 12) ולכן נבחר בלי קשר לתאריך. יש בו חומר מעשי ברור משלושה עמודים שקראתי היום (הספרייה הממלכתית של קווינסלנד, ZERO TO THREE ו־HealthyChildren): כמה דקות, הילד בוחר, מחזיק ומהפך, ממשיכים לקרוא כשהוא קם וקוראים שוב. בקטלוג יש ספר לגילאי שנה עד שנתיים (נבדק באתר היום), רק לשימוש פנימי. לא נאמרת עובדת לוח שנה.
+**למה הנושא הזה:** ראשון 27 / 12 / 2026 בסדרת דצמבר (דבר חדש בחיים של הילד). אין לו חיבור ללוח השנה ולא צריך. השן הראשונה זזה בדרך כלל סביב גיל 6 (Sheffield Children's NHS, נקרא היום), והמקורות לשאר הצעדים נקראו היום: איגוד רופאי השיניים האמריקאי (ADA), Delta Dental ו KidsHealth.
 
-**סטטוס קול:** קול מכויל. קול מכויל: 40 דוגמאות מאושרות מתוך העריכות של ירין. הכתיבה לפי העריכות האחרונות: משפט קצר במירכאות, גוף קצר, והילד מבקש מההורים ישירות.
+**סטטוס קול:** קול מכויל. מכויל על העריכות של ירין. שלוש אופציות בקול הילד לאמא או להורים, ושתיים מידעיות עם מקור לכל צעד.
 
 בוחרים אפשרות ואומרים לקלוד למשל `produce kid-2`. אין יצירת תמונות בתשלום לפני בחירה ואישור.
 
-## הילד מספר להורים
+## הילד מספר לאמא
 
-### kid-1 · אמא, 17:40 ואת נכנסת עם התינוק, ואני עומד בדלת
+### kid-1 · אמא, יש לי סוד: השן שלי זזה שבוע ואני מסתיר ממך
 
-- **על מי:** אדם (בן), לאמא
-- **זווית:** אדם, בן 4, מספר דקה אחת שנייה אחרי שנייה: הרגע שאמא נכנסת הביתה עם התינוק, ומה שהכנה מראש (תמונות מהתקופה שהיה תינוק, מתנה מהתינוק, משימה קטנה, זמן רק לו) עושה לדקה הזאת.
-- **למי:** אמהות לילד בן 3 עד 6 שמחכות לתינוק ורוצות להכין את הגדול לרגע הראשון בבית.
+- **על מי:** (בן), לאמא
+- **זווית:** הילד, בן 6, כותב לאמא שהוא מפחד מהשן הראשונה שמתנדנדת, ומבקש: להגיד שזה סימן שהוא גדל, להגיד את האמת על טיפת הדם, לא למשוך, לחכות כמה שבועות, מים ומגבת קרה כשהיא נופלת, ולבדוק אצל רופא השיניים רק אם יש אדום ונפיחות.
+- **למי:** אמא לבן 5 עד 7 שהשן הראשונה שלו התחילה לזוז.
 - **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** moment-time
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** מבנה משלו לכל אופציה, שקופיות מלאות שהצורות בהן מתחלפות, וכריכה שמבטיחה משהו שאפשר לעשות מחר. הקריאה לפעולה מציע ספר מותאם אישית לבעיה של הנושא בלבד.
+- **פתיח:** child-secret
+- **נושא:** השן הראשונה שמתנדנדת (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה פותחת ב״אמא״ ואומרת בשורה אחת על מה מדובר: השן הראשונה שזזה, והסוד שהילד מסתיר כי הוא מפחד. במכתב כל שקופית היא דבר אחד שאפשר לעשות הערב.
 
-- **מבנה:** דקה אחת · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**17:40, את נכנסת**  
-**עם התינוק בידיים**  
-**ואני עומד בדלת**  
-הדקה הראשונה, ומה יעזור לי לפני  
-
-#### שקופית 2 · סיפור · שבוע לפני
-
-**הראית לי תמונות שלי**  
-תינוק קטן, עם חיתול, בלי לדעת ללכת.  
-אמרת שגם אני בכיתי המון.  
-אז הבנתי שהוא לא בא לשחק איתי,  
-אלא לישון, לאכול ולבכות.  
-ועכשיו הגיעה **הדקה** שלי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits next to his mother on the sofa looking at a photo album of himself as a baby, pointing at a picture with curious eyes. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · הדקה מתחילה
-
-**הדלת נפתחת ואת נכנסת**  
-את חוזרת עם סל קטן בידיים.  
-הלב שלי דופק חזק.  
-כולם מסתכלים על הסל,  
-ואני **עומד** ליד הדלת עם המשאית שלי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands by the open front door clutching his toy truck while his mother walks in carrying a small bundled baby. The entrance of an Israeli apartment in the late afternoon: a plain warm cream wall, a light wooden door, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · עשר שניות
-
-**כולם מסתכלים עליו**  
-סבתא אומרת ״איזה חמוד!״  
-אני מחכה שמישהו יגיד גם  
-משהו **עליי**.  
-אני מחזיק חזק את המשאית.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands slightly apart from a small group of relatives who lean over the baby, holding his toy truck tight against his chest and looking at them quietly. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · עשרים שניות
-
-**אני רוצה לראות אותו**  
-אבל גם לא ממש.  
-אני מציץ, ונעמד שוב רחוק.  
-הוא קטן מאוד, ולא עושה כלום,  
-בדיוק כמו בתמונות **שהראית לי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy peeks carefully at the sleeping baby in his mother's arms from a few steps away, his eyes curious and a little unsure. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · שלושים שניות
-
-**את קוראת לי אליך**  
-את מושיבה אותי לידך על הספה,  
-ומושיטה לי שקית קטנה.  
-▪ ״אדם, התינוק הביא לך מתנה.״  
-עטופה, ורק **בשבילי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother sits on the sofa with the baby asleep in one arm and hands the boy a small wrapped gift with her other hand, and the boy reaches for it with a surprised smile. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ארבעים שניות
-
-**אני מביא לו חיתול**  
-את שואלת אם אני רוצה להביא חיתול.  
-אני רץ, ומחזיר אותו בגאווה.  
-*מה יעזור לי:*  
-משימה קטנה, ושתגידי לי **תודה**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy proudly carries a folded diaper across the room toward his mother and the baby, his chin lifted. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · בערב
-
-**עשר דקות רק אני ואת**  
-כשהוא ישן, את קוראת לי סיפור.  
-רק אנחנו, כמו פעם.  
-*מה יעזור לי:*  
-זמן קבוע רק לי, כל יום,  
-אפילו **קצר**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother and the boy sit close on his bed reading a picture book together in the lamp light, the baby is not in this scene. The boy's cosy Israeli bedroom in the evening: a low wooden bed, a plain warm cream wall, a small lamp glowing softly far to the side. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**אני עדיין הגדול שלך**  
-הוא קטן, והוא צריך אותך הרבה.  
-אני גדול, אבל גם אני צריך.  
-▪ ״יש לי מספיק אהבה לשניכם.״  
-תגידי לי את זה, גם כשאני **כועס**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother hugs the boy warmly on the sofa with one arm while the baby sleeps in a bassinet next to them, the boy leaning his head on her shoulder. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם ההכנה לתינוק**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "אח"  
-ואשלח לך קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy and his mother stand together by the bassinet looking calmly at the sleeping baby, his hand resting gently on the bassinet edge. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** 17:40, את נכנסת עם התינוק בידיים ואני עומד בדלת ← הראית לי תמונות שלי ← הדלת נפתחת ואת נכנסת ← כולם מסתכלים עליו ← אני רוצה לראות אותו ← את קוראת לי אליך ← אני מביא לו חיתול ← עשר דקות רק אני ואת ← אני עדיין הגדול שלך ← אפשר גם לעזור להם עם ההכנה לתינוק בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא, 17:40 ואת נכנסת עם התינוק, ואני עומד בדלת.  
-תראי לי לפני תמונות של איך אני הייתי תינוק.  
-תני לי להביא חיתול, ותגידי לי תודה.  
-ותשמרי לי עשר דקות ביום, רק אני ואת.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם ההכנה לתינוק בעזרת ספר מותאם אישית.  
-תכתבי "אח" ואשלח לך קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם ההכנה לתינוק בעזרת ספר מותאם אישית.
-תכתבי "אח" ואשלח לך קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Baby on the Way? Here’s How To Prepare Siblings for Their Arrival](https://health.clevelandclinic.org/how-to-prepare-toddler-for-new-baby) · Cleveland Clinic (Health Essentials, 25 Jan 2024): Photos of their own babyhood and what to expect, knowing who cares for them, choosing an outfit, a gift from the baby, small baby jobs, keeping special toys and reassurance of love. A US academic medical centre page, applied to Israeli families as general child health advice.
-- [How to Prepare a Child for a New Sibling](https://childmind.org/article/preparing-child-new-sibling/) · Child Mind Institute: Protected alone time with each parent, regression being normal, thanking a child for helping and picture books about new babies at bedtime. Read through a text extraction of the page; quotes are the fragments it returned.
-
-**טענות**
-
-- שקופית 1 · הדקה הראשונה ומה שיעזור לי לפני · sourced_fact · Our grouping of advice from the Cleveland Clinic and Child Mind Institute pages. No promise of a result.
-- שקופית 2 · תמונות שלי כתינוק, תינוק לא בא לשחק · sourced_fact · Cleveland Clinic: show them photos from their babyhood to give them a sense of what babies do (and don’t do); newborns are not compelling company for toddlers, so set expectations early.
-- שקופית 6 · מתנה מהתינוק · sourced_fact · Cleveland Clinic: giving your older child something special “from the baby”.
-- שקופית 7 · משימה קטנה, חיתול, ותודה · sourced_fact · Cleveland Clinic: fetching diapers and other small items; Child Mind Institute: let them know that you really appreciate their help.
-- שקופית 8 · זמן קבוע רק לי · sourced_fact · Child Mind Institute: extra special alone time with each parent.
-- שקופית 9 · יש לי מספיק אהבה לשניכם · sourced_fact · Cleveland Clinic: reassure the older child that you have enough love for them and the new baby.
-- שקופית 10 · ספרי תמונות על תינוק חדש יכולים להתלוות לטקס השינה · sourced_fact · Child Mind Institute: board books and picture books about new babies are a great thing to add to the usual bedtime ritual.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo and add the name; the name is in the text and the child stars in every illustration; the preview is free; the catalogue has a book about welcoming a new brother or sister.
-
-</details>
-
-### kid-2 · אני בת 4, ופתאום אני אחות גדולה
-
-- **על מי:** עלמה (בת), לשני ההורים
-- **זווית:** עלמה, בת 4, מספרת מה היה פעם, מה השתנה כשהתברר שיש תינוק, ומה היא מבקשת מההורים עכשיו: תמונות מהתקופה שהייתה תינוקת, תפקיד קטן, תודה, דברים שרק שלה וזמן רק איתה.
-- **למי:** הורים לילדה בת 3 עד 6 שהתינוק כבר בדרך או בדיוק נולד, ושמים לב שהיא חוזרת להתנהג כמו קטנה.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** through-the-ages
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** מבנה משלו לכל אופציה, שקופיות מלאות שהצורות בהן מתחלפות, וכריכה שמבטיחה משהו שאפשר לעשות מחר. הקריאה לפעולה מציע ספר מותאם אישית לבעיה של הנושא בלבד.
-
-- **מבנה:** פעם ועכשיו · 10 שקופיות
+- **מבנה:** מכתב · 10 שקופיות
 
 #### שקופית 1 · שער
 
-**אני בת 4,**  
-**ופתאום אני**  
-**אחות גדולה**  
-מה היה פעם, ומה יעזור לי עכשיו  
-
-#### שקופית 2 · סיפור · פעם
-
-**פעם היינו רק שלושתנו**  
-אמא ואבא, פעם כל הערבים היו שלנו.  
-קראתם לי סיפור, שלושתנו על הספה.  
-כשרציתי חיבוק, הוא הגיע מיד.  
-הייתי **הקטנה** של הבית.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits between her mother and father on the sofa while they read her a picture book together, all three smiling. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · פעם
-
-**ופעם כבר הייתי גדולה**  
-אכלתי לבד, ולבשתי נעליים לבד.  
-אמרתם לי שאני כבר גדולה,  
-וקצת **התגאיתי**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the floor of the entrance pulling on her own small shoes with a proud, focused face while her parents watch from a distance. The family's Israeli kitchen in the morning: cream tiles, a small wooden table, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · ואז
-
-**ואז סיפרתם לי על התינוק**  
-ישבתם איתי על השטיח,  
-והראיתם לי תמונות שלי כשהייתי קטנה.  
-▪ ״גם את בכית כמוהו, ולא ידעת ללכת.״  
-פתאום **הבנתי** מה מחכה לנו.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the rug between her parents looking at baby photos in an album, her eyes wide with understanding. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · ומאז
-
-**אני רוצה להיות כמו התינוק**  
-אני מבקשת בקבוק, ורוצה שיישאו אותי.  
-אתם בטח שואלים ״מה קרה לגדולה שלנו?״  
-*מה יעזור לי:*  
-שתגידו לי שזה בסדר להרגיש קטנה,  
-ושאני עדיין **שלכם**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl lifts her arms up to her father asking to be carried while her mother rocks the baby in the background, the father smiling kindly. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · ומאז
-
-**אני עוזרת לכם עם התינוק**  
-אתם נותנים לי להביא חיתולים,  
-וללכת להביא מגבת, ולשיר לו שיר.  
-*מה יעזור לי לשמוע:*  
-▪ ״תודה, עלמה, את עוזרת לנו מאוד.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl carries a folded diaper to her mother, who is sitting with the baby, and her mother thanks her with a warm smile. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · ומאז
-
-**את הדובי שלי אני שומרת**  
-אני שמחה לתת לו כמה צעצועים בטוחים.  
-אבל את הדובי שלי אני **שומרת**.  
-*מה יעזור לי:*  
-שיהיה לי משהו שרק שלי,  
-ושאף אחד לא יבקש ממני אותו.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl hugs her plush bunny close and shakes a small baby rattle toward the bassinet with her other hand, looking pleased with her choice. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · מה שמחזיר לי את פעם
-
-**עשר דקות רק אני ואתם**  
-כשהוא ישן, בלי הטלפון.  
-סיפור אחד ומשחק אחד.  
-*מה יעזור לי:*  
-זמן קבוע רק לי, עם אחד מכם,  
-כל יום, גם **קצר**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The father and the girl sit on the rug building a block tower together, laughing quietly, the baby is not in this scene. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים
-
-**אני לא עושה לכם דווקא**  
-כשאני רוצה להיות התינוקת,  
-אני בודקת שיש לי עדיין מקום.  
-▪ ״יש לנו מספיק אהבה לשניכם.״  
-ואז אני חוזרת להיות **הגדולה** שלכם.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl stands between her parents hugging both of them at once, the baby asleep in a bassinet behind them. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם ההכנה לתינוק**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "אח"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on the sofa between her parents gently holding the baby's tiny hand, all three looking calm and happy. The family's Israeli living room in the morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אני בת 4, ופתאום אני אחות גדולה ← פעם היינו רק שלושתנו ← ופעם כבר הייתי גדולה ← ואז סיפרתם לי על התינוק ← אני רוצה להיות כמו התינוק ← אני עוזרת לכם עם התינוק ← את הדובי שלי אני שומרת ← עשר דקות רק אני ואתם ← אני לא עושה לכם דווקא ← אפשר גם לעזור להם עם ההכנה לתינוק בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, אני בת 4 ופתאום אני אחות גדולה.  
-תראו לי תמונות מהזמן שהייתי תינוקת, ותספרו מה מחכה לנו.  
-תנו לי עזרה קטנה עם התינוק, ותגידו לי תודה.  
-ותשמרו לי עשר דקות ביום, רק לי.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם ההכנה לתינוק בעזרת ספר מותאם אישית.  
-תכתבו "אח" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם ההכנה לתינוק בעזרת ספר מותאם אישית.
-תכתבו "אח" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Baby on the Way? Here’s How To Prepare Siblings for Their Arrival](https://health.clevelandclinic.org/how-to-prepare-toddler-for-new-baby) · Cleveland Clinic (Health Essentials, 25 Jan 2024): Photos of their own babyhood and what to expect, knowing who cares for them, choosing an outfit, a gift from the baby, small baby jobs, keeping special toys and reassurance of love. A US academic medical centre page, applied to Israeli families as general child health advice.
-- [How to Prepare a Child for a New Sibling](https://childmind.org/article/preparing-child-new-sibling/) · Child Mind Institute: Protected alone time with each parent, regression being normal, thanking a child for helping and picture books about new babies at bedtime. Read through a text extraction of the page; quotes are the fragments it returned.
-
-**טענות**
-
-- שקופית 1 · מה יעזור לי להרגיש שיש לי מקום · sourced_fact · Our grouping of advice from the Cleveland Clinic and Child Mind Institute pages. No promise of a result.
-- שקופית 4 · תמונות שלי כתינוקת, ומה מחכה לנו · sourced_fact · Cleveland Clinic: talk about what they were like as a baby and show photos from their babyhood.
-- שקופית 5 · זה בסדר להרגיש קטנה, אני עדיין שלכם · sourced_fact · Child Mind Institute: it is totally normal for children to engage in regressive behaviors when a new baby arrives; Cleveland Clinic: reassure the older child.
-- שקופית 6 · עוזרת עם התינוק ושומעת תודה · sourced_fact · Cleveland Clinic: simple baby-related jobs such as fetching diapers; Child Mind Institute: let them know that you really appreciate their help.
-- שקופית 7 · משהו שרק שלי · sourced_fact · Cleveland Clinic: allow your child to keep special toys or stuffed animals that are ‘just for them.’
-- שקופית 8 · זמן קבוע רק לי · sourced_fact · Child Mind Institute: extra special alone time with each parent.
-- שקופית 9 · יש לנו מספיק אהבה לשניכם · sourced_fact · Cleveland Clinic: reassure the older child that you have enough love for them and the new baby.
-- שקופית 10 · ספרי תמונות על תינוק חדש יכולים להתלוות לטקס השינה · sourced_fact · Child Mind Institute: board books and picture books about new babies are a great thing to add to the usual bedtime ritual.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo and add the name; the name is in the text and the child stars in every illustration; the preview is free; the catalogue has a book about welcoming a new brother or sister.
-
-</details>
-
-### kid-3 · אמא ואבא, שבוע לפני התינוק, היום שלי שעה שעה
-
-- **על מי:** אריאל (בן), לשני ההורים
-- **זווית:** אריאל, בן 4, מספר יום אחד בשבוע שלפני הלידה לפי השעון, ומה יעזור לו בכל שעה: לדעת מה יקרה ומי איתו, להכין בגד, להתאמן עם בובה, לדעת מה לצפות, דברים שרק שלו וזמן רק איתו.
-- **למי:** הורים לילד בן 3 עד 6 שהתינוק עומד להיוולד בקרוב ורוצים להכין אותו ליום שלפני ולימים שאחרי.
-- **שלב מודעות:** לא מודע
-- **פתיח:** milestone-week
-- **מילת קוד:** אח
-- **למה זה עשוי להמיר:** מבנה משלו לכל אופציה, שקופיות מלאות שהצורות בהן מתחלפות, וכריכה שמבטיחה משהו שאפשר לעשות מחר. הקריאה לפעולה מציע ספר מותאם אישית לבעיה של הנושא בלבד.
-
-- **מבנה:** יום אחד · 10 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא ואבא,**  
-**שבוע לפני התינוק**  
-**היום שלי, שעה שעה**  
-ומה עוזר לי בכל שעה  
-
-#### שקופית 2 · סיפור · 07:30, בבוקר
-
-**אני מתעורר ושואל**  
-אני לא יודע מתי התינוק מגיע.  
-אני שואל ״הוא כבר בא?״  
-*מה יעזור לי:*  
-שתגידו לי מראש מה יקרה,  
-ומי יהיה איתי כשתסעו.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy in pyjamas stands at his parents' bedroom door rubbing one eye while his mother, sitting on the bed, explains something gently with an open hand. The boy's cosy Israeli bedroom in the evening: a low wooden bed, a plain warm cream wall, a small night light on a shelf far to the side. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 09:00, במטבח
-
-**אני עוזר לארוז את התיק**  
-אתם נותנים לי לבחור בגד קטן  
-ליום שהוא חוזר הביתה.  
-אני בוחר צהוב, כי צהוב **שמח**.  
-ככה גם אני חלק מזה.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy holds up a tiny yellow baby outfit proudly next to an open small bag on the kitchen table while his father smiles. The family's Israeli kitchen in the morning: cream tiles, a small wooden table, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 11:00, בסלון
-
-**אני מתאמן עם הבובה**  
-אני תומך לה בראש, כמו שהראיתם לי.  
-מחליף לה חיתול, ונותן לה בקבוק.  
-בעדינות, ובלי למהר.  
-אני כבר ממש **מתרגל**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits on the rug gently feeding a baby doll with a toy bottle, one hand supporting its head, while his mother watches nearby. The family's Israeli living room in the late morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 13:30, אחרי הגן
-
-**הוא לא יעשה כלום**  
-הראיתם לי תמונות שלי כתינוק.  
-הוא לא ירוץ, ולא ישחק בכדור.  
-רק יישן, יאכל ויבכה.  
-*מה יעזור לי:*  
-לדעת מה לצפות, **לפני** שהוא מגיע.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits on the sofa between his parents turning the pages of a baby photo album, listening carefully. The family's Israeli living room in the late morning: a beige sofa, a soft rug, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 16:00, בגינה
-
-**כולם קוראים לי אח גדול**  
-*מה אתם רואים:*  
-אני מחייך ואומר ״כן, אני אח גדול!״  
-*מה קורה לי בפנים:*  
-אני גאה, ואני גם קצת **לא בטוח**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy stands in the garden with a small smile that is a little unsure while two neighbours kindly pat his shoulder, his parents beside him. A small Israeli neighbourhood garden in the afternoon: a low stone wall, a plain pale sky above, a lemon tree far to the side, warm light. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 18:00, בארוחה
-
-**הדובי נשאר שלי**  
-אני מוכן לתת לתינוק את הרעשן.  
-אבל את הדובי שלי לא.  
-*מה יעזור לי:*  
-כמה דברים **שרק שלי**,  
-בלי שתבקשו שאתן.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sits at the table hugging his teddy bear with one arm and holding out a small rattle with the other, his parents smiling at him. The family's Israeli kitchen in the morning: cream tiles, a small wooden table, a plain cream wall, soft daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · סיפור · 20:00, במיטה
-
-**עשר דקות רק איתי**  
-אחד מכם יושב לידי, בלי טלפון.  
-סיפור אחד, ורק אני.  
-*מה יעזור לי לשמוע:*  
-▪ ״אריאל, יש לנו מספיק אהבה לך ולתינוק.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The father sits on the edge of the boy's bed reading him a picture book while the boy lies tucked in, the mother is not in this scene. The boy's cosy Israeli bedroom in the evening: a low wooden bed, a plain warm cream wall, a small night light on a shelf far to the side. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · פנייה להורים · 20:30, לפני שינה
-
-**מחר אני עדיין הגדול שלכם**  
-אני לא יודע בדיוק איך זה יהיה.  
-אבל אני יודע מה יקרה, ומי איתי.  
-וזה נותן לי **שקט** לישון.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy lies in bed hugging his teddy bear, his eyes closing peacefully while both parents tuck the blanket around him. The boy's cosy Israeli bedroom in the evening: a low wooden bed, a plain warm cream wall, a small night light on a shelf far to the side. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 10 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם ההכנה לתינוק**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "אח"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The boy sleeps peacefully in his bed with his teddy bear under his arm, both parents smiling softly at the door. The boy's cosy Israeli bedroom in the evening: a low wooden bed, a plain warm cream wall, a small night light on a shelf far to the side. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא ואבא, שבוע לפני התינוק היום שלי, שעה שעה ← אני מתעורר ושואל ← אני עוזר לארוז את התיק ← אני מתאמן עם הבובה ← הוא לא יעשה כלום ← כולם קוראים לי אח גדול ← הדובי נשאר שלי ← עשר דקות רק איתי ← מחר אני עדיין הגדול שלכם ← אפשר גם לעזור להם עם ההכנה לתינוק בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, שבוע לפני התינוק, והיום שלי לפי השעון.  
-תגידו לי מראש מה יקרה ומי יהיה איתי.  
-תנו לי לבחור בגד, ולהתאמן עם בובה.  
-ותשמרו לי כמה דברים שרק שלי, ועשר דקות בערב.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם ההכנה לתינוק בעזרת ספר מותאם אישית.  
-תכתבו "אח" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם ההכנה לתינוק בעזרת ספר מותאם אישית.
-תכתבו "אח" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Baby on the Way? Here’s How To Prepare Siblings for Their Arrival](https://health.clevelandclinic.org/how-to-prepare-toddler-for-new-baby) · Cleveland Clinic (Health Essentials, 25 Jan 2024): Photos of their own babyhood and what to expect, knowing who cares for them, choosing an outfit, a gift from the baby, small baby jobs, keeping special toys and reassurance of love. A US academic medical centre page, applied to Israeli families as general child health advice.
-- [How to Prepare a Child for a New Sibling](https://childmind.org/article/preparing-child-new-sibling/) · Child Mind Institute: Protected alone time with each parent, regression being normal, thanking a child for helping and picture books about new babies at bedtime. Read through a text extraction of the page; quotes are the fragments it returned.
-
-**טענות**
-
-- שקופית 1 · מה יעזור לי בשבוע לפני התינוק · sourced_fact · Our grouping of advice from the Cleveland Clinic and Child Mind Institute pages. No promise of a result.
-- שקופית 2 · לדעת מראש מה יקרה ומי איתי · sourced_fact · Cleveland Clinic: make sure your child knows that you’ll be away when the baby comes and that they’ll be well cared for; keep them in the loop about plans.
-- שקופית 3 · לבחור בגד קטן לבית · sourced_fact · Cleveland Clinic: let them choose a coming-home outfit for their sibling.
-- שקופית 4 · להתאמן עם בובה · sourced_fact · Cleveland Clinic: model baby care with a stuffed animal or doll, supporting its head with gentle touches.
-- שקופית 5 · תמונות שלי כתינוק, לדעת מה לצפות · sourced_fact · Cleveland Clinic: photos from their babyhood give a sense of what babies do (and don’t do); newborns are not compelling company for toddlers.
-- שקופית 7 · כמה דברים שרק שלי · sourced_fact · Cleveland Clinic: allow your child to keep special toys or stuffed animals that are ‘just for them.’
-- שקופית 8 · עשר דקות רק איתי, ואהבה לשניים · sourced_fact · Child Mind Institute: extra special alone time with each parent; Cleveland Clinic: reassure the older child that you have enough love for them and the new baby.
-- שקופית 10 · ספרי תמונות על תינוק חדש יכולים להתלוות לטקס השינה · sourced_fact · Child Mind Institute: board books and picture books about new babies are a great thing to add to the usual bedtime ritual.
-- שקופית 10 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo and add the name; the name is in the text and the child stars in every illustration; the preview is free; the catalogue has a book about welcoming a new brother or sister.
-
-</details>
-
-### kid-4 · אמא ואבא, 5 דברים שיעזרו לי לאהוב ספר
-
-- **על מי:** מעיין (בת), לשני ההורים
-- **זווית:** מעיין, בת שנתיים, לא יושבת עם ספר, ומבקשת חמישה דברים: קצת ולא הכול, לבחור בעצמה, להחזיק ולהפוך עמודים, להמשיך לקרוא גם כשהיא קמה, ולקרוא שוב את אותו ספר.
-- **למי:** הורים לפעוטה בת שנה עד שלוש שקמה באמצע כל ספר ורוצים לעזור לה ליהנות מקריאה.
-- **שלב מודעות:** מחפש פתרון
-- **פתיח:** child-numbered-ask
-- **מילת קוד:** קריאה
-- **למה זה עשוי להמיר:** מבנה משלו לכל אופציה, שקופיות מלאות שהצורות בהן מתחלפות, וכריכה שמבטיחה משהו שאפשר לעשות מחר. הקריאה לפעולה מציע ספר מותאם אישית לבעיה של הנושא בלבד.
-
-- **מבנה:** רשימה קצרה · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא ואבא,**  
-**5 דברים שיעזרו לי**  
-**לאהוב ספר**  
-גם כשאני לא יושבת  
-
-#### שקופית 2 · סיפור
-
-**אני זזה, ואני גם שומעת**  
-אני אוהבת שאתם קוראים לי.  
-אבל אני גם רוצה לרוץ, לקחת קוביות,  
-ולהסתובב בסלון.  
-תדעו שגם כשאני **זזה**,  
-אני שומעת. הנה חמישה דברים שיעזרו לי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl plays with wooden blocks on the rug while her parents on the sofa read aloud from a picture book, and she glances up at them with bright eyes. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 3 · סיפור · 1: קצת, לא הכול
-
-**תקראו לי כמה דקות**  
-ספר אחד, חמש דקות, ודי.  
-אני לא מצליחה לשבת הרבה זמן.  
-*מה יעזור לי:*  
-לדלג על דפים, ולספר בעצמכם  
-מה רואים **בתמונות**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The mother holds the girl on her lap and quickly flips through a picture book, pointing at a picture, while the girl looks for just a moment. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · 2: אני בוחרת
-
-**תנו לי לבחור ספר**  
-הספר עם הכלב. שוב.  
-אני יודעת בדיוק מה אני רוצה.  
-▪ ״מעיין, איזה ספר היום?״  
-ואם אני בוחרת את אותו אחד, זה **בסדר**.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl kneels in front of a low basket of board books and pulls one out with a decisive face while her father kneels next to her smiling. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 5 · סיפור · 3: הידיים שלי
-
-**תנו לי להחזיק ולהפוך**  
-אני רוצה להפוך את הדף בעצמי,  
-גם אם זה מהיר מדי.  
-*מה יעזור לי:*  
-ספר חזק שאני **מחזיקה**,  
-ואתם רק מקריאים.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl holds a sturdy board book in both hands and turns a page with a focused face while her mother reads beside her. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 6 · סיפור · 4: אני קמה וחוזרת
-
-**אם אני קמה, תמשיכו**  
-באמצע הסיפור אני קמה לשחק.  
-אל תסגרו את הספר.  
-אני עדיין **שומעת** אתכם,  
-ולפעמים אני חוזרת.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl crawls toward a toy basket across the rug while her father keeps reading aloud, the book open on his knee, and the mother smiles. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 7 · סיפור · 5: שוב ושוב
-
-**למה שוב את אותו ספר?**  
-כי אני לומדת כשאני שומעת  
-את אותו סיפור **שוב ושוב**.  
-בפעם החמישית אני כבר יודעת מה בא.  
-*מה יעזור לי:*  
-לקרוא שוב, בלי להגיד ״די, כבר קראנו״.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits on her mother's lap pointing at a picture in the same well-worn board book with a delighted grin, her mother smiling down at her. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 8 · פנייה להורים
-
-**אני לא בורחת מהספר**  
-אני בורחת מזה שצריך לשבת בשקט.  
-את הספר, ואת הקול שלכם,  
-ואת החיבוק, **אני אוהבת**.  
-אז תקראו לי בקצב שלי, ותהנו איתי.  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl leans her head against her mother's arm while both parents hold the open board book low between them, the girl smiling contentedly. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 9 · שמירה
-
-**אפשר גם לעזור להם**  
-**עם הקריאה לפעוט**  
-**בעזרת ספר מותאם אישית.**  
-תכתבו "קריאה"  
-ואשלח לכם קישור להכנת הספר  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl sits snuggled between her parents on the sofa in the warm light with a closed board book on her lap, all three calm and happy. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-**הכותרות בלבד:** אמא ואבא, 5 דברים שיעזרו לי לאהוב ספר ← אני זזה, ואני גם שומעת ← תקראו לי כמה דקות ← תנו לי לבחור ספר ← תנו לי להחזיק ולהפוך ← אם אני קמה, תמשיכו ← למה שוב את אותו ספר? ← אני לא בורחת מהספר ← אפשר גם לעזור להם עם הקריאה לפעוט בעזרת ספר מותאם אישית.
-
-**כיתוב לפוסט**
-
-אמא ואבא, 5 דברים יעזרו לי לאהוב ספר גם כשאני לא יושבת.  
-תקראו לי כמה דקות, ותנו לי לבחור את הספר.  
-תנו לי להחזיק ולהפוך, ותמשיכו לקרוא גם כשאני קמה.  
-ואם אני רוצה שוב את אותו ספר, תקראו שוב.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם הקריאה לפעוט בעזרת ספר מותאם אישית.  
-תכתבו "קריאה" ואשלח לכם קישור להכנת הספר  
-
-**CTA:** אפשר גם לעזור להם עם הקריאה לפעוט בעזרת ספר מותאם אישית.
-תכתבו "קריאה" ואשלח לכם קישור להכנת הספר
-
-<details><summary>טענות ומקורות</summary>
-
-**מקורות**
-
-- [Make the most of reading with wrigglers](https://www.slq.qld.gov.au/blog/make-most-reading-wrigglers) · State Library of Queensland, First 5 Forever (4 May 2021): Wriggling and wandering off is natural, the child still takes in the words, choosing the book, skipping pages and talking about the pictures, and reading as a positive experience. An Australian state library page, applied to Israeli families as general early literacy advice.
-- [Supporting Language and Literacy Skills from 12–24 Months](https://www.zerotothree.org/resource/supporting-language-and-literacy-skills-from-12-24-months/) · ZERO TO THREE: A few minutes at a time, the child choosing, holding the book and turning pages, getting up and coming back, and repeating the same story. Read through a text extraction of the page; quotes are the fragments it returned.
-- [How to Share Books with Your 15 to 17 Month Old](https://www.healthychildren.org/English/ages-stages/toddler/Pages/How-to-Share-Books-with-Your-15-to-17-Month-Old.aspx) · HealthyChildren.org (American Academy of Pediatrics): Sharing books for 5 to 10 minutes, and a toddler's attention for a book lasting a few minutes at a time. Read through a text extraction of the page; quotes are the fragments it returned.
-
-**טענות**
-
-- שקופית 1 · 5 דברים שיעזרו לי לאהוב ספר · sourced_fact · Our grouping of advice from the State Library of Queensland, ZERO TO THREE and HealthyChildren pages. No promise of a result.
-- שקופית 2 · גם כשאני זזה, אני שומעת · sourced_fact · State Library of Queensland: even if your child looks busy doing something else, they are still taking in words and sounds.
-- שקופית 3 · כמה דקות, לדלג על דפים, לספר מהתמונות · sourced_fact · ZERO TO THREE: toddlers may only stay still for a story for a few minutes; State Library of Queensland: skip pages or just use the pictures; HealthyChildren: 5 to 10 minutes of sharing books.
-- שקופית 4 · לבחור ספר בעצמי · sourced_fact · ZERO TO THREE: follow your child’s lead and let her decide which books to read; State Library of Queensland: letting children choose the book can boost their interest.
-- שקופית 5 · להחזיק ולהפוך עמודים · sourced_fact · ZERO TO THREE: let your child hold the book and turn the pages.
-- שקופית 6 · להמשיך לקרוא כשאני קמה · sourced_fact · ZERO TO THREE: toddlers may run off and will often return to the story many, many times; State Library of Queensland: wandering off does not mean children are not engaged.
-- שקופית 7 · לקרוא שוב את אותו ספר · sourced_fact · ZERO TO THREE: children learn through repetition; young children need to hear the same story many times to fully understand it.
-- שקופית 8 · חוויה טובה עם ספרים ועם ההורים · sourced_fact · State Library of Queensland: reading with young children is about building positive experiences with books, and you.
-- שקופית 9 · חוויה טובה עם ספרים והורים · sourced_fact · State Library of Queensland: reading with young children is about building positive experiences with books, and you.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo and add the name; the name is in the text and the child stars in every illustration; the preview is free; the catalogue has a simple repeating book for one to two year olds.
-
-</details>
-
-### kid-5 · אמא, רציתי להגיד לך משהו על ספרים
-
-- **על מי:** נדב (בן), לאמא
-- **זווית:** נדב, בן שנתיים, כותב לאמא מכתב: הוא קם באמצע ספר אבל שומע, הוא רוצה כמה דקות, לבחור, להחזיק ולהפוך, ושידברו איתו על התמונות. הוא לא בורח מהספר אלא מהישיבה במקום אחד.
-- **למי:** אמהות לפעוט בן שנה עד שלוש שקם באמצע כל ספר ושחושבות שאין לו עניין.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** child-letter
-- **מילת קוד:** קריאה
-- **למה זה עשוי להמיר:** מבנה משלו לכל אופציה, שקופיות מלאות שהצורות בהן מתחלפות, וכריכה שמבטיחה משהו שאפשר לעשות מחר. הקריאה לפעולה מציע ספר מותאם אישית לבעיה של הנושא בלבד.
-
-- **מבנה:** מכתב · 9 שקופיות
-
-#### שקופית 1 · שער
-
-**אמא,**  
-**רציתי להגיד לך**  
-**משהו על ספרים**  
-מכתב ממני, ומה עוזר לי  
+**אמא, יש לי סוד**  
+**השן שלי זזה שבוע**  
+**ואני מסתיר ממך**  
+מכתב: למה אני מפחד, ומה מרגיע אותי  
 
 #### שקופית 2 · סיפור
 
 **אמא שלי,**  
-את מקריאה לי, ואני קם באמצע.  
-אני יודע שזה נראה כאילו  
-**לא אכפת** לי.  
-אבל זה לא ככה.  
-הנה מה שרציתי להגיד לך על ספרים.  
+השן שלי מלמטה זזה כבר שבוע.  
+אני בודק אותה עם הלשון כל הזמן.  
+ולא סיפרתי לך,  
+כי חשבתי שאולי משהו אצלי **התקלקל**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy gets up from the rug in the middle of a story and walks toward his toy basket while his mother, holding an open picture book, looks after him with a gentle smile. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sits alone on the sofa pushing his lower front tooth with his tongue, looking worried, a book closed on his lap. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 3 · סיפור
 
-כשאני קם ורץ לקוביות,  
-אני עדיין **שומע** אותך.  
-המילים נכנסות, גם כשאני עסוק.  
-אז תמשיכי לקרוא,  
-גם אם אני לא מסתכל.  
+הסוד שלי: אני קצת מפחד.  
+שזה יכאב, ושיהיה דם.  
+אבל כשאת אומרת לי  
+▪ ״זה סימן שאתה גדל״  
+הבטן שלי נרגעת.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy stacks wooden blocks on the rug with his back half turned while his mother keeps reading aloud nearby and he tilts his head listening. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother kneels in front of the boy on the rug and holds both his hands, smiling reassuringly. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 4 · סיפור
 
-תקראי לי רק כמה דקות.  
-אני קטן, ואני לא מחזיק הרבה זמן.  
-וכשאני אגיד ״עוד!״,  
-תקראי עוד **קצת**.  
+תגידי לי את האמת מראש:  
+שאולי ירגיש לי דגדוג קטן,  
+ואולי תהיה טיפה דם,  
+ושזה נגמר **מהר**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother and the boy sit together on the sofa looking at a short picture book, the boy pointing at a page with excitement. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother and the boy sit together on the sofa, the mother talking calmly while the boy listens with big eyes. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 5 · סיפור
 
-תני לי לבחור את הספר.  
-אני יודע איזה: זה עם הכלב.  
-כן, שוב. אני אוהב שאני יודע  
-מה יקרה **בעמוד הבא**.  
+ואל תמשכי לי אותה, טוב?  
+מותר לי לנדנד אותה בעצמי,  
+עם הלשון או עם האצבע.  
+היא תיפול לבד, כשהיא **מוכנה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy pulls one board book out of a low basket with a determined face while his mother watches him with a smile. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy wiggles his tooth with one finger in front of the bathroom mirror, his mother standing behind him with her hands on her hips, smiling. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 6 · סיפור
 
-תני לי להחזיק את הספר,  
-ולהפוך את העמודים בעצמי.  
-זה לא בסדר הנכון, אבל זה **שלי**.  
-ואת, ספרי לי מה רואים בתמונות.  
+ואם היא זזה עוד הרבה זמן,  
+זה בסדר.  
+זה יכול לקחת כמה שבועות,  
+כי מתחת יש שן חדשה שדוחפת אותה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy holds a sturdy board book in both hands and turns a page while his mother leans in and points to a picture beside him. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy sits at the kitchen table eating a banana slowly and carefully, his mother beside him with a cup of tea. The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
 #### שקופית 7 · סיפור
 
-ואם מעניין אותי רק הכלב בתמונה,  
-דברי איתי עליו.  
-ספרי לי איך הוא אומר, ומה הוא עושה.  
-גם **זה** קריאה.  
+וכשהיא נופלת, תהיי לידי.  
+תני לי לשטוף את הפה במים,  
+ותביאי לי מגבת עם מים קרים  
+שאני לוחץ עליה בעדינות.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy and his mother lean together over an open picture book, both looking at one picture, the mother making a playful face as if the picture speaks. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy stands on a step stool at the sink rinsing his mouth from a cup while his mother holds a small folded washcloth ready. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · פנייה להורים
+#### שקופית 8 · סיפור
 
-אני לא בורח מהספר, אמא.  
-אני בורח מלשבת במקום אחד.  
-אם נקרא ככה, בקצב שלי,  
-אולי אחפש אותו **בעצמי**.  
-
-**אוהב, נדב**  
+ואם החניכיים מסביב אדומות ונפוחות,  
+בואי נלך לרופא השיניים.  
+רק בדיקה קצרה,  
+שתגיד אם יש סיבה **לדאוג**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy sits on his mother's lap with a closed board book in his hands and his head resting against her, both looking calm and happy. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother looks closely at the boy's gums with a small flashlight while he opens his mouth wide on the sofa. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 9 · שמירה
+#### שקופית 9 · פנייה להורים
 
-**אפשר גם לעזור להם**  
-**עם הקריאה לפעוט**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "קריאה"  
-ואשלח לך קישור להכנת הספר  
+ואז אני אראה לך את החור,  
+ואת תשמחי איתי,  
+כי השן הראשונה זה רגע של גדולים.  
+**אוהב, הבן שלך**  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The boy and his mother lie side by side on the rug in the soft light with an open picture book between them, relaxed and smiling. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The boy grins proudly showing the gap in his teeth while his mother laughs and hugs him on the sofa. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** אמא, רציתי להגיד לך משהו על ספרים ← אמא שלי, ← אפשר גם לעזור להם עם הקריאה לפעוט בעזרת ספר מותאם אישית.
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לו שן מתנדנדת  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps peacefully in his bed, a tiny box on the nightstand, his mother tucking the blanket. The child's Israeli bedroom at night: a low bed with a striped blanket, a soft warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, יש לי סוד השן שלי זזה שבוע ואני מסתיר ממך ← אמא שלי, ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, רציתי להגיד לך משהו על ספרים.  
-אני קם באמצע, ואני עדיין שומע אותך.  
-תקראי לי כמה דקות, ותני לי לבחור את הספר.  
-ותני לי להפוך את העמודים בעצמי.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבור  
-אפשר גם לעזור להם עם הקריאה לפעוט בעזרת ספר מותאם אישית.  
-תכתבי "קריאה" ואשלח לך קישור להכנת הספר  
+אמא, השן שלי זזה כבר שבוע, ולא סיפרתי לך כי פחדתי.  
+תגידי לי מראש את האמת: אולי טיפה דם, וזה נגמר מהר.  
+אל תמשכי אותה, תני לי לנדנד אותה בעצמי.  
+וכשהיא נופלת, תני לי מים לשטוף ומגבת קרה.  
+תשמרי את הפוסט לפעם הבאה שיש לו שן מתנדנדת  
 
-**CTA:** אפשר גם לעזור להם עם הקריאה לפעוט בעזרת ספר מותאם אישית.
-תכתבי "קריאה" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לו שן מתנדנדת
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Make the most of reading with wrigglers](https://www.slq.qld.gov.au/blog/make-most-reading-wrigglers) · State Library of Queensland, First 5 Forever (4 May 2021): Wriggling and wandering off is natural, the child still takes in the words, choosing the book, skipping pages and talking about the pictures, and reading as a positive experience. An Australian state library page, applied to Israeli families as general early literacy advice.
-- [Supporting Language and Literacy Skills from 12–24 Months](https://www.zerotothree.org/resource/supporting-language-and-literacy-skills-from-12-24-months/) · ZERO TO THREE: A few minutes at a time, the child choosing, holding the book and turning pages, getting up and coming back, and repeating the same story. Read through a text extraction of the page; quotes are the fragments it returned.
-- [How to Share Books with Your 15 to 17 Month Old](https://www.healthychildren.org/English/ages-stages/toddler/Pages/How-to-Share-Books-with-Your-15-to-17-Month-Old.aspx) · HealthyChildren.org (American Academy of Pediatrics): Sharing books for 5 to 10 minutes, and a toddler's attention for a book lasting a few minutes at a time. Read through a text extraction of the page; quotes are the fragments it returned.
+- [Baby Teeth](https://www.mouthhealthy.org/all-topics-a-z/baby-teeth) · MouthHealthy, American Dental Association (ADA): Losing a tooth is an exciting milestone; reassure a worried child that it is a natural part of growing up; brush twice a day for two minutes with a pea sized amount of fluoride toothpaste.
+- [What to do when your child has a loose baby tooth](https://www1.deltadentalins.com/wellness/kids/articles/loose-baby-tooth.html) · Delta Dental of California, Healthy Living Hub (last updated 3 Feb 2022): Front teeth loosen first; the permanent tooth pushes the baby tooth; it can take a few weeks; let it fall out on its own unless the gums are red or swollen; a back tooth first or a very early loose tooth gets a dentist check; wiggling is fine, pulling can lead to infection; tell the child about a little tingling and bleeding that stops quickly; rinse with water and press a cold wet washcloth gently; call the dentist if pain and bleeding last about an hour; a swallowed tooth passes; the new tooth shows within weeks and grows in over months.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together around a new experience helps children name their feelings and start a conversation; the base for suggesting a story at the end. No promise of a result.
 
 **טענות**
 
-- שקופית 1 · מכתב על מה שיעזור לי עם ספרים · sourced_fact · Our grouping of advice from the State Library of Queensland and ZERO TO THREE pages. No promise of a result.
-- שקופית 2 · לקום באמצע לא אומר שלא אכפת לי · sourced_fact · State Library of Queensland: wriggling, or even wandering off does not mean children are not engaged or didn’t get value from sharing stories.
-- שקופית 3 · אני שומע גם כשאני עסוק · sourced_fact · State Library of Queensland: even if your child looks busy doing something else, they are still taking in words, sounds and are aware that you’re sharing the story.
-- שקופית 4 · כמה דקות בלבד · sourced_fact · ZERO TO THREE: toddlers may only be able to stay still for a story for a few minutes; HealthyChildren: 5 to 10 minutes of sharing books.
-- שקופית 5 · לבחור את הספר ולקרוא אותו שוב · sourced_fact · ZERO TO THREE: let her decide which books to read, children learn through repetition; State Library of Queensland: letting children choose the book can boost their interest.
-- שקופית 6 · להחזיק ולהפוך ולדבר על התמונות · sourced_fact · ZERO TO THREE: let your child hold the book and turn the pages; State Library of Queensland: just talking about the pictures still builds early literacy.
-- שקופית 7 · לדבר על הכלב בתמונה · sourced_fact · State Library of Queensland: follow your child's interests; just talking about the pictures still builds early literacy.
-- שקופית 8 · בקצב שלי · sourced_fact · State Library of Queensland: sitting still and reading every word will hopefully all come later.
-- שקופית 9 · חוויה טובה עם ספרים והורים · sourced_fact · State Library of Queensland: reading with young children is about building positive experiences with books, and you.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo and add the name; the name is in the text and the child stars in every illustration; the preview is free; the catalogue has a simple repeating book for one to two year olds.
+- שקופית 3 · ״זה סימן שאתה גדל״ · sourced_fact · ADA: if your child feels worried, reassure them that losing baby teeth is a natural part of growing up.
+- שקופית 4 · להגיד מראש: אולי דגדוג, אולי טיפה דם, ונגמר מהר · sourced_fact · Delta Dental: tell the child there might be a little tingling and some bleeding; any pain or blood should cease quickly.
+- שקופית 5 · לנדנד כן, לא למשוך, היא תיפול לבד · sourced_fact · Delta Dental: it can be wiggled but generally shouldn't be pulled out; let it fall out on its own.
+- שקופית 6 · יכול לקחת כמה שבועות, כי שן חדשה דוחפת · sourced_fact · Delta Dental: the permanent tooth pushes the baby tooth out; after it starts to loosen it can take up to a few weeks.
+- שקופית 7 · לשטוף במים ולהחזיק מגבת קרה בעדינות · sourced_fact · Delta Dental: rinse with water; press a washcloth moistened with cold water gently on the area.
+- שקופית 8 · אדום ונפיחות בחניכיים: בדיקה אצל רופא השיניים · sourced_fact · Delta Dental: let it fall out on its own as long as there is no redness or swelling; a quick exam can determine whether there's any reason to worry.
+- שקופית 9 · השן הראשונה היא רגע של גדולים · sourced_fact · ADA: losing a tooth is an exciting milestone for your child.
+- שקופית 10 · לקרוא יחד ספרים על רגעים חדשים ועל רגשות · sourced_fact · AAP and Reach Out and Read: as children face new experiences, reading books together helps them recognise feelings and start conversations; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
 
 </details>
 
-### kid-6 · ״שבי רגע, נקרא״ ואני יודעת מה את חושבת כשאני בורחת
+### kid-2 · אמא, אני לא מפחדת שהשן תיפול, אני מפחדת מהדם
 
-- **על מי:** אלה (בת), לאמא
-- **זווית:** אלה, בת שנתיים, עונה לחמש מחשבות של אמא כשהיא קמה באמצע ספר: היא לא אוהבת ספרים, היא לא מרוכזת, שוב אותו ספר, היא הופכת מהר מדי, ומתי היא תשב.
-- **למי:** אמהות לפעוטה בת שנה עד שלוש שהספרים נגמרים אצלן בבריחה מהספה.
-- **שלב מודעות:** מכיר את הבעיה
-- **פתיח:** sentence-we-all-say
-- **מילת קוד:** קריאה
-- **למה זה עשוי להמיר:** מבנה משלו לכל אופציה, שקופיות מלאות שהצורות בהן מתחלפות, וכריכה שמבטיחה משהו שאפשר לעשות מחר. הקריאה לפעולה מציע ספר מותאם אישית לבעיה של הנושא בלבד.
+- **על מי:** (בת), לאמא
+- **זווית:** הילדה, בת 6, עונה למחשבות של אמא על השן שמתנדנדת: למה היא לא נותנת למשוך, למה זה לוקח זמן, למה היא נבהלת מטיפת דם, מה עושים כשהיא נופלת, מה אם היא בלעה אותה, וזה רק שן.
+- **למי:** אמהות לבת 5 עד 7 שמפחדת לתת לגעת בשן שזזה.
+- **שלב מודעות:** לא מודע
+- **פתיח:** child-not-because
+- **נושא:** השן הראשונה שמתנדנדת (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה פותחת ב״אמא״ ואומרת בדיוק ממה הילדה מפחדת כשהשן מתנדנדת: לא מהשן, מהדם. אחריה היא עונה לכל מחשבה של אמא, וכל תשובה נגמרת בצעד אחד.
 
-- **מבנה:** אתם חושבים, אני עונה · 9 שקופיות
+- **מבנה:** אתם חושבים, אני עונה · 10 שקופיות
 
 #### שקופית 1 · שער
 
-**״שבי רגע, נקרא״**  
-**אני יודעת מה את**  
-**חושבת כשאני בורחת**  
-ומה כן עוזר לי, לכל מחשבה  
+**אמא, אני לא מפחדת**  
+**שהשן תיפול**  
+**אני מפחדת מהדם**  
+מה כן להגיד לי  
 
 #### שקופית 2 · סיפור
 
-**אני יודעת מה את חושבת**  
-את מחזיקה ספר, ואני כבר במטבח.  
-את מנסה עוד פעם, ועוד פעם.  
-ובראש שלך רצות מחשבות.  
-אני לא יודעת לקרוא מחשבות,  
-אבל אני **מרגישה** אותן.  
-הנה מה שאני רוצה לענות.  
+**השן שלי מתנדנדת**  
+**כבר שבועיים**  
+ואני לא נותנת לאף אחד לגעת בה.  
+אני רואה איך את מסתכלת עליי,  
+ואני יודעת שאת חושבת כל מיני דברים.  
+אז הנה מה שאני **עונה**.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother sits on the sofa holding an open picture book with a thoughtful look while the girl toddles away toward the kitchen doorway. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl covers her mouth with her hand on the sofa while her mother looks at her with gentle curiosity. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 3 · סיפור · את חושבת:
+#### שקופית 3 · סיפור
 
-**״היא לא אוהבת ספרים״**  
-*אני עונה:*  
-אני אוהבת, אבל לא בישיבה.  
-אני שומעת גם כשאני רצה.  
-*מה יעזור לי לשמוע:*  
-▪ ״אלה, אני ממשיכה, ואת שומעת.״  
-
-<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
-
-*Picture:* The girl plays with blocks on the rug while her mother keeps reading aloud from the sofa, and the girl glances back at her with a smile. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
-
-</div>
-
-#### שקופית 4 · סיפור · את חושבת:
-
-**״היא קמה, היא לא מרוכזת״**  
-*אני עונה:*  
-אני בת שנתיים, ואני מחזיקה  
-כמה דקות בלבד, ואז אני **קמה**.  
+**״למה היא לא נותנת למשוך?״**  
+כי אני מפחדת שיכאב.  
 *מה יעזור לי:*  
-ספר קצר, ולסיים לפני שאני בורחת.  
+לא למשוך אותה בכלל,  
+ולתת לה ליפול לבד, בקצב שלה.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The mother closes a short picture book smiling while the girl is still sitting next to her, the girl looking up expectantly. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl shakes her head with her lips pressed together while her mother raises her empty hands in a calm 'okay' gesture. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 5 · סיפור · את חושבת:
+#### שקופית 4 · סיפור
 
-**״שוב את אותו ספר?״**  
-*אני עונה:*  
-כשאני שומעת שוב, אני **מבינה** יותר.  
-אני יודעת מה בא, וזה כיף.  
+**״זה לוקח לה יותר מדי זמן״**  
+מתחת יש שן חדשה שדוחפת אותה.  
 *מה יעזור לי:*  
-לקרוא שוב, בלי לנסות להחליף.  
+לדעת שזה יכול לקחת כמה שבועות,  
+וזה בסדר גמור.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl points happily at a picture in the same well-worn board book while her mother, a little amused, reads it again. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl looks at her teeth in the bathroom mirror, standing on a step stool, her mother leaning beside her. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 6 · סיפור · את חושבת:
+#### שקופית 5 · סיפור
 
-**״היא הופכת דפים מהר מדי״**  
-*אני עונה:*  
-אני רוצה להיות **חלק** מהספר.  
-כשאני מפעילה, זה הספר שלי.  
+**״היא נבהלת מטיפת דם״**  
+כי אף אחד לא סיפר לי שיכול להיות דם.  
 *מה יעזור לי:*  
-לתת לי להחזיק ולהפוך, ואת רק מקריאה.  
+שתגידי לי מראש שאולי תהיה טיפה,  
+ושזה נגמר מהר.  
+▪ ״זה ייגמר עוד רגע״  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl holds a sturdy board book in both hands and turns a page quickly while her mother laughs softly next to her. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The mother sits with the girl on the edge of the bed, explaining calmly while the girl listens and hugs a pillow. The child's Israeli bedroom at night: a low bed with a striped blanket, a soft warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 7 · סיפור · ואחרונה:
+#### שקופית 6 · סיפור
 
-**״מתי היא כבר תשב?״**  
-אני לא יודעת בדיוק מתי.  
-אני כן יודעת שאני **גדלה**.  
+**״מה עושים כשהיא נופלת?״**  
+אני רוצה שתהיי לידי.  
 *מה יעזור לי:*  
-קצת סבלנות, ושנהנה ביחד,  
-גם אם אני עומדת.  
+לשטוף את הפה במים,  
+ולהחזיק מגבת קרה על המקום, בעדינות.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl stands next to her seated mother, leaning on her knee while looking at the open picture book, calm and curious. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl rinses her mouth at the sink while her mother holds a small folded washcloth and a cup. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 8 · פנייה להורים
+#### שקופית 7 · סיפור
 
-**אני לא בורחת ממך**  
-אני בורחת מלהישאר במקום אחד.  
-אבל את הקול שלך אני אוהבת,  
-ואת **החיבוק** גם.  
-אז בואי נקרא בדרך שלי, עוד קצת.  
+**״אוי, היא בלעה אותה״**  
+ואני נבהלת שעכשיו אני אהיה חולה.  
+*מה יעזור לי:*  
+שתגידי לי שזה בסדר,  
+כי השן פשוט עוברת בגוף.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl climbs onto her mother's lap holding a closed board book, and the mother wraps her arms around her with a warm smile. The family's Israeli living room in the late afternoon: a beige sofa, a soft rug, a plain cream wall, warm daylight. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* At the dinner table the girl holds her open mouth in surprise while her mother laughs gently and reassures her. The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-#### שקופית 9 · שמירה
+#### שקופית 8 · סיפור
 
-**אפשר גם לעזור להם**  
-**עם הקריאה לפעוט**  
-**בעזרת ספר מותאם אישית.**  
-תכתבי "קריאה"  
-ואשלח לך קישור להכנת הספר  
+**״זה רק שן״**  
+בשבילי זה רגע ענק של גדולים.  
+*מה יעזור לי:*  
+שתשמחי איתי, ונסתכל ביחד על החור.  
+ושתגידי לי שזה קורה כשגדלים.  
 
 <div dir="ltr" lang="en" style="direction:ltr;text-align:left">
 
-*Picture:* The girl sleeps peacefully on her mother's shoulder in the soft evening light with a small board book resting beside them. A cosy Israeli toddler bedroom in the evening: a low wooden bed, a plain warm cream wall, a small lamp glowing softly far to the side. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+*Picture:* The girl grins showing the gap in her teeth while her mother cheers and gives her a high five. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
 
 </div>
 
-**הכותרות בלבד:** ״שבי רגע, נקרא״ אני יודעת מה את חושבת כשאני בורחת ← אני יודעת מה את חושבת ← ״היא לא אוהבת ספרים״ ← ״היא קמה, היא לא מרוכזת״ ← ״שוב את אותו ספר?״ ← ״היא הופכת דפים מהר מדי״ ← ״מתי היא כבר תשב?״ ← אני לא בורחת ממך ← אפשר גם לעזור להם עם הקריאה לפעוט בעזרת ספר מותאם אישית.
+#### שקופית 9 · פנייה להורים
+
+**אני אהיה אמיצה,**  
+**בקצב שלי**  
+גם אם אני בוכה קצת כשהיא נופלת.  
+רק תחזיקי לי את היד,  
+ותגידי לי שעוד רגע זה **נגמר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl holds her mother's hand on the sofa, smiling bravely. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לה שן מתנדנדת  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl falls asleep in her bed with a little box on the nightstand, her mother at the doorway smiling. The child's Israeli bedroom at night: a low bed with a striped blanket, a soft warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, אני לא מפחדת שהשן תיפול אני מפחדת מהדם ← השן שלי מתנדנדת כבר שבועיים ← ״למה היא לא נותנת למשוך?״ ← ״זה לוקח לה יותר מדי זמן״ ← ״היא נבהלת מטיפת דם״ ← ״מה עושים כשהיא נופלת?״ ← ״אוי, היא בלעה אותה״ ← ״זה רק שן״ ← אני אהיה אמיצה, בקצב שלי ← תשמרי את הפוסט
 
 **כיתוב לפוסט**
 
-אמא, ״שבי רגע, נקרא״ ואני יודעת מה את חושבת כשאני בורחת.  
-תמשיכי לקרוא, גם כשאני קמה, כי אני שומעת.  
-תני לי להחזיק ולהפוך, ותקראי לי שוב את אותו ספר.  
-ותקראי רק כמה דקות, ואני אחזור.  
-ובערב אפשר להמשיך עם סיפור שבו אני הגיבורה  
-אפשר גם לעזור להם עם הקריאה לפעוט בעזרת ספר מותאם אישית.  
-תכתבי "קריאה" ואשלח לך קישור להכנת הספר  
+אמא, השן לא מפחידה אותי, אבל טיפת דם בפה מבהילה אותי.  
+תגידי לי מראש שאולי תהיה טיפה דם, ושזה נגמר מהר.  
+אל תמשכי את השן, תני לה ליפול לבד.  
+וכשהיא נופלת, תני לי מים לשטוף ומגבת קרה.  
+תשמרי את הפוסט לפעם הבאה שיש לה שן מתנדנדת  
 
-**CTA:** אפשר גם לעזור להם עם הקריאה לפעוט בעזרת ספר מותאם אישית.
-תכתבי "קריאה" ואשלח לך קישור להכנת הספר
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לה שן מתנדנדת
 
 <details><summary>טענות ומקורות</summary>
 
 **מקורות**
 
-- [Make the most of reading with wrigglers](https://www.slq.qld.gov.au/blog/make-most-reading-wrigglers) · State Library of Queensland, First 5 Forever (4 May 2021): Wriggling and wandering off is natural, the child still takes in the words, choosing the book, skipping pages and talking about the pictures, and reading as a positive experience. An Australian state library page, applied to Israeli families as general early literacy advice.
-- [Supporting Language and Literacy Skills from 12–24 Months](https://www.zerotothree.org/resource/supporting-language-and-literacy-skills-from-12-24-months/) · ZERO TO THREE: A few minutes at a time, the child choosing, holding the book and turning pages, getting up and coming back, and repeating the same story. Read through a text extraction of the page; quotes are the fragments it returned.
-- [How to Share Books with Your 15 to 17 Month Old](https://www.healthychildren.org/English/ages-stages/toddler/Pages/How-to-Share-Books-with-Your-15-to-17-Month-Old.aspx) · HealthyChildren.org (American Academy of Pediatrics): Sharing books for 5 to 10 minutes, and a toddler's attention for a book lasting a few minutes at a time. Read through a text extraction of the page; quotes are the fragments it returned.
+- [Baby Teeth](https://www.mouthhealthy.org/all-topics-a-z/baby-teeth) · MouthHealthy, American Dental Association (ADA): Losing a tooth is an exciting milestone; reassure a worried child that it is a natural part of growing up; brush twice a day for two minutes with a pea sized amount of fluoride toothpaste.
+- [What to do when your child has a loose baby tooth](https://www1.deltadentalins.com/wellness/kids/articles/loose-baby-tooth.html) · Delta Dental of California, Healthy Living Hub (last updated 3 Feb 2022): Front teeth loosen first; the permanent tooth pushes the baby tooth; it can take a few weeks; let it fall out on its own unless the gums are red or swollen; a back tooth first or a very early loose tooth gets a dentist check; wiggling is fine, pulling can lead to infection; tell the child about a little tingling and bleeding that stops quickly; rinse with water and press a cold wet washcloth gently; call the dentist if pain and bleeding last about an hour; a swallowed tooth passes; the new tooth shows within weeks and grows in over months.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together around a new experience helps children name their feelings and start a conversation; the base for suggesting a story at the end. No promise of a result.
 
 **טענות**
 
-- שקופית 1 · מה שיעזור לי כשאני בורחת מספר · sourced_fact · Our grouping of advice from the State Library of Queensland and ZERO TO THREE pages. No promise of a result.
-- שקופית 3 · אני שומעת גם כשאני רצה · sourced_fact · State Library of Queensland: even if your child looks busy doing something else, they are still taking in words and sounds.
-- שקופית 4 · כמה דקות, ספר קצר, ולחזור · sourced_fact · ZERO TO THREE: toddlers may only be able to stay still for a story for a few minutes, and often return to the story; HealthyChildren: pay attention to a book for a few minutes at a time.
-- שקופית 5 · לקרוא שוב את אותו ספר · sourced_fact · ZERO TO THREE: children learn through repetition; young children need to hear the same story many times to fully understand it.
-- שקופית 6 · לתת לי להחזיק ולהפוך · sourced_fact · ZERO TO THREE: let your child hold the book and turn the pages.
-- שקופית 7 · קצת סבלנות, זה יבוא אחר כך · sourced_fact · State Library of Queensland: sitting still and reading every word will hopefully all come later.
-- שקופית 8 · חוויה טובה עם ספרים ועם אמא · sourced_fact · State Library of Queensland: reading with young children is about building positive experiences with books, and you.
-- שקופית 9 · חוויה טובה עם ספרים והורים · sourced_fact · State Library of Queensland: reading with young children is about building positive experiences with books, and you.
-- שקופית 9 · ספר מותאם אישית שבו הילד הוא הגיבור · product_fact · Live site, 2026-10-31: upload a photo and add the name; the name is in the text and the child stars in every illustration; the preview is free; the catalogue has a simple repeating book for one to two year olds.
+- שקופית 3 · לא למשוך, לתת לה ליפול לבד · sourced_fact · Delta Dental: generally it shouldn't be pulled out; wait for it to fall out on its own.
+- שקופית 4 · שן חדשה דוחפת, כמה שבועות · sourced_fact · Delta Dental: the permanent tooth pushes the baby tooth; it can take up to a few weeks.
+- שקופית 5 · להגיד מראש: אולי טיפה דם, ונגמר מהר · sourced_fact · Delta Dental: let your child know there might be some bleeding; reassure that pain or blood should cease quickly.
+- שקופית 6 · לשטוף במים ומגבת קרה בעדינות · sourced_fact · Delta Dental: rinse with water; gently press a washcloth moistened with cold water.
+- שקופית 7 · שן שנבלעה עוברת בגוף · sourced_fact · Delta Dental: a swallowed loose tooth will pass through the body.
+- שקופית 8 · לשמוח איתי, להסתכל ביחד על החור, זה קורה כשגדלים · sourced_fact · ADA: an exciting milestone; reassure that losing baby teeth is a natural part of growing up.
+- שקופית 10 · לקרוא יחד ספרים על רגעים חדשים ועל רגשות · sourced_fact · AAP and Reach Out and Read: as children face new experiences, reading books together helps them recognise feelings and start conversations; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
+
+</details>
+
+### kid-3 · אמא, השן שלי נפלה בביס של תפוח ואני מתחיל לבכות: מה עושים בדקה הראשונה
+
+- **על מי:** (בן), לאמא
+- **זווית:** הילד, בן 6, מספר לאמא את הדקה שבה השן הראשונה נפלה לו בארוחת ערב: טיפת דם, מים, מגבת קרה, החור במראה, ומה עוזר בערב ומתי הולכים לרופא השיניים.
+- **למי:** אמא לבן 5 עד 7 עם שן ראשונה שעומדת ליפול.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** moment-time
+- **נושא:** השן הראשונה שמתנדנדת (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת בשורה הראשונה מי מדבר ומה קרה: הילד לאמא, השן נפלה בביס של תפוח והוא בוכה. אחריה הדקה הראשונה שלב אחרי שלב, ובכל שלב דבר אחד לעשות.
+
+- **מבנה:** דקה אחת · 10 שקופיות
+
+#### שקופית 1 · שער
+
+**אמא, השן שלי נפלה**  
+**בביס של תפוח**  
+**ואני מתחיל לבכות**  
+מה עושים איתי בדקה הראשונה  
+
+#### שקופית 2 · סיפור · הדקה מתחילה
+
+**אני נוגס בתפוח,**  
+**והשן נופלת**  
+השן שהתנדנדה שבועיים  
+נשארה תקועה בתוך התפוח.  
+אני מרגיש עם הלשון חור בפה,  
+ועוד לא מבין מה **קרה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy stares at a bitten apple in his hand at the dinner table, his tongue poking at the new gap, eyes wide. The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · עשר שניות
+
+**יש טיפה אדומה על התפוח**  
+ואני מתחיל לבכות.  
+*מה יעזור לי:*  
+שתגידי לי בשקט שזה קורה כשהשן נופלת,  
+ושזה ייגמר **מהר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother kneels beside the boy's chair and puts a calm hand on his back while he looks at her with teary eyes. The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · עשרים שניות
+
+**לשטוף את הפה במים**  
+*מה יעזור לי:*  
+לשטוף את הפה במים.  
+את מחזיקה לי את הכוס,  
+ואני יורק בכיור פעם, ועוד פעם.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy stands on a step stool at the sink spitting water while his mother holds a cup for him. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · ארבעים שניות
+
+**מגבת קרה על המקום**  
+את מרטיבה מגבת במים קרים.  
+*מה יעזור לי:*  
+להחזיק אותה על המקום, בעדינות.  
+זה עוזר גם לדם להיפסק.  
+▪ ״תלחץ ככה, אני פה״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy holds a small folded washcloth against his mouth while his mother crouches in front of him, guiding his hand. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · דקה
+
+**הדם נעצר, ואני מחייך**  
+אני מסתכל במראה על החור,  
+ואת אומרת לי שזה רגע של גדולים.  
+ופתאום אני **גאה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy grins at his reflection in the bathroom mirror showing the gap in his teeth, his mother smiling behind him. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · בערב
+
+**השן הראשונה שלי בקופסה**  
+*מה יעזור לי:*  
+לצחצח כרגיל, פעמיים ביום.  
+ולשמוע שהשן החדשה כבר בדרך,  
+ותתחיל להופיע תוך כמה שבועות.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy puts his tiny tooth into a little wooden box on his nightstand, his mother sitting on the bed beside him. The child's Israeli bedroom at night: a low bed with a striped blanket, a soft warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · אם משהו לא בסדר
+
+**מתי הולכים לרופא שיניים**  
+אם הדם לא נעצר אחרי בערך שעה,  
+או שהחניכיים אדומות ונפוחות,  
+או שהשן נפלה אחרי מכה.  
+*מה יעזור לי:*  
+שתיקחי אותי לבדיקה קצרה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother and the boy sit calmly in a bright dental clinic waiting area, the boy swinging his legs and holding her hand. A bright Israeli dental clinic waiting area: a few chairs, a plant, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · פנייה להורים
+
+**בפעם הבאה**  
+**אני כבר יודע**  
+שקצת דם זה חלק מזה,  
+ושזה נגמר מהר.  
+וכשאת לידי ורגועה,  
+גם אני **נרגע**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother laugh together at the dinner table, the boy proudly pointing at the gap in his smile. The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לו שן מתנדנדת  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps in his bed with the little wooden box on the nightstand, his mother switching off the lamp. The child's Israeli bedroom at night: a low bed with a striped blanket, a soft warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** אמא, השן שלי נפלה בביס של תפוח ואני מתחיל לבכות ← אני נוגס בתפוח, והשן נופלת ← יש טיפה אדומה על התפוח ← לשטוף את הפה במים ← מגבת קרה על המקום ← הדם נעצר, ואני מחייך ← השן הראשונה שלי בקופסה ← מתי הולכים לרופא שיניים ← בפעם הבאה אני כבר יודע ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+אמא, נגסתי בתפוח, השן נפלה, ראיתי טיפת דם והתחלתי לבכות.  
+תגידי לי בשקט שזה ייגמר מהר.  
+תני לי לשטוף את הפה במים, ומגבת קרה על המקום.  
+ואם הדם לא נעצר אחרי שעה, תיקחי אותי לבדיקה.  
+תשמרי את הפוסט לפעם הבאה שיש לו שן מתנדנדת  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לו שן מתנדנדת
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Baby Teeth](https://www.mouthhealthy.org/all-topics-a-z/baby-teeth) · MouthHealthy, American Dental Association (ADA): Losing a tooth is an exciting milestone; reassure a worried child that it is a natural part of growing up; brush twice a day for two minutes with a pea sized amount of fluoride toothpaste.
+- [What to do when your child has a loose baby tooth](https://www1.deltadentalins.com/wellness/kids/articles/loose-baby-tooth.html) · Delta Dental of California, Healthy Living Hub (last updated 3 Feb 2022): Front teeth loosen first; the permanent tooth pushes the baby tooth; it can take a few weeks; let it fall out on its own unless the gums are red or swollen; a back tooth first or a very early loose tooth gets a dentist check; wiggling is fine, pulling can lead to infection; tell the child about a little tingling and bleeding that stops quickly; rinse with water and press a cold wet washcloth gently; call the dentist if pain and bleeding last about an hour; a swallowed tooth passes; the new tooth shows within weeks and grows in over months.
+- [Keeping Your Child's Teeth Healthy](https://kidshealth.org/en/parents/healthy.html) · Nemours KidsHealth (medically reviewed by Amy W. Anzilotti, MD): Call the dentist for tooth or gum pain or a tooth that comes out after a fall or injury.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together around a new experience helps children name their feelings and start a conversation; the base for suggesting a story at the end. No promise of a result.
+
+**טענות**
+
+- שקופית 3 · להגיד בשקט שזה קורה כשהשן נופלת ושזה נגמר מהר · sourced_fact · Delta Dental: some bleeding when the tooth comes out; reassure that pain or blood should cease quickly.
+- שקופית 4 · לשטוף את הפה במים · sourced_fact · Delta Dental: make sure your child rinses with water.
+- שקופית 5 · מגבת עם מים קרים על המקום בעדינות, עוזר לדם להיפסק · sourced_fact · Delta Dental: moisten a washcloth with cold water and gently apply pressure; this will also help stop the bleeding.
+- שקופית 6 · רגע של גדולים · sourced_fact · ADA: losing a tooth is an exciting milestone for your child.
+- שקופית 7 · לצחצח פעמיים ביום, השן החדשה מופיעה תוך כמה שבועות · sourced_fact · ADA: brush twice daily; Delta Dental: permanent teeth should start showing within a few weeks.
+- שקופית 8 · דם אחרי שעה, אדום ונפיחות, או שן שנפלה אחרי מכה: לרופא השיניים · sourced_fact · Delta Dental: if the pain and bleeding don't stop after about an hour, talk to your child's dentist; let it fall out on its own as long as there is no redness or swelling around the gums. KidsHealth: call your doctor or dentist if a tooth falls out from a fall or injury.
+- שקופית 10 · לקרוא יחד ספרים על רגעים חדשים ועל רגשות · sourced_fact · AAP and Reach Out and Read: as children face new experiences, reading books together helps them recognise feelings and start conversations; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
+
+</details>
+
+## גישה מקצועית מבוססת מקורות
+
+### expert-1 · מה שלא מספרים לך על שן שמתנדנדת: מתי כן לדאוג
+
+- **על מי:** (בת), לאמא
+- **זווית:** יום של ילדה בת 6 עם השן הראשונה שזזה, מהבוקר עד הצחצוח: זה יכול לקחת שבועות, לנדנד ולא למשוך, לבדוק חניכיים, מה עם שן מאחור, מה עושים כשהיא נופלת, ואם היא נבלעה.
+- **למי:** אמא לבת 5 עד 7 שרוצה לדעת מה נורמלי ומתי לבדוק.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** nobody-tells
+- **נושא:** השן הראשונה שמתנדנדת (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת על מה מדובר (שן שמתנדנדת) ואת החשש של אמא במילים פשוטות (מתי כן לדאוג). אחריה יום אחד לפי השעון, ובכל שעה תשובה אחת עם מקור.
+
+- **מבנה:** יום אחד · 10 שקופיות
+
+#### שקופית 1 · שער
+
+**מה שלא מספרים לך**  
+**על שן שמתנדנדת:**  
+**מתי כן לדאוג**  
+יום אחד בגיל 6, ומה עושים בכל שעה  
+
+#### שקופית 2 · סיפור · 07:30, בבוקר
+
+**היא בת 6,**  
+**ומגלה שן שזזה**  
+שן יכולה להתנדנד עד כמה שבועות  
+לפני שהיא נופלת,  
+כי מתחת יש שן קבועה שדוחפת אותה.  
+*מה יעזור לה:*  
+▪ ״זה סימן שאת גדלה״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl stands on a step stool at the mirror touching her lower tooth while her mother leans in and smiles. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 10:00, בהפסקה
+
+**היא מנדנדת אותה**  
+**עם הלשון כל הזמן**  
+מותר לה לנדנד, עם הלשון או האצבע.  
+*מה יעזור לה:*  
+לנדנד כן, למשוך לא.  
+משיכה יכולה לגרום לזיהום,  
+אז נותנים לה ליפול **לבד**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sits on a bench in the kindergarten yard wiggling her tooth with her tongue, a friend beside her laughing. An Israeli kindergarten yard: a sandbox, a low wooden bench, a plain pale wall behind. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 13:30, בצהריים
+
+**מציצים רגע על החניכיים**  
+מסתכלים רגע מסביב לשן.  
+ורוד ורגיל? ממשיכים לחכות.  
+אדום או נפוח מסביב?  
+בודקים אצל רופא השיניים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother gently lifts the girl's lip with a clean finger to look at her gums in bright window light. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 17:00, בבית
+
+**ומה אם זזה דווקא**  
+**שן מאחור?**  
+בדרך כלל הקדמיות למטה זזות ראשונות.  
+שן מאחור שזזה לפניהן,  
+או שן שזזה מוקדם מדי,  
+שווה בדיקה קצרה אצל רופא השיניים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl opens her mouth wide while sitting on the sofa and her mother looks inside with a small flashlight. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · 18:30, ארוחת ערב
+
+**השן נופלת לתוך הפסטה**  
+אולי דגדוג קטן, אולי טיפה דם.  
+*מה יעזור לה:*  
+לשטוף את הפה במים,  
+ולשים מגבת עם מים קרים על המקום.  
+בדרך כלל הדם נעצר **מהר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl holds up her tiny tooth at the dinner table with a stunned smile, her mother handing her a cup of water. The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · 19:15, אחרי האוכל
+
+**״אמא, בלעתי אותה?״**  
+גם זה קורה,  
+ושן שנבלעה פשוט עוברת בגוף.  
+אבל אם הדם או הכאב  
+לא נעצרים אחרי בערך שעה,  
+מתקשרים לרופא השיניים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl looks worried at the table with her hand on her tummy while her mother laughs softly and hugs her. The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · 20:00, בצחצוח
+
+**צחצוח כרגיל, שתי דקות**  
+*מה יעזור לה:*  
+לצחצח פעמיים ביום, שתי דקות,  
+עם משחה בגודל של אפונה.  
+והשן הקבועה תתחיל להופיע  
+תוך כמה שבועות.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl brushes her teeth at the sink with a small toothbrush while her mother watches beside her. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · פנייה להורים
+
+**השן הראשונה**  
+**היא רגע גדול**  
+בשבילה זה רגע של גדולים.  
+אפשר לשמוח איתה, להסתכל ביחד על החור,  
+ולהגיד לה שזה חלק מלגדול.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl shows the gap in her teeth with a proud grin while her mother claps on the edge of her bed. The child's Israeli bedroom at night: a low bed with a striped blanket, a soft warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לה שן מתנדנדת  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sleeps under her blanket with a small box on the nightstand, warm lamp light. The child's Israeli bedroom at night: a low bed with a striped blanket, a soft warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** מה שלא מספרים לך על שן שמתנדנדת: מתי כן לדאוג ← היא בת 6, ומגלה שן שזזה ← היא מנדנדת אותה עם הלשון כל הזמן ← מציצים רגע על החניכיים ← ומה אם זזה דווקא שן מאחור? ← השן נופלת לתוך הפסטה ← ״אמא, בלעתי אותה?״ ← צחצוח כרגיל, שתי דקות ← השן הראשונה היא רגע גדול ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+השן הראשונה שלה מתנדנדת, ואת לא בטוחה מתי זה רגיל ומתי לבדוק?  
+הנה יום אחד, שעה אחרי שעה.  
+לנדנד כן, למשוך לא.  
+כשהיא נופלת, מים לשטוף ומגבת קרה על המקום.  
+חניכיים אדומות ונפוחות, או דם שלא נעצר אחרי שעה? לרופא השיניים.  
+תשמרי את הפוסט לפעם הבאה שיש לה שן מתנדנדת  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לה שן מתנדנדת
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Baby Teeth](https://www.mouthhealthy.org/all-topics-a-z/baby-teeth) · MouthHealthy, American Dental Association (ADA): Losing a tooth is an exciting milestone; reassure a worried child that it is a natural part of growing up; brush twice a day for two minutes with a pea sized amount of fluoride toothpaste.
+- [What to do when your child has a loose baby tooth](https://www1.deltadentalins.com/wellness/kids/articles/loose-baby-tooth.html) · Delta Dental of California, Healthy Living Hub (last updated 3 Feb 2022): Front teeth loosen first; the permanent tooth pushes the baby tooth; it can take a few weeks; let it fall out on its own unless the gums are red or swollen; a back tooth first or a very early loose tooth gets a dentist check; wiggling is fine, pulling can lead to infection; tell the child about a little tingling and bleeding that stops quickly; rinse with water and press a cold wet washcloth gently; call the dentist if pain and bleeding last about an hour; a swallowed tooth passes; the new tooth shows within weeks and grows in over months.
+- [Looking after your teeth](https://www.sheffieldchildrens.nhs.uk/patients-and-parents/looking-after-your-teeth/) · Sheffield Children's NHS Foundation Trust: The first baby teeth usually go around age six, the lower and upper front teeth first.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together around a new experience helps children name their feelings and start a conversation; the base for suggesting a story at the end. No promise of a result.
+
+**טענות**
+
+- שקופית 2 · שן יכולה להתנדנד עד כמה שבועות, שן קבועה דוחפת, וזה סימן שגדלים · sourced_fact · Delta Dental: the permanent tooth pushes the baby tooth; it can take up to a few weeks to fall out. ADA: losing baby teeth is a natural part of growing up.
+- שקופית 3 · לנדנד כן, למשוך לא, משיכה יכולה לגרום לזיהום · sourced_fact · Delta Dental: it can be wiggled but generally shouldn't be pulled out because this can lead to infection.
+- שקופית 4 · אדום או נפיחות בחניכיים: לבדוק · sourced_fact · Delta Dental: as long as there is no redness or swelling around the gums, let it fall out on its own.
+- שקופית 5 · הקדמיות למטה ראשונות, שן מאחור או מוקדם מדי: בדיקה · sourced_fact · Sheffield Children's NHS and Delta Dental: the lower and upper front teeth go first; a back tooth first or a tooth that seems too early gets a dentist check.
+- שקופית 6 · דגדוג וטיפה דם, לשטוף במים ומגבת קרה, בדרך כלל נעצר מהר · sourced_fact · Delta Dental: a little tingling and some bleeding; rinse with water; a cold wet washcloth with gentle pressure; blood should cease quickly.
+- שקופית 7 · שן שנבלעה עוברת, דם או כאב אחרי שעה: לרופא · sourced_fact · Delta Dental: a swallowed tooth passes through the body; if pain and bleeding don't stop after about an hour, talk to the dentist.
+- שקופית 8 · פעמיים ביום שתי דקות, משחה בגודל אפונה, שן קבועה תוך שבועות · sourced_fact · ADA: brush twice daily for at least two minutes with a pea sized amount of fluoride toothpaste. Delta Dental: permanent teeth start showing within a few weeks.
+- שקופית 9 · רגע של גדולים, חלק מלגדול · sourced_fact · ADA: an exciting milestone and a natural part of growing up.
+- שקופית 10 · לקרוא יחד ספרים על רגעים חדשים ועל רגשות · sourced_fact · AAP and Reach Out and Read: as children face new experiences, reading books together helps them recognise feelings and start conversations; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
+
+</details>
+
+### expert-2 · תפסיקי למשוך לו את השן שמתנדנדת: 3 דברים שעובדים יותר טוב
+
+- **על מי:** (בן), לאמא
+- **זווית:** במקום למשוך את השן של ילד בן 6: שלושה דברים שעובדים יותר טוב: לנדנד ולתת לה ליפול לבד, להכין אותו לטיפת דם עם מים ומגבת קרה, ולדעת מתי לבדוק אצל רופא השיניים. ואחרי: לשמוח, לצחצח, ולא לדאוג אם נבלעה.
+- **למי:** אמהות לבן 5 עד 7 שחושבות לעזור לשן לצאת.
+- **שלב מודעות:** מחפש פתרון
+- **פתיח:** stop-one-thing
+- **נושא:** השן הראשונה שמתנדנדת (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה אומרת בפשטות על איזו שן מדובר, מה לא לעשות ולמה (זיהום), ומה מקבלים: שלושה דברים, כל אחד בשקופית משלו.
+
+- **מבנה:** רשימה קצרה · 9 שקופיות
+
+#### שקופית 1 · שער
+
+**תפסיקי למשוך לו**  
+**את השן שמתנדנדת**  
+**יש סיכון לזיהום**  
+3 דברים שעובדים יותר טוב  
+
+#### שקופית 2 · סיפור
+
+**בן 6, והשן הראשונה שלו**  
+**מתחילה לזוז**  
+בא לך לגמור עם זה מהר, נכון?  
+חוט, משיכה קטנה, וזהו.  
+אבל הכי טוב שהשן תיפול לבד,  
+כשהשן הקבועה מתחת דוחפת אותה.  
+הנה מה שכן **עוזר**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother holds a piece of dental floss with a hopeful grin while the boy leans away on the sofa. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · 1: לנדנד, לא למשוך
+
+**לתת לשן ליפול לבד**  
+מותר לו לנדנד אותה עם הלשון.  
+משיכה יכולה לגרום לזיהום.  
+זה יכול לקחת עד כמה שבועות,  
+וזה בסדר גמור.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy wiggles his tooth with his tongue while drawing at the kitchen table, his mother beside him. The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · 2: להכין אותו לטיפת דם
+
+**להגיד לו את האמת מראש**  
+אולי דגדוג, אולי טיפה דם,  
+וזה נגמר מהר.  
+וכשהיא נופלת: מים לשטוף את הפה,  
+ומגבת קרה על המקום, בעדינות.  
+▪ ״זה נגמר עוד רגע, אני פה״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy rinses at the sink while his mother holds a small folded washcloth ready beside him. The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · 3: לדעת מתי לבדוק
+
+**מתי הולכים לרופא השיניים?**  
+חניכיים אדומות או נפוחות מסביב.  
+שן שנפלה אחרי מכה או נפילה.  
+שן מאחור שזזה לפני הקדמיות.  
+דם או כאב שלא נעצרים אחרי בערך שעה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy and his mother sit calmly in a bright dental clinic waiting area, the boy holding a toy car. A bright Israeli dental clinic waiting area: a few chairs, a plant, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ואחרי שהיא נופלת
+
+**לשמוח איתו בגדול**  
+השן הראשונה היא רגע מרגש,  
+גם לו וגם לך.  
+תגידי לו שזה חלק מלגדול.  
+והוא ממשיך לצחצח כרגיל,  
+פעמיים ביום, שתי דקות.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy grins with a gap in his smile while his mother cheers and hugs him on the sofa. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · ואם הוא בלע אותה
+
+**שן שנבלעה זה לא נורא**  
+השן פשוט עוברת בגוף.  
+והשן הקבועה תתחיל להופיע  
+תוך כמה שבועות,  
+ותגדל עד הסוף רק בעוד כמה חודשים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the dinner table the boy looks surprised with his hand on his tummy while his mother smiles and pats his shoulder. The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · פנייה להורים
+
+**פחות למשוך, יותר להכין**  
+הוא לא צריך שמישהו יוציא לו את השן.  
+הוא צריך לדעת מה הולך לקרות,  
+ושאת **לידו** כשזה קורה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sits next to his mother on the sofa, both smiling, the boy touching his wobbly tooth calmly. The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לו שן מתנדנדת  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The boy sleeps in his bed with a little box on the nightstand, his mother at the door in warm lamp light. The child's Israeli bedroom at night: a low bed with a striped blanket, a soft warm lamp, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** תפסיקי למשוך לו את השן שמתנדנדת יש סיכון לזיהום ← בן 6, והשן הראשונה שלו מתחילה לזוז ← לתת לשן ליפול לבד ← להגיד לו את האמת מראש ← מתי הולכים לרופא השיניים? ← לשמוח איתו בגדול ← שן שנבלעה זה לא נורא ← פחות למשוך, יותר להכין ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+משיכה של שן שמתנדנדת יכולה לגרום לזיהום.  
+יש 3 דברים שעובדים יותר טוב.  
+לנדנד כן, למשוך לא, ולתת לה ליפול לבד.  
+להגיד לו מראש שאולי תהיה טיפה דם, ושזה נגמר מהר.  
+ולדעת מתי הולכים לרופא השיניים.  
+תשמרי את הפוסט לפעם הבאה שיש לו שן מתנדנדת  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לו שן מתנדנדת
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Baby Teeth](https://www.mouthhealthy.org/all-topics-a-z/baby-teeth) · MouthHealthy, American Dental Association (ADA): Losing a tooth is an exciting milestone; reassure a worried child that it is a natural part of growing up; brush twice a day for two minutes with a pea sized amount of fluoride toothpaste.
+- [What to do when your child has a loose baby tooth](https://www1.deltadentalins.com/wellness/kids/articles/loose-baby-tooth.html) · Delta Dental of California, Healthy Living Hub (last updated 3 Feb 2022): Front teeth loosen first; the permanent tooth pushes the baby tooth; it can take a few weeks; let it fall out on its own unless the gums are red or swollen; a back tooth first or a very early loose tooth gets a dentist check; wiggling is fine, pulling can lead to infection; tell the child about a little tingling and bleeding that stops quickly; rinse with water and press a cold wet washcloth gently; call the dentist if pain and bleeding last about an hour; a swallowed tooth passes; the new tooth shows within weeks and grows in over months.
+- [Keeping Your Child's Teeth Healthy](https://kidshealth.org/en/parents/healthy.html) · Nemours KidsHealth (medically reviewed by Amy W. Anzilotti, MD): Call the dentist for tooth or gum pain or a tooth that comes out after a fall or injury.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together around a new experience helps children name their feelings and start a conversation; the base for suggesting a story at the end. No promise of a result.
+
+**טענות**
+
+- שקופית 1 · משיכה של שן שמתנדנדת: יש סיכון לזיהום · sourced_fact · Delta Dental: a loose tooth can be wiggled, but generally it shouldn't be pulled out because this can lead to infection.
+- שקופית 2 · השן יוצאת הכי טוב לבד, השן הקבועה דוחפת · sourced_fact · Delta Dental: the best thing is to let it fall out on its own; the permanent tooth pushes the baby tooth out.
+- שקופית 3 · לנדנד כן, משיכה יכולה לגרום לזיהום, כמה שבועות · sourced_fact · Delta Dental: it can be wiggled but shouldn't be pulled out because this can lead to infection; it can take up to a few weeks.
+- שקופית 4 · דגדוג וטיפה דם, מים ומגבת קרה בעדינות · sourced_fact · Delta Dental: let your child know about a little tingling and some bleeding that stops quickly; rinse with water; a cold wet washcloth with gentle pressure.
+- שקופית 5 · חניכיים אדומות, שן שנפלה אחרי מכה, שן מאחור לפני הקדמיות, דם או כאב אחרי שעה: לרופא השיניים · sourced_fact · Delta Dental: let it fall out on its own as long as there is no redness or swelling; a back tooth loose out of order gets a dentist check; if the pain and bleeding don't stop after about an hour, talk to the dentist. KidsHealth: call for tooth or gum pain, or if a tooth falls out from a fall or injury.
+- שקופית 6 · רגע מרגש לו ולך, חלק מלגדול, והוא ממשיך לצחצח פעמיים ביום שתי דקות · sourced_fact · ADA: an exciting milestone for your child and for you; a natural part of growing up; brush twice daily for at least two minutes.
+- שקופית 7 · שן שנבלעה עוברת, שן קבועה תוך שבועות וחודשים · sourced_fact · Delta Dental: a swallowed tooth passes through the body; permanent teeth start showing within a few weeks and fully grow in over a few months.
+- שקופית 9 · לקרוא יחד ספרים על רגעים חדשים ועל רגשות · sourced_fact · AAP and Reach Out and Read: as children face new experiences, reading books together helps them recognise feelings and start conversations; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 9 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
+
+</details>
+
+### expert-3 · השן שלה נפלה והחור עדיין ריק: כמה זמן מחכים
+
+- **על מי:** (בת), לאמא
+- **זווית:** פעם, ואז, ומאז של השן הראשונה, דרך ילדה בת 6: מתי השיניים מתחילות לזוז, לנדנד ולא למשוך, מה עושים ביום שהיא נופלת, כמה זמן החור נשאר ריק, צחצוח כרגיל, ומתי מתקשרים לרופא השיניים.
+- **למי:** אמהות לילד בן 5 עד 7 שהשן הראשונה שלו נפלה או עומדת ליפול, ושואלות מתי תגיע השן החדשה.
+- **שלב מודעות:** מכיר את הבעיה
+- **פתיח:** practical-question
+- **נושא:** השן הראשונה שמתנדנדת (קריאה לפעולה: שמירה ושליחה)
+- **למה זה עשוי להמיר:** הכריכה היא השאלה של אמא אחרי שהשן נפלה, במילים פשוטות: החור עדיין ריק, כמה זמן מחכים. התשובה לפי הסדר: לפני, ביום עצמו, ובשבועות שאחרי.
+
+- **מבנה:** פעם ועכשיו · 10 שקופיות
+
+#### שקופית 1 · שער
+
+**השן שלה נפלה**  
+**והחור עדיין ריק**  
+**כמה זמן מחכים?**  
+ומה עושים עד שהשן החדשה מגיעה  
+
+#### שקופית 2 · סיפור · פעם
+
+**בת 6, עם חיוך מלא**  
+שיני החלב נופלות בדרך כלל סביב גיל 6,  
+והקדמיות קודם.  
+אצלה זו הייתה שן קדמית למטה,  
+והיא התנדנדה כמה שבועות,  
+כי השן הקבועה דחפה אותה **מלמטה**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl smiles wide into the bathroom mirror, touching a lower front tooth with her finger, her mother leaning in beside her, curious. The bright Israeli home: a small bathroom with a white sink and a round mirror at child height, and next to it a cosy kitchen with a wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 3 · סיפור · פעם
+
+**שבועות שהשן מתנדנדת**  
+היא נדנדה אותה עם הלשון,  
+ואף אחד לא משך.  
+וזה טוב, כי משיכה יכולה לגרום לזיהום.  
+נותנים לשן ליפול **לבד**.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* At the kitchen table the girl wiggles her tooth with her tongue while drawing, her mother reading beside her, relaxed. The bright Israeli home: a small bathroom with a white sink and a round mirror at child height, and next to it a cosy kitchen with a wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 4 · סיפור · ואז
+
+**בצחצוח של הערב,**  
+**השן בחוץ**  
+השן נופלת לכיור, ויש טיפה דם.  
+*מה עושים:*  
+לשטוף את הפה במים,  
+ומגבת רטובה וקרה על המקום, בעדינות.  
+זה עוזר גם לדם להיפסק.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* In the bathroom the mother gently holds a small folded wet washcloth to the girl's gum while the girl holds her tiny tooth up in her palm, amazed. The bright Israeli home: a small bathroom with a white sink and a round mirror at child height, and next to it a cosy kitchen with a wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 5 · סיפור · ומאז
+
+**״למה החור עדיין ריק?״**  
+עובר שבוע, והיא בודקת במראה כל בוקר.  
+*מה רגיל:*  
+השן החדשה מתחילה להופיע  
+תוך כמה שבועות,  
+וגדלה עד הסוף רק אחרי כמה חודשים.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl stands on a small step stool at the mirror, mouth open, peering at the gap, her mother behind her with a reassuring smile. The bright Israeli home: a small bathroom with a white sink and a round mirror at child height, and next to it a cosy kitchen with a wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 6 · סיפור · ומאז
+
+**צחצוח כרגיל,**  
+**גם ליד החור**  
+פעמיים ביום, שתי דקות,  
+עם משחת שיניים בגודל של אפונה.  
+▪ ״גם השן החדשה צריכה צחצוח״  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl brushes her teeth at the sink with a small pea-sized dab of toothpaste on her brush, her mother holding a little sand timer next to her. The bright Israeli home: a small bathroom with a white sink and a round mirror at child height, and next to it a cosy kitchen with a wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 7 · סיפור · ומאז
+
+**מתי מתקשרים**  
+**לרופא השיניים?**  
+אם הדם או הכאב לא נעצרים  
+אחרי בערך שעה.  
+אם כואבת לה השן או החניכיים.  
+או אם השן נפלה בגלל נפילה או מכה.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The mother sits at the kitchen table with the phone in her hand, calm, while the girl sits on her lap eating a slice of apple happily. The bright Israeli home: a small bathroom with a white sink and a round mirror at child height, and next to it a cosy kitchen with a wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 8 · סיפור · מה שמחזיר את פעם
+
+**השן החדשה כבר בדרך**  
+יום אחד היא מרגישה עם הלשון  
+משהו קשה במקום הריק.  
+זו השן הקבועה, והחיוך מתמלא.  
+ותגידי לה: זה חלק טבעי מלגדול.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl points proudly at a tiny new tooth just showing in the gap, her mother leaning in at the mirror, delighted. The bright Israeli home: a small bathroom with a white sink and a round mirror at child height, and next to it a cosy kitchen with a wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 9 · פנייה להורים
+
+**חור ריק זה חלק מהדרך**  
+עד שהשן החדשה מגיעה,  
+החור הזה הוא פשוט סימן  
+שהיא **גדלה**.  
+ואפשר לשמוח בו ביחד.  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl and her mother laugh together at the kitchen table, the girl grinning wide with her gap showing, a small tooth box on the table. The bright Israeli home: a small bathroom with a white sink and a round mirror at child height, and next to it a cosy kitchen with a wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+#### שקופית 10 · שמירה
+
+**תשמרי את הפוסט**  
+לפעם הבאה שיש לה שן מתנדנדת  
+
+<div dir="ltr" lang="en" style="direction:ltr;text-align:left">
+
+*Picture:* The girl sleeps peacefully hugging a soft toy, a small tooth box on her night table, warm light from the hall. The bright Israeli home: a small bathroom with a white sink and a round mirror at child height, and next to it a cosy kitchen with a wooden table, a fruit bowl and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there.
+
+</div>
+
+**הכותרות בלבד:** השן שלה נפלה והחור עדיין ריק כמה זמן מחכים? ← בת 6, עם חיוך מלא ← שבועות שהשן מתנדנדת ← בצחצוח של הערב, השן בחוץ ← ״למה החור עדיין ריק?״ ← צחצוח כרגיל, גם ליד החור ← מתי מתקשרים לרופא השיניים? ← השן החדשה כבר בדרך ← חור ריק זה חלק מהדרך ← תשמרי את הפוסט
+
+**כיתוב לפוסט**
+
+השן שלה נפלה, ובמקום שלה עדיין חור?  
+זה יכול לקחת כמה שבועות.  
+ביום שהיא נופלת: מים לשטוף, ומגבת קרה על המקום.  
+אחר כך צחצוח כרגיל, פעמיים ביום, שתי דקות.  
+ואם הדם או הכאב לא נעצרים אחרי שעה, מתקשרים לרופא השיניים.  
+תשמרי את הפוסט לפעם הבאה שיש לה שן מתנדנדת  
+
+**CTA:** תשמרי את הפוסט
+לפעם הבאה שיש לה שן מתנדנדת
+
+<details><summary>טענות ומקורות</summary>
+
+**מקורות**
+
+- [Baby Teeth](https://www.mouthhealthy.org/all-topics-a-z/baby-teeth) · MouthHealthy, American Dental Association (ADA): Losing a tooth is an exciting milestone; reassure a worried child that it is a natural part of growing up; brush twice a day for two minutes with a pea sized amount of fluoride toothpaste.
+- [What to do when your child has a loose baby tooth](https://www1.deltadentalins.com/wellness/kids/articles/loose-baby-tooth.html) · Delta Dental of California, Healthy Living Hub (last updated 3 Feb 2022): Front teeth loosen first; the permanent tooth pushes the baby tooth; it can take a few weeks; let it fall out on its own unless the gums are red or swollen; a back tooth first or a very early loose tooth gets a dentist check; wiggling is fine, pulling can lead to infection; tell the child about a little tingling and bleeding that stops quickly; rinse with water and press a cold wet washcloth gently; call the dentist if pain and bleeding last about an hour; a swallowed tooth passes; the new tooth shows within weeks and grows in over months.
+- [Recommended Reading: Books to Teach Kids About Feelings & Resilience](https://www.healthychildren.org/English/healthy-living/emotional-wellness/Building-Resilience/Pages/recommended-reading-books-to-teach-kids-about-feelings-and-resilience.aspx) · HealthyChildren.org, AAP Council on Early Childhood and Reach Out and Read (last updated 24 Apr 2025): Reading books together around a new experience helps children name their feelings and start a conversation; the base for suggesting a story at the end. No promise of a result.
+- [Keeping Your Child's Teeth Healthy](https://kidshealth.org/en/parents/healthy.html) · Nemours KidsHealth (medically reviewed by Amy W. Anzilotti, MD): Call the dentist for tooth or gum pain or a tooth that comes out after a fall or injury.
+- [Looking after your teeth](https://www.sheffieldchildrens.nhs.uk/patients-and-parents/looking-after-your-teeth/) · Sheffield Children's NHS Foundation Trust: The first baby teeth usually go around age six, the lower and upper front teeth first.
+
+**טענות**
+
+- שקופית 2 · שיני החלב נופלות בדרך כלל סביב גיל 6, הקדמיות קודם, השן הקבועה דוחפת · sourced_fact · Sheffield Children's NHS: children begin losing baby teeth around six, the lower and upper front teeth first; Delta Dental: a baby tooth usually loosens once the permanent tooth under it starts to push it out, and can take up to a few weeks to fall out.
+- שקופית 3 · לנדנד מותר, לא למשוך, משיכה יכולה לגרום לזיהום, ליפול לבד · sourced_fact · Delta Dental: it can be wiggled, but generally it shouldn't be pulled out because this can lead to infection; let nature take its course and wait for it to fall out on its own.
+- שקופית 4 · טיפה דם, לשטוף במים, מגבת רטובה וקרה בעדינות, עוזר לדם להיפסק · sourced_fact · Delta Dental: some bleeding is possible; rinse with water; moisten a washcloth with cold water and gently apply pressure, which also helps stop the bleeding.
+- שקופית 5 · השן החדשה מתחילה להופיע תוך כמה שבועות, וגדלה עד הסוף אחרי כמה חודשים · sourced_fact · Delta Dental: permanent teeth should start showing within a few weeks, but they won't fully grow in for a few more months.
+- שקופית 6 · פעמיים ביום, שתי דקות, משחה בגודל אפונה · sourced_fact · ADA: kids should brush twice daily for at least two minutes each time, using a pea-sized amount of fluoride toothpaste.
+- שקופית 7 · דם או כאב אחרי שעה, כאב בשן או בחניכיים, שן שנפלה בגלל נפילה או מכה: לרופא השיניים · sourced_fact · Delta Dental: if the pain and bleeding don't stop after about an hour, talk to the dentist; KidsHealth: call the doctor or dentist for tooth or gum pain or if a tooth falls out from a fall or injury.
+- שקופית 8 · השן הקבועה מגיעה, חלק טבעי מלגדול · sourced_fact · ADA: losing baby teeth is a natural part of growing up; Delta Dental: permanent teeth start showing within a few weeks.
+- שקופית 9 · עד שהשן החדשה מגיעה, החור הוא סימן שהיא גדלה, ואפשר לשמוח בו · sourced_fact · ADA: losing a tooth is an exciting milestone for your child, and for you too; losing baby teeth is a natural part of growing up. The turn slide is no longer a recap.
+- שקופית 10 · לקרוא יחד ספרים על רגעים חדשים ועל רגשות · sourced_fact · AAP and Reach Out and Read: reading books together about common feelings helps children recognise their emotions and start conversations; the save slide carries the brand under the button, which rests on this and the product facts.
+- שקופית 10 · סיפור אישי שבו הילד הוא הגיבור (המותג מתחת לכפתור השמירה) · product_fact · Live site, 2026-12-01: the name is in the text and the child stars in every illustration; upload a photo and see a free preview.
 
 </details>
 
 ## עובדות מוצר שנבדקו
 
-- Creating the book is free until the preview; parents pay only after they see it and love it · [3. רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-10-31
-- The child's name appears in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים](https://lumebook.com/IL/he) · 2026-10-31
-- Parents upload a photo of the child and add the name · [העלו תמונה של ילדכם והוסיפו את השם](https://lumebook.com/IL/he) · 2026-10-31
-- Catalogue book 2 (ages 3 to 6): preparing for and welcoming a new brother or sister (internal only, never named on slides) · [הספר מלווה את הילד בתהליך ההכנה והקבלה של אח חדש למשפחה, מעודד אחריות, אהבה וגאווה אחאית דרך סיפור מרגש](https://lumebook.com/IL/he/books/2) · 2026-10-31
-- Catalogue book 29 (ages 1 to 2): a simple repeating text about colours and animals for one-year-olds (internal only, never named on slides) · [סיפור מקסים שמכניס תינוקות לעולם הצבעים והחיות דרך טקסט פשוט וחוזר וצלילים משחקיים](https://lumebook.com/IL/he/books/29) · 2026-10-31
+- The child's name is in the text and the child stars in every illustration · [השם שלהם מופיע בטקסט והם מככבים בכל האיורים.](https://lumebook.com/IL/he) · 2026-12-01
+- Parents upload a photo and see a free preview before paying · [2. מעלים תמונה.
+3. רואים תצוגה מקדימה בחינם.](https://lumebook.com/IL/he) · 2026-12-01
 
 </div>

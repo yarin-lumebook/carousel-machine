@@ -1,0 +1,2026 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-31",
+  "generated_at": "2026-12-01T17:15:00+02:00",
+  "format": "one_topic_mix",
+  "copy_style": "story",
+  "cta_style": "save_for_later",
+  "voice_style": "to_parents",
+  "cast": "mom_child",
+  "topic": {
+    "id": "first-dry-nights",
+    "title_he": "הלילות הראשונים בלי טיטול",
+    "reason": "נושא החודש של דצמבר, משהו חדש בחיים של הילד (topic-bank.md, story-format.md סעיף 9). ביום הזה אין צורך בחיבור לאירוע בלוח השנה. הלילות הראשונים בלי טיטול הם שלב חדש ומוכר, וכל גרסה נותנת דברים מעשיים רק ממה שהמקורות אומרים (NHS, האקדמיה האמריקאית לרפואת ילדים, KidsHealth, נקראו היום), בלי עצה רפואית מעבר להם ובלי בושה. בקטלוג יש ספר על הפרידה מהטיטולים (לשימוש פנימי בלבד, לא מוזכר בשקופיות)."
+  },
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין. משפטים קצרים ומדוברים, משפט אחד להגיד בכרטיס, בלי בושה ובלי מילים של מטפלים."
+  },
+  "product_facts": [
+    {
+      "id": "site-preview",
+      "fact": "Creating the book and the preview are free; parents see a free preview before paying",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-star",
+      "fact": "The child's name appears in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-photo",
+      "fact": "Parents upload a photo of the child and add the name",
+      "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "hook_slate": {
+    "kid": [
+      {
+        "id": "k1",
+        "formula": "child-letter",
+        "family": "child_pov",
+        "hook": "אמא, ומה אם\nאתעורר רטוב\nבאמצע הלילה?\nמכתב קטן, ומה עוזר לי בלילה",
+        "slide2": "אמא שלי,\nהלילה אני ישן בלי טיטול.\nכמו גדול. אני גאה,\nובבטן יש לי גם קצת פחד:\nמה אם אני אתעורר רטוב?",
+        "slide2_move": "scene_restart",
+        "mechanism": "perspective_shift",
+        "awareness_stage": "problem_aware",
+        "gap": "On his first night without a diaper he is afraid of waking up wet in the middle of the night: what helps him then?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 8 give what helps, one per slide, each sourced.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-1"
+      },
+      {
+        "id": "k2",
+        "formula": "child-question",
+        "family": "child_quote",
+        "hook": "״למה אני רטובה?״\nאני ישנה\nולא מרגישה כלום\nמה אני עונה, ומה עוזר לי בלילה",
+        "slide2": "אני רואה איך את מחכה\nשבוע אני כבר בלי טיטול בלילה.\nכל בוקר את נכנסת לחדר\nומסתכלת קודם על הסדין.\nגם אני מסתכלת, ומקווה.",
+        "slide2_move": "name_trigger",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "problem_aware",
+        "gap": "She sleeps and does not feel it happen, then wakes up wet and confused: what does she answer her mother's thoughts, and what helps at night?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 7 answer one parent thought each with what helps.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-2"
+      },
+      {
+        "id": "k3",
+        "formula": "moment-time",
+        "family": "moment",
+        "hook": "06:45, אני ממשש\nאת הסדין\nומפחד שהוא רטוב\nיום אחד שלי, ומה עוזר לי בלילה",
+        "slide2": "יבש! או רטוב?\nאני מתעורר, ויד אחת ישר לסדין.\nהיום הוא יבש, ואני רץ אלייך.\nשתגידי ״ראיתי, לילה יבש!״\nבלי מסיבה גדולה, רק שתראי.",
+        "slide2_move": "zoom_in",
+        "mechanism": "recognition",
+        "awareness_stage": "problem_aware",
+        "gap": "Every morning he checks the sheet afraid it is wet: what does his day look like, and what helps the night go dry?",
+        "payoff_slide": 2,
+        "answer": "His day by the clock: water by day, no cola, the bed cover, the last pee, the night light.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-3"
+      },
+      {
+        "id": "k4",
+        "formula": "child-dont",
+        "family": "child_pov",
+        "hook": "אמא אל תעירי\nאותי בשתיים\nבלילה\nומה כן עוזר לי להישאר יבש",
+        "slide2": "בשתיים בלילה אני ישן עמוק\nאת נכנסת, מרימה אותי לשירותים,\nואני בוכה כל הדרך.",
+        "slide2_move": "other_side",
+        "mechanism": "perspective_shift",
+        "awareness_stage": "problem_aware",
+        "gap": "Why not wake him, and what helps instead?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 7 give what helps instead, sourced.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 1,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 1,
+          "usefulness": 1,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": ""
+      }
+    ],
+    "expert": [
+      {
+        "id": "e1",
+        "formula": "stop-one-thing",
+        "family": "reframe",
+        "hook": "תפסיקי להעיר\nאותה לפיפי\nבשתיים בלילה\nלא יעזור לה לאורך זמן. מה כן?",
+        "slide2": "השעון המעורר של 02:00\nזה נשמע הגיוני: מעירים, והמיטה יבשה.\nלפי שירות הבריאות הבריטי,\nלהעיר או לסחוב ילד לשירותים כל לילה\nלא יעזור לאורך זמן.",
+        "slide2_move": "first_answer",
+        "mechanism": "reframe",
+        "awareness_stage": "solution_aware",
+        "gap": "Waking her for the toilet every night will not help her in the long term (NHS): what helps instead?",
+        "payoff_slide": 2,
+        "answer": "Slide 2 gives the NHS reason; slides 3 to 6 give four things that help instead.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-1"
+      },
+      {
+        "id": "e2",
+        "formula": "instead-of-say",
+        "family": "sentences_we_say",
+        "hook": "הוא רטוב ובוכה\nבמקום ״שוב?!״\nנסי ״נחליף ביחד״\nדקה אחת בשתיים בלילה, ומה עוזר",
+        "slide2": "הלילות הראשונים בלי טיטול\nהוא בן 4, וישן בלי טיטול כבר שבוע.\nרוב הלילות יבשים, חלק לא.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nזה לא באשמתו.",
+        "slide2_move": "first_answer",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "He stands wet and crying at 2 a.m.: what to say instead of 'again?!', and why punishment can make it worse?",
+        "payoff_slide": 4,
+        "answer": "Slide 4 says why (punishment can make it worse, NHS), slide 5 gives the sentence, slide 8 what helps next evening.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-2"
+      },
+      {
+        "id": "e3",
+        "formula": "just-so-you-know",
+        "family": "normalising",
+        "hook": "רק שתדעי\nלילות רטובים אחרי\nשהורדתם טיטול\nזה חלק מהדרך, ומה עוזר",
+        "slide2": "יבש בלילה לוקח זמן\nלפעמים חודשים, ולפעמים שנים.\nוהרבה ילדים מתחת לגיל 5 עוד מרטיבים.",
+        "slide2_move": "first_answer",
+        "mechanism": "reassurance",
+        "awareness_stage": "problem_aware",
+        "gap": "Is a wet night after taking off the night diaper normal, and what helps?",
+        "payoff_slide": 2,
+        "answer": "The sourced reassurance and what helps.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 1,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 1,
+          "usefulness": 1,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": ""
+      },
+      {
+        "id": "e4",
+        "formula": "practical-question",
+        "family": "practical_question",
+        "hook": "בת 5, ועדיין\nקמה רטובה\nרוב הלילות?\nמה השתנה אצלה, ומתי לרופא",
+        "slide2": "כל בוקר, אותו סדין\nהיא בת 5, ובגן כבר מזמן בלי טיטול.\nאבל בלילה, רוב הבקרים מתחילים\nבסדין רטוב ובמכונת כביסה.\nואמא שלה מתחילה **לדאוג**.\nהנה מה שהשתנה אצלן.",
+        "slide2_move": "promise",
+        "mechanism": "practical_utility",
+        "awareness_stage": "problem_aware",
+        "gap": "She is 5 and still wakes up wet most nights: is that common, what changes help, and when should her mother see a doctor?",
+        "payoff_slide": 4,
+        "answer": "Slide 4 answers why (not feeling the need to pee in sleep, not her fault); slides 5 to 8 give the sourced changes and what sets it back; slide 9 says when to see a doctor (NHS).",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-3"
+      }
+    ]
+  },
+  "directions": [
+    {
+      "id": "kid",
+      "label_he": "הילד מספר לאמא",
+      "versions": [
+        {
+          "id": "kid-1",
+          "title": "אמא, ומה אם אתעורר רטוב באמצע הלילה?",
+          "angle": "מכתב של ילד בן 4 לאמא בלילה הראשון בלי טיטול: גאה וקצת מפחד, ומה יעזור לו.",
+          "target_parent": "אמהות לילד בן 3 עד 5 שמורידים לו את טיטול הלילה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-letter",
+            "gap": "On his first night without a diaper he is afraid of waking up wet in the middle of the night: what helps him then?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k1",
+            "mechanism": "perspective_shift",
+            "slide2_move": "scene_restart"
+          },
+          "structure": "letter",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "brand_on_cta": true,
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short curly black hair, light brown skin, big dark eyes and long lashes; about 103 cm tall.",
+            "parent": "His mother, early thirties, olive skin, long dark wavy hair, warm brown eyes.",
+            "wardrobe": "Child: soft cotton pyjamas with little stars. Mother: a grey oversized sweatshirt."
+          },
+          "image": {
+            "beat": "proud and a little scared, first night without a diaper",
+            "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and a big nervous grin, hugging his pillow to his chest; his mother is small and soft in the background by the bedroom door.",
+            "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft early morning light from the window on the left, warm and gentle on the plain wall above the bed.",
+            "wardrobe_objects": "A patterned duvet and a small glowing night light on the shelf.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream bedroom wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, ומה אם\nאתעורר רטוב\nבאמצע הלילה?",
+              "body": "מכתב קטן, ומה עוזר לי בלילה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "אמא שלי,",
+              "body": "הלילה אני ישן בלי טיטול.\nכמו גדול. אני גאה,\nובבטן יש לי גם קצת **פחד**:\nמה אם אני אתעורר רטוב?",
+              "scene": {
+                "action": "The boy sits on his bed in pyjamas holding a folded diaper at arm's length, a proud and slightly worried face, his mother sitting beside him.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "",
+              "body": "## מה יעזור לי:\nלשמוע שזה לא אשמתי,\nאם קורה פספוס.\n> ״זה לא באשמתך. הגוף לומד.״\nככה אני **לא מתבייש** בבוקר.",
+              "scene": {
+                "action": "The mother sits on the edge of the bed stroking the boy's hair, both smiling softly in the morning light.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "",
+              "body": "## מה יעזור לי:\nלשתות הרבה מים בגן ובצהריים,\nולשתות פחות בערב.\nובלי קולה ותה, כי הם עושים\nלי עוד **פיפי**.",
+              "scene": {
+                "action": "The boy drinks from a big water bottle at the kitchen table in the afternoon, his mother filling a glass beside him.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "",
+              "body": "## מה יעזור לי:\nפיפי אחרון רגע לפני המיטה,\nגם אם אני אומר שלא בא לי.\nומנורת לילה קטנה בחדר,\nאם אני **מתעורר**.",
+              "scene": {
+                "action": "The boy in pyjamas stands at the bathroom door at bedtime, his mother holding his hand, a small night light glowing in the hallway.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "",
+              "body": "ומתחת לסדין, שימי כיסוי\nשלא נותן למזרן להירטב.\nככה אם קורה משהו,\nזה סתם סדין, לא **סיפור גדול**.",
+              "scene": {
+                "action": "The mother and the boy make the bed together, tucking a sheet over a mattress cover, the boy holding a pillow.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "",
+              "body": "## מה יעזור לי:\nאם התעוררתי רטוב, אל תכעסי.\nתני לי לעזור להחליף סדין,\nואחר כך חוזרים **לישון**.",
+              "scene": {
+                "action": "In soft night light the boy carries a clean folded sheet while his mother removes the wet one, both calm.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "headline": "",
+              "body": "ובבוקר, כשהמיטה יבשה,\nתגידי לי שאת רואה.\nוכשהיא רטובה, תגידי לי\nשזה בסדר, ושננסה שוב.\n\n**אוהב, הבן שלך**",
+              "scene": {
+                "action": "In the morning the boy jumps on his dry bed with his arms up, his mother laughing in the doorway.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא ישן בלי טיטול",
+              "scene": {
+                "action": "The mother and her son rest together in warm evening light, calm and close, the child smiling softly.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, אני מפחד להתעורר רטוב בלילה הראשון בלי טיטול.\nתגידי לי שפספוס זה לא באשמתי.\nמים ביום, פחות בערב, ופיפי אחרון לפני המיטה.\nואם התעוררתי רטוב, תני לי לעזור להחליף, בלי לכעוס.\nתשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Bedwetting",
+              "publisher": "NHS (UK National Health Service)",
+              "url": "https://www.nhs.uk/conditions/bedwetting/",
+              "accessed": "2026-12-01",
+              "quote": "Many children under the age of 5 wet the bed. ... give your child enough water to drink during the day ... make sure your child goes to the toilet regularly, around 4 to 7 times a day, including just before bedtime ... reward your child for things they can control, like using the toilet before bed or helping change wet bedding ... use waterproof covers on their mattress and duvet ... have a night light in the room in case they wake up in the night to pee ... help your child use the toilet or potty if they wake during the night ... do not punish your child ... it is not their fault and can make bedwetting worse ... do not give your child drinks containing caffeine, such as cola, tea and coffee ... this can make them pee more ... do not regularly wake or carry your child in the night to use the toilet ... this will not help in the long term",
+              "supports": "Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night."
+            },
+            {
+              "id": "src-aap",
+              "title": "Bedwetting",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Remember that it is not your child's fault. ... Offer support, not punishment, for wet nights. ... Do not let family members, especially siblings, tease your child. ... If you don't make a big issue out of bedwetting, chances are your child won't either. ... A plastic cover under the sheets protects the mattress. ... Encourage your child to help change the wet sheets and covers. ... If you are concerned about your child's bedwetting or your child expresses concern, talk with your child's doctor.",
+              "supports": "Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned."
+            },
+            {
+              "id": "src-khe",
+              "title": "Bedwetting (Enuresis)",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/enuresis.html",
+              "accessed": "2026-12-01",
+              "quote": "It's a common problem in kids, especially those under 6 years old. ... it's often a natural part of development, and kids usually grow out of it. ... Try to have your child drink more fluids during the daytime hours and less at night ... Then remind them to go to the bathroom again before bedtime. ... Explain that this isn't punishment, but it is part of the process. ... Offer praise when your child has a dry night. ... Reassure your child that bedwetting is a normal part of growing up and that it's not going to last forever.",
+              "supports": "Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance."
+            },
+            {
+              "id": "src-kht",
+              "title": "Toilet Teaching Your Child",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/toilet-teaching.html",
+              "accessed": "2026-12-01",
+              "quote": "And it can take months to even years to master staying dry at night. ... It's important not to punish potty-training children or show disappointment when they wet or soil themselves or the bed.",
+              "supports": "Night dryness can take months to years; no punishment or disappointment over a wet bed."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "The Right Age to Potty Train",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Read children's books about using the toilet to help the process make sense and seem inviting and exciting.",
+              "supports": "Reading children's books about using the toilet (written for toilet training in general, applied here to the nights)."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "זה לא אשמתי, הגוף לומד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-khe"
+              ],
+              "supports": "AAP: it is not your child's fault; KidsHealth: often a natural part of development."
+            },
+            {
+              "slide": 4,
+              "wording_he": "הרבה מים ביום, פחות בערב, בלי קולה ותה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-khe",
+                "src-nhs"
+              ],
+              "supports": "KidsHealth: more fluids in the daytime and less at night; NHS: no caffeine drinks such as cola and tea, which can make them pee more."
+            },
+            {
+              "slide": 5,
+              "wording_he": "פיפי אחרון לפני המיטה, מנורת לילה בחדר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-khe"
+              ],
+              "supports": "NHS: the toilet just before bedtime, a night light in the room; KidsHealth: the bathroom again before bedtime."
+            },
+            {
+              "slide": 6,
+              "wording_he": "כיסוי מתחת לסדין, לא סיפור גדול",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: a plastic cover under the sheets protects the mattress; not making a big issue of it."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לא לכעוס, לתת לי לעזור להחליף",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-aap",
+                "src-khe"
+              ],
+              "supports": "NHS: do not punish; AAP: support, not punishment, the child helps change the sheets; KidsHealth: part of the process."
+            },
+            {
+              "slide": 8,
+              "wording_he": "מחמאה על לילה יבש, ובלילה רטוב, שזה בסדר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-khe",
+                "src-kht"
+              ],
+              "supports": "KidsHealth: praise a dry night; no disappointment over a wet bed."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "ספר שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site 2026-12-01, behind the brand on the save slide."
+            }
+          ],
+          "conversion_rationale": "מכתב מרגש עם שישה דברים מעשיים לערב ולבוקר, כל אחד ממקור, בלי בושה ובלי עונש.",
+          "post_text": {
+            "caption": "אמא, אני מפחד להתעורר רטוב בלילה הראשון בלי טיטול. 🌙\nתגידי לי שפספוס זה לא באשמתי.\nמים ביום, פחות בערב, ופיפי אחרון לפני המיטה.\nואם התעוררתי רטוב, תני לי לעזור להחליף, בלי לכעוס.\nתשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול 🔖",
+            "fb_text": "אמא שלי, 🌙\nהלילה אני ישן בלי טיטול.\nכמו גדול. אני גאה,\nובבטן יש לי גם קצת פחד:\nמה אם אני אתעורר רטוב?\n\nמה יעזור לי:\nלשמוע שזה לא אשמתי,\nאם קורה פספוס.\n״זה לא באשמתך. הגוף לומד.״\nככה אני לא מתבייש בבוקר.\n\nמה יעזור לי:\nלשתות הרבה מים בגן ובצהריים,\nולשתות פחות בערב.\nובלי קולה ותה, כי הם עושים\nלי עוד פיפי.\n\nמה יעזור לי:\nפיפי אחרון רגע לפני המיטה,\nגם אם אני אומר שלא בא לי.\nומנורת לילה קטנה בחדר,\nאם אני מתעורר.\n\nומתחת לסדין, שימי כיסוי\nשלא נותן למזרן להירטב.\nככה אם קורה משהו,\nזה סתם סדין, לא סיפור גדול.\n\nמה יעזור לי:\nאם התעוררתי רטוב, אל תכעסי.\nתני לי לעזור להחליף סדין,\nואחר כך חוזרים לישון.\n\nובבוקר, כשהמיטה יבשה,\nתגידי לי שאת רואה.\nוכשהיא רטובה, תגידי לי\nשזה בסדר, ושננסה שוב.\nאוהב, הבן שלך\n\nתשמרי את הפוסט\nלפעם הבאה שהוא ישן בלי טיטול 🔖"
+          }
+        },
+        {
+          "id": "kid-2",
+          "title": "״למה אני רטובה?״ אני ישנה ולא מרגישה כלום",
+          "angle": "ילדה בת 4 עונה לחמש מחשבות של אמא בשבוע הראשון בלי טיטול בלילה.",
+          "target_parent": "אמהות לילדה בת 3 עד 5 בלילות הראשונים בלי טיטול.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_quote",
+          "hook": {
+            "formula": "child-question",
+            "gap": "She sleeps and does not feel it happen, then wakes up wet and confused: what does she answer her mother's thoughts, and what helps at night?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k2",
+            "mechanism": "honest_curiosity",
+            "slide2_move": "name_trigger"
+          },
+          "structure": "thoughts_answers",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "brand_on_cta": true,
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with long straight dark hair in a loose braid, fair olive skin, big brown eyes and rosy cheeks; about 103 cm tall.",
+            "parent": "Her mother, early thirties, olive skin, dark hair in a loose bun, kind brown eyes.",
+            "wardrobe": "Child: soft cotton pyjamas with little stars. Mother: a grey oversized sweatshirt."
+          },
+          "image": {
+            "beat": "worried question at bedtime",
+            "action": "The girl faces the viewer and looks straight into the camera with a huge worried gasp, wide eyes and her hands on her cheeks, sitting up in bed; her mother is small and soft in the background at the door.",
+            "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft early morning light from the window on the left, warm and gentle on the plain wall above the bed.",
+            "wardrobe_objects": "A patterned duvet and a small glowing night light on the shelf.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream bedroom wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "״למה אני רטובה?״\nאני ישנה\nולא מרגישה כלום",
+              "body": "מה אני עונה, ומה עוזר לי בלילה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "אני רואה איך את מחכה",
+              "body": "שבוע אני כבר בלי טיטול בלילה.\nכל בוקר את נכנסת לחדר\nומסתכלת קודם על **הסדין**.\nגם אני מסתכלת, ומקווה.",
+              "scene": {
+                "action": "In the morning her mother peeks into the bedroom doorway while the girl sits up in bed rubbing her eyes and looking down at her sheet.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "״היא עושה את זה בכוונה?״",
+              "body": "## אני עונה:\nאני ישנה. אני לא מרגישה את זה בכלל.\n## מה יעזור לי:\nלשמוע שזה **לא אשמתי**,\nושגם ילדים אחרים עוד רטובים בלילה.",
+              "label": "את חושבת:",
+              "scene": {
+                "action": "The girl sleeps deeply hugging a stuffed rabbit, moonlight on her duvet, peaceful face.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "״נוריד את המים, ונגמר״",
+              "body": "## אני עונה:\nבלי מים ביום, אני צמאה ועצבנית.\n## מה יעזור לי:\nלשתות הרבה ביום, ופחות בערב.\nופיפי אחרון **ממש לפני** המיטה.",
+              "label": "את חושבת:",
+              "scene": {
+                "action": "The girl drinks happily from a pink water bottle at the kitchen table in the afternoon sun.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "״נעיר אותה באמצע הלילה״",
+              "body": "## אני עונה:\nאני מתעוררת עייפה ובוכה.\n## מה יעזור לי:\nמנורת לילה קטנה בחדר,\nושתבואי לעזור **אם אני קמה**.",
+              "label": "את חושבת:",
+              "scene": {
+                "action": "A small night light glows by the bed while the girl, awake at night, walks hand in hand with her mother toward the hallway.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "״אולי מדבקה על לילה יבש?״",
+              "body": "## אני עונה:\nלילה יבש זה לא משהו שאני מחליטה.\n## מה יעזור לי:\nמדבקה על מה שאני **כן** יכולה:\nפיפי לפני המיטה, ועזרה עם הסדין.",
+              "label": "את חושבת:",
+              "scene": {
+                "action": "The girl proudly presses a sticker onto a chart on her bedroom door, her mother smiling beside her.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "״למה היא שוב רטובה?״",
+              "body": "## מה יעזור לי:\n> ״זה קורה. בואי נחליף ביחד.״\nבלי כעס, ובלי לעשות מזה עניין.\nושאף אחד בבית לא **יצחק** עליי.",
+              "label": "ואחרונה:",
+              "scene": {
+                "action": "The mother and the girl change the bed together in the morning, the girl holding a clean pillowcase, both calm.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "אני לומדת, בקצב שלי",
+              "body": "מים ביום, פיפי לפני המיטה,\nאור קטן בלילה,\nומדבקה על מה שבידיים שלי.\nככה הלילות **פחות מפחידים**.",
+              "scene": {
+                "action": "The girl lies in bed smiling at her mother sitting beside her, the night light glowing softly.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא ישנה בלי טיטול",
+              "scene": {
+                "action": "The mother and her daughter rest together in warm evening light, calm and close, the child smiling softly.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, אני ישנה עמוק, ולא מרגישה כשזה קורה.\nתני לי לשתות ביום, ופחות בערב, ופיפי אחרון לפני המיטה.\nאל תעירי אותי כל לילה, תשאירי לי אור קטן.\nומדבקה על מה שאני כן יכולה, לא על לילה יבש.\nתשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Bedwetting",
+              "publisher": "NHS (UK National Health Service)",
+              "url": "https://www.nhs.uk/conditions/bedwetting/",
+              "accessed": "2026-12-01",
+              "quote": "Many children under the age of 5 wet the bed. ... give your child enough water to drink during the day ... make sure your child goes to the toilet regularly, around 4 to 7 times a day, including just before bedtime ... reward your child for things they can control, like using the toilet before bed or helping change wet bedding ... use waterproof covers on their mattress and duvet ... have a night light in the room in case they wake up in the night to pee ... help your child use the toilet or potty if they wake during the night ... do not punish your child ... it is not their fault and can make bedwetting worse ... do not give your child drinks containing caffeine, such as cola, tea and coffee ... this can make them pee more ... do not regularly wake or carry your child in the night to use the toilet ... this will not help in the long term",
+              "supports": "Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night."
+            },
+            {
+              "id": "src-aap",
+              "title": "Bedwetting",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Remember that it is not your child's fault. ... Offer support, not punishment, for wet nights. ... Do not let family members, especially siblings, tease your child. ... If you don't make a big issue out of bedwetting, chances are your child won't either. ... A plastic cover under the sheets protects the mattress. ... Encourage your child to help change the wet sheets and covers. ... If you are concerned about your child's bedwetting or your child expresses concern, talk with your child's doctor.",
+              "supports": "Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned."
+            },
+            {
+              "id": "src-khe",
+              "title": "Bedwetting (Enuresis)",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/enuresis.html",
+              "accessed": "2026-12-01",
+              "quote": "It's a common problem in kids, especially those under 6 years old. ... it's often a natural part of development, and kids usually grow out of it. ... Try to have your child drink more fluids during the daytime hours and less at night ... Then remind them to go to the bathroom again before bedtime. ... Explain that this isn't punishment, but it is part of the process. ... Offer praise when your child has a dry night. ... Reassure your child that bedwetting is a normal part of growing up and that it's not going to last forever.",
+              "supports": "Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance."
+            },
+            {
+              "id": "src-kht",
+              "title": "Toilet Teaching Your Child",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/toilet-teaching.html",
+              "accessed": "2026-12-01",
+              "quote": "And it can take months to even years to master staying dry at night. ... It's important not to punish potty-training children or show disappointment when they wet or soil themselves or the bed.",
+              "supports": "Night dryness can take months to years; no punishment or disappointment over a wet bed."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "The Right Age to Potty Train",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Read children's books about using the toilet to help the process make sense and seem inviting and exciting.",
+              "supports": "Reading children's books about using the toilet (written for toilet training in general, applied here to the nights)."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "זה לא אשמתי, וגם ילדים אחרים עוד רטובים בלילה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-nhs"
+              ],
+              "supports": "AAP: not your child's fault; NHS: many children under 5 wet the bed. Not feeling it in her sleep is this child's imagined voice."
+            },
+            {
+              "slide": 4,
+              "wording_he": "לשתות הרבה ביום, פחות בערב, פיפי לפני המיטה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-khe"
+              ],
+              "supports": "NHS: enough water during the day, the toilet just before bedtime; KidsHealth: more fluids by day and less at night."
+            },
+            {
+              "slide": 5,
+              "wording_he": "לא להעיר כל לילה, מנורת לילה, לעזור אם אני קמה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: do not regularly wake or carry the child to the toilet; a night light in the room; help the child use the toilet if they wake during the night."
+            },
+            {
+              "slide": 6,
+              "wording_he": "מדבקה על מה שאני יכולה: פיפי לפני המיטה, עזרה עם הסדין",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: reward your child for things they can control, like using the toilet before bed or helping change wet bedding."
+            },
+            {
+              "slide": 7,
+              "wording_he": "בלי כעס, בלי עניין, אף אחד לא צוחק",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: support, not punishment; do not let family members tease; don't make a big issue."
+            },
+            {
+              "slide": 8,
+              "wording_he": "סיכום: מים, פיפי, אור, מדבקה",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "Recap of slides 4 to 6, no new fact."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "ספר שבו הילדה היא הגיבורה",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site 2026-12-01, behind the brand on the save slide."
+            }
+          ],
+          "conversion_rationale": "המחשבות שאמא באמת חושבת, ותשובה מעשית ממקור לכל אחת, בלי בושה.",
+          "post_text": {
+            "caption": "אמא, אני ישנה עמוק, ולא מרגישה כשזה קורה. 🌙\nתני לי לשתות ביום, ופחות בערב, ופיפי אחרון לפני המיטה.\nאל תעירי אותי כל לילה, תשאירי לי אור קטן.\nומדבקה על מה שאני כן יכולה, לא על לילה יבש.\nתשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול 🔖",
+            "fb_text": "אני רואה איך את מחכה 🌙\nשבוע אני כבר בלי טיטול בלילה.\nכל בוקר את נכנסת לחדר\nומסתכלת קודם על הסדין.\nגם אני מסתכלת, ומקווה.\n\n״היא עושה את זה בכוונה?״\nאני עונה:\nאני ישנה. אני לא מרגישה את זה בכלל.\nמה יעזור לי:\nלשמוע שזה לא אשמתי,\nושגם ילדים אחרים עוד רטובים בלילה.\n\n״נוריד את המים, ונגמר״\nאני עונה:\nבלי מים ביום, אני צמאה ועצבנית.\nמה יעזור לי:\nלשתות הרבה ביום, ופחות בערב.\nופיפי אחרון ממש לפני המיטה.\n\n״נעיר אותה באמצע הלילה״\nאני עונה:\nאני מתעוררת עייפה ובוכה.\nמה יעזור לי:\nמנורת לילה קטנה בחדר,\nושתבואי לעזור אם אני קמה.\n\n״אולי מדבקה על לילה יבש?״\nאני עונה:\nלילה יבש זה לא משהו שאני מחליטה.\nמה יעזור לי:\nמדבקה על מה שאני כן יכולה:\nפיפי לפני המיטה, ועזרה עם הסדין.\n\n״למה היא שוב רטובה?״\nמה יעזור לי:\n״זה קורה. בואי נחליף ביחד.״\nבלי כעס, ובלי לעשות מזה עניין.\nושאף אחד בבית לא יצחק עליי.\n\nאני לומדת, בקצב שלי\nמים ביום, פיפי לפני המיטה,\nאור קטן בלילה,\nומדבקה על מה שבידיים שלי.\nככה הלילות פחות מפחידים.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא ישנה בלי טיטול 🔖"
+          }
+        },
+        {
+          "id": "kid-3",
+          "title": "06:45, אני ממשש את הסדין ומפחד שהוא רטוב",
+          "angle": "יום אחד של ילד בן 4, לפי השעון, מהבדיקה של הסדין בבוקר ועד המנורה בלילה.",
+          "target_parent": "אמהות לילד בן 3 עד 5 בשבועות הראשונים בלי טיטול בלילה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "moment",
+          "hook": {
+            "formula": "moment-time",
+            "gap": "Every morning he checks the sheet afraid it is wet: what does his day look like, and what helps the night go dry?",
+            "payoff_slide": 2,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k3",
+            "mechanism": "recognition",
+            "slide2_move": "zoom_in"
+          },
+          "structure": "one_day",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "brand_on_cta": true,
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short straight light brown hair, fair skin with freckles, green eyes and a round face; about 104 cm tall.",
+            "parent": "His mother, early thirties, olive skin, long dark wavy hair, warm brown eyes.",
+            "wardrobe": "Child: soft cotton pyjamas with little stars. Mother: a grey oversized sweatshirt."
+          },
+          "image": {
+            "beat": "morning check, hoping it stayed dry",
+            "action": "The boy faces the viewer and looks straight into the camera with a huge open-mouthed gasp of hope and wide eyes, one hand pressed flat on his sheet, sitting up in bed; his mother is small and soft in the background at the door.",
+            "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft early morning light from the window on the left, warm and gentle on the plain wall above the bed.",
+            "wardrobe_objects": "A patterned duvet and a small glowing night light on the shelf.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream bedroom wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "06:45, אני ממשש\nאת הסדין\nומפחד שהוא רטוב",
+              "body": "יום אחד שלי, ומה עוזר לי בלילה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "יבש! או רטוב?",
+              "body": "אני מתעורר, ויד אחת ישר לסדין.\nהיום הוא יבש, ואני רץ אלייך.\n## מה יעזור לי:\nשתגידי ״ראיתי, לילה יבש!״\nבלי מסיבה גדולה, רק **שתראי**.",
+              "label": "06:45, במיטה",
+              "scene": {
+                "action": "The boy sits up in bed patting his dry sheet with a delighted surprised face, early light on the duvet.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "בקבוק מים בתיק",
+              "body": "בגן אני שותה.\nהרבה, כל היום.\nהגננת ממלאת לי שוב.\nככה אני לא צמא **בערב**.",
+              "label": "10:00, בגן",
+              "scene": {
+                "action": "At a sunny kindergarten table the boy drinks from his water bottle, a teacher refilling a jug in the soft background.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "מים במקום קולה",
+              "body": "בצהריים אני רוצה קולה, כמו בחגיגה.\nאבל קולה ותה עושים לי עוד פיפי,\nאז בבית אני שותה **מים**,\nואת שותה איתי.",
+              "label": "16:00, בבית",
+              "scene": {
+                "action": "The boy and his mother clink two glasses of water at the kitchen counter, both grinning.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "מכינים את המיטה ביחד",
+              "body": "## מה יעזור לי:\nכיסוי עמיד למים על המזרן,\nמתחת לסדין שבחרתי בעצמי.\nככה פספוס הוא רק סדין, **לא סיפור**.",
+              "label": "19:00, בחדר",
+              "scene": {
+                "action": "The boy helps his mother spread a sheet with little rockets over the mattress, smoothing it with both hands.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "פיפי אחרון, גם בלי חשק",
+              "body": "אני אומר שלא בא לי.\nאת אומרת בשקט:\n> ״רק לנסות, ואז סיפור.״\nואני **מנסה**.",
+              "label": "19:40, בשירותים",
+              "scene": {
+                "action": "The boy in pyjamas walks toward the bathroom with a sleepy shrug, his mother gently pointing the way.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "אור קטן ליד המיטה",
+              "body": "## מה את רואה:\nאני מבקש להשאיר מנורה קטנה דולקת.\n## מה קורה לי בפנים:\nאם אני מתעורר, אני רוצה **למצוא** את הדרך.",
+              "label": "20:00, במיטה",
+              "scene": {
+                "action": "The boy lies in bed under the duvet looking at a small glowing night light shaped like a moon on his shelf.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "ואם התעוררתי רטוב",
+              "body": "אל תכעסי, אמא. גם אני לא רציתי.\nתני לי לעזור להחליף את הסדין,\nותגידי לי שננסה שוב **מחר**.",
+              "scene": {
+                "action": "In soft night light the boy hands his mother a clean sheet, his mother kneeling and smiling at him.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא ישן בלי טיטול",
+              "scene": {
+                "action": "The mother and her son rest together in warm evening light, calm and close, the child smiling softly.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, כל בוקר אני ממשש את הסדין, ומפחד שהוא רטוב.\nתני לי לשתות הרבה ביום, ומים במקום קולה.\nבערב, כיסוי על המזרן, פיפי אחרון ואור קטן.\nואם התעוררתי רטוב, תני לי לעזור, ונסה שוב מחר.\nתשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Bedwetting",
+              "publisher": "NHS (UK National Health Service)",
+              "url": "https://www.nhs.uk/conditions/bedwetting/",
+              "accessed": "2026-12-01",
+              "quote": "Many children under the age of 5 wet the bed. ... give your child enough water to drink during the day ... make sure your child goes to the toilet regularly, around 4 to 7 times a day, including just before bedtime ... reward your child for things they can control, like using the toilet before bed or helping change wet bedding ... use waterproof covers on their mattress and duvet ... have a night light in the room in case they wake up in the night to pee ... help your child use the toilet or potty if they wake during the night ... do not punish your child ... it is not their fault and can make bedwetting worse ... do not give your child drinks containing caffeine, such as cola, tea and coffee ... this can make them pee more ... do not regularly wake or carry your child in the night to use the toilet ... this will not help in the long term",
+              "supports": "Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night."
+            },
+            {
+              "id": "src-aap",
+              "title": "Bedwetting",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Remember that it is not your child's fault. ... Offer support, not punishment, for wet nights. ... Do not let family members, especially siblings, tease your child. ... If you don't make a big issue out of bedwetting, chances are your child won't either. ... A plastic cover under the sheets protects the mattress. ... Encourage your child to help change the wet sheets and covers. ... If you are concerned about your child's bedwetting or your child expresses concern, talk with your child's doctor.",
+              "supports": "Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned."
+            },
+            {
+              "id": "src-khe",
+              "title": "Bedwetting (Enuresis)",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/enuresis.html",
+              "accessed": "2026-12-01",
+              "quote": "It's a common problem in kids, especially those under 6 years old. ... it's often a natural part of development, and kids usually grow out of it. ... Try to have your child drink more fluids during the daytime hours and less at night ... Then remind them to go to the bathroom again before bedtime. ... Explain that this isn't punishment, but it is part of the process. ... Offer praise when your child has a dry night. ... Reassure your child that bedwetting is a normal part of growing up and that it's not going to last forever.",
+              "supports": "Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance."
+            },
+            {
+              "id": "src-kht",
+              "title": "Toilet Teaching Your Child",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/toilet-teaching.html",
+              "accessed": "2026-12-01",
+              "quote": "And it can take months to even years to master staying dry at night. ... It's important not to punish potty-training children or show disappointment when they wet or soil themselves or the bed.",
+              "supports": "Night dryness can take months to years; no punishment or disappointment over a wet bed."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "The Right Age to Potty Train",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Read children's books about using the toilet to help the process make sense and seem inviting and exciting.",
+              "supports": "Reading children's books about using the toilet (written for toilet training in general, applied here to the nights)."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "מחמאה על לילה יבש, בלי מסיבה גדולה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-khe",
+                "src-aap"
+              ],
+              "supports": "KidsHealth: offer praise when your child has a dry night; AAP: don't make a big issue."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לשתות הרבה ביום",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-khe"
+              ],
+              "supports": "NHS: enough water during the day; KidsHealth: more fluids in the daytime."
+            },
+            {
+              "slide": 4,
+              "wording_he": "קולה ותה עושים עוד פיפי, מים במקומם",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: no drinks containing caffeine such as cola and tea; this can make them pee more."
+            },
+            {
+              "slide": 5,
+              "wording_he": "כיסוי עמיד למים על המזרן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-aap"
+              ],
+              "supports": "NHS: waterproof covers on the mattress; AAP: a plastic cover under the sheets."
+            },
+            {
+              "slide": 6,
+              "wording_he": "פיפי אחרון לפני המיטה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-khe"
+              ],
+              "supports": "NHS: the toilet just before bedtime; KidsHealth: the bathroom again before bedtime."
+            },
+            {
+              "slide": 7,
+              "wording_he": "מנורת לילה קטנה בחדר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: have a night light in the room in case they wake up in the night to pee."
+            },
+            {
+              "slide": 8,
+              "wording_he": "לא לכעוס, לעזור להחליף, לנסות שוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-kht"
+              ],
+              "supports": "AAP: support, not punishment, the child helps change the sheets; KidsHealth: no punishment or disappointment."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "ספר שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site 2026-12-01, behind the brand on the save slide."
+            }
+          ],
+          "conversion_rationale": "השעון מראה שלילה יבש מתחיל כבר בבוקר, עם שישה דברים קטנים ממקורות.",
+          "post_text": {
+            "caption": "אמא, כל בוקר אני ממשש את הסדין, ומפחד שהוא רטוב. 🌙\nתני לי לשתות הרבה ביום, ומים במקום קולה.\nבערב, כיסוי על המזרן, פיפי אחרון ואור קטן.\nואם התעוררתי רטוב, תני לי לעזור, ונסה שוב מחר.\nתשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול 🔖",
+            "fb_text": "יבש! או רטוב? 🌙\nאני מתעורר, ויד אחת ישר לסדין.\nהיום הוא יבש, ואני רץ אלייך.\nמה יעזור לי:\nשתגידי ״ראיתי, לילה יבש!״\nבלי מסיבה גדולה, רק שתראי.\n\nבקבוק מים בתיק\nבגן אני שותה.\nהרבה, כל היום.\nהגננת ממלאת לי שוב.\nככה אני לא צמא בערב.\n\nמים במקום קולה\nבצהריים אני רוצה קולה, כמו בחגיגה.\nאבל קולה ותה עושים לי עוד פיפי,\nאז בבית אני שותה מים,\nואת שותה איתי.\n\nמכינים את המיטה ביחד\nמה יעזור לי:\nכיסוי עמיד למים על המזרן,\nמתחת לסדין שבחרתי בעצמי.\nככה פספוס הוא רק סדין, לא סיפור.\n\nפיפי אחרון, גם בלי חשק\nאני אומר שלא בא לי.\nאת אומרת בשקט:\n״רק לנסות, ואז סיפור.״\nואני מנסה.\n\nאור קטן ליד המיטה\nמה את רואה:\nאני מבקש להשאיר מנורה קטנה דולקת.\nמה קורה לי בפנים:\nאם אני מתעורר, אני רוצה למצוא את הדרך.\n\nואם התעוררתי רטוב\nאל תכעסי, אמא. גם אני לא רציתי.\nתני לי לעזור להחליף את הסדין,\nותגידי לי שננסה שוב מחר.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא ישן בלי טיטול 🔖"
+          }
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "label_he": "גישה מקצועית מבוססת מקורות",
+      "versions": [
+        {
+          "id": "expert-1",
+          "title": "תפסיקי להעיר אותה לפיפי בשתיים בלילה",
+          "angle": "דבר אחד להפסיק (להעיר בלילה) וארבעה דברים שכן עוזרים, כל אחד ממקור רשמי, עם ילדה בת 5 כדוגמה.",
+          "target_parent": "אמהות לילדה בת 3 עד 6 שהורידו לה טיטול לילה.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "reframe",
+          "hook": {
+            "formula": "stop-one-thing",
+            "gap": "Waking her for the toilet every night will not help her in the long term (NHS): what helps instead?",
+            "payoff_slide": 2,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e1",
+            "mechanism": "reframe",
+            "slide2_move": "first_answer"
+          },
+          "structure": "short_list",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "brand_on_cta": true,
+          "character_anchor": {
+            "child": "A 5-year-old Israeli girl with short curly brown hair, light olive skin, big brown eyes and dimples; about 108 cm tall.",
+            "parent": "Her mother, early thirties, olive skin, dark hair in a loose bun, kind brown eyes.",
+            "wardrobe": "Child: soft cotton pyjamas with little stars. Mother: a grey oversized sweatshirt."
+          },
+          "image": {
+            "beat": "woken up again, sleepy and grumpy",
+            "action": "The girl faces the viewer and looks straight into the camera with a huge sleepy frown, puffed cheeks and one eye half closed, hair messy, sitting up in bed; her mother is small and soft in the background in the dim doorway.",
+            "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft early morning light from the window on the left, warm and gentle on the plain wall above the bed.",
+            "wardrobe_objects": "A patterned duvet and a small glowing night light on the shelf.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream bedroom wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "תפסיקי להעיר\nאותה לפיפי\nבשתיים בלילה",
+              "body": "לא יעזור לה לאורך זמן. מה כן?"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "השעון המעורר של 02:00",
+              "body": "זה נשמע הגיוני: מעירים, והמיטה יבשה.\nלפי שירות הבריאות הבריטי,\nלהעיר או לסחוב ילד לשירותים כל לילה\n**לא יעזור** לאורך זמן.",
+              "scene": {
+                "action": "A sleepy mother carries the drowsy girl down a dim hallway at night, her face scrunched and tired.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "מים ביום, פחות בערב",
+              "body": "בקבוק בגן, כוס בצהריים, כוס בארבע.\nבערב, קצת פחות.\nובלי קולה, תה וקפה:\nלפי שירות הבריאות הבריטי,\nהם עושים **עוד פיפי**.",
+              "label": "1: הרבה מים, אבל ביום",
+              "scene": {
+                "action": "The girl drinks from a glass of water at a sunny kitchen table in the afternoon, her mother beside her.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "ממש לפני השינה",
+              "body": "גם אם היא אומרת שלא בא לה:\n> ״רק לנסות, ואז סיפור.״\nומנורת לילה קטנה בחדר,\nאם היא **מתעוררת** לבד.",
+              "label": "2: פיפי אחרון לפני המיטה",
+              "scene": {
+                "action": "The girl in pyjamas walks to the bathroom at bedtime holding her mother's hand, a small night light glowing.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "מה עושים עם הסדין?",
+              "body": "כיסוי עמיד למים מתחת לסדין.\nואם היה פספוס, היא עוזרת להחליף.\nלא כעונש, כחלק **מהתהליך**.\nככה בבוקר זה סתם סדין רטוב.",
+              "label": "3: מגן על המזרן",
+              "scene": {
+                "action": "The mother and the girl change a sheet together in the morning, the girl pulling a corner with a determined face.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "על מה כן מחמיאים",
+              "body": "לילה יבש? מחמאה.\nפיפי לפני המיטה? מדבקה.\nעזרה עם הסדין? מדבקה.\nפספוס? **בלי** כעס.",
+              "label": "4: מדבקה על מה שבידיים שלה",
+              "scene": {
+                "action": "The girl adds a star sticker to a chart on her bedroom door while her mother gives her a high five.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "לילה יבש לוקח זמן",
+              "body": "ללמוד להישאר יבשה בלילה\nיכול לקחת חודשים, ולפעמים שנים.\nולפי שירות הבריאות הבריטי, הרבה ילדים\nמתחת לגיל 5 עוד **מרטיבים** בלילה.",
+              "scene": {
+                "action": "The girl sleeps peacefully in her bed under a starry duvet, a calendar softly out of focus on the wall.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "זה לא באשמתה",
+              "body": "לפי האקדמיה האמריקאית לרפואת ילדים,\nבלילה רטוב: תמיכה, לא עונש.\nואם משהו מדאיג אותך, מדברים\nעם **רופא הילדים**.",
+              "scene": {
+                "action": "The mother sits on the bed hugging the girl in the morning light, both relaxed.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא ישנה בלי טיטול",
+              "scene": {
+                "action": "The mother and her daughter rest together in warm evening light, calm and close, the child smiling softly.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "מעירים אותה לפיפי כל לילה? לאורך זמן זה לא עוזר לה.\nמה כן: מים ביום, פחות בערב, ובלי קולה ותה.\nפיפי אחרון לפני המיטה, ואור קטן בחדר.\nכיסוי על המזרן, ומדבקה על מה שבידיים שלה.\nתשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Bedwetting",
+              "publisher": "NHS (UK National Health Service)",
+              "url": "https://www.nhs.uk/conditions/bedwetting/",
+              "accessed": "2026-12-01",
+              "quote": "Many children under the age of 5 wet the bed. ... give your child enough water to drink during the day ... make sure your child goes to the toilet regularly, around 4 to 7 times a day, including just before bedtime ... reward your child for things they can control, like using the toilet before bed or helping change wet bedding ... use waterproof covers on their mattress and duvet ... have a night light in the room in case they wake up in the night to pee ... help your child use the toilet or potty if they wake during the night ... do not punish your child ... it is not their fault and can make bedwetting worse ... do not give your child drinks containing caffeine, such as cola, tea and coffee ... this can make them pee more ... do not regularly wake or carry your child in the night to use the toilet ... this will not help in the long term",
+              "supports": "Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night."
+            },
+            {
+              "id": "src-aap",
+              "title": "Bedwetting",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Remember that it is not your child's fault. ... Offer support, not punishment, for wet nights. ... Do not let family members, especially siblings, tease your child. ... If you don't make a big issue out of bedwetting, chances are your child won't either. ... A plastic cover under the sheets protects the mattress. ... Encourage your child to help change the wet sheets and covers. ... If you are concerned about your child's bedwetting or your child expresses concern, talk with your child's doctor.",
+              "supports": "Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned."
+            },
+            {
+              "id": "src-khe",
+              "title": "Bedwetting (Enuresis)",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/enuresis.html",
+              "accessed": "2026-12-01",
+              "quote": "It's a common problem in kids, especially those under 6 years old. ... it's often a natural part of development, and kids usually grow out of it. ... Try to have your child drink more fluids during the daytime hours and less at night ... Then remind them to go to the bathroom again before bedtime. ... Explain that this isn't punishment, but it is part of the process. ... Offer praise when your child has a dry night. ... Reassure your child that bedwetting is a normal part of growing up and that it's not going to last forever.",
+              "supports": "Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance."
+            },
+            {
+              "id": "src-kht",
+              "title": "Toilet Teaching Your Child",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/toilet-teaching.html",
+              "accessed": "2026-12-01",
+              "quote": "And it can take months to even years to master staying dry at night. ... It's important not to punish potty-training children or show disappointment when they wet or soil themselves or the bed.",
+              "supports": "Night dryness can take months to years; no punishment or disappointment over a wet bed."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "The Right Age to Potty Train",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Read children's books about using the toilet to help the process make sense and seem inviting and exciting.",
+              "supports": "Reading children's books about using the toilet (written for toilet training in general, applied here to the nights)."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 1,
+              "wording_he": "להעיר לפיפי כל לילה לא יעזור לאורך זמן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: do not regularly wake or carry your child in the night to use the toilet; this will not help in the long term."
+            },
+            {
+              "slide": 2,
+              "wording_he": "להעיר או לסחוב כל לילה לא יעזור לאורך זמן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS, the same line, named on the slide."
+            },
+            {
+              "slide": 3,
+              "wording_he": "מים ביום, פחות בערב, בלי קולה ותה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-khe"
+              ],
+              "supports": "NHS: enough water by day, no caffeine drinks that make them pee more; KidsHealth: more fluids by day and less at night."
+            },
+            {
+              "slide": 4,
+              "wording_he": "פיפי אחרון לפני המיטה, מנורת לילה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-khe"
+              ],
+              "supports": "NHS: the toilet just before bedtime and a night light in the room; KidsHealth: the bathroom again before bed."
+            },
+            {
+              "slide": 5,
+              "wording_he": "כיסוי, עוזרת להחליף, לא כעונש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-khe"
+              ],
+              "supports": "AAP: a plastic cover under the sheets, the child helps change the sheets; KidsHealth: this isn't punishment, it is part of the process."
+            },
+            {
+              "slide": 6,
+              "wording_he": "מחמאה על לילה יבש, מדבקה על מה שבשליטתה, בלי כעס",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-khe",
+                "src-nhs"
+              ],
+              "supports": "KidsHealth: praise a dry night; NHS: reward things they can control, do not punish."
+            },
+            {
+              "slide": 7,
+              "wording_he": "חודשים ולפעמים שנים, הרבה ילדים מתחת לגיל 5",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-kht",
+                "src-nhs"
+              ],
+              "supports": "KidsHealth: months to even years to master staying dry at night; NHS: many children under 5 wet the bed."
+            },
+            {
+              "slide": 8,
+              "wording_he": "לא באשמתה, תמיכה ולא עונש, רופא הילדים אם מדאיג",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: not your child's fault, support not punishment, talk with your child's doctor if concerned."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "ספר שבו הילדה היא הגיבורה",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site 2026-12-01, behind the brand on the save slide."
+            }
+          ],
+          "conversion_rationale": "כריכה חזקה שמפסיקה הרגל מוכר, ונותנת רשימה קצרה לשמור לערב.",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "post_text": {
+            "caption": "מעירים אותה לפיפי כל לילה? לאורך זמן זה לא עוזר לה. 🌙\nמה כן: מים ביום, פחות בערב, ובלי קולה ותה.\nפיפי אחרון לפני המיטה, ואור קטן בחדר.\nכיסוי על המזרן, ומדבקה על מה שבידיים שלה.\nתשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול 🔖",
+            "fb_text": "השעון המעורר של 02:00 🌙\nזה נשמע הגיוני: מעירים, והמיטה יבשה.\nלפי שירות הבריאות הבריטי,\nלהעיר או לסחוב ילד לשירותים כל לילה\nלא יעזור לאורך זמן.\n\nמים ביום, פחות בערב\nבקבוק בגן, כוס בצהריים, כוס בארבע.\nבערב, קצת פחות.\nובלי קולה, תה וקפה:\nלפי שירות הבריאות הבריטי,\nהם עושים עוד פיפי.\n\nממש לפני השינה\nגם אם היא אומרת שלא בא לה:\n״רק לנסות, ואז סיפור.״\nומנורת לילה קטנה בחדר,\nאם היא מתעוררת לבד.\n\nמה עושים עם הסדין?\nכיסוי עמיד למים מתחת לסדין.\nואם היה פספוס, היא עוזרת להחליף.\nלא כעונש, כחלק מהתהליך.\nככה בבוקר זה סתם סדין רטוב.\n\nעל מה כן מחמיאים\nלילה יבש? מחמאה.\nפיפי לפני המיטה? מדבקה.\nעזרה עם הסדין? מדבקה.\nפספוס? בלי כעס.\n\nלילה יבש לוקח זמן\nללמוד להישאר יבשה בלילה\nיכול לקחת חודשים, ולפעמים שנים.\nולפי שירות הבריאות הבריטי, הרבה ילדים\nמתחת לגיל 5 עוד מרטיבים בלילה.\n\nזה לא באשמתה\nלפי האקדמיה האמריקאית לרפואת ילדים,\nבלילה רטוב: תמיכה, לא עונש.\nואם משהו מדאיג אותך, מדברים\nעם רופא הילדים.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא ישנה בלי טיטול 🔖"
+          }
+        },
+        {
+          "id": "expert-2",
+          "title": "הוא רטוב ובוכה: במקום ״שוב?!״ נסי ״נחליף ביחד״",
+          "angle": "הדקה של לילה רטוב בשתיים בלילה, לאט, עם המשפט שאפשר להגיד במקום ״שוב?!״, ומה עוזר בערב הבא.",
+          "target_parent": "אמהות לילד בן 3 עד 5 שמתעורר רטוב בלילות הראשונים בלי טיטול.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "sentences_we_say",
+          "hook": {
+            "formula": "instead-of-say",
+            "gap": "He stands wet and crying at 2 a.m.: what to say instead of 'again?!', and why punishment can make it worse?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e2",
+            "mechanism": "practical_utility",
+            "slide2_move": "first_answer"
+          },
+          "structure": "one_minute",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "brand_on_cta": true,
+          "character_anchor": {
+            "child": "A 4-year-old Israeli boy with short wavy dark brown hair, olive skin, big brown eyes and a small chipped front tooth; about 102 cm tall.",
+            "parent": "His mother, early thirties, olive skin, long dark wavy hair, warm brown eyes.",
+            "wardrobe": "Child: soft cotton pyjamas with little stars. Mother: a grey oversized sweatshirt."
+          },
+          "image": {
+            "beat": "a wet night, embarrassed and teary",
+            "action": "The boy faces the viewer and looks straight into the camera with a big trembling pout, huge teary eyes and raised eyebrows, holding his plush dinosaur close; his mother is small and soft in the background, kneeling with open arms.",
+            "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft early morning light from the window on the left, warm and gentle on the plain wall above the bed.",
+            "wardrobe_objects": "A patterned duvet and a small glowing night light on the shelf.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream bedroom wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "הוא רטוב ובוכה\nבמקום ״שוב?!״\nנסי ״נחליף ביחד״",
+              "body": "דקה אחת בשתיים בלילה, ומה עוזר"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "הלילות הראשונים בלי טיטול",
+              "body": "הוא בן 4, וישן בלי טיטול כבר שבוע.\nרוב הלילות יבשים, חלק לא.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nזה **לא** באשמתו.",
+              "label": "קודם",
+              "scene": {
+                "action": "The boy sleeps in his bed hugging a plush dinosaur, a folded diaper pack forgotten on a high shelf.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "02:00, בכי מהחדר",
+              "body": "הוא עומד ליד המיטה.\nהפיג׳מה רטובה.\nהוא בוכה, ומתבייש.\nואת **עייפה** מאוד.",
+              "label": "הדקה מתחילה",
+              "scene": {
+                "action": "In dim night light the boy stands next to his bed in wet pyjamas, crying, his mother appearing tired in the doorway.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "המילה שקופצת ראשונה",
+              "body": "המילה הראשונה שקופצת היא ״שוב?!״.\nהיא מובנת לגמרי בשתיים בלילה.\nאבל לפי שירות הבריאות הבריטי,\nעונש יכול רק **להחמיר** את ההרטבה.",
+              "label": "עשר שניות",
+              "scene": {
+                "action": "The mother pauses in the doorway with her eyes closed, taking a slow breath, one hand on the door frame.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "נושמת, ומתכופפת אליו",
+              "body": "בקול שקט, בגובה שלו:\n> ״זה קורה. נחליף ביחד?״\nבלי שאלות, ובלי **הרצאה**.",
+              "label": "עשרים שניות",
+              "scene": {
+                "action": "The mother kneels in front of the boy and gently holds his hands, speaking softly, his tears slowing.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "הוא עוזר להחליף",
+              "body": "הוא מביא סדין נקי מהארון הגדול,\nואת מורידה בינתיים את הסדין הרטוב.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכדאי לעודד אותו **לעזור**.",
+              "label": "שלושים שניות",
+              "scene": {
+                "action": "The boy carries a clean folded sheet from a cupboard while his mother pulls the wet sheet off the bed.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "המזרן יבש, הלילה ממשיך",
+              "body": "כיסוי עמיד למים על המזרן.\nסדין נקי, פיג׳מה יבשה.\nנשיקה, ואור קטן דולק.\nוחוזרים **לישון**.",
+              "label": "ארבעים שניות",
+              "scene": {
+                "action": "The boy lies back in his freshly made bed under the duvet, his mother kissing his forehead, a small night light glowing.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "headline": "מה יעזור בערב הבא",
+              "body": "## מה יעזור לו:\nהרבה מים במשך היום, ופחות בערב.\nפיפי אחרון ממש לפני המיטה.\nומחמאה על כל לילה **יבש**,\nבלי כעס על הרטובים.",
+              "label": "בערב",
+              "scene": {
+                "action": "In the evening the boy drinks a small glass of water at the table, his mother smiling at him, the sky dusky outside.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא ישן בלי טיטול",
+              "scene": {
+                "action": "The mother and her son rest together in warm evening light, calm and close, the child smiling softly.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "בשתיים בלילה הוא עומד רטוב ובוכה, ויש משפט שעוזר יותר מ״שוב?!״.\nפספוס בלילה הוא לא אשמתו, ועונש רק מקשה.\nלתת לו לעזור להחליף, עם כיסוי על המזרן.\nובערב: מים ביום, פיפי לפני המיטה, ומחמאה על לילה יבש.\nתשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול",
+          "cta": "תשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Bedwetting",
+              "publisher": "NHS (UK National Health Service)",
+              "url": "https://www.nhs.uk/conditions/bedwetting/",
+              "accessed": "2026-12-01",
+              "quote": "Many children under the age of 5 wet the bed. ... give your child enough water to drink during the day ... make sure your child goes to the toilet regularly, around 4 to 7 times a day, including just before bedtime ... reward your child for things they can control, like using the toilet before bed or helping change wet bedding ... use waterproof covers on their mattress and duvet ... have a night light in the room in case they wake up in the night to pee ... help your child use the toilet or potty if they wake during the night ... do not punish your child ... it is not their fault and can make bedwetting worse ... do not give your child drinks containing caffeine, such as cola, tea and coffee ... this can make them pee more ... do not regularly wake or carry your child in the night to use the toilet ... this will not help in the long term",
+              "supports": "Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night."
+            },
+            {
+              "id": "src-aap",
+              "title": "Bedwetting",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Remember that it is not your child's fault. ... Offer support, not punishment, for wet nights. ... Do not let family members, especially siblings, tease your child. ... If you don't make a big issue out of bedwetting, chances are your child won't either. ... A plastic cover under the sheets protects the mattress. ... Encourage your child to help change the wet sheets and covers. ... If you are concerned about your child's bedwetting or your child expresses concern, talk with your child's doctor.",
+              "supports": "Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned."
+            },
+            {
+              "id": "src-khe",
+              "title": "Bedwetting (Enuresis)",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/enuresis.html",
+              "accessed": "2026-12-01",
+              "quote": "It's a common problem in kids, especially those under 6 years old. ... it's often a natural part of development, and kids usually grow out of it. ... Try to have your child drink more fluids during the daytime hours and less at night ... Then remind them to go to the bathroom again before bedtime. ... Explain that this isn't punishment, but it is part of the process. ... Offer praise when your child has a dry night. ... Reassure your child that bedwetting is a normal part of growing up and that it's not going to last forever.",
+              "supports": "Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance."
+            },
+            {
+              "id": "src-kht",
+              "title": "Toilet Teaching Your Child",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/toilet-teaching.html",
+              "accessed": "2026-12-01",
+              "quote": "And it can take months to even years to master staying dry at night. ... It's important not to punish potty-training children or show disappointment when they wet or soil themselves or the bed.",
+              "supports": "Night dryness can take months to years; no punishment or disappointment over a wet bed."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "The Right Age to Potty Train",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Read children's books about using the toilet to help the process make sense and seem inviting and exciting.",
+              "supports": "Reading children's books about using the toilet (written for toilet training in general, applied here to the nights)."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "זה לא באשמתו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap"
+              ],
+              "supports": "AAP: remember that it is not your child's fault."
+            },
+            {
+              "slide": 4,
+              "wording_he": "עונש יכול להחמיר את ההרטבה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs"
+              ],
+              "supports": "NHS: do not punish your child; it is not their fault and can make bedwetting worse."
+            },
+            {
+              "slide": 5,
+              "wording_he": "״זה קורה, נחליף ביחד?״, בלי הרצאה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-kht"
+              ],
+              "supports": "AAP: offer support, not punishment, don't make a big issue; KidsHealth: no punishment or disappointment over a wet bed."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לעודד אותו לעזור להחליף",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap",
+                "src-khe"
+              ],
+              "supports": "AAP: encourage your child to help change the wet sheets and covers; KidsHealth: part of the process, not punishment."
+            },
+            {
+              "slide": 7,
+              "wording_he": "כיסוי עמיד למים, אור קטן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-aap"
+              ],
+              "supports": "NHS: waterproof covers and a night light in the room; AAP: a plastic cover under the sheets."
+            },
+            {
+              "slide": 8,
+              "wording_he": "מים ביום, פחות בערב, פיפי לפני המיטה, מחמאה על לילה יבש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-khe",
+                "src-nhs"
+              ],
+              "supports": "KidsHealth: more fluids by day and less at night, the bathroom before bed, praise a dry night; NHS: the toilet just before bedtime, do not punish."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on the AAP: read children's books about using the toilet so the process makes sense (written for toilet training in general). That the story is personalised is our wording, no promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "ספר שבו הילד הוא הגיבור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site 2026-12-01, behind the brand on the save slide."
+            }
+          ],
+          "conversion_rationale": "משפט אחד להחליף, שכל אמא עייפה תשמור, עם מקורות ובלי בושה.",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "post_text": {
+            "caption": "בשתיים בלילה הוא עומד רטוב ובוכה, ויש משפט שעוזר יותר מ״שוב?!״. 🌙\nפספוס בלילה הוא לא אשמתו, ועונש רק מקשה.\nלתת לו לעזור להחליף, עם כיסוי על המזרן.\nובערב: מים ביום, פיפי לפני המיטה, ומחמאה על לילה יבש.\nתשמרי את הפוסט לפעם הבאה שהוא ישן בלי טיטול 🔖",
+            "fb_text": "הלילות הראשונים בלי טיטול 🌙\nהוא בן 4, וישן בלי טיטול כבר שבוע.\nרוב הלילות יבשים, חלק לא.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nזה לא באשמתו.\n\n02:00, בכי מהחדר\nהוא עומד ליד המיטה.\nהפיג׳מה רטובה.\nהוא בוכה, ומתבייש.\nואת עייפה מאוד.\n\nהמילה שקופצת ראשונה\nהמילה הראשונה שקופצת היא ״שוב?!״.\nהיא מובנת לגמרי בשתיים בלילה.\nאבל לפי שירות הבריאות הבריטי,\nעונש יכול רק להחמיר את ההרטבה.\n\nנושמת, ומתכופפת אליו\nבקול שקט, בגובה שלו:\n״זה קורה. נחליף ביחד?״\nבלי שאלות, ובלי הרצאה.\n\nהוא עוזר להחליף\nהוא מביא סדין נקי מהארון הגדול,\nואת מורידה בינתיים את הסדין הרטוב.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכדאי לעודד אותו לעזור.\n\nהמזרן יבש, הלילה ממשיך\nכיסוי עמיד למים על המזרן.\nסדין נקי, פיג׳מה יבשה.\nנשיקה, ואור קטן דולק.\nוחוזרים לישון.\n\nמה יעזור בערב הבא\nמה יעזור לו:\nהרבה מים במשך היום, ופחות בערב.\nפיפי אחרון ממש לפני המיטה.\nומחמאה על כל לילה יבש,\nבלי כעס על הרטובים.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא ישן בלי טיטול 🔖"
+          }
+        },
+        {
+          "id": "expert-3",
+          "title": "בת 5, ועדיין קמה רטובה רוב הלילות?",
+          "angle": "לפני ואחרי: ילדה בת 5, יבשה ביום ורטובה רוב הלילות. אמא מבינה שזה לא בכוונה, משנה מים, פיפי, כיסוי ומדבקות, יודעת מה מחזיר אחורה ומתי לדבר עם רופא, לפי NHS והאקדמיה האמריקאית לרפואת ילדים.",
+          "target_parent": "אמהות לילדה בת 5 עד 6 שעדיין רטובה בלילה ודואגות.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "practical_question",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "hook": {
+            "formula": "practical-question",
+            "gap": "She is 5 and still wakes up wet most nights: is that common, what changes help, and when should her mother see a doctor?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e4",
+            "mechanism": "practical_utility",
+            "slide2_move": "promise"
+          },
+          "structure": "before_after",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "brand_on_cta": true,
+          "character_anchor": {
+            "child": "A 5-year-old Israeli girl with long straight black hair in two low braids, warm brown skin, dark almond eyes and a small nose; about 110 cm tall.",
+            "parent": "Her mother, mid thirties, warm brown skin, short black curly hair, round glasses; an older brother of 8 with the same dark hair.",
+            "wardrobe": "Child: lilac pyjamas with little moons. Mother: a soft rust-coloured sweater."
+          },
+          "image": {
+            "beat": "another wet morning, and a big worried question",
+            "action": "The girl faces the viewer and looks straight into the camera with wide worried eyes, raised eyebrows and lips pressed together, holding the corner of her duvet up to her chin, sitting up in bed; her mother is small and soft in the background in the doorway.",
+            "setting": "A cosy Israeli child's bedroom in the early morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft early morning light from the window on the left, warm and gentle on the plain wall above the bed.",
+            "wardrobe_objects": "A patterned duvet and a small moon night light on the shelf.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream bedroom wall above the bed"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "בת 5, ועדיין\nקמה רטובה\nרוב הלילות?",
+              "body": "מה השתנה אצלה, ומתי לרופא"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "כל בוקר, אותו סדין",
+              "body": "היא בת 5, ובגן כבר מזמן בלי טיטול.\nאבל בלילה, רוב הבקרים מתחילים\nבסדין רטוב ובמכונת כביסה.\nואמא שלה מתחילה **לדאוג**.\nהנה מה שהשתנה אצלן.",
+              "label": "פעם",
+              "scene": {
+                "action": "The mother carries a bundle of bedding toward the washing machine in the hallway at dawn, the girl in pyjamas watching from her doorway.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "״גם הלילה אני אהיה רטובה?״",
+              "body": "בערב היא שואלת את זה במיטה.\nובבוקר היא שקטה,\nולא רוצה לדבר על הסדין.\nאמא רואה, ולא יודעת **מה להגיד**.",
+              "label": "פעם",
+              "scene": {
+                "action": "The girl sits on her bed hugging her knees at bedtime, looking up at her mother who sits on the edge of the bed.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "מה שאמא הבינה",
+              "body": "לפי שירות הבריאות הבריטי, אחת הסיבות\nהיא שבשינה לא מרגישים שצריך פיפי.\nוזה לא באשמתה, ולא בכוונה.\n> ״הגוף שלך עוד **לומד**.״",
+              "label": "ואז",
+              "scene": {
+                "action": "The mother kneels by the bed and holds the girl's hands, speaking softly, the girl's face relaxing.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "מים, אבל בשעות הנכונות",
+              "body": "תני לה הרבה מים בגן ובצהריים,\nוקצת פחות בערב.\nובלי קולה ותה,\nכי הם גורמים לעוד **פיפי**.",
+              "label": "ומאז",
+              "scene": {
+                "action": "The girl drinks a big glass of water at the sunny kitchen table in the afternoon, a water jug beside her.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "הערב, ממש לפני המיטה",
+              "body": "## מה עושים בערב:\nפיפי אחרון, גם כשהיא אומרת שלא צריך.\nמנורת לילה קטנה, למקרה שהיא מתעוררת.\n## ומתחת לסדין:\nכיסוי עמיד **למים**.",
+              "label": "ומאז",
+              "scene": {
+                "action": "The mother smooths a waterproof cover under a fresh sheet while the girl switches on a small star night light on the shelf.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "מדבקה על מה שבידיים שלה",
+              "body": "פיפי לפני המיטה? מדבקה.\nעזרה בהחלפת הסדין? מדבקה.\nלילה יבש? מחמאה, בלי מסיבה.\nולילה רטוב? **בלי** עונש.",
+              "label": "ומאז",
+              "scene": {
+                "action": "The girl proudly puts a sticker on a chart on her bedroom door, her mother smiling beside her.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "headline": "עונש וצחוק מחזירים אחורה",
+              "body": "לפי שירות הבריאות הבריטי,\nעונש יכול להחמיר את ההרטבה.\nוצחוק של אחים לא עוזר לה:\n> ״אצלנו לא **צוחקים** על זה.״",
+              "label": "מה מחזיר את פעם",
+              "scene": {
+                "action": "The mother gently stops an older brother at the bedroom door with a calm hand on his shoulder, the girl safe in bed behind them.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "ומתי מדברים עם רופא?",
+              "body": "לפי שירות הבריאות הבריטי:\nאם ניסית את מה שאפשר בבית,\nוהיא עדיין רטובה,\nאו שחזרה להרטיב אחרי חצי שנה יבשה.\nועד אז, היא לומדת **בקצב שלה**.",
+              "scene": {
+                "action": "The girl and her mother sit together in a bright, friendly paediatrician's waiting room, the girl swinging her legs and smiling.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא ישנה בלי טיטול",
+              "scene": {
+                "action": "The girl and her mother cuddle on her bed in warm evening light, calm and close, the night light glowing.",
+                "setting": "A cosy Israeli child's bedroom at night and in the morning: a low bed with a patterned duvet, a small night light, a toy shelf, plain pale walls, a short hallway to the bathroom, a bright kitchen with a water jug. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+              }
+            }
+          ],
+          "cta": "תשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול",
+          "caption": "בת 5 וקמה רטובה רוב הלילות? זה מוכר, ויש מה לעשות.\nהרבה מים ביום, פחות בערב, ובלי קולה ותה.\nפיפי אחרון לפני המיטה, אור קטן וכיסוי על המזרן.\nמדבקה על מה שבידיים שלה, ובלי עונש על לילה רטוב.\nואם ניסית את מה שאפשר בבית, מדברים עם רופא הילדים.\nתשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול",
+          "sources": [
+            {
+              "id": "src-nhs",
+              "title": "Bedwetting",
+              "publisher": "NHS (UK National Health Service)",
+              "url": "https://www.nhs.uk/conditions/bedwetting/",
+              "accessed": "2026-12-01",
+              "quote": "Many children under the age of 5 wet the bed. ... give your child enough water to drink during the day ... make sure your child goes to the toilet regularly, around 4 to 7 times a day, including just before bedtime ... reward your child for things they can control, like using the toilet before bed or helping change wet bedding ... use waterproof covers on their mattress and duvet ... have a night light in the room in case they wake up in the night to pee ... help your child use the toilet or potty if they wake during the night ... do not punish your child ... it is not their fault and can make bedwetting worse ... do not give your child drinks containing caffeine, such as cola, tea and coffee ... this can make them pee more ... do not regularly wake or carry your child in the night to use the toilet ... this will not help in the long term",
+              "supports": "Wetting the bed is common under 5; water during the day; the toilet just before bed; rewards for what the child controls; waterproof covers; a night light; help at night if the child wakes; no punishment, not their fault; no caffeine drinks; not waking or carrying the child to the toilet every night."
+            },
+            {
+              "id": "src-nhs-gp",
+              "title": "Bedwetting",
+              "publisher": "NHS (UK National Health Service)",
+              "url": "https://www.nhs.uk/conditions/bedwetting/",
+              "accessed": "2026-12-01",
+              "quote": "Many children under the age of 5 wet the bed. ... not feeling the need to pee while sleeping ... Most bedwetting gets better over time, but there are times when you should speak to a GP. ... you've tried things you can do at home and your child keeps wetting the bed ... your child has started wetting the bed again after being dry for more than 6 months",
+              "supports": "Causes include not feeling the need to pee while sleeping; most bedwetting gets better over time; see a GP if the home steps were tried and the child keeps wetting, or if the child starts wetting again after more than 6 months dry."
+            },
+            {
+              "id": "src-aap",
+              "title": "Bedwetting",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/Bedwetting.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Remember that it is not your child's fault. ... Offer support, not punishment, for wet nights. ... Do not let family members, especially siblings, tease your child. ... If you don't make a big issue out of bedwetting, chances are your child won't either. ... A plastic cover under the sheets protects the mattress. ... Encourage your child to help change the wet sheets and covers. ... If you are concerned about your child's bedwetting or your child expresses concern, talk with your child's doctor.",
+              "supports": "Not the child's fault, support and not punishment, no teasing at home, not making a big issue, a cover under the sheet, the child helps change the sheets, talking with the doctor when concerned."
+            },
+            {
+              "id": "src-khe",
+              "title": "Bedwetting (Enuresis)",
+              "publisher": "Nemours KidsHealth (medically reviewed)",
+              "url": "https://kidshealth.org/en/parents/enuresis.html",
+              "accessed": "2026-12-01",
+              "quote": "It's a common problem in kids, especially those under 6 years old. ... it's often a natural part of development, and kids usually grow out of it. ... Try to have your child drink more fluids during the daytime hours and less at night ... Then remind them to go to the bathroom again before bedtime. ... Explain that this isn't punishment, but it is part of the process. ... Offer praise when your child has a dry night. ... Reassure your child that bedwetting is a normal part of growing up and that it's not going to last forever.",
+              "supports": "Common under 6 and a natural part of development, more to drink by day and less at night, the bathroom again before bed, helping with the sheets is part of the process and not punishment, praise for a dry night, reassurance."
+            },
+            {
+              "id": "src-aap-books",
+              "title": "The Right Age to Potty Train",
+              "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+              "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx",
+              "accessed": "2026-12-01",
+              "quote": "Read children's books about using the toilet to help the process make sense and seem inviting and exciting.",
+              "supports": "Reading children's books about using the toilet (written for toilet training in general, applied here to the nights)."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "יבשה ביום, רטובה רוב הלילות",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "This one child's imagined example, no statement about children."
+            },
+            {
+              "slide": 4,
+              "wording_he": "אחת הסיבות: בשינה לא מרגישים שצריך פיפי; זה לא באשמתה; הגוף לומד",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs-gp",
+                "src-aap",
+                "src-khe"
+              ],
+              "supports": "NHS lists not feeling the need to pee while sleeping as a cause; AAP: it is not your child's fault; KidsHealth: often a natural part of development. 'Not on purpose' and 'the body is learning' are our plain wording of these."
+            },
+            {
+              "slide": 5,
+              "wording_he": "הרבה מים ביום, פחות בערב, בלי קולה ותה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-khe"
+              ],
+              "supports": "NHS: enough water during the day, no caffeine drinks such as cola and tea, they make them pee more; KidsHealth: more fluids by day and less at night."
+            },
+            {
+              "slide": 6,
+              "wording_he": "פיפי אחרון לפני המיטה, מנורת לילה, כיסוי עמיד למים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-aap"
+              ],
+              "supports": "NHS: the toilet just before bedtime, a night light in case they wake, waterproof covers; AAP: a plastic cover under the sheets."
+            },
+            {
+              "slide": 7,
+              "wording_he": "מדבקה על פיפי לפני המיטה ועזרה עם הסדין, מחמאה על לילה יבש, בלי עונש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-khe"
+              ],
+              "supports": "NHS: reward things they can control like using the toilet before bed or helping change wet bedding, do not punish; KidsHealth: praise for a dry night."
+            },
+            {
+              "slide": 8,
+              "wording_he": "עונש יכול להחמיר; לא נותנים לאחים לצחוק",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs",
+                "src-aap"
+              ],
+              "supports": "NHS: do not punish your child, it can make bedwetting worse; AAP: do not let family members, especially siblings, tease your child."
+            },
+            {
+              "slide": 9,
+              "wording_he": "לרופא: אם ניסית בבית והיא עדיין רטובה, או חזרה להרטיב אחרי חצי שנה יבשה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-nhs-gp",
+                "src-aap"
+              ],
+              "supports": "NHS: speak to a GP if you've tried things at home and your child keeps wetting the bed, or if the child started wetting again after being dry for more than 6 months; AAP: talk with your child's doctor if concerned."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור על פיפי ושירותים, שאפשר לשמור ולקרוא שוב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-aap-books"
+              ],
+              "supports": "The save slide carries no story line; the brand drawn under the button rests on AAP: reading children's books about using the toilet (written for toilet training in general)."
+            },
+            {
+              "slide": 10,
+              "wording_he": "ספר שבו הילדה היא הגיבורה",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site 2026-12-01, behind the brand on the save slide."
+            }
+          ],
+          "conversion_rationale": "החשש של אמא לילדה בת 5 שעדיין רטובה בלילה, תשובה רגועה ממקורות, שינויים קטנים לערב, ומתי באמת לפנות לרופא.",
+          "post_text": {
+            "caption": "בת 5 וקמה רטובה רוב הלילות? זה מוכר, ויש מה לעשות. 🌙\nהרבה מים ביום, פחות בערב, ובלי קולה ותה.\nפיפי אחרון לפני המיטה, אור קטן וכיסוי על המזרן.\nמדבקה על מה שבידיים שלה, ובלי עונש על לילה רטוב.\nואם ניסית את מה שאפשר בבית, מדברים עם רופא הילדים.\nתשמרי את הפוסט לפעם הבאה שהיא ישנה בלי טיטול 🔖",
+            "fb_text": "כל בוקר, אותו סדין 🌙\nהיא בת 5, ובגן כבר מזמן בלי טיטול.\nאבל בלילה, רוב הבקרים מתחילים\nבסדין רטוב ובמכונת כביסה.\nואמא שלה מתחילה לדאוג.\nהנה מה שהשתנה אצלן.\n\n״גם הלילה אני אהיה רטובה?״\nבערב היא שואלת את זה במיטה.\nובבוקר היא שקטה,\nולא רוצה לדבר על הסדין.\nאמא רואה, ולא יודעת מה להגיד.\n\nמה שאמא הבינה\nלפי שירות הבריאות הבריטי, אחת הסיבות\nהיא שבשינה לא מרגישים שצריך פיפי.\nוזה לא באשמתה, ולא בכוונה.\n״הגוף שלך עוד לומד.״\n\nמים, אבל בשעות הנכונות\nתני לה הרבה מים בגן ובצהריים,\nוקצת פחות בערב.\nובלי קולה ותה,\nכי הם גורמים לעוד פיפי.\n\nהערב, ממש לפני המיטה\nמה עושים בערב:\nפיפי אחרון, גם כשהיא אומרת שלא צריך.\nמנורת לילה קטנה, למקרה שהיא מתעוררת.\nומתחת לסדין:\nכיסוי עמיד למים.\n\nמדבקה על מה שבידיים שלה\nפיפי לפני המיטה? מדבקה.\nעזרה בהחלפת הסדין? מדבקה.\nלילה יבש? מחמאה, בלי מסיבה.\nולילה רטוב? בלי עונש.\n\nעונש וצחוק מחזירים אחורה\nלפי שירות הבריאות הבריטי,\nעונש יכול להחמיר את ההרטבה.\nוצחוק של אחים לא עוזר לה:\n״אצלנו לא צוחקים על זה.״\n\nומתי מדברים עם רופא?\nלפי שירות הבריאות הבריטי:\nאם ניסית את מה שאפשר בבית,\nוהיא עדיין רטובה,\nאו שחזרה להרטיב אחרי חצי שנה יבשה.\nועד אז, היא לומדת בקצב שלה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא ישנה בלי טיטול 🔖"
+          }
+        }
+      ]
+    }
+  ]
+}

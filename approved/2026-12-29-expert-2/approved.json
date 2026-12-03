@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-29",
+  "topic": {
+    "id": "first-playdate-away",
+    "title_he": "ביקור ראשון לבד אצל חבר מהגן",
+    "reason": "נושא החודש של דצמבר, משהו חדש בחיים של הילד (topic-bank.md, story-format.md סעיף 9). ביום הזה אין צורך בחיבור לאירוע בלוח השנה. ביקור ראשון לבד אצל חבר הוא צעד חדש ומוכר בגיל הגן, וכל אחת מחמש הגרסאות נותנת דברים מעשיים ממקורות: האקדמיה האמריקאית לרפואת ילדים, KidsHealth ו Understood (נקראו היום)."
+  },
+  "direction": "expert",
+  "option_id": "expert-2",
+  "source_pack": "/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/2026-12-29/pack.json",
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין. משפטים קצרים ומדוברים, משפט אחד להגיד בכרטיס, בלי מילים של מטפלים."
+  },
+  "product_facts": [
+    {
+      "id": "site-preview",
+      "fact": "Creating the book and the preview are free; parents see a free preview before paying",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-star",
+      "fact": "The child's name appears in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-photo",
+      "fact": "Parents upload a photo of the child and add the name",
+      "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "option": {
+    "id": "expert-2",
+    "title": "בת 4, לבד אצל חברה בבית שעוד לא הכרת? מה עושים ביום הזה, מהבוקר",
+    "angle": "יום אחד של אמא והבת שלה, בת 4, לפי השעון: מה עושים מהבוקר ועד המיטה ביום של הביקור הראשון לבד.",
+    "target_parent": "אמהות לילדה בת 3 עד 5 ביום של ביקור ראשון לבד.",
+    "awareness_stage": "solution_aware",
+    "hook_family": "practical_question",
+    "hook": {
+      "formula": "practical-question",
+      "gap": "A 4 year old alone in a home her mother does not know yet: what does the mother find out and do, hour by hour, on the day of the visit?",
+      "payoff_slide": 3,
+      "score": {
+        "specific": 2,
+        "feeling": 2,
+        "honest_gap": 2,
+        "short_spoken": 2,
+        "filters": 2,
+        "not_an_ad": 2
+      },
+      "slate_id": "e2",
+      "mechanism": "honest_curiosity",
+      "slide2_move": "first_answer"
+    },
+    "structure": "one_day",
+    "child_gender": "girl",
+    "addressee": "mom",
+    "child_name": "",
+    "brand_on_cta": true,
+    "character_anchor": {
+      "child": "A 4-year-old Israeli girl with straight light brown hair in a bob with a fringe, fair olive skin, hazel eyes; about 102 cm tall.",
+      "parent": "Her mother, early thirties, olive skin, long dark wavy hair, warm brown eyes.",
+      "wardrobe": "Child: a soft cotton top in mustard and denim overalls, small sneakers. Mother: an oatmeal knit cardigan over a white tee."
+    },
+    "image": {
+      "beat": "a big new day for a little girl",
+      "action": "The girl faces the viewer and looks straight into the camera with huge sparkling eyes and a wide open-mouthed smile, hugging a small puzzle box; her mother is small and soft in the background by the front door.",
+      "setting": "An Israeli home and a friend's bright apartment: a hallway with a coat rack, a playroom with a toy shelf and a soft rug, plain pale walls",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Soft afternoon window light from the left, warm and even on the plain wall above.",
+      "wardrobe_objects": "A small backpack on the child's shoulder; a toy shelf softly out of focus.",
+      "text_zone": {
+        "edge": "top",
+        "percent": 45,
+        "surface": "plain pale cream wall of the entrance hall"
+      }
+    },
+    "slides": [
+      {
+        "number": 1,
+        "role": "hook",
+        "headline": "בת 4, לבד אצל חברה\nבבית שעוד לא הכרת?",
+        "body": "מה עושים ביום הזה, מהבוקר"
+      },
+      {
+        "number": 2,
+        "role": "beat",
+        "headline": "בבוקר, מספרים לה מה יהיה",
+        "body": "בארוחת הבוקר, במשפט אחד פשוט:\n> ״אחרי הגן את הולכת לחברה.״\nותגידי לה מתי תבואי, במילים שלה:\n**לפני ארוחת ערב**, ולא בשעה.",
+        "label": "08:30, בבוקר",
+        "scene": {
+          "action": "The mother and the girl eat breakfast at the kitchen table, the mother leaning in to tell her something, the girl listening wide eyed.",
+          "setting": "An Israeli home and a friend's bright apartment: a hallway with a coat rack, a playroom with a toy shelf and a soft rug, plain pale walls The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 3,
+        "role": "beat",
+        "headline": "שיחה קצרה עם אמא של החברה",
+        "body": "## מה לשאול:\nמי יהיה בבית? יש כלב? ומה עם מסכים?\n## מה לספר:\nאלרגיה, פחד מכלבים, ומה מרגיע אותה.\nוזה בסדר אם השיחה **קצת מביכה**.",
+        "label": "10:00, בטלפון",
+        "scene": {
+          "action": "The mother talks on the phone by the window with a friendly smile, the girl drawing at the table behind her.",
+          "setting": "An Israeli home and a friend's bright apartment: a hallway with a coat rack, a playroom with a toy shelf and a soft rug, plain pale walls The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 4,
+        "role": "beat",
+        "headline": "מה החברה אוהבת לשחק?",
+        "body": "לבנות? לצייר? בצק משחק?\nכדאי לשאול גם את זה מראש.\nכי כשיודעים מה החברה אוהבת,\nיש לה **משהו** להתחיל איתו,\nגם כשהיא עוד ביישנית בדלת.",
+        "label": "12:30, בבית",
+        "scene": {
+          "action": "The girl kneels by her toy basket choosing a small puzzle to bring, her mother sitting on the floor beside her.",
+          "setting": "An Israeli home and a friend's bright apartment: a hallway with a coat rack, a playroom with a toy shelf and a soft rug, plain pale walls The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 5,
+        "role": "beat",
+        "headline": "ביי אחד, ויוצאים",
+        "body": "חיבוק, ואותו משפט כמו בבוקר:\n> ״אני באה לפני ארוחת ערב.״\nואז יוצאים, **בלי** להציץ שוב,\nכי חזרה להציץ רק מקשה עליה.",
+        "label": "16:00, בדלת",
+        "scene": {
+          "action": "At the friend's doorway the mother hugs the girl goodbye, the friend's mother smiling and waving inside.",
+          "setting": "An Israeli home and a friend's bright apartment: a hallway with a coat rack, a playroom with a toy shelf and a soft rug, plain pale walls The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 6,
+        "role": "beat",
+        "headline": "עשר דקות לפני הסוף",
+        "body": "תבקשי מאמא של החברה להגיד לבנות\nעשר דקות לפני שאת מגיעה.\nביקור קצר וטוב, אפילו חצי שעה,\nעדיף על ביקור ארוך **ולא נעים**.",
+        "label": "16:20, אצל החברה",
+        "scene": {
+          "action": "Two girls play with play dough at a low table, one holding up a little dough figure proudly.",
+          "setting": "An Israeli home and a friend's bright apartment: a hallway with a coat rack, a playroom with a toy shelf and a soft rug, plain pale walls The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 7,
+        "role": "beat",
+        "headline": "שאלה אחת בדרך הביתה",
+        "body": "## מה לשאול:\n> ״מה הכי אהבת שם?״\nותני לה לספר בקצב שלה,\nגם אם היא עונה רק **״הכול״**.",
+        "label": "16:40, בדרך הביתה",
+        "scene": {
+          "action": "The girl walks home holding her mother's hand, looking up at her and talking with a big smile.",
+          "setting": "An Israeli home and a friend's bright apartment: a hallway with a coat rack, a playroom with a toy shelf and a soft rug, plain pale walls The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 8,
+        "role": "beat",
+        "headline": "לפני השינה, מספרות על היום",
+        "body": "במיטה, אפשר לספר יחד\nמה היה אצל החברה.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nביקורים כאלה עוזרים לילדים להתחבר,\nוללמוד **כישורים חברתיים**.",
+        "label": "19:30, במיטה",
+        "scene": {
+          "action": "The mother sits on the edge of the girl's bed in soft lamp light, the girl in pyjamas telling her about the day.",
+          "setting": "An Israeli home and a friend's bright apartment: a hallway with a coat rack, a playroom with a toy shelf and a soft rug, plain pale walls The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      },
+      {
+        "number": 9,
+        "role": "story_cta",
+        "headline": "תשמרי את הפוסט",
+        "body": "לפעם הבאה\nשהיא הולכת לשחק אצל חברה",
+        "scene": {
+          "action": "The mother and her daughter rest together in warm evening light, calm and close, the child smiling softly.",
+          "setting": "An Israeli home and a friend's bright apartment: a hallway with a coat rack, a playroom with a toy shelf and a soft rug, plain pale walls The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
+        }
+      }
+    ],
+    "caption": "היא בת 4, ופעם ראשונה לבד אצל חברה, בבית שעוד לא הכרת.\nבבוקר, תגידי לה במשפט אחד מה יהיה ומתי את באה.\nבטלפון, שיחה קצרה עם אמא של החברה, גם אם זה מביך.\nבדלת, חיבוק ואותו משפט, ויוצאים בלי להציץ.\nובדרך הביתה, שאלה אחת: מה הכי אהבת שם?\nתשמרי את הפוסט לפעם הבאה שהיא הולכת לשחק אצל חברה",
+    "cta": "תשמרי את הפוסט לפעם הבאה שהיא הולכת לשחק אצל חברה",
+    "sources": [
+      {
+        "id": "src-aap",
+        "title": "5 Questions to Ask Before a Playdate",
+        "publisher": "American Academy of Pediatrics, HealthyChildren.org",
+        "url": "https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Questions-to-Ask-Before-a-Playdate.aspx",
+        "accessed": "2026-12-01",
+        "quote": "Playdates are a fun way for children to develop friendships and learn important social skills. ... Visiting another family's home will also expose your child to a new environment. ... Before the playdate, it's a good idea to talk with the other parent about household habits, rules and expectations. It's also a great opportunity to share any important details about your child ... like a food allergy, pet allergy or other health issues. ... It's OK if the conversation feels a little awkward. ... Who will be watching the children? ... What are your rules about screen media use? ... What pets are in the house?",
+        "supports": "Talking with the host parent before the visit (rules, who supervises, pets, screens), sharing the child's food allergy or health details, a new environment for the child, playdates as a way to build friendships and social skills."
+      },
+      {
+        "id": "src-kh",
+        "title": "Separation Anxiety",
+        "publisher": "Nemours KidsHealth (medically reviewed)",
+        "url": "https://kidshealth.org/en/parents/sep-anxiety.html",
+        "accessed": "2026-12-01",
+        "quote": "Practice being apart from each other, and introduce new people and places slowly. ... Create an exit ritual during which you say a pleasant, loving, and firm goodbye. Stay calm and show confidence in your child. ... explain when you'll return using concepts kids will understand ... Give your full attention when you say goodbye, and when you say you're leaving, mean it; coming back will only make things worse. ... It's important to make sure that you return when you have promised to.",
+        "supports": "General separation advice (written for any separation, not playdates in particular): introduce new places slowly, a short firm goodbye ritual, calm confidence, the return time in the child's terms, leaving without coming back, returning when promised."
+      },
+      {
+        "id": "src-und",
+        "title": "10 playdate tips when you have a preschooler",
+        "publisher": "Understood.org (reviewed by Elizabeth Harstad, MD, MPH)",
+        "url": "https://www.understood.org/en/articles/10-playdate-tips-when-you-have-a-preschooler",
+        "accessed": "2026-12-01",
+        "quote": "Before the playdate, find out what the other child enjoys doing. ... Even if it only lasts 30 minutes, a short and successful outing is better than a long, unhappy one. ... Give both kids a 10-minute warning before it's time for the friend to leave. ... Ask what your child enjoyed most.",
+        "supports": "Finding out what the other child likes, keeping a first playdate short, a ten minute warning before it ends (written for hosting; we apply it to the end of the visit), asking afterwards what the child enjoyed most."
+      },
+      {
+        "id": "src-f5",
+        "title": "Helping Your Child Form Early Friendships",
+        "publisher": "First 5 California (California state agency for early childhood)",
+        "url": "https://www.first5california.com/en-us/articles/helping-your-child-form-early-friendships/",
+        "accessed": "2026-12-01",
+        "quote": "Reading books about friendship is another great way to teach empathy and understanding. Characters in stories often face similar challenges and discussing these can help your child relate to their own experiences.",
+        "supports": "Reading stories about friendship with the child, and talking about characters who face similar challenges."
+      }
+    ],
+    "claims": [
+      {
+        "slide": 2,
+        "wording_he": "לספר מה יהיה ומתי את באה, במילים שלה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-kh"
+        ],
+        "supports": "KidsHealth: explain when you'll return using concepts kids will understand."
+      },
+      {
+        "slide": 3,
+        "wording_he": "לשאול מי בבית, כלב, מסכים; לספר על אלרגיה; זה בסדר אם מביך",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap"
+        ],
+        "supports": "AAP: who will be watching, pets, screen rules, share a food allergy, it's OK if the conversation feels a little awkward."
+      },
+      {
+        "slide": 4,
+        "wording_he": "לברר מה החברה אוהבת",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-und"
+        ],
+        "supports": "Understood: find out what the other child enjoys doing (written for hosting, applied here to the visit)."
+      },
+      {
+        "slide": 5,
+        "wording_he": "חיבוק, אותו משפט, ויוצאים בלי להציץ, כי חזרה מקשה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-kh"
+        ],
+        "supports": "KidsHealth: an exit ritual; when you say you're leaving, mean it; coming back will only make things worse."
+      },
+      {
+        "slide": 6,
+        "wording_he": "עשר דקות לפני הסוף, ביקור קצר וטוב, אפילו חצי שעה",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-und"
+        ],
+        "supports": "Understood: a 10 minute warning; even if it only lasts 30 minutes, a short and successful outing is better than a long, unhappy one."
+      },
+      {
+        "slide": 7,
+        "wording_he": "לשאול מה הכי אהבת",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-und"
+        ],
+        "supports": "Understood: ask what your child enjoyed most."
+      },
+      {
+        "slide": 8,
+        "wording_he": "ביקורים כאלה עוזרים להתחבר וללמוד כישורים חברתיים",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap"
+        ],
+        "supports": "AAP: playdates are a fun way for children to develop friendships and learn important social skills."
+      },
+      {
+        "slide": 9,
+        "wording_he": "ספר שבו הילדה היא הגיבורה",
+        "kind": "product_fact",
+        "source_ids": [
+          "site-star",
+          "site-photo",
+          "site-preview"
+        ],
+        "supports": "Live site 2026-12-01, behind the brand on the save slide."
+      },
+      {
+        "slide": 9,
+        "wording_he": "סיפור על חברות, שאפשר לשמור ולקרוא שוב",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-f5"
+        ],
+        "supports": "The save slide carries no story line; the brand drawn under the button and the caption's bridge line (a story in the evening) rest on First 5 California: reading books about friendship and talking about characters facing similar challenges. That the story is personalised is our wording, no promise of a result."
+      }
+    ],
+    "conversion_rationale": "הכריכה אומרת בשתי שורות על מה מדובר: בת 4 לבד אצל חברה, בבית שאמא עוד לא מכירה. היום עובר לפי השעון, וכל שעה נותנת דבר אחד לעשות.",
+    "expert_frame": {
+      "type": "evidence_based_take"
+    },
+    "post_text": {
+      "caption": "היא בת 4, ופעם ראשונה לבד אצל חברה, בבית שעוד לא הכרת. 🏠\nבבוקר, תגידי לה במשפט אחד מה יהיה ומתי את באה.\nבטלפון, שיחה קצרה עם אמא של החברה, גם אם זה מביך.\nבדלת, חיבוק ואותו משפט, ויוצאים בלי להציץ.\nובדרך הביתה, שאלה אחת: מה הכי אהבת שם?\nתשמרי את הפוסט לפעם הבאה שהיא הולכת לשחק אצל חברה 🔖",
+      "fb_text": "בבוקר, מספרים לה מה יהיה 🏠\nבארוחת הבוקר, במשפט אחד פשוט:\n״אחרי הגן את הולכת לחברה.״\nותגידי לה מתי תבואי, במילים שלה:\nלפני ארוחת ערב, ולא בשעה.\n\nשיחה קצרה עם אמא של החברה\nמה לשאול:\nמי יהיה בבית? יש כלב? ומה עם מסכים?\nמה לספר:\nאלרגיה, פחד מכלבים, ומה מרגיע אותה.\nוזה בסדר אם השיחה קצת מביכה.\n\nמה החברה אוהבת לשחק?\nלבנות? לצייר? בצק משחק?\nכדאי לשאול גם את זה מראש.\nכי כשיודעים מה החברה אוהבת,\nיש לה משהו להתחיל איתו,\nגם כשהיא עוד ביישנית בדלת.\n\nביי אחד, ויוצאים\nחיבוק, ואותו משפט כמו בבוקר:\n״אני באה לפני ארוחת ערב.״\nואז יוצאים, בלי להציץ שוב,\nכי חזרה להציץ רק מקשה עליה.\n\nעשר דקות לפני הסוף\nתבקשי מאמא של החברה להגיד לבנות\nעשר דקות לפני שאת מגיעה.\nביקור קצר וטוב, אפילו חצי שעה,\nעדיף על ביקור ארוך ולא נעים.\n\nשאלה אחת בדרך הביתה\nמה לשאול:\n״מה הכי אהבת שם?״\nותני לה לספר בקצב שלה,\nגם אם היא עונה רק ״הכול״.\n\nלפני השינה, מספרות על היום\nבמיטה, אפשר לספר יחד\nמה היה אצל החברה.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nביקורים כאלה עוזרים לילדים להתחבר,\nוללמוד כישורים חברתיים.\n\nתשמרי את הפוסט\nלפעם הבאה\nשהיא הולכת לשחק אצל חברה 🔖"
+    }
+  },
+  "copy_style": "story",
+  "frozen_at": "2026-12-03T00:41:19+02:00"
+}

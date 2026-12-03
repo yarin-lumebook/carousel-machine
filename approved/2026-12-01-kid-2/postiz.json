@@ -1,0 +1,45 @@
+{
+  "sent_at": "2026-12-03T15:08:06+02:00",
+  "date": "2026-12-03T15:19:00+02:00",
+  "status": "schedule",
+  "slides": 9,
+  "media": [
+    "https://uploads.postiz.com/6Fa5N0Rxoj.png",
+    "https://uploads.postiz.com/N1UFhIihd7.png",
+    "https://uploads.postiz.com/pvdhOXsMqp.png",
+    "https://uploads.postiz.com/yVz4qLt7qF.png",
+    "https://uploads.postiz.com/Duk0r8xyGg.png",
+    "https://uploads.postiz.com/7OZobiat4Q.png",
+    "https://uploads.postiz.com/PnZIo9GKBx.png",
+    "https://uploads.postiz.com/dcUIFzOXnQ.png",
+    "https://uploads.postiz.com/qPTA6Ridhi.png"
+  ],
+  "media_stamp": "5d30149e9dd4a0fe",
+  "result": [
+    {
+      "postId": "cmx7klij70b1zjw07569nih3j",
+      "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+    },
+    {
+      "postId": "cmx7klijo0b20jw07pblvc60k",
+      "integration": "cmvozzo1daqn2p71c77n17ksr"
+    }
+  ],
+  "previous": [
+    {
+      "sent_at": "2026-12-03T13:12:13+02:00",
+      "date": "2026-12-03T13:23:00+02:00",
+      "status": "schedule",
+      "result": [
+        {
+          "postId": "cmx7gghjz07w9nr08c7drt3l7",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmx7gghk907wanr08qs78gp0f",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ]
+    }
+  ]
+}

@@ -1106,7 +1106,56 @@ PAIR_BOOK_MAX_IN_BATCH = 2         # one best-selling book feeds at most two of 
 
 
 def daily_pair_applies(pack):
+    if is_mix_pack(pack):
+        return False
     return str((pack or {}).get("generated_at", ""))[:16] >= DAILY_PAIR_FROM
+
+
+# December 2026 (Yarin, 30 Nov 2026: "a months worth of content for december, 3 times a week, 5 different versions for each
+# ... dont forget carousel structure, hooks, ctas ... dont forget RTM and awerness for lumebook, i want the cta to be save
+# and nothing else, educational, informative"; then, asked: a mix of voices, the brand on the save slide only, Sun Tue Thu).
+# A one_topic_mix pack has ONE topic (a new thing in the child's life, an RTM moment where one fits), a kid direction with
+# kid-1 to kid-3 (the child tells the parents, as since 28 Oct) and an expert direction with expert-1 and expert-2 (an
+# informative voice to the parents, every point sourced), five different structures, the save for later CTA and nothing
+# else, and brand_on_cta on every option (the export draws BRAND_HE under the save button; the text never names it).
+MIX_FORMAT = "one_topic_mix"
+MIX_OPTION_IDS = {"kid": ("kid-1", "kid-2", "kid-3"), "expert": ("expert-1", "expert-2", "expert-3")}   # expert-3 since 1 Dec 2026 (Yarin: "3 child + 3 expert")
+# A date whose kid-N already holds a grade or a production from an older pack (November's carousels were made from packs
+# dated 30 Nov to 6 Dec) uses a free kid id instead (kid-4 to kid-6), so a new option never inherits an old run.
+MIX_KID_IDS = ("kid-1", "kid-2", "kid-3", "kid-4", "kid-5", "kid-6")
+
+
+def mix_ids(pack):
+    """{direction: [option ids]} of a one_topic_mix pack as written (kid: three of kid-1 to kid-6)."""
+    return {d.get("id"): [v.get("id") for v in d.get("versions", [])] for d in (pack or {}).get("directions", [])}
+MIX_SLATE_SIZE = 4                 # hook candidates per direction (the slate of a two-topic day has 6 per topic)
+MIX_EXPERT_STRUCTURES = ("short_list", "before_after", "one_minute", "one_day")   # the letter and the answers are the child's
+BRAND_HE = "לומיבוק"
+
+
+def is_mix_pack(pack):
+    return (pack or {}).get("format") == MIX_FORMAT
+
+
+# Yarin, 02 Dec 2026: "dont use spesific name / mother and boy/girl (randomize)". A pack with "cast": "mom_child" (the
+# December 2026 batch and every pack written after it) names no child anywhere, talks to mom only (feminine singular),
+# shows the mother and one child in the pictures (no father), and each option's child is a boy or a girl drawn at random
+# (random_genders), not the 50/50 split of 24 Oct 2026.
+CAST_MOM_CHILD = "mom_child"
+# names.md names that are also everyday words (איתי "with me", בן "son", אור "light"...): the no-name check skips them
+NAMES_THAT_ARE_WORDS = {"איתי", "בן", "אור", "אדם", "נתן", "אלה", "עדי", "אביב", "עוז", "גיא", "תמר", "אגם", "שקד", "רז", "הדר", "רון", "נועם", "מעיין"}
+NO_DAD_IMAGE_RE = re.compile(r"\b(?:father|fathers|dad|daddy|parents|both parents)\b", re.I)
+
+
+def mom_child_cast(pack):
+    return (pack or {}).get("cast") == CAST_MOM_CHILD
+
+
+def random_genders(option_ids, rng=None):
+    """{option id: girl or boy}, each drawn on its own (packs with cast mom_child)."""
+    import random
+    rng = rng or random.SystemRandom()
+    return {oid: rng.choice(("girl", "boy")) for oid in option_ids}
 
 
 def is_pair_pack(pack):
@@ -1498,12 +1547,23 @@ CAPTION_DISCLAIMER = "*לא מהווה ייעוץ רפואי/תחליף לייע
 
 
 def strip_disclaimer(text):
-    """The text without the retired caption disclaimer (26 Nov 2026), wherever it was put: the last line or anywhere."""
+    """The text without either disclaimer line (the old short one of 26 Nov 2026 and the slide's one), wherever it was put."""
     t = str(text or "").rstrip()
-    if CAPTION_DISCLAIMER in t:
-        t = "\n".join(line for line in t.split("\n") if line.strip() != CAPTION_DISCLAIMER)
-        t = re.sub(r"\n{3,}", "\n\n", t).rstrip()
+    for d in (CAPTION_DISCLAIMER, SLIDE_DISCLAIMER):
+        if d in t:
+            t = "\n".join(line for line in t.split("\n") if line.strip() != d)
+            t = re.sub(r"\n{3,}", "\n\n", t).rstrip()
     return t
+
+
+def with_disclaimer(text):
+    """The Instagram caption with the slide disclaimer as its last paragraph (Yarin, 03 Dec 2026: the disclaimer moved from the
+    slides' foot into the caption); above a closing hashtag line when there is one. Never twice."""
+    t = strip_disclaimer(text)
+    lines = t.split("\n")
+    if lines and lines[-1].strip().startswith("#"):
+        return "\n".join(lines[:-1]).rstrip() + "\n\n" + SLIDE_DISCLAIMER + "\n\n" + lines[-1].strip()
+    return t + "\n\n" + SLIDE_DISCLAIMER
 
 
 # ---------------------------------------------------------------------------
@@ -1665,7 +1725,7 @@ def gender_slots(date_str):
 
 def gender_balance_issues(pack):
     """Half girls and half boys across the options, and both in each topic of a two-topic pack (checked when the pack is written)."""
-    if not gender_balance_applies(pack):
+    if not gender_balance_applies(pack) or mom_child_cast(pack):   # mom_child: a boy or a girl at random (02 Dec 2026)
         return []
     versions = [v for d in pack.get("directions", []) for v in d.get("versions", [])]
     genders = [v.get("child_gender") for v in versions]
@@ -1673,6 +1733,11 @@ def gender_balance_issues(pack):
     if genders.count("girl") != genders.count("boy"):
         out.append(Issue("ERROR", "directions/child_gender", f"the options must be half girls and half boys (Yarin, 24 Oct 2026: \"50/50 boys and girls\"): "
                                                              f"{genders.count('girl')} girls and {genders.count('boy')} boys; follow child_gender_per_option from nightly.py start"))
+    if is_mix_pack(pack):   # six options, 3 and 3, and each direction has both
+        for did in ("kid", "expert"):
+            have = {v.get("child_gender") for d in pack.get("directions", []) if d.get("id") == did for v in d.get("versions", [])}
+            if not {"girl", "boy"} <= have:
+                out.append(Issue("ERROR", f"directions/{did}/child_gender", f"the three {did} options need at least one girl and one boy"))
     if is_pair_pack(pack):
         for lane, ids in PAIR_LANES:
             have = {v.get("child_gender") for v in versions if v.get("id") in ids}

@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-10",
+  "topic": {
+    "id": "first-thunderstorm",
+    "title_he": "הסערה הראשונה שהם שומעים באמת",
+    "reason": "יום חמישי 10 / 12 / 2026, בתוך הזדמנות ה RTM ״תחילת החורף״ (07 עד 21 / 12 בלוח התוכן): עם תחילת החורף מגיעים הרעמים, ואצל ילד בן 3 עד 5 זה יכול להיות הרעם הראשון שהוא שם לב אליו באמת. לא נכתבת שום תחזית: הקרוסלה מלמדת מה עושים בפעם הבאה שיש רעמים, מתי שזה יקרה. כל עצה נשענת על KidsHealth (Storm Stress) ועל האקדמיה האמריקאית לרפואת ילדים (HealthyChildren.org), שנקראו היום."
+  },
+  "direction": "kid",
+  "option_id": "kid-1",
+  "source_pack": "/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/2026-12-10/pack.json",
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין בעמוד הסקירה: שורות קצרות, משפט להגיד במירכאות, ובקשה ישירה מההורים."
+  },
+  "product_facts": [
+    {
+      "id": "site-preview",
+      "fact": "Parents see a free preview before paying",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-star",
+      "fact": "The child's name appears in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "option": {
+    "id": "kid-1",
+    "title": "אמא, כשיש רעמים כל בום נשמע לי כאילו הבית נשבר",
+    "angle": "הילד, בן 4, שמע רעם חזק בפעם הראשונה ורץ לאמא. הוא מבקש ארבעה דברים: לדבר על זה לפני, פינה בטוחה רחוק מהחלון, תפקיד עם פנס, ולנשום ביחד כמו בלון. ולא לצחוק על הפחד.",
+    "target_parent": "אמהות לילד בן 3 עד 5 שנבהל מהרעמים הראשונים של החורף.",
+    "awareness_stage": "solution_aware",
+    "hook_family": "child_pov",
+    "hook": {
+      "formula": "child-numbered-ask",
+      "gap": "Every boom sounds to him as if the house is breaking: which four things help a 4-year-old feel safe in the next thunder?",
+      "payoff_slide": 3,
+      "score": {
+        "specific": 2,
+        "feeling": 2,
+        "honest_gap": 2,
+        "short_spoken": 2,
+        "filters": 2,
+        "not_an_ad": 2
+      },
+      "slate_id": "k1",
+      "mechanism": "practical_utility",
+      "slide2_move": "promise"
+    },
+    "structure": "short_list",
+    "child_gender": "boy",
+    "addressee": "mom",
+    "child_name": "",
+    "topic_id": "first-thunderstorm",
+    "brand_on_cta": true,
+    "character_anchor": {
+      "child": "A 4-year-old Israeli boy with short curly dark hair, light olive skin, big brown eyes and round cheeks; about 103 cm tall.",
+      "parent": "His mother, early thirties, olive skin, long dark hair in a low ponytail, warm brown eyes.",
+      "wardrobe": "Boy: navy pyjamas with small yellow stars. Mother: soft grey sweater and jeans."
+    },
+    "image": {
+      "beat": "a huge gasp at the first loud thunder",
+      "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and an open-mouthed gasp, hugging a small plush bear to his chest; behind him a soft flash of lightning glows in the rainy window, and his mother is small and soft in the background on the sofa, reaching toward him.",
+      "setting": "An Israeli living room on a rainy winter evening: a low grey sofa with a cream throw, a soft rug, a toy basket, a big window with rain on the glass to one side.",
+      "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+      "lighting": "Warm lamp light on the boy and the plain wall, a cool soft flash from the window.",
+      "wardrobe_objects": "A small brown plush bear held by the boy.",
+      "text_zone": {
+        "edge": "top",
+        "percent": 45,
+        "surface": "plain warm cream living room wall above the sofa"
+      }
+    },
+    "slides": [
+      {
+        "number": 1,
+        "role": "hook",
+        "headline": "אמא, כשיש רעמים\nכל בום נשמע לי\nכאילו הבית נשבר",
+        "body": "4 דברים שיעזרו לי ברעם הבא"
+      },
+      {
+        "number": 2,
+        "role": "beat",
+        "headline": "בלילה היה רעם ענק",
+        "body": "ישנתי, ופתאום החלון נהיה לבן.\nואז בום, והכול רעד.\nרצתי אלייך בלי נעליים.\nאני יודע שזה רק רעם,\nאבל הלב שלי עדיין **דופק**.\nויש 4 דברים שיעזרו לי.",
+        "scene": {
+          "action": "The boy runs barefoot down a dim hallway toward his mother's bedroom door, clutching his plush bear, eyes wide.",
+          "setting": "An Israeli living room on a rainy winter evening: a low grey sofa with a cream throw, a soft rug, a toy basket, a big window with rain on the glass to one side. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+        }
+      },
+      {
+        "number": 3,
+        "role": "beat",
+        "label": "1: לדבר על זה לפני",
+        "headline": "תספרי לי מה זה רעם",
+        "body": "ביום רגיל, כשהשמיים שקטים,\nתגידי לי שרעם יכול להישמע מפחיד,\nבמיוחד כשהוא קרוב,\nאבל כשאנחנו בבית, אנחנו **בטוחים**.\nככה הבום הבא כבר פחות מפתיע אותי.",
+        "scene": {
+          "action": "On a calm sunny afternoon the mother sits on the rug with the boy, both looking at a picture book about weather with clouds and rain drawn on it.",
+          "setting": "An Israeli living room on a rainy winter evening: a low grey sofa with a cream throw, a soft rug, a toy basket, a big window with rain on the glass to one side. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+        }
+      },
+      {
+        "number": 4,
+        "role": "beat",
+        "label": "2: פינה בטוחה בבית",
+        "headline": "תראי לי איפה יושבים בסערה",
+        "body": "רחוק מהחלון, על השטיח בסלון.\nשם אנחנו יושבים ביחד עד שזה נגמר.\nואם אני נבהל, תגידי לי:\n> ״אנחנו בבית. אנחנו בטוחים.״",
+        "scene": {
+          "action": "The mother shows the boy a cosy corner on the rug far from the window, with pillows and a blanket, the boy nodding seriously.",
+          "setting": "An Israeli living room on a rainy winter evening: a low grey sofa with a cream throw, a soft rug, a toy basket, a big window with rain on the glass to one side. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+        }
+      },
+      {
+        "number": 5,
+        "role": "beat",
+        "label": "3: תני לי משימה",
+        "headline": "מי אחראי על הפנס?",
+        "body": "אני! תני לי לשים פנס ליד המיטה\nולבדוק שהוא עובד.\nכשיש לי תפקיד,\nאני מרגיש **גדול**, ולא קטן.\nואם החשמל נופל, אני מאיר לכולם.",
+        "scene": {
+          "action": "The boy proudly places a small flashlight on his bedside table and switches it on, his mother watching from the door with a smile.",
+          "setting": "An Israeli living room on a rainy winter evening: a low grey sofa with a cream throw, a soft rug, a toy basket, a big window with rain on the glass to one side. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+        }
+      },
+      {
+        "number": 6,
+        "role": "beat",
+        "label": "4: לנשום כמו בלון",
+        "headline": "נושמים ביחד כמו בלון",
+        "body": "שואפים מהאף.\nהבטן מתנפחת.\nנושפים לאט.\nהבטן נהיית שטוחה.\nעוד פעם, ביחד איתך.\nואני כבר **פחות** רועד.",
+        "scene": {
+          "action": "The boy sits on his mother's lap on the rug, both with a hand on their bellies, breathing in slowly with puffed cheeks.",
+          "setting": "An Israeli living room on a rainy winter evening: a low grey sofa with a cream throw, a soft rug, a toy basket, a big window with rain on the glass to one side. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+        }
+      },
+      {
+        "number": 7,
+        "role": "beat",
+        "headline": "ואל תצחקי עליי כשאני מפחד",
+        "body": "גם כשאת חושבת שזה כלום.\nאל תגידי לי להיות אמיץ,\nפשוט תגידי שאת רואה שאני מפחד.\nעם הזמן זה נהיה לי **קל יותר**.",
+        "scene": {
+          "action": "The mother kneels at the boy's eye level, listening seriously while the boy talks with his hands over his ears.",
+          "setting": "An Israeli living room on a rainy winter evening: a low grey sofa with a cream throw, a soft rug, a toy basket, a big window with rain on the glass to one side. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+        }
+      },
+      {
+        "number": 8,
+        "role": "turn",
+        "headline": "אמא, גם אם אני עדיין מפחד",
+        "body": "זה בסדר. אני עוד קטן,\nוהרעם עדיין גדול עליי.\nרק תחבקי אותי ותגידי שאת **פה**.",
+        "scene": {
+          "action": "The boy snuggles with his mother on the sofa under a blanket, holding his flashlight, rain on the window, both calm.",
+          "setting": "An Israeli living room on a rainy winter evening: a low grey sofa with a cream throw, a soft rug, a toy basket, a big window with rain on the glass to one side. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+        }
+      },
+      {
+        "number": 9,
+        "role": "story_cta",
+        "headline": "תשמרי את הפוסט",
+        "body": "לפעם הבאה שהוא מפחד מרעמים",
+        "scene": {
+          "action": "The boy sleeps peacefully in his bed hugging the plush bear, the flashlight on the bedside table, his mother's silhouette in the soft doorway light.",
+          "setting": "An Israeli living room on a rainy winter evening: a low grey sofa with a cream throw, a soft rug, a toy basket, a big window with rain on the glass to one side. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
+        }
+      }
+    ],
+    "caption": "אמא, כשיש רעמים והחלון רועד, נדמה לי שהבית שלנו מתפרק.\nתספרי לי מה זה רעם, ותראי לי איפה יושבים כשיש סערה.\nתני לי את הפנס, ותנשמי איתי לאט, כמו בלון.\nואל תצחקי עליי, גם כשזה נראה לך קטן.\nתשמרי את הפוסט לפעם הבאה שהוא מפחד מרעמים",
+    "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא מפחד מרעמים",
+    "sources": [
+      {
+        "id": "src-kh-storm",
+        "title": "Storm Stress: Helping Kids Stay Calm",
+        "publisher": "Nemours KidsHealth (medically reviewed by Nicole A. Kahhan, PhD, August 2023)",
+        "url": "https://kidshealth.org/en/parents/storms-calm.html",
+        "accessed": "2026-12-01",
+        "quote": "talk with kids about them ahead of time. Help them understand what type of storm it is and what could happen, using terms that are right for their age. ... Talk about how thunder and lightning can look and sound scary, especially when close, but that staying inside helps keep you safe. ... With young kids, you can compare being inside during a storm to the way squirrels, birds, and other wild animals take shelter in bad weather. Just like animals may store food for these times, your child can pick out a snack to eat — or a favorite game to play — during a severe weather event. ... everyone will keep away from doors, windows, and skylights in case they break. ... If kids seem afraid, ask about it and encourage them to talk. ... Try to limit how much kids see and hear about the storm. ... If you see kids watching, look together and let them ask questions. ... Kids watch their parents and will notice your mood and reactions. To set a good example, try to stay calm yourself. ... putting a flashlight in their room where they can find it easily ... Having a job to do can help kids feel in control. ... If kids seem worried, have them snuggle up with you or a pet. ... Teach kids how to take a few slow belly breaths: Breathe in through your nose, letting your belly puff out like a small balloon filling up with air. Breathe out through your nose, letting your belly flatten. ... If they tell you they’re upset or scared, echo what they said: “Yes, I see this makes you very upset.” ... Reassure them that the storm has passed and they’re safe now. ... help them figure out the science behind the storm so they can make sense of it. This can also help future ones seem less scary. Go online together to learn about storms or borrow weather-related books from the library. ... Sticking to usual routines, like specific times for meals and sleep, gives kids a sense of normalcy.",
+        "supports": "Talking about storms ahead of time in words right for the age, thunder sounding scary but staying inside keeping you safe, the comparison to animals that shelter and picking a snack or game, keeping away from windows and doors, limiting storm news and watching together, parents staying calm because kids notice their reactions, a task such as a flashlight to feel in control, snuggling, slow belly breaths, echoing the child's feeling and saying the storm passed, learning the science so future storms seem less scary and borrowing weather-related books, and usual meal and sleep routines."
+      },
+      {
+        "id": "src-kh-fears",
+        "title": "Childhood Fears and Worries",
+        "publisher": "Nemours KidsHealth (medically reviewed by Zachary Radcliff, PhD, September 2023)",
+        "url": "https://kidshealth.org/en/parents/anxiety.html",
+        "accessed": "2026-12-01",
+        "quote": "Young kids may also be afraid of loud noises, like thunder or fireworks. ... Comfort your infant, toddler, or very young child by saying, \"It's OK, you're safe, I'm here.\" Let your child know you're there to protect them. Give hugs and soothing words to help your child feel safe. ... Stay calm when your child is fearful.",
+        "supports": "Young children may be afraid of loud noises like thunder, comforting with \"It's OK, you're safe, I'm here\", hugs and soothing words, and staying calm when the child is afraid."
+      },
+      {
+        "id": "src-aap-fears",
+        "title": "Fears & Phobias in Children: How Parents Can Help (Understanding Childhood Fears and Anxieties)",
+        "publisher": "American Academy of Pediatrics, HealthyChildren.org (last updated 9/27/2023)",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/emotional-problems/Pages/Understanding-Childhood-Fears-and-Anxieties.aspx",
+        "accessed": "2026-12-01",
+        "quote": "Some children are afraid of fires, high places or thunderstorms. ... Most childhood fears are mild. But even when they get worse, with reassurance and support, they generally go away on their own after a while. ... Talk with your child about their anxieties, and be sympathetic. ... Do not belittle or ridicule your child's fears, particularly in front of their peers. ... Do not try to pressure your child into being brave. It will take time for them to confront and gradually move beyond their anxieties.",
+        "supports": "Fear of thunderstorms is a known childhood fear, most fears are mild and fade with reassurance and support, talking sympathetically, not belittling or ridiculing the fear, not pressuring the child to be brave."
+      }
+    ],
+    "claims": [
+      {
+        "slide": 2,
+        "wording_he": "רעם חזק מבהיל אותי",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-kh-fears",
+          "src-aap-fears"
+        ],
+        "supports": "KidsHealth: young kids may be afraid of loud noises, like thunder; AAP: some children are afraid of thunderstorms. Said as this child's feeling, not about every child."
+      },
+      {
+        "slide": 3,
+        "wording_he": "לספר לי מה זה רעם ביום רגיל, שהוא יכול להישמע מפחיד אבל בבית בטוחים",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-kh-storm"
+        ],
+        "supports": "KidsHealth: talk with kids about them ahead of time, using terms that are right for their age; talk about how thunder and lightning can look and sound scary, especially when close, but that staying inside helps keep you safe."
+      },
+      {
+        "slide": 4,
+        "wording_he": "לשבת רחוק מהחלון, ומשפט מרגיע",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-kh-storm",
+          "src-kh-fears"
+        ],
+        "supports": "KidsHealth: everyone will keep away from doors, windows, and skylights; comfort with \"It's OK, you're safe, I'm here\"."
+      },
+      {
+        "slide": 5,
+        "wording_he": "משימה עם פנס",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-kh-storm"
+        ],
+        "supports": "KidsHealth: putting a flashlight in their room where they can find it easily; having a job to do can help kids feel in control."
+      },
+      {
+        "slide": 6,
+        "wording_he": "נשימות בטן איטיות כמו בלון",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-kh-storm"
+        ],
+        "supports": "KidsHealth: teach kids how to take a few slow belly breaths, letting your belly puff out like a small balloon filling up with air, then letting your belly flatten."
+      },
+      {
+        "slide": 7,
+        "wording_he": "לא לצחוק על הפחד ולא לבקש להיות אמיץ, ועם הזמן זה נהיה קל יותר",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-aap-fears"
+        ],
+        "supports": "AAP: do not belittle or ridicule your child's fears; do not try to pressure your child into being brave; with reassurance and support, they generally go away on their own after a while."
+      },
+      {
+        "slide": 8,
+        "wording_he": "גם אם אני עדיין מפחד, חיבוק ו״אני פה״",
+        "kind": "lumebook_wording",
+        "source_ids": [],
+        "supports": "The child's imagined closing line, no recap and no new fact; the hug and \"I'm here\" are KidsHealth's (src-kh-fears) as on slide 4."
+      },
+      {
+        "slide": 9,
+        "wording_he": "המותג מתחת לכפתור השמירה: ספר כאחד הכלים",
+        "kind": "sourced_fact",
+        "source_ids": [
+          "src-kh-storm"
+        ],
+        "supports": "KidsHealth: borrow weather-related books from the library and learn about storms together, which can help future storms seem less scary. Supports a book about storms as one tool; the save slide only carries the brand (drawn at export), no story offer in the text."
+      },
+      {
+        "slide": 9,
+        "wording_he": "השמירה, ומתחתיה המותג שהייצוא מצייר",
+        "kind": "product_fact",
+        "source_ids": [
+          "site-star",
+          "site-preview"
+        ],
+        "supports": "The save slide carries the brand under the save button (drawn at export, never written). What the brand offers, checked on lumebook.com/IL/he today: the child's name in the text and the child in every illustration, a free preview."
+      }
+    ],
+    "conversion_rationale": "הכריכה אומרת בשורה הראשונה על מה מדובר, רעמים, ומי מדבר: הילד לאמא. ארבעה דברים לרעם הבא, כל אחד בשקופית משלו, בלי רשימת סיכום בסוף.",
+    "post_text": {
+      "caption": "אמא, כשיש רעמים והחלון רועד, נדמה לי שהבית שלנו מתפרק. ⚡\nתספרי לי מה זה רעם, ותראי לי איפה יושבים כשיש סערה.\nתני לי את הפנס, ותנשמי איתי לאט, כמו בלון.\nואל תצחקי עליי, גם כשזה נראה לך קטן.\nתשמרי את הפוסט לפעם הבאה שהוא מפחד מרעמים 🔖",
+      "fb_text": "בלילה היה רעם ענק ⚡\nישנתי, ופתאום החלון נהיה לבן.\nואז בום, והכול רעד.\nרצתי אלייך בלי נעליים.\nאני יודע שזה רק רעם,\nאבל הלב שלי עדיין דופק.\nויש 4 דברים שיעזרו לי.\n\nתספרי לי מה זה רעם\nביום רגיל, כשהשמיים שקטים,\nתגידי לי שרעם יכול להישמע מפחיד,\nבמיוחד כשהוא קרוב,\nאבל כשאנחנו בבית, אנחנו בטוחים.\nככה הבום הבא כבר פחות מפתיע אותי.\n\nתראי לי איפה יושבים בסערה\nרחוק מהחלון, על השטיח בסלון.\nשם אנחנו יושבים ביחד עד שזה נגמר.\nואם אני נבהל, תגידי לי:\n״אנחנו בבית. אנחנו בטוחים.״\n\nמי אחראי על הפנס?\nאני! תני לי לשים פנס ליד המיטה\nולבדוק שהוא עובד.\nכשיש לי תפקיד,\nאני מרגיש גדול, ולא קטן.\nואם החשמל נופל, אני מאיר לכולם.\n\nנושמים ביחד כמו בלון\nשואפים מהאף.\nהבטן מתנפחת.\nנושפים לאט.\nהבטן נהיית שטוחה.\nעוד פעם, ביחד איתך.\nואני כבר פחות רועד.\n\nואל תצחקי עליי כשאני מפחד\nגם כשאת חושבת שזה כלום.\nאל תגידי לי להיות אמיץ,\nפשוט תגידי שאת רואה שאני מפחד.\nעם הזמן זה נהיה לי קל יותר.\n\nאמא, גם אם אני עדיין מפחד\nזה בסדר. אני עוד קטן,\nוהרעם עדיין גדול עליי.\nרק תחבקי אותי ותגידי שאת פה.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא מפחד מרעמים 🔖"
+    }
+  },
+  "copy_style": "story",
+  "frozen_at": "2026-12-03T00:41:18+02:00"
+}

@@ -291,6 +291,19 @@ Opening Carousel Machine (`review_server.py`, or the `carousel-review-editor` pr
 
 The cloud run starts from `main`, so `week-plan` first merges the history the earlier cloud runs left on their branches; rotation knows every cloud night even when nothing was pushed to `main`.
 
-## Switched off (29 Nov 2026)
+## Switched off (29 Nov 2026), back on 30 Nov 2026 (see the next section)
 
 Yarin: "just turn everything related off and i dont want to see it appear anywhere, dont delete content and the tool itself". Nothing here was deleted. Off: the monthly cloud routine (paused), the :8777 login item (`scripts/hook_studio_login.py install` brings it back), its nav entry, its registry components (`"off"` in `lumebook.json`), its HQ entries, the content calendar's carousel actions (`CM_OFF` in `tools/content_calendar.py`), the HQ Mac app's menu items, and the skill, parked whole in `skill-off/lumebook-carousel/` (move it back to `.claude/skills/` and recreate the `.agents/skills` link, see `_to-delete/README.md`). The finished carousels still show in the content calendar, view only.
+
+## Back in HQ for the kid books (30 Nov 2026)
+
+Yarin: "back to the HQ only for the kids books for now later on, we will add the adult books and the photo" albums. What came back:
+
+- The server: `scripts/hook_studio_login.py install` (login item `com.yarinbruner.hook-studio` on :8777, in HQ at http://localhost:8780/hook-studio/).
+- HQ's side bar: מכונת הקרוסלות right after לוח תוכן (`shared/design/hq-tools.json`, topic קרוסלות, pinned `l:hook-studio/`).
+- The page on HQ's macOS system (`studio.py`): the views, the test batch and the posting days are `data-hq-side` lists that move into HQ's one side bar (selection in grey, the tool row keeps the blue); one `hq-toolbar` with the title, the batch dates and the grading count, the batch menu, the cloud buttons and the search; the picks are an inspector on the left (`--hq-insp-w`), a sheet from the toolbar's להפקה under 1100 px. The open carousel sheet, the editor and production are unchanged. The old brand block, menu button, scrim, grading bar and the "next cloud batch" line are gone (the weekly time it showed was out of date).
+- The content calendar asks it again (`CM_OFF` false in `tools/content_calendar.py`; `LUMEBOOK_CM_OFF=1` switches it off for a test): kid carousels with drafts, hooks, text, production and Postiz.
+- Its two registry components and its `shared/facts.json` entries lost `off` (they carry `back_on`); the skill `lumebook-carousel` is back in `.claude/skills/` (symlinked in `.agents/skills/`).
+- Tests: `tests/test_batch.py` is now `tests/test_weekly_batch.py` (its name hid `scripts/test_batch.py` from `studio.py` in a full run); the Postiz history test answers `posts:list` like the real CLI and sends again the way `replace()` does. `python3 -m unittest discover -s tests` from this folder: 451 tests, all pass.
+
+Still off: the monthly cloud routine (paused; the packs on disk run to 31 / 12 / 2026), HQ's old `#content` view, the calendar's not-answering notices. Gift books for adults and photo albums are not in it yet: the topic bank, the child voice, the names, the gender balance and the booklet CTA are all kid book rules, so those products need their own rules first.

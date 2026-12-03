@@ -201,7 +201,8 @@ class Pages(Sandbox):
     def test_one_page_hebrew_rtl_without_em_dashes(self):
         html = studio.app_page(DATE)
         self.assertIn('dir="rtl"', html)
-        self.assertIn("Carousel Machine", html)
+        self.assertIn("מכונת הקרוסלות", html)
+        self.assertIn("data-hq-side", html)   # its lists live in HQ's one side bar (30 Nov 2026)
         self.assertNotIn("—", html)
         for part in ('id="hs-groups"', 'id="hs-stage"', 'id="hs-insp"', 'id="hs-send"'):
             self.assertIn(part, html)

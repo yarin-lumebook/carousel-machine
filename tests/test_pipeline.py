@@ -641,7 +641,7 @@ class HookStrategy(unittest.TestCase):
     def test_slate_shape_rules(self):
         pack = load_v3()
         pack["hook_slate"]["kid"].pop()
-        self.assertTrue(any("at least 6 items" in m for m in messages(pack)))
+        self.assertTrue(any("at least 6 items" in m or "the slate needs 6 candidates" in m for m in messages(pack)))
         pack = load_v3()
         candidate(pack, "k5")["formula"] = "child-body-moment"
         self.assertTrue(any("appears twice" in m for m in messages(pack)))

@@ -109,6 +109,8 @@ def story_fonts_css(*bases):
     for name, rng in zip(VARELA, VARELA_RANGES):
         src = ",".join(f'url("{b.rstrip("/")}/{name}") format("woff2")' for b in bases)
         out.append(f'@font-face{{font-family:"Varela Story";src:{src};unicode-range:{rng};font-display:swap}}')
+    heebo = ",".join(f'url("{b.rstrip("/")}/Heebo-Variable.ttf") format("truetype")' for b in bases)
+    out.append(f'@font-face{{font-family:"Heebo Story";src:{heebo};font-weight:100 900;font-display:swap}}')   # the new look, 03 Dec 2026
     return "".join(out)
 
 
@@ -116,11 +118,12 @@ STORY_CSS = """
 .sty{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;background:#0B0518;color:#F8F0E1;font-family:"Varela Story","Varela Round","Heebo",sans-serif;font-weight:400;text-align:center;direction:rtl;container-type:inline-size;line-height:normal;-webkit-font-smoothing:antialiased}
 .sty *{box-sizing:border-box}
 .sty .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.sty .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,5,24,.88) 0,rgba(11,5,24,.8) 45%,rgba(11,5,24,.55) 66%,rgba(11,5,24,.22) 84%,rgba(11,5,24,.38) 100%)}
-.sty.cover .veil{background:linear-gradient(180deg,rgba(11,5,24,.88) 0,rgba(11,5,24,.66) 30%,rgba(11,5,24,0) 52%)}
-.sty.cta .veil{background:linear-gradient(180deg,rgba(11,5,24,.9) 0,rgba(11,5,24,.78) 40%,rgba(11,5,24,.45) 70%,rgba(11,5,24,.55) 100%)}
+.sty .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,5,24,.62) 0,rgba(11,5,24,.56) 18%,rgba(11,5,24,.42) 32%,rgba(11,5,24,.26) 42%,rgba(11,5,24,.12) 51%,rgba(11,5,24,.04) 58%,rgba(11,5,24,0) 64%)}
+.sty.cover .veil{background:linear-gradient(180deg,rgba(11,5,24,.6) 0,rgba(11,5,24,.5) 15%,rgba(11,5,24,.34) 27%,rgba(11,5,24,.18) 38%,rgba(11,5,24,.07) 47%,rgba(11,5,24,0) 55%)}
 .sty.bare{background:radial-gradient(120% 70% at 50% 100%,#2A1A47 0,#0B0518 70%)}
 .sty.bare .veil{display:none}
+.sty .arrow{position:absolute;left:50%;transform:translateX(-50%);bottom:3.7cqw;width:8.15cqw;height:8.15cqw;border-radius:50%;background:#FFEA00;display:flex;align-items:center;justify-content:center;box-shadow:0 .55cqw 1.7cqw rgba(11,5,24,.35)}
+.sty .arrow svg{width:4.1cqw;height:4.1cqw}.sty .arrow path{fill:none;stroke:#0B0518;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
 .sty .copy{position:absolute;top:6.48cqw;left:6.48cqw;right:6.48cqw;direction:rtl;font-size:calc(var(--k,84) * 100cqw / 1080)}
 .sty .h,.sty .t{text-wrap:balance;-webkit-text-stroke:.022em currentColor;paint-order:stroke fill;text-shadow:0 .19cqw 2.04cqw rgba(11,5,24,.7)}
 .sty .h{line-height:1.16;letter-spacing:-.005em}
@@ -148,8 +151,29 @@ STORY_CSS = """
 .sty.letter .h,.sty.letter .t,.sty.letter .lab{text-shadow:none}
 .sty.letter .h{font-size:.92em}
 .sty.letter .em,.sty.letter .q{color:#8A5A14}
-.sty.letter .veil{background:linear-gradient(180deg,rgba(11,5,24,.55) 0,rgba(11,5,24,.3) 60%,rgba(11,5,24,.2) 100%)}
 .sty.over .copy{outline:.4cqw dashed #E6B762;outline-offset:1cqw}
+"""
+
+# The new look in every preview (03 Dec 2026, Yarin: "the new bright yellow design should appear everywhere"): the same rules as
+# compose_slides.STORY_CSS, the slides themselves: Heebo in various weights, all type white, every highlight, the cover pill, the
+# save button, the labels and the number discs a bright yellow #FFEA00 rounded rectangle with ink text, no cream card and no cream sheet.
+STORY_CSS += """
+.sty,.sty *{font-family:"Heebo Story","Heebo",sans-serif;-webkit-text-stroke-width:0!important}
+.sty{color:#fff}
+.sty .h,.sty .em,.sty .num{font-weight:900}
+.sty .t,.sty .t .ln,.sty .say{font-weight:500}
+.sty .lab,.sty .tag,.sty .q{font-weight:700}
+.sty .pill,.sty .btn{font-weight:800;background:#FFEA00;color:#0B0518;border-radius:.22em}
+.sty .lab,.sty .tag{color:#FFEA00}
+.sty .q{color:#fff}
+.sty .num{background:#FFEA00;color:#0B0518}
+.sty .em{color:#0B0518;background:#FFEA00;border-radius:.22em;padding:0 .18em .04em;-webkit-box-decoration-break:clone;box-decoration-break:clone;text-shadow:none}
+.sty .say{background:none;color:#fff;border-radius:0;padding:.1em 0;box-shadow:none;text-shadow:0 .19cqw 2.04cqw rgba(11,5,24,.7)}
+.sty .say .q{color:#fff}
+.sty.letter .copy{background:none;color:#fff;border-radius:0;padding:0;transform:none;box-shadow:none}
+.sty.letter .h,.sty.letter .t,.sty.letter .lab{text-shadow:0 .19cqw 2.04cqw rgba(11,5,24,.7)}
+.sty.letter .q{color:#fff}
+.sty.over .copy{outline-color:#FFEA00}
 """
 
 # Fits every .sty preview on the page (render.py's fit: the copy block shrinks in steps of 2 until it ends above
@@ -157,6 +181,7 @@ STORY_CSS = """
 # carries the renderer Carousel Machine uses for live previews while typing.
 STORY_JS = r"""
 const STY = (() => {
+  const ARROW = '<div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div>';
   const SAVE = '<svg viewBox="0 0 24 24"><path d="M6.5 3h11a1.5 1.5 0 0 1 1.5 1.5V21l-7-6.2L5 21V4.5A1.5 1.5 0 0 1 6.5 3z"/></svg>';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const text = t => String(t).split(/(״[^״]+״)/).map((p, i) => i % 2 ? `<span class="q">${esc(p)}</span>` : esc(p)).join('');
@@ -187,7 +212,7 @@ const STY = (() => {
     }
     if (!pic) cls += ' bare';
     return {cls: cls.trim(), inner: (pic ? `<img class="art" src="${esc(pic)}" alt="" loading="lazy">` : '') + '<div class="veil"></div>' +
-      `<div class="copy" data-max="${size[0]}" data-min="${size[1]}" data-maxh="${size[2]}" style="--k:${size[0]}">${inner.join('')}</div>`};
+      `<div class="copy" data-max="${size[0]}" data-min="${size[1]}" data-maxh="${size[2]}" style="--k:${size[0]}">${inner.join('')}</div>` + (n < last ? ARROW : '')};
   }
   function fit(slide) {
     const c = slide.querySelector('.copy'), w = slide.clientWidth; if (!c || !w) return;
@@ -259,6 +284,9 @@ def _story_body(body):
     return '<div class="body">' + "".join(out) + "</div>"
 
 
+STORY_ARROW = '<div class="arrow"><svg viewBox="0 0 44 44"><path d="M36 22H8M19 10 7 22l12 12"/></svg></div>'
+
+
 def story_slide_html(s, n, last, structure, pic=""):
     """One slide preview in the story look (Python twin of STY.html in STORY_JS, used by review.html)."""
     import re
@@ -293,7 +321,7 @@ def story_slide_html(s, n, last, structure, pic=""):
     art = f'<img class="art" src="{esc(pic)}" alt="" loading="lazy">' if pic else ""
     return (f'<div class="sty {cls.strip()}" aria-label="שקופית {n}">{art}<div class="veil"></div>'
             f'<div class="copy" data-max="{size[0]}" data-min="{size[1]}" data-maxh="{size[2]}" style="--k:{size[0]}">'
-            + "".join(inner) + "</div></div>")
+            + "".join(inner) + "</div>" + (STORY_ARROW if n < last else "") + "</div>")
 
 
 def slide_pictures(date, option_id, prefix="/"):
@@ -529,7 +557,8 @@ def source_lookup(pack, version):
 def person_line(v):
     gender = v.get("child_gender")
     talks = "מדברת" if gender == "girl" else "מדבר"
-    return f'{esc(v.get("child_name", ""))} · {"בת" if gender == "girl" else "בן"} · {talks} {esc(lib.ADDRESSEES.get(v.get("addressee"), ""))}'
+    name = f'{esc(v["child_name"])} · ' if v.get("child_name") else ""   # no names since 02 Dec 2026 (cast mom_child)
+    return f'{name}{"בת" if gender == "girl" else "בן"} · {talks} {esc(lib.ADDRESSEES.get(v.get("addressee"), ""))}'
 
 
 def html_card(direction, v, s):
@@ -587,7 +616,7 @@ def html_option(pack, direction, v):
     out.append('<header class="opt-head">'
                f'<span class="lb-pid">{vid}</span>'
                f'<h3 data-edit="title" data-opt="{vid}" data-path="{p}/title">{esc(v["title"])}</h3>'
-               f'<span class="lb-chip">{esc(v.get("child_name", ""))}</span>'
+               f'<span class="lb-chip">{esc(v.get("child_name") or ("בת" if v.get("child_gender") == "girl" else "בן"))}</span>'
                + (f'<span class="lb-chip tint">{esc(STRUCTURES_HE.get(v.get("structure"), v.get("structure") or "בלי מבנה"))}</span>'
                   f'<span class="lb-chip">{len(v["slides"])} שקופיות</span>' if story else '')
                + (f'<span class="lb-chip accent">"{esc(v["code_word"])}"</span>' if v.get("code_word") else '')
@@ -746,7 +775,7 @@ def build_md(pack):
             md += [
                 f"### {v['id']} · {v['title']}",
                 "",
-                f"- **על מי:** {v.get('child_name', '')} ({'בת' if v.get('child_gender') == 'girl' else 'בן'}), {lib.ADDRESSEES.get(v.get('addressee'), '')}",
+                f"- **על מי:** {(v.get('child_name') + ' ') if v.get('child_name') else ''}({'בת' if v.get('child_gender') == 'girl' else 'בן'}), {lib.ADDRESSEES.get(v.get('addressee'), '')}",
                 f"- **זווית:** {v['angle']}",
                 f"- **למי:** {v['target_parent']}",
                 f"- **שלב מודעות:** {lib.AWARENESS_LABELS_HE.get(v['awareness_stage'], v['awareness_stage'])}",

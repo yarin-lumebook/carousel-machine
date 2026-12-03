@@ -66,7 +66,8 @@ class AppEditTests(unittest.TestCase):
 
     def option(self):
         import json
-        pack = json.loads((Path(__file__).resolve().parents[1] / "drafts" / "2026-12-06" / "pack.json").read_text(encoding="utf-8"))
+        # the 06 Dec 2026 pack as it was before the December batch replaced it (1 Dec 2026), kept as a fixture
+        pack = json.loads((Path(__file__).resolve().parent / "fixtures" / "book_link_pack.json").read_text(encoding="utf-8"))
         v = next(x for d in pack["directions"] for x in d["versions"] if x["id"] == "kid-1")
         return pack, v
 

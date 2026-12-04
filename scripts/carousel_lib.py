@@ -648,6 +648,9 @@ def lexicon_issues(path, text, allow_cta=False):
 
 
 # Yarin, 8 Oct 2026: "never say its made with ai ever again, its super clear and ruins trust and engagement"
+# Yarin, 04 Dec 2026: delivery time is always "כ7 ימי עסקים" (about), as the store pages say, "set it as a hard rule for
+# the entire project". A number of business days without כ right before it is an error ("תוך 7", "עד 7").
+DELIVERY_DAYS_RE = re.compile(r"(?<!כ)(?<![\d־-])\d+\s*ימי\s+עסקים")
 AI_MENTION_RE = re.compile(r"(?<![A-Za-z])A\.?I(?![A-Za-z])|בינה\s+מלאכותית|נוצר[הו]?\s+(?:ב|על\s+ידי|בעזרת)\s*(?:AI|בינה)|\bai\b", re.I)
 
 
@@ -662,6 +665,9 @@ def audience_text_issues(path, text, require_hebrew=True, allow_cta=False, legac
     issues.extend(lexicon_issues(path, text, allow_cta=allow_cta))
     if AI_MENTION_RE.search(text):
         issues.append(Issue("ERROR", path, "mentions AI; carousels never say the images or copy are AI made (Yarin, 8 Oct 2026)", excerpt=AI_MENTION_RE.search(text).group(0)))
+    m = DELIVERY_DAYS_RE.search(text)
+    if m:
+        issues.append(Issue("ERROR", path, "delivery time must say about: write כ7 ימי עסקים, never a flat number (Yarin, 04 Dec 2026)", excerpt=m.group(0)))
     for i, line in enumerate(lines_of(text), start=1):
         n = len(words(line))
         if n > LINE_MAX_WORDS:

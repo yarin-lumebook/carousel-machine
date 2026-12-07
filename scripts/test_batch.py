@@ -108,7 +108,7 @@ NUM_FIELD = "num"   # the number disc of a point or swap slide (1 to 9), not tex
 TOP_FIELDS = ("title", "caption", "cta", "fb_text", "comment_word")
 MAX_SLIDES = 10          # Postiz sends at most 10 pictures to an Instagram carousel (30 Oct 2026)
 MIN_SLIDES = 6
-FB_LINK = "https://lumebook.com/IL/he?utm_source=facebook&utm_medium=social"
+FB_LINK = "https://lumebook.com/IL/he?utm_source=facebook&utm_medium=post"
 BANNED_EXTRA = [   # rules of this project that the carousel validator does not know (memory, 5 to 9 Nov 2026)
     (r"₪|\bשקל|\bמחיר|\bהנח[הת]|\bמבצע|\bדמי משלוח", "no price, discount, sale or delivery cost (the reels rule, kept here)"),
     (r"קוד הנחה|קוד אישי", "never קוד הנחה or קוד אישי"),

@@ -1,5 +1,5 @@
 {
-  "sent_at": "2026-12-06T23:16:15+02:00",
+  "sent_at": "2026-12-07T20:16:09+02:00",
   "date": "2026-12-31T18:30:00+02:00",
   "status": "schedule",
   "slides": 9,
@@ -17,11 +17,11 @@
   "media_stamp": "4063fec8948d9c50",
   "result": [
     {
-      "postId": "cmxcccu9w0da1o6071xzk42hc",
+      "postId": "cmxdld2dl033vnt07tw5rbae6",
       "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
     },
     {
-      "postId": "cmxcccuae0da2o607l90lv03m",
+      "postId": "cmxdld2dv033wnt071r36bqyu",
       "integration": "cmvozzo1daqn2p71c77n17ksr"
     }
   ],
@@ -286,6 +286,47 @@
           }
         ]
       }
+    },
+    {
+      "sent_at": "2026-12-06T23:16:15+02:00",
+      "date": "2026-12-31T18:30:00+02:00",
+      "status": "schedule",
+      "result": [
+        {
+          "postId": "cmxcccu9w0da1o6071xzk42hc",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmxcccuae0da2o607l90lv03m",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ],
+      "replaced": {
+        "date": "2026-12-31T18:30:00+02:00",
+        "status": "schedule",
+        "result": [
+          {
+            "postId": "cmx7usg8c0l30nr08dm2ir14e",
+            "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+          },
+          {
+            "postId": "cmx7usg8o0l31nr08r7nrwkny",
+            "integration": "cmvozzo1daqn2p71c77n17ksr"
+          }
+        ],
+        "deleted": [
+          {
+            "postId": "cmx7usg8c0l30nr08dm2ir14e",
+            "ok": true,
+            "answer": "✅ Post cmx7usg8c0l30nr08dm2ir14e deleted successfully!"
+          },
+          {
+            "postId": "cmx7usg8o0l31nr08r7nrwkny",
+            "ok": true,
+            "answer": "✅ Post cmx7usg8o0l31nr08r7nrwkny deleted successfully!"
+          }
+        ]
+      }
     }
   ],
   "replaced": {
@@ -293,24 +334,24 @@
     "status": "schedule",
     "result": [
       {
-        "postId": "cmx7usg8c0l30nr08dm2ir14e",
+        "postId": "cmxcccu9w0da1o6071xzk42hc",
         "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
       },
       {
-        "postId": "cmx7usg8o0l31nr08r7nrwkny",
+        "postId": "cmxcccuae0da2o607l90lv03m",
         "integration": "cmvozzo1daqn2p71c77n17ksr"
       }
     ],
     "deleted": [
       {
-        "postId": "cmx7usg8c0l30nr08dm2ir14e",
+        "postId": "cmxcccu9w0da1o6071xzk42hc",
         "ok": true,
-        "answer": "✅ Post cmx7usg8c0l30nr08dm2ir14e deleted successfully!"
+        "answer": "✅ Post cmxcccu9w0da1o6071xzk42hc deleted successfully!"
       },
       {
-        "postId": "cmx7usg8o0l31nr08r7nrwkny",
+        "postId": "cmxcccuae0da2o607l90lv03m",
         "ok": true,
-        "answer": "✅ Post cmx7usg8o0l31nr08r7nrwkny deleted successfully!"
+        "answer": "✅ Post cmxcccuae0da2o607l90lv03m deleted successfully!"
       }
     ]
   }

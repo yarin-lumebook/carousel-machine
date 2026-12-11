@@ -1,0 +1,87 @@
+{
+  "id": "sticker-2026-12",
+  "title_he": "קרוסלות מדבקות",
+  "rules": "Yarin, 11 Dec 2026: 3 options every Monday, Wednesday and Friday from 14 / 12 / 2026, between the child-voice days, shown on the same screen; stickers per carousel from ChatGPT in Chrome. Times: the content calendar's kid time of the weekday (posting-hours.json plan). Format: docs/carousel-format-sticker-list.md",
+  "days": [
+    {
+      "date": "2026-12-14",
+      "weekday": "Mon",
+      "time": "18:30",
+      "options": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "Wed",
+      "time": "18:30",
+      "options": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "Fri",
+      "time": "15:00",
+      "options": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "Mon",
+      "time": "18:30",
+      "options": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "Wed",
+      "time": "18:30",
+      "options": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "Fri",
+      "time": "15:00",
+      "options": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "weekday": "Mon",
+      "time": "18:30",
+      "options": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "Wed",
+      "time": "18:30",
+      "options": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-16-c",
+ "date": "2026-12-16",
+ "option": "c",
+ "title": "6 שאלות דמיון ליום גשם",
+ "angle_he": "כשאי אפשר לצאת, שאלה מצחיקה אחת מדליקה משחק",
+ "topic_id": "rainy-day-imagination",
+ "cover": {
+  "number": "6",
+  "line1": "שאלות דמיון",
+  "line2": "ליום גשם בבית",
+  "sticker": {
+   "what_he": "מטרייה צהובה פתוחה",
+   "prompt": "a bright yellow open umbrella with tiny blue raindrops on top",
+   "motion": "sway"
+  }
+ },
+ "number_object": {
+  "what_he": "תוף צעצוע",
+  "prompt": "a big round glossy toy drum seen from the front with a plain empty white drumhead and a red rim"
+ },
+ "intro": {
+  "title": "מה עושים כשאי אפשר לצאת?",
+  "rows": [
+   "המשחקים כבר נגמרו",
+   "המסכים קוראים להם",
+   "האנרגיה רק עולה"
+  ],
+  "body": "שאלה מצחיקה אחת\nמדליקה משחק שלם",
+  "sticker": {
+   "what_he": "מגפי גשם אדומים",
+   "prompt": "a pair of shiny red rain boots",
+   "motion": "tilt"
+  }
+ },
+ "items": [
+  {
+   "line": "אם הגשם היה ממתקים, מה היה יורד?",
+   "label": "מתחילים מצחיק",
+   "body": "תשובה אחת מצחיקה\nמובילה לעוד עשר",
+   "sticker": {
+    "what_he": "קערת סוכריות ג׳לי",
+    "prompt": "a small glass bowl full of colourful jelly beans",
+    "motion": "pop"
+   }
+  },
+  {
+   "line": "לאן טיפת הגשם הזאת נוסעת?",
+   "label": "מסתכלים בחלון",
+   "body": "טיפה אחת על החלון\nוכבר יש סיפור שלם",
+   "sticker": {
+    "what_he": "קטר רכבת מעץ",
+    "prompt": "a small red wooden toy train engine",
+    "motion": "bounce"
+   }
+  },
+  {
+   "line": "אם הסלון היה ג׳ונגל, מי גר פה?",
+   "label": "משחק בסלון",
+   "body": "כריות הופכות לסלעים\nוהשטיח הופך לנהר",
+   "sticker": {
+    "what_he": "תנין פרווה ירוק",
+    "prompt": "a plush green toy crocodile with a big friendly smile",
+    "motion": "wobble"
+   }
+  },
+  {
+   "line": "איזו חיה הכי אוהבת גשם, לדעתך?",
+   "label": "שאלה בלי תשובה",
+   "body": "אין תשובה נכונה\nוזה בדיוק הכיף",
+   "sticker": {
+    "what_he": "צפרדע פרווה",
+    "prompt": "a small plush frog in bright green felt",
+    "motion": "hop"
+   }
+  },
+  {
+   "line": "איך נראה הבית של הענן?",
+   "label": "בונים ביחד",
+   "body": "שמיכות, כיסאות וכריות\nוהבית של הענן מוכן",
+   "sticker": {
+    "what_he": "מבצר קרטון עם דגל",
+    "prompt": "a small cardboard box fort with a paper flag on top",
+    "motion": "rise"
+   }
+  },
+  {
+   "line": "מה הגשם היה אומר אם היה מדבר?",
+   "label": "נותנים לו קול",
+   "body": "כל אחד ממציא קול אחר\nוהבית מתמלא צחוק",
+   "sticker": {
+    "what_he": "רדיו צעצוע ישן",
+    "prompt": "a vintage toy radio in mint green with a round speaker",
+    "motion": "beat"
+   }
+  }
+ ],
+ "accents": [
+  {
+   "what_he": "סירת נייר",
+   "prompt": "a small folded paper boat made of newspaper"
+  },
+  {
+   "what_he": "מעיל גשם על קולב",
+   "prompt": "a tiny yellow raincoat on a wooden hanger"
+  },
+  {
+   "what_he": "ספל שוקו חם",
+   "prompt": "a small mug of hot chocolate with steam"
+  }
+ ],
+ "share": {
+  "title": "שלחו להורה\nשתקוע בבית בגשם",
+  "sub": "שיהיה להם משחק לבוקר הבא"
+ },
+ "caption": "6 שאלות דמיון ליום גשם בבית ☔\n\nשאלה מצחיקה אחת יכולה להדליק משחק שלם בסלון\n\n1 אם הגשם היה ממתקים, מה היה יורד?\n2 לאן טיפת הגשם הזאת נוסעת?\n3 אם הסלון היה ג׳ונגל, מי גר פה?\n4 איזו חיה הכי אוהבת גשם, לדעתך?\n5 איך נראה הבית של הענן?\n6 מה הגשם היה אומר אם היה מדבר?\n\nשלחו את הפוסט להורה שתקוע בבית בגשם 💌\n\n#הורות #יוםגשם #משחקיםלילדים #דמיון #לומיבוק",
+ "fb_text": ""
+}

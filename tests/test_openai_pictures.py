@@ -250,7 +250,10 @@ class Page(unittest.TestCase):
         js = studio.APP_JS
         for part in ("approvalBox", "'authorize'", "confirmed: true", "תקציב", "הערכת טוקנים", "הערכת עלות"):
             self.assertIn(part, js)
-        self.assertNotIn("ChatGPT", js)
+        # the Sticker List carousels make their stickers in ChatGPT in Chrome (Yarin, 11 Dec 2026, that format only):
+        # ChatGPT may be named in their two functions and nowhere else on the page
+        start, end = js.index("/* A Sticker List carousel"), js.index("async function saveEdits()")
+        self.assertNotIn("ChatGPT", js[:start] + js[end:])
         self.assertNotIn("fal", js.lower().replace("falsy", "").replace("false", "").replace("fallback", "").replace("falls", ""))
 
     def test_nothing_in_the_pipeline_scripts_reaches_another_image_tool(self):

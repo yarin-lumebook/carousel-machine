@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Sticker List slides v2</title>
+<!-- Sticker List carousel, design v2 (POC of 11 / 12 / 2026 on 2026-12-14-c). Yarin: stickers cut, numbers too small, text not
+     centred on the paper, a big and composed first slide, layering allowed, all text bigger, more weight to the pictures,
+     careful typography. Same contract as sticker_slides.html: build(deck, n) then setT(t); sticker_record.mjs draws it when
+     STICKER_TEMPLATE=sticker_slides_v2.html.
+     Type scale (px on 1080 x 1350): cover 124 / item quote 104 / intro title 100 / share title 148 / rows 62 / strip 72 /
+     body 54 / label 44 / icon words 40 / handle 26. Display lines 1.0, body 1.32. Text on paper is centred on the paper's
+     visible area (measured from the picture) and by the ink of the letters, not the line box. -->
+<style>
+@font-face { font-family: Heebo; src: url("../assets/fonts/Heebo-Variable.ttf"); font-weight: 100 900; }
+:root { --ink: #1A1424; --body: #2E2638; --purple: #4A1FA0; --deep: #2A1160; --yellow: #FFEA00; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; background: #000; font-family: Heebo, sans-serif; font-kerning: normal; font-feature-settings: "kern", "liga"; }
+.slide { width: 1080px; height: 1350px; position: relative; overflow: hidden; }
+.slide > * { position: absolute; }
+img.st { display: block; will-change: transform; }
+.grid { inset: 0; pointer-events: none; }
+.paper-bg .grid { background-image:
+    linear-gradient(rgba(74,31,160,.07) 1.5px, transparent 1.5px), linear-gradient(90deg, rgba(74,31,160,.07) 1.5px, transparent 1.5px),
+    linear-gradient(rgba(74,31,160,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(74,31,160,.03) 1px, transparent 1px);
+  background-size: 135px 135px, 135px 135px, 27px 27px, 27px 27px; }
+.mat-bg .grid, .purple-bg .grid { background-image:
+    linear-gradient(rgba(255,255,255,.09) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.09) 2px, transparent 2px),
+    linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+  background-size: 135px 135px, 135px 135px, 27px 27px, 27px 27px; }
+.purple-bg { background: radial-gradient(circle at 50% 36%, #6B3FD4 0%, #3A1885 50%, #22104F 100%); }
+.purple-bg .tex { inset: 0; pointer-events: none; mix-blend-mode: soft-light; opacity: .35; background-size: cover; background-position: center; }
+.ruler { left: 0; right: 0; height: 22px; opacity: .3; background-image: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 27px); }
+.ruler.top { top: 0; } .ruler.bottom { bottom: 0; transform: scaleY(-1); }
+.paper-bg .ruler { color: var(--purple); } .mat-bg .ruler, .purple-bg .ruler { color: #fff; }
+.handle { bottom: 34px; left: 0; right: 0; text-align: center; font-weight: 700; font-size: 26px; letter-spacing: .5px; direction: ltr; }
+.paper-bg .handle { color: rgba(26,20,36,.5); } .mat-bg .handle, .purple-bg .handle { color: rgba(255,255,255,.72); }
+
+/* a sticker: the whole picture, fitted in its box, never cropped */
+.sbox { }
+.sbox img.st { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 18px 20px rgba(0,0,0,.30)); }
+.mat-bg .sbox img.st, .purple-bg .sbox img.st { filter: drop-shadow(0 22px 26px rgba(0,0,0,.5)); }
+.ph { width: 100%; height: 100%; border: 6px dashed rgba(74,31,160,.45); border-radius: 50%; display: grid; place-items: center; text-align: center;
+  padding: 12%; font-weight: 700; font-size: 34px; line-height: 1.2; color: rgba(74,31,160,.75); background: rgba(255,255,255,.35); }
+.mat-bg .ph, .purple-bg .ph { border-color: rgba(255,255,255,.55); color: rgba(255,255,255,.9); background: rgba(255,255,255,.08); }
+img.acc { filter: drop-shadow(0 12px 14px rgba(0,0,0,.28)); }
+.mat-bg img.acc, .purple-bg img.acc { filter: drop-shadow(0 14px 18px rgba(0,0,0,.45)); }
+
+/* paper: the picture stretched to the box; the text sits in the paper's visible part (padding set from the picture) */
+/* the shadow is on a layer under the text: a shadow (filter) on the text's own box made headless Chrome drop the text */
+.piece { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; isolation: isolate; }
+.piece::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--paper) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 12px 16px rgba(0,0,0,.32)); }
+.tx { display: block; max-width: 100%; text-wrap: balance; }
+.nb { white-space: nowrap; }
+.tape { height: auto; filter: drop-shadow(0 3px 4px rgba(0,0,0,.18)); }
+
+/* the number on this carousel's number sticker: big, ink centred on the sticker */
+.numobj { isolation: isolate; }
+.numobj::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--pic) center / contain no-repeat;
+  filter: drop-shadow(0 16px 20px rgba(0,0,0,.35)); }
+.numobj .numdisc { position: absolute; inset: 7%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #FFF59A, #FFD400 60%, #E8A800); }
+.numobj b { position: absolute; inset: 0; display: grid; place-items: center; font-weight: 900; line-height: 1; color: var(--ink);
+  -webkit-text-stroke: var(--sw, 10px) #fff; paint-order: stroke fill; }
+
+/* cover */
+.cover .hero { left: 140px; top: 70px; width: 800px; height: 640px; }
+.cover .s1 { left: 50px; width: 680px; top: 730px; height: 340px; color: var(--ink); font-weight: 900; font-size: 124px; line-height: .98; letter-spacing: -2px; }
+.cover .six { left: 676px; top: 676px; width: 360px; height: 360px; }
+.cover .s2 { top: 1096px; height: 170px; color: #fff; font-weight: 900; font-size: 80px; line-height: 1; letter-spacing: -.5px; }
+
+/* why now */
+.intro .lamp { left: 330px; top: 56px; width: 420px; height: 380px; }
+.intro .title { top: 450px; left: 60px; right: 60px; text-align: center; text-wrap: balance;
+  font-weight: 900; font-size: 100px; line-height: 1; letter-spacing: -1.5px; color: var(--purple); }
+.intro .rows { left: 50%; transform: translateX(-50%); width: max-content; max-width: 980px; display: grid; gap: 18px; }
+.intro .row { display: flex; align-items: center; gap: 26px; font-weight: 800; font-size: 62px; line-height: 1; letter-spacing: -.5px; color: var(--ink); white-space: nowrap; }
+.intro .row .numobj { position: relative; width: 132px; height: 132px; flex: none; }
+.intro .body { left: 70px; right: 70px; text-align: center; font-weight: 600; font-size: 54px; line-height: 1.3; color: var(--body); white-space: pre-line; text-wrap: pretty; }
+
+/* one item per slide */
+.inner .num { left: 806px; top: 70px; width: 236px; height: 236px; }
+.inner .q { top: 86px; right: 286px; left: 44px; height: 330px; display: flex; flex-direction: column; justify-content: center; text-align: right; text-wrap: balance;
+  font-weight: 900; font-size: 104px; line-height: 1; letter-spacing: -2px; color: var(--purple); }
+.inner .card { left: 48px; right: 48px; top: 436px; height: 370px; }
+.inner .label { display: inline-block; background: var(--yellow); color: var(--ink); font-weight: 800; font-size: 44px; line-height: 1;
+  padding: 12px 26px 14px; border-radius: 14px; margin-bottom: 26px; white-space: nowrap; transform: rotate(-1.5deg); }
+.inner .body { font-weight: 600; font-size: 54px; line-height: 1.3; color: var(--body); white-space: pre-line; text-wrap: pretty; }
+.inner .obj { left: 230px; top: 826px; width: 620px; height: 450px; }
+
+/* share */
+.shareslide .hero { left: 330px; top: 40px; width: 420px; height: 360px; }
+.shareslide .title { top: 420px; left: 40px; right: 40px; height: 330px; display: grid; place-items: center; text-align: center; font-weight: 900;
+  font-size: 148px; line-height: .98; color: #fff; letter-spacing: -2.5px; white-space: pre-line; text-wrap: balance; }
+.shareslide .sub { top: 760px; height: 150px; color: var(--ink); font-weight: 800; font-size: 56px; line-height: 1; transform: rotate(-1.5deg); }
+.shareslide .ic { top: 960px; width: 210px; height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 16px; }
+.shareslide .ic img { position: relative; width: 170px; height: 170px; object-fit: contain; filter: drop-shadow(0 14px 18px rgba(0,0,0,.4)); }
+.shareslide .ic b { font-weight: 700; font-size: 40px; line-height: 1; color: rgba(255,255,255,.88); }
+.shareslide .ic.main img { width: 230px; height: 230px; filter: drop-shadow(0 0 22px rgba(255,214,64,.85)) drop-shadow(0 0 50px rgba(255,214,64,.45)); }
+.shareslide .ic.main b { color: #fff; font-weight: 900; font-size: 46px; text-shadow: 0 0 14px rgba(255,214,64,.95), 0 0 34px rgba(255,214,64,.6); }
+</style>
+</head>
+<body>
+<div id="deck"></div>
+<script>
+const LOOP = 4;
+const HANDLE = "@lumebook.il";
+const esc = s => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const frame = `<div class="grid"></div><div class="ruler top"></div><div class="ruler bottom"></div>`;
+window.PROBLEMS = [];
+
+// Hebrew typography: straight quotes become gershayim, a quoted phrase and the last two words never split across lines
+function typo(s, { glueEnd = true } = {}) {
+  let t = String(s || "").replace(/"/g, "״").replace(/'/g, "׳").replace(/ {2,}/g, " ").trim();
+  return t.split("\n").map(line => {
+    let h = esc(line).replace(/״([^״]{1,22})״/g, (m, x) => `<span class="nb">״${x}״</span>`);
+    if (glueEnd) {   // no single short word alone on the last line
+      const w = h.split(" ");
+      if (w.length > 2 && w[w.length - 1].replace(/<[^>]+>/g, "").length <= 6 && !h.includes('class="nb"')) h = w.slice(0, -2).join(" ") + " " + `<span class="nb">${w.slice(-2).join(" ")}</span>`;
+    }
+    return h;
+  }).join("\n");
+}
+
+// an item quote: when it has a comma, the line breaks after the comma (a break by sense, not by width)
+function qHtml(line, useBreak = true) {
+  const h = typo(line, { glueEnd: false }), i = h.indexOf(", ");
+  return `״${useBreak && i > 0 ? h.slice(0, i + 1) + "<br>" + h.slice(i + 2) : typo(line)}״`;
+}
+
+async function build(D, n) {
+  await document.fonts.load("900 100px Heebo", "אבג"); await document.fonts.ready;
+  quoteSize(D);
+  const K = D.kit, P = K + "parts/";
+  const st = (src, x, y, w, rot, anim = "", ph = 0, cls = "") =>
+    `<img class="st ${cls}" src="${src}" style="left:${x}px;top:${y}px;width:${w}px;--rot:${rot}deg" data-anim="${anim}" data-ph="${ph}">`;
+  const tape = (k, x, y, w, rot) => `<img class="st tape" src="${P}paper-0${k}.png" style="left:${x}px;top:${y}px;width:${w}px;--rot:${rot}deg" data-anim="flutter" data-ph="${(x + y) % 7 / 7}">`;
+  const sbox = (s, cls, ph = 0, rot = 0) => `<div class="sbox ${cls}">${s && s.src ? `<img class="st" src="${s.src}" style="--rot:${rot}deg" data-anim="${s.motion || "float"}" data-ph="${ph}">` : `<div class="ph">${esc(s ? s.what_he : "")}</div>`}</div>`;
+  const NO = D.stickers.number || {};
+  // the number sticker is the box's background (an <img> under the number was painted over it in headless Chrome)
+  const numBg = NO.src ? `--pic:url('${NO.src}');` : "";
+  const numObj = (num, cls, ph = 0, rot = -6, style = "") => `<div class="numobj ${cls}" data-anim="pop" data-ph="${ph}" style="--rot:${rot}deg;${numBg}${style}">${NO.src ? "" : `<i class="numdisc"></i>`}<b>${esc(num)}</b></div>`;
+  const AC = (D.stickers.accents || []).filter(a => a.src);
+  const acc = (k, x, y, w, rot, anim, ph) => AC.length ? st(AC[k % AC.length].src, x, y, w, rot, anim, ph, "acc") : "";
+  const piece = (k, cls, style, inner) => `<div class="piece ${cls}" data-paper="${P}paper-0${k}.png" style="--paper:url('${P}paper-0${k}.png');${style}">${inner}</div>`;
+  const paperBg = `background:linear-gradient(rgba(252,246,234,.5),rgba(252,246,234,.5)),url('${K}bg-paper.png') center/cover`;
+  const C = D.copy, total = 2 + C.items.length + 1;
+  let html = "";
+  if (n === 1) {
+    // layers, back to front: two accents behind the hero, the hero, the headline paper, the number sticker on its corner,
+    // the purple strip, one small accent in front
+    html = `<section class="slide mat-bg cover" style="background:url('${K}bg-mat.png') center/cover">${frame}
+      ${acc(1, 70, 150, 230, -18, "tilt", .1)}
+      ${acc(2, 790, 110, 210, 14, "tilt", .6)}
+      ${sbox(D.stickers.hero, "hero", 0, -3)}
+      ${piece(4, "s1", "transform:rotate(-2deg)", `<span class="tx">${typo(C.cover.line1)}</span>`)}
+      ${acc(0, 26, 560, 200, -30, "bounce", .35)}
+      ${numObj(C.cover.number, "six", 0, -8, "--sw:14px")}
+      ${piece(2, "s2", "transform:rotate(1.2deg)", `<span class="tx">${typo(C.cover.line2)}</span>`)}
+      <div class="handle">${HANDLE}</div></section>`;
+  } else if (n === 2) {
+    html = `<section class="slide paper-bg intro" style="${paperBg}">${frame}
+      ${acc(1, 150, 150, 170, -14, "tilt", .1)}
+      ${acc(2, 770, 170, 160, 12, "tilt", .6)}
+      ${sbox(D.stickers.intro, "lamp", 0, -4)}
+      <div class="title">${typo(C.intro.title)}</div>
+      <div class="rows">${C.intro.rows.map((t, i) => `<div class="row">${numObj(i + 1, "", i * .15, -6, "--sw:7px")}<span>${typo(t, { glueEnd: false })}</span></div>`).join("")}</div>
+      <div class="body">${typo(C.intro.body)}</div>
+      <div class="handle">${HANDLE}</div></section>`;
+  } else if (n < total) {
+    const i = n - 3, it = C.items[i];
+
+    html = `<section class="slide paper-bg inner" style="${paperBg}">${frame}
+      <div class="q"><span class="tx">${qHtml(it.line, (window.QBREAK || [])[i] !== false)}</span></div>
+      ${numObj(i + 1, "num", 0, -8, "--sw:12px")}
+      ${acc(i, 50, 960, 200, -16, "bounce", .3)}
+      ${piece(4, "card", "", `<div class="label">${typo(it.label, { glueEnd: false })}</div><div class="body tx">${typo(it.body)}</div>`)}
+      ${tape(i % 2 ? 6 : 8, 445, 410, 190, i % 2 ? -4 : 4)}
+      ${sbox(D.stickers.items[i], "obj", 0, i % 2 ? 4 : -4)}
+      ${acc(i + 1, 860, 1040, 170, 14, "bounce", .8)}
+      <div class="handle">${HANDLE}</div></section>`;
+  } else {
+    const IC = { "שמרו": "save-02", "שתפו": "save-03", "הגיבו": "save-04", "עשו לייק": "save-05" };
+    html = `<section class="slide purple-bg shareslide">${frame}<div class="tex" style="background-image:url('${K}bg-paper.png')"></div>
+      ${acc(1, 110, 130, 190, -16, "tilt", 0)}
+      ${acc(2, 790, 120, 180, 14, "tilt", .5)}
+      ${sbox(D.stickers.hero, "hero", .3, -3)}
+      <div class="title"><div class="lines">${C.share.title.split("\n").map(l => `<div class="ln">${typo(l, { glueEnd: false })}</div>`).join("")}</div></div>
+      ${piece(3, "sub", "", `<span class="tx">${typo(C.share.sub)}</span>`)}
+      ${["שמרו", "שתפו", "הגיבו", "עשו לייק"].map((k, i) => `<div class="ic${k === "שתפו" ? " main" : ""}" style="right:${75 + i * 235}px"><img class="st" src="${P}${IC[k]}.png" style="--rot:0deg" data-anim="${k === "שתפו" ? "fly" : "bounce"}" data-ph="${i * .12}"><b>${esc(k)}</b></div>`).join("")}
+      <div class="handle">${HANDLE}</div></section>`;
+  }
+  document.getElementById("deck").innerHTML = html;
+  return Promise.all([...document.images].map(i => i.decode().catch(() => window.PROBLEMS.push("picture did not load: " + i.src.split("/").pop()))))
+    .then(() => document.fonts.ready).then(() => { layout(n); setT(0); return window.PROBLEMS; });
+}
+
+function quoteSize(D) {
+  // one size for every quote of the carousel: the biggest (104 down to 76) at which every quote is at most two lines;
+  // a quote with a comma breaks after the comma when both halves then fit one line each (window.QBREAK)
+  const key = D.copy.items.map(x => x.line).join("|");
+  if (window.QSIZE_FOR === key) return;
+  const probe = document.createElement("div");
+  probe.className = "slide paper-bg inner"; probe.style.cssText = "position:absolute;left:-5000px;top:0";
+  probe.innerHTML = `<div class="q"><span class="tx"></span></div>`; document.body.appendChild(probe);
+  const q = probe.querySelector(".q"), t = q.querySelector(".tx");
+  const lines = (html, size) => { q.style.fontSize = size + "px"; t.innerHTML = html; return t.scrollWidth > q.clientWidth + 1 ? 99 : Math.round(t.getBoundingClientRect().height / size); };
+  const pick = size => D.copy.items.map(it => lines(qHtml(it.line, true), size) <= 2 ? true : lines(qHtml(it.line, false), size) <= 2 ? false : null);
+  let size = 104, br = pick(size);
+  while (size > 76 && br.includes(null)) { size -= 2; br = pick(size); }
+  if (br.includes(null)) window.PROBLEMS.push("a quote needs three lines even at 76 px: shorten it");
+  probe.remove(); window.QSIZE = size; window.QBREAK = br.map(x => x !== false); window.QSIZE_FOR = key;
+}
+
+// ---- measuring
+const _cv = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+const _paper = {};
+// the visible part of a paper picture as fractions of its box: rows and columns that are mostly paper
+function paperArea(src) {
+  if (_paper[src]) return _paper[src];
+  // measured from the kit's pictures (11 Dec 2026), used when the picture cannot be read here
+  const KNOWN = { "paper-02.png": { t: .149, b: .188, l: .031, r: .02 }, "paper-03.png": { t: .121, b: .248, l: .029, r: .026 }, "paper-04.png": { t: .063, b: .074, l: .036, r: .03 } };
+  try { return (_paper[src] = readArea(src)); } catch (e) { return (_paper[src] = KNOWN[src.split("/").pop()] || { t: .1, b: .1, l: .04, r: .04 }); }
+}
+function readArea(src) {
+  const im = [...document.images].find(i => i.src === src) || Object.assign(new Image(), { src });
+  const w = im.naturalWidth, h = im.naturalHeight, c = document.createElement("canvas");
+  c.width = w; c.height = h; const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(im, 0, 0);
+  const a = x.getImageData(0, 0, w, h).data, row = new Float32Array(h), col = new Float32Array(w);
+  for (let y = 0; y < h; y++) for (let xx = 0; xx < w; xx++) if (a[(y * w + xx) * 4 + 3] > 200) { row[y]++; col[xx]++; }
+  const solidR = [...row].map((v, y) => v / w > .7 ? y : -1).filter(v => v >= 0);
+  const solidC = [...col].map((v, xx) => v / h > .5 ? xx : -1).filter(v => v >= 0);
+  return (_paper[src] = { t: solidR[0] / h, b: 1 - solidR[solidR.length - 1] / h, l: solidC[0] / w, r: 1 - solidC[solidC.length - 1] / w });
+}
+// where the letters' ink sits in a line box, so a line can be moved to put the ink, not the box, in the middle
+function inkShift(el) {
+  const cs = getComputedStyle(el), fs = parseFloat(cs.fontSize);
+  _cv.font = `${cs.fontWeight} ${fs}px Heebo`;
+  const txt = (el.textContent || "").replace(/\s+/g, " ").trim() || "א";
+  const m = _cv.measureText(txt), lh = parseFloat(cs.lineHeight) || fs;
+  const A = m.fontBoundingBoxAscent, Dd = m.fontBoundingBoxDescent;
+  const base = (lh - (A + Dd)) / 2 + A;                       // baseline from the top of the line box
+  const inkMid = base - (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2;
+  return lh / 2 - inkMid;                                      // px to move down
+}
+function hangsOut(el, pad = 0) {
+  const r = el.getBoundingClientRect();
+  return r.left < pad || r.right > 1080 - pad || r.top < pad || r.bottom > 1350 - pad;
+}
+// shrink the font of `els` together in 2% steps while `over()`; stop at `min` (px of the first) and report
+function shrink(els, over, min, what, n) {
+  let g = 0;
+  while (over() && g++ < 60) {
+    if (parseFloat(getComputedStyle(els[0]).fontSize) <= min) break;
+    els.forEach(e => e.style.fontSize = parseFloat(getComputedStyle(e).fontSize) * .98 + "px");
+  }
+  if (over()) window.PROBLEMS.push(`slide ${n}: ${what} does not fit`);
+}
+
+function layout(n) {
+  const S = document.querySelector(".slide");
+  // a strip of paper hugs its text: width from the text (one line when it fits, two balanced lines when not)
+  S.querySelectorAll(".piece.s2, .piece.sub").forEach(p => {
+    const tx = p.querySelector(".tx"), maxW = 940;
+    tx.style.whiteSpace = "nowrap"; tx.style.maxWidth = "none"; tx.style.display = "inline-block";
+    const a = paperArea(p.dataset.paper);
+    const padX = 64, w1 = tx.getBoundingClientRect().width + 2 * padX;
+    tx.style.maxWidth = ""; tx.style.display = "";
+    let w = w1 / (1 - a.l - a.r);
+    if (w > maxW) {
+      // too long for one line: a slightly smaller size on one line (down to 78%) reads better than two lines
+      const k = (maxW * (1 - a.l - a.r) - 2 * padX) / (w1 - 2 * padX);
+      if (k >= .78) { p.style.fontSize = parseFloat(getComputedStyle(p).fontSize) * k + "px"; w = maxW; }
+      else {   // two lines: the strip grows upward, so it stays in the page
+        tx.style.whiteSpace = ""; w = maxW;
+        const h0 = parseFloat(getComputedStyle(p).height), h1 = h0 * 1.55;
+        p.style.height = h1 + "px"; p.style.top = parseFloat(getComputedStyle(p).top) - (h1 - h0) + "px";
+      }
+    }
+    p.style.width = Math.min(maxW, Math.max(w, 520)) + "px";
+    p.style.left = (1080 - parseFloat(p.style.width)) / 2 + "px";
+    shrink([p], () => tx.scrollWidth > p.clientWidth - 2 * padX || tx.scrollHeight > p.clientHeight * (1 - a.t - a.b), 48, "the strip text", n);
+  });
+  // text on paper: padding from the paper's visible part, then the ink centred in it
+  S.querySelectorAll(".piece").forEach(p => {
+    const a = paperArea(p.dataset.paper), W = p.clientWidth, H = p.clientHeight;
+    const extraX = p.classList.contains("card") ? 70 : p.classList.contains("s1") ? 46 : 40, extraY = p.classList.contains("card") ? 34 : 10;
+    p.style.padding = `${a.t * H + extraY}px ${a.r * W + extraX}px ${a.b * H + extraY}px ${a.l * W + extraX}px`;
+    const texts = [...p.querySelectorAll(".tx, .label")];
+    shrink(texts, () => p.scrollHeight > p.clientHeight + 1 || texts.some(t => t.scrollWidth > t.clientWidth + 1), p.classList.contains("card") ? 44 : 60, "text on paper", n);
+    texts.forEach(t => { t.style.position = "relative"; t.style.top = inkShift(t) + "px"; });
+  });
+  // the item quote: as big as fits its block
+  const q = S.querySelector(".inner .q");
+  if (q) {   // one size for every quote of the carousel (window.QSIZE, set in build), so the item slides match
+    q.style.fontSize = window.QSIZE + "px";
+    const t = q.querySelector(".tx");
+    if (t.scrollHeight > q.clientHeight || t.scrollWidth > q.clientWidth + 1) window.PROBLEMS.push(`slide ${n}: the quote does not fit`);
+  }
+  // the share title
+  const st = S.querySelector(".shareslide .title");
+  // each of its lines stays one line: the size comes down together until the longest line fits the width
+  if (st) { const lns = [...st.querySelectorAll(".ln")]; lns.forEach(l => { l.style.whiteSpace = "nowrap"; });
+    shrink([st], () => lns.some(l => l.getBoundingClientRect().width > st.clientWidth + 1) || st.querySelector(".lines").offsetHeight > st.clientHeight + 1, 96, "the share title", n); }
+  // the why-now slide: title, rows, body stacked under the sticker with even gaps, all in the page
+  if (S.classList.contains("intro")) {
+    const title = S.querySelector(".title"), rows = S.querySelector(".rows"), body = S.querySelector(".body");
+    const place = () => {
+      const tH = title.offsetHeight, rH = rows.offsetHeight, bH = body.offsetHeight, top = 450, bottom = 1270;
+      const gap = Math.max(36, (bottom - top - tH - rH - bH) / 2);
+      rows.style.top = top + tH + gap + "px"; body.style.top = top + tH + gap + rH + gap + "px";
+      return top + tH + rH + bH + 2 * gap > bottom || rows.offsetWidth > 980;
+    };
+    shrink([title, ...rows.querySelectorAll(".row"), body], place, 44, "the why-now text", n); place();
+  }
+  // the number on the number sticker: ink centred on the sticker's middle, size from the sticker
+  S.querySelectorAll(".numobj b").forEach(b => {
+    const box = b.parentElement, size = Math.min(box.clientWidth, box.clientHeight);
+    b.style.fontSize = Math.round(size * .6) + "px";
+    b.style.top = inkShift(b) + "px";
+  });
+  S.querySelectorAll(".sbox, .acc, .numobj, .piece").forEach(el => { if (hangsOut(el, 0)) window.PROBLEMS.push(`slide ${n}: ${el.className} goes off the page`); });
+}
+
+const TAU = Math.PI * 2;
+const MOTION = {
+  rise:    p => `translateY(${-28 - 22 * Math.sin(TAU * p)}px) rotate(${4 * Math.sin(TAU * p)}deg)`,
+  breathe: p => `scale(${1 + .02 * Math.sin(TAU * p)})`,
+  twinkle: p => `scale(${1 + .16 * Math.sin(TAU * p * 2)}) rotate(${10 * Math.sin(TAU * p)}deg)`,
+  sparkle: p => `scale(${.7 + .35 * (0.5 + 0.5 * Math.sin(TAU * p * 2))})`,
+  pop:     p => `scale(${1 + .04 * Math.max(0, Math.sin(TAU * p * 2))})`,
+  glow:    p => `scale(${1 + .015 * Math.sin(TAU * p)})`,
+  wobble:  p => `rotate(${7 * Math.sin(TAU * p * 2)}deg) translateY(${-8 * Math.abs(Math.sin(TAU * p * 2))}px)`,
+  tilt:    p => `rotate(${5 * Math.sin(TAU * p)}deg)`,
+  beat:    p => `scale(${1 + .05 * Math.pow(Math.max(0, Math.sin(TAU * p * 2)), 6)})`,
+  hop:     p => `translateY(${-30 * Math.pow(Math.abs(Math.sin(TAU * p)), 1.5)}px)`,
+  sway:    p => `rotate(${6 * Math.sin(TAU * p)}deg) skewX(${4 * Math.sin(TAU * p + 1)}deg)`,
+  float:   p => `translateY(${-18 * Math.sin(TAU * p)}px) rotate(${3 * Math.sin(TAU * p)}deg)`,
+  fly:     p => `translate(${14 * Math.sin(TAU * p)}px, ${-20 * Math.sin(TAU * p + .6)}px) rotate(${4 * Math.sin(TAU * p)}deg)`,
+  bounce:  p => `translateY(${-22 * Math.pow(Math.max(0, Math.sin(TAU * p * 2)), 2)}px)`,
+  spin:    p => `rotate(${12 * Math.sin(TAU * p)}deg) scale(${1 + .03 * Math.sin(TAU * p * 2)})`,
+  flutter: p => `rotate(${1.5 * Math.sin(TAU * p * 2)}deg)`,
+};
+function setT(t) {
+  document.querySelectorAll("[data-anim]").forEach(el => {
+    const f = MOTION[el.dataset.anim];
+    const p = ((t / LOOP) + parseFloat(el.dataset.ph || 0)) % 1;
+    const base = `rotate(${el.style.getPropertyValue("--rot") || "0deg"})`;
+    el.style.transform = f ? `${base} ${f(p)}` : base;
+  });
+}
+window.build = build; window.setT = setT;
+document.title = "ready";
+</script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-16-a",
+  "date": "2026-12-16",
+  "option": "a",
+  "title": "6 משפטים במקום ״די לבכות״",
+  "angle_he": "קודם עוזרים להירגע, אחר כך מדברים",
+  "topic_id": "instead-of-stop-crying",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים להגיד",
+    "line2": "במקום ״תפסיקו לבכות״",
+    "sticker": {
+      "what_he": "קופסת טישו",
+      "prompt": "a fluffy pastel pink tissue box with a tissue popping out of the top",
+      "motion": "pop"
+    }
+  },
+  "number_object": {
+    "what_he": "צלחת עגולה",
+    "prompt": "a big round ceramic plate in pastel blue with a plain empty centre and a thin rim, seen from above"
+  },
+  "intro": {
+    "title": "למה ״די לבכות״ לא באמת עובד?",
+    "rows": [
+      "הבכי אומר משהו",
+      "הם עוד לא יודעים להסביר",
+      "קשה להירגע בפקודה"
+    ],
+    "body": "קודם עוזרים להירגע\nאחר כך מדברים",
+    "sticker": {
+      "what_he": "שמיכה סרוגה מקופלת",
+      "prompt": "a cozy folded knitted blanket with a little heart patch",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "אני רואה שקשה לך עכשיו",
+      "label": "קודם רואים",
+      "body": "לא צריך לנסות לעצור אותם מיד\nמספיק להגיד מה אתם רואים",
+      "sticker": {
+        "what_he": "בקבוק מים חמים סרוג",
+        "prompt": "a plush hot water bottle in a cozy knitted cover",
+        "motion": "breathe"
+      }
+    },
+    {
+      "line": "בא לך חיבוק או שנשב קצת ביחד?",
+      "label": "נותנים להם לבחור",
+      "body": "יש כאלה שירצו חיבוק\nויש ילדים שצריכים קצת ספייס",
+      "sticker": {
+        "what_he": "כרית ישיבה עגולה",
+        "prompt": "a fluffy round floor cushion in mustard yellow",
+        "motion": "bounce"
+      }
+    },
+    {
+      "line": "אפשר לבכות, אני כאן",
+      "label": "בלי להדחיק",
+      "body": "הם לא צריכים להסתיר בכי\nוהם יזכרו את זה בעתיד",
+      "sticker": {
+        "what_he": "ברווז גומי צהוב",
+        "prompt": "a small bright yellow rubber duck",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "רוצה לעשות איתי נשימות?",
+      "label": "נושמים ביחד",
+      "body": "נשימה ארוכה אחת ביחד\nלפעמים עוזרת לגוף להאט",
+      "sticker": {
+        "what_he": "שבשבת צבעונית",
+        "prompt": "a round pinwheel toy in rainbow colours on a wooden stick",
+        "motion": "spin"
+      }
+    },
+    {
+      "line": "מה הכי הרגיז אותך?",
+      "label": "אחרי שנרגעים",
+      "body": "כשהבכי נגמר\nיש מקום לשאול ולהקשיב",
+      "sticker": {
+        "what_he": "חילזון פרווה",
+        "prompt": "a small plush snail with a swirled pastel shell",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מותר להיות עצובים לפעמים",
+      "label": "בכי זה בסדר",
+      "body": "כולם עצובים לפעמים\nוזה עובר",
+      "sticker": {
+        "what_he": "צנצנת דבש",
+        "prompt": "a small glass jar of honey with a wooden honey dipper",
+        "motion": "tilt"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "כפפה סרוגה",
+      "prompt": "a little red knitted wool mitten with a white cuff"
+    },
+    {
+      "what_he": "מרשמלו",
+      "prompt": "a small soft round pink and white marshmallow"
+    },
+    {
+      "what_he": "פומפון רך",
+      "prompt": "a small fluffy pom pom in soft lilac"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשצריך לשמוע את זה",
+    "sub": "לפעם הבאה שהילד בוכה"
+  },
+  "caption": "6 משפטים להגיד במקום ״תפסיקו לבכות״ 🤍\n\nקודם עוזרים להם להירגע, ורק אחר כך מדברים\n\n1 אני רואה שקשה לך עכשיו\n2 בא לך חיבוק או שנשב קצת ביחד?\n3 אפשר לבכות, אני כאן\n4 רוצה לעשות איתי נשימות?\n5 מה הכי הרגיז אותך?\n6 מותר להיות עצובים לפעמים\n\nשלחו את הפוסט להורה שצריך את זה היום 💌\n\n#הורות #רגשות #ילדים #בכי #לומיבוק",
+  "fb_text": ""
+}

@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-30-a",
+  "date": "2026-12-30",
+  "option": "a",
+  "title": "6 שאלות לסכם איתם את השנה",
+  "angle_he": "ערב אחד, כמה שאלות, וזיכרון של שנה שלמה",
+  "topic_id": "year-recap-questions",
+  "cover": {
+    "number": "6",
+    "line1": "שאלות לסכם איתם",
+    "line2": "את השנה שנגמרת",
+    "sticker": {
+      "what_he": "לוח שנה שולחני",
+      "prompt": "a cute tear off desk calendar with its last page curling up",
+      "motion": "tilt"
+    }
+  },
+  "number_object": {
+    "what_he": "שעון עגול כחול מלבד",
+    "prompt": "a big round puffy blue felt clock face with no hands and no numbers, a stitched edge and a plain empty centre"
+  },
+  "intro": {
+    "title": "למה לסכם שנה עם ילדים?",
+    "rows": [
+      "שנה אצלם זה המון זמן",
+      "קל לשכוח כמה גדלו",
+      "זו שיחה שנשארת"
+    ],
+    "body": "ערב אחד, כמה שאלות\nוזיכרון שנשאר",
+    "sticker": {
+      "what_he": "מנורת שולחן חמה",
+      "prompt": "a small table lamp with a warm glowing fabric shade",
+      "motion": "glow"
+    }
+  },
+  "items": [
+    {
+      "line": "מה היה הרגע הכי שמח שלך השנה?",
+      "label": "מתחילים בשמח",
+      "body": "תנו להם זמן להיזכר\nהתשובה מגיעה לאט",
+      "sticker": {
+        "what_he": "בלון אדום",
+        "prompt": "a shiny red party balloon on a curly string",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "מה למדת לעשות השנה לבד?",
+      "label": "רואים כמה גדלו",
+      "body": "מלקשור נעליים ועד לרכוב\nזה רגע להיות גאים ביחד",
+      "sticker": {
+        "what_he": "נעלי ספורט קטנות",
+        "prompt": "a pair of small colourful sneakers with untied laces",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "עם מי הכי אהבת לשחק השנה?",
+      "label": "החברים של השנה",
+      "body": "שמות של חברים\nמחזירים סיפורים שלמים",
+      "sticker": {
+        "what_he": "צמיד חברות",
+        "prompt": "a friendship bracelet of colourful round beads",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מה היה קשה השנה, ועבר?",
+      "label": "גם הקשה נחשב",
+      "body": "לזכור שמשהו קשה עבר\nנותן כוח לפעם הבאה",
+      "sticker": {
+        "what_he": "הר עם דגל",
+        "prompt": "a small felt toy mountain with a little red flag on its top",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "לאיזה יום השנה בא לך לחזור?",
+      "label": "יום אחד מיוחד",
+      "body": "תמונות מהטלפון\nעוזרות להם להיזכר",
+      "sticker": {
+        "what_he": "מצלמה ישנה",
+        "prompt": "a cute vintage instant camera in mint green",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "מה בא לך שיקרה בשנה הבאה?",
+      "label": "מסתכלים קדימה",
+      "body": "חלום קטן לשנה החדשה\nשאפשר לחזור אליו בעוד שנה",
+      "sticker": {
+        "what_he": "נבט בעציץ",
+        "prompt": "a little green seedling sprouting in a small terracotta pot",
+        "motion": "rise"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "כדור שלג",
+      "prompt": "a small snow globe with a tiny house inside"
+    },
+    {
+      "what_he": "חצוצרת מסיבה",
+      "prompt": "a small striped paper party horn"
+    },
+    {
+      "what_he": "קופסת מתנה קטנה",
+      "prompt": "a small wrapped gift box with a yellow bow"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nלשיחה של סוף שנה",
+    "sub": "שגם להם יהיה ערב כזה השבוע"
+  },
+  "caption": "6 שאלות לסכם איתם את השנה שנגמרת 🎈\n\nערב אחד, כמה שאלות, ופתאום רואים כמה הם גדלו\n\n1 מה היה הרגע הכי שמח שלך השנה?\n2 מה למדת לעשות השנה לבד?\n3 עם מי הכי אהבת לשחק השנה?\n4 מה היה קשה השנה, ועבר?\n5 לאיזה יום השנה בא לך לחזור?\n6 מה בא לך שיקרה בשנה הבאה?\n\nשלחו את הפוסט להורה לשיחה של סוף שנה 💌\n\n#הורות #ילדים #סוףשנה #שיחהעםילדים #לומיבוק",
+  "fb_text": ""
+}

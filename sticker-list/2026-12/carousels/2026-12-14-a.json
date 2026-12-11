@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-14-a", "date": "2026-12-14", "option": "a",
+  "title": "6 שאלות כשחוזרים מהגן",
+  "angle_he": "במקום ״איך היה?״, שאלות קטנות שפותחות סיפור",
+  "topic_id": "after-gan-questions",
+  "cover": {"number": "6", "line1": "שאלות שפותחות אותם", "line2": "כשחוזרים מהגן",
+            "sticker": {"what_he": "תיק גן מלא צעצועים וציורים", "prompt": "a cheerful kids' kindergarten backpack bursting with colourful toys, crayons and rolled drawings", "motion": "breathe"}},
+  "number_object": {"what_he": "תג עגול צהוב מלבד", "prompt": "a big round puffy yellow felt badge with a stitched edge and a plain empty centre, seen from the front"},
+  "intro": {"title": "למה ״איך היה?״ לא עובד?",
+            "rows": ["התשובה תמיד ״בסדר״", "הם עייפים ורעבים", "קשה לסכם יום שלם"],
+            "body": "שאלה קטנה ומדויקת\nפותחת סיפור שלם",
+            "sticker": {"what_he": "דלת בית פתוחה עם אור חם", "prompt": "a cute little front door of a house slightly open with warm golden light inside and a heart wreath", "motion": "glow"}},
+  "items": [
+    {"line": "עם מי שיחקת היום בחצר?", "label": "מתחילים מחברים", "body": "שם אחד מספיק כדי להתחיל\nמשם הסיפור כבר מגיע לבד",
+     "sticker": {"what_he": "דלי ואת חול", "prompt": "a small red toy sand bucket with a yellow plastic shovel", "motion": "wobble"}},
+    {"line": "מה אכלתם היום בארוחת עשר?", "label": "שאלה קלה", "body": "על אוכל קל לדבר\nוזה מחמם את השיחה",
+     "sticker": {"what_he": "קופסת אוכל עם כריך", "prompt": "a cute blue kids' lunch box with a sandwich and an apple peeking out", "motion": "hop"}},
+    {"line": "מה הגננת אמרה היום שהצחיק אותך?", "label": "פותחים בצחוק", "body": "צחוק מחזיר אותם לרגע עצמו\nואז הם מספרים עוד ועוד",
+     "sticker": {"what_he": "שמש צוחקת מבד", "prompt": "a smiling plush sun cushion with rosy cheeks, laughing with its eyes closed", "motion": "spin"}},
+    {"line": "היה משהו שהיה לך קשה היום?", "label": "מקום גם לקשה", "body": "לא צריך לפתור מיד\nרק להקשיב עד הסוף",
+     "sticker": {"what_he": "ענן רך עם פלסטר", "prompt": "a soft light blue plush cloud wearing a tiny heart bandage", "motion": "float"}},
+    {"line": "מה בנית או ציירת היום?", "label": "גאים במה שעשו", "body": "בקשו שיסבירו מה רואים\nהם יספרו בהתלהבות",
+     "sticker": {"what_he": "צבעי פנדה קשורים בסרט", "prompt": "a chunky bundle of colourful wax crayons tied with a red ribbon", "motion": "tilt"}},
+    {"line": "מה הכי בא לך לעשות מחר בגן?", "label": "מסיימים בציפייה", "body": "ככה מחר מתחיל\nעם משהו לחכות לו",
+     "sticker": {"what_he": "שעון מעורר מחייך", "prompt": "a happy little yellow alarm clock with a smiling face and two bells", "motion": "beat"}}
+  ],
+  "accents": [
+    {"what_he": "תפוח אדום קטן", "prompt": "a small shiny red apple with a green leaf"},
+    {"what_he": "קובייה צבעונית", "prompt": "a small wooden toy building block painted bright green"},
+    {"what_he": "סוכריית לקק עגולה", "prompt": "a small round swirl lollipop in pink and white"}
+  ],
+  "share": {"title": "שלחו להורה\nשיתחבר", "sub": "שגם להם יהיה מה לשאול היום"},
+  "caption": "6 שאלות שכדאי לשאול כשהם חוזרים מהגן 🎒\n\nבמקום ״איך היה?״, שאלה אחת קטנה פותחת סיפור שלם\n\n1 עם מי שיחקת היום בחצר?\n2 מה אכלתם היום בארוחת עשר?\n3 מה הגננת אמרה היום שהצחיק אותך?\n4 היה משהו שהיה לך קשה היום?\n5 מה בנית או ציירת היום?\n6 מה הכי בא לך לעשות מחר בגן?\n\nשלחו את הפוסט להורה שיתחבר 💌\n\n#ספריילדים #הורות #גן #שיחהעםילדים #לומיבוק",
+  "fb_text": ""
+}

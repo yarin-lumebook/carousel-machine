@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-30-c",
+  "date": "2026-12-30",
+  "option": "c",
+  "title": "4 קיצורי דרך לערב עייף",
+  "angle_he": "גם להורים מותר להיות עייפים, ומותר להגיד את זה לילדים",
+  "topic_id": "tired-parent-days",
+  "cover": {
+    "number": "4",
+    "line1": "קיצורי דרך לערב עייף",
+    "line2": "גם להורים מותר להתעייף",
+    "sticker": {
+      "what_he": "ספל קפה מנומנם",
+      "prompt": "a cute sleepy plush coffee mug with closed eyes and a little curl of steam",
+      "motion": "breathe"
+    }
+  },
+  "number_object": {
+    "what_he": "צלוחית עגולה מלבד",
+    "prompt": "a big round puffy beige felt saucer plate with a stitched edge and a plain empty centre"
+  },
+  "intro": {
+    "title": "למה זה בסדר להגיד לילדים שאין לכם כוח?",
+    "rows": [
+      "הם מרגישים את זה בכל מקרה",
+      "גם להורים מותר לנוח",
+      "ערב אחד עייף לא הורס כלום"
+    ],
+    "body": "להודות בעייפות זה לא כישלון\nככה הם לומדים לדבר על מה שעובר עליהם",
+    "sticker": {
+      "what_he": "ספה רכה עם שמיכה",
+      "prompt": "a soft cosy sofa with a chunky knitted throw draped over it",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "אין לי כוח היום, עושים ערב סרט",
+      "label": "ערב סרט",
+      "body": "סרט אחד, שמיכה אחת וכולם ביחד\nזה ערב משפחתי לכל דבר",
+      "sticker": {
+        "what_he": "בקבוק חם עם כיסוי",
+        "prompt": "a hot water bottle with a knitted cover that has a heart on it",
+        "motion": "beat"
+      }
+    },
+    {
+      "line": "אין לי כוח לבשל, פיקניק על השטיח",
+      "label": "פיקניק מהמקרר",
+      "body": "מה שיש במקרר על צלחת אחת\nולהם זה מרגיש כמו חגיגה",
+      "sticker": {
+        "what_he": "סל פיקניק",
+        "prompt": "a little wicker picnic basket with a red checkered cloth",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "היום מקלחת קצרה וישר לפיג'מה",
+      "label": "מקלחת קצרה",
+      "body": "ערב אחד בלי אמבטיה ארוכה\nמחר חוזרים לשגרה",
+      "sticker": {
+        "what_he": "ברווז גומי בקצף",
+        "prompt": "a yellow rubber duck floating in a little pile of bath bubbles",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "את הצעצועים נסדר מחר בבוקר",
+      "label": "הבלגן מחכה",
+      "body": "הבלגן של הערב יכול לחכות\nומחר בבוקר מסדרים ביחד",
+      "sticker": {
+        "what_he": "כוסות ערימה צבעוניות",
+        "prompt": "a tall stack of colourful plastic stacking cups",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "כרית ירח",
+      "prompt": "a small soft crescent moon cushion in pale yellow"
+    },
+    {
+      "what_he": "כובע צמר",
+      "prompt": "a small knitted beanie hat with a pompom"
+    },
+    {
+      "what_he": "קערת פופקורן",
+      "prompt": "a small striped bowl full of popcorn"
+    },
+    {
+      "what_he": "נעלי בית פרוותיות",
+      "prompt": "a pair of fluffy pink house slippers"
+    },
+    {
+      "what_he": "מנורת לילה פטרייה",
+      "prompt": "a soft night light shaped like a red spotted mushroom"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשצריך את זה הערב",
+    "sub": "כי גם להם מותר להגיד שאין להם כוח"
+  },
+  "caption": "4 קיצורי דרך לערב עייף ☕\n\nגם להורים מותר להיות עייפים\nומותר להגיד את זה לילדים\n\n1 אין לי כוח היום, עושים ערב סרט\n2 אין לי כוח לבשל, פיקניק על השטיח\n3 היום מקלחת קצרה וישר לפיג'מה\n4 את הצעצועים נסדר מחר בבוקר\n\nשלחו את הפוסט להורה שצריך את זה הערב 💌\n\n#הורות #ילדים #הורותאמיתית #ערבעייף #לומיבוק",
+  "fb_text": ""
+}

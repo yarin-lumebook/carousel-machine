@@ -1,0 +1,30 @@
+{
+  "sent_at": "2026-12-11T23:20:42+02:00",
+  "date": "2026-12-18T15:00:00+02:00",
+  "status": "schedule",
+  "slides": 10,
+  "media": [
+    "https://uploads.postiz.com/imI8Sy90sJ.mp4",
+    "https://uploads.postiz.com/6PMl3u0V1J.mp4",
+    "https://uploads.postiz.com/KTcofT5lHI.mp4",
+    "https://uploads.postiz.com/yBHpUxbMZR.mp4",
+    "https://uploads.postiz.com/6iU8jrurKv.mp4",
+    "https://uploads.postiz.com/vIJjpIV4XG.mp4",
+    "https://uploads.postiz.com/SVbW7PhWij.mp4",
+    "https://uploads.postiz.com/bxjbxARDmn.mp4",
+    "https://uploads.postiz.com/SIKwAudsgC.mp4",
+    "https://uploads.postiz.com/6jacxnwOmr.mp4"
+  ],
+  "media_stamp": "a7bad7f839650f9f",
+  "result": [
+    {
+      "postId": "cmxjhpto10omfmx07khjdzix5",
+      "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+    },
+    {
+      "postId": "cmxjhptoe0omgmx07ct3impoy",
+      "integration": "cmvozzo1daqn2p71c77n17ksr"
+    }
+  ],
+  "fb_media": "https://uploads.postiz.com/f22dBBQOSn.png"
+}

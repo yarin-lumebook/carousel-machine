@@ -200,6 +200,30 @@ def test_state():
             "types": {k: {"he": v["he"], "cat": cats.get(k, {}).get("cat", 0), "about_he": v["about_he"]} for k, v in tb.TYPES.items()}}
 
 
+def with_stickers(its, first, last):
+    """The Sticker List carousels of the batch's dates on the same screen (sticker_list.py; Yarin, 11 Dec 2026: "i want it in
+    the same screen of the regular carousels"): Mon, Wed and Fri between the child-voice days. Every day becomes a slot in
+    date order, so the days read in order; a pack keeps its own number as pack_slot."""
+    import sticker_list
+    try:
+        st = sticker_list.items_between(first, last)
+    except (OSError, ValueError) as exc:   # a broken carousel file must not take the month's page down
+        print(f"sticker list skipped: {exc}", flush=True)
+        st = []
+    if not st:
+        return its
+    for it in st:
+        it["errors"] = []
+    allits = its + st
+    order = {d: n for n, d in enumerate(sorted({i["date"] for i in allits}), start=1)}
+    for it in allits:
+        it.setdefault("pack_slot", it.get("slot"))
+        it["slot"] = order[it["date"]]
+    kind_rank = {"sticker": 1}
+    allits.sort(key=lambda i: (i["date"], kind_rank.get(i["kind"], 0)))   # stable: a pack's own order stays
+    return allits
+
+
 def state(batch_id=None):
     """Everything the page shows, as JSON: the carousels, the grades, the productions, the cloud status."""
     import test_batch as tb
@@ -211,9 +235,10 @@ def state(batch_id=None):
     its = add_story_fields(grades.items(plan))
     for it in its:
         it["errors"] = producer.blocking_errors(it)
+    dates = [s["date"] for s in plan["slots"]]
+    its = with_stickers(its, dates[0], dates[-1])
     keys = {i["key"] for i in its}
     nxt = next_cloud_run()
-    dates = [s["date"] for s in plan["slots"]]
     weeks = batches()
     if plan["id"] not in weeks:   # a plan whose packs are still on their way from the cloud
         weeks.insert(0, plan["id"])
@@ -462,8 +487,10 @@ pre.lb-callout{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
 
 APP_JS = r"""
 const S = JSON.parse(document.getElementById('hs-state').textContent);
-const KIND = {kid: 'הילד מספר', expert: 'גישה מקצועית', reco: 'משחקים וספרים', test: 'סבב ניסוי'};
+const KIND = {kid: 'הילד מספר', expert: 'גישה מקצועית', reco: 'משחקים וספרים', test: 'סבב ניסוי', sticker: 'קרוסלת מדבקות'};
 const isTest = it => it.kind === 'test';   // the test batch (test_batch.py, 10 Nov 2026)
+const isSticker = it => it.kind === 'sticker';   // the Sticker List carousels, Mon Wed Fri (sticker_list.py, 11 Dec 2026)
+const ownSave = it => isTest(it) || isSticker(it) || it.kind === 'reco';   // saved with their own checks and redrawn slides
 const TFIELD = {tag: 'תגית', big: 'ענק', label: 'תווית', headline: 'כותרת', body: 'גוף', no: 'במקום', yes: 'תנסו', why: 'למה', quote: 'ציטוט', by: 'מי אמר'};
 const TLAYOUT = {cover: 'שער', swap: 'במקום ותנסו', point: 'נקודה', photo: 'תמונה', covers: 'כריכות', quote: 'ציטוט', cta: 'קריאה לפעולה'};
 const usd = n => '$' + Number(n || 0).toFixed(2);
@@ -475,7 +502,7 @@ const storyCover = it => { const f = it.slides[0] || {}; return STY.el({headline
 const DAYS = ['ראשון', 'שני', 'שלישי', 'רביעי', 'חמישי', 'שישי', 'שבת'];
 const BUSY = ['queued', 'fixing', 'preparing', 'generating', 'composing', 'exporting'];
 const ASKING = r => r && (r.status === 'review' || r.status === 'approval');
-const CHIP = {kid: 'kid', expert: 'expert', reco: 'info', test: 'tint', review: 'accent', done: 'success', failed: 'danger', busy: 'tint'};   // lb-chip colour of a kind or a run state   // waiting for Yarin: the picture to approve, or the budget and yes
+const CHIP = {kid: 'kid', expert: 'expert', reco: 'info', test: 'tint', sticker: 'tint', review: 'accent', done: 'success', failed: 'danger', busy: 'tint'};   // lb-chip colour of a kind or a run state   // waiting for Yarin: the picture to approve, or the budget and yes
 let cur = null, filter = 'all', query = '', whyTimer = null, poller = null, zoomN = 0, saving = false;
 const VIEW_TITLE = {all: 'כל הקרוסלות', open: 'לדירוג', pick: 'הפקה', review: 'מחכות לאישור'};
 const orig = new Map();
@@ -512,7 +539,7 @@ function visible() {
   const q = query.trim().toLowerCase();
   return S.items.filter(it => inView(it, filter) && (!q || hay(it).includes(q)));
 }
-const who = it => isTest(it) ? `${it.option_he}${it.addressee_he ? ' · ל' + it.addressee_he : ''} · ${it.angle_he || it.title}` : it.kind === 'reco' ? `${it.id === 'reco' ? 'משחקים וספרים 1' : 'משחקים וספרים 2'} · ${it.skill_he}` : `${it.id}${kidOf(it) ? ' · ' + kidOf(it) : ''}`;
+const who = it => isSticker(it) ? `${it.option_he} · ${it.title}` : isTest(it) ? `${it.option_he}${it.addressee_he ? ' · ל' + it.addressee_he : ''} · ${it.angle_he || it.title}` : it.kind === 'reco' ? `${it.id === 'reco' ? 'משחקים וספרים 1' : 'משחקים וספרים 2'} · ${it.skill_he}` : `${it.id}${kidOf(it) ? ' · ' + kidOf(it) : ''}`;
 const kidOf = it => it.child_name || (it.child_gender === 'girl' ? 'בת' : it.child_gender === 'boy' ? 'בן' : '');   // no names since 02 Dec 2026 (cast mom_child)
 function firstImage(it) { const r = run(it.key); return (r && r.status === 'done' && (r.slides || [])[0]) || (it.images || [])[0] || ''; }
 function card(it) {
@@ -540,7 +567,8 @@ function renderGrid() {
   visible().forEach(it => {
     if (it.slot !== slot) {
       slot = it.slot; lane = null; const sec = el('section', 'hs-group lb-glass-card'), h = el('h2'); sec.id = 'slot-' + it.slot;
-      h.append(el('span', 'n', String(it.slot)), el('span', null, it.day_topics ? it.day_topics.join(' · ') : it.topic_he)); if (it.event) h.append(el('span', 'lb-chip accent', 'אירוע'));
+      h.append(el('span', 'n', String(it.slot)), el('span', null, isSticker(it) ? 'קרוסלת מדבקות · 3 אפשרויות' : it.day_topics ? it.day_topics.join(' · ') : it.topic_he)); if (it.event) h.append(el('span', 'lb-chip accent', 'אירוע'));
+      if (isSticker(it)) { sec.classList.add('is-sticker'); h.append(el('span', 'lb-chip tint', it.when_he)); }
       if (isTest(it)) { sec.classList.add('lb-cat-' + it.cat, 'is-test'); h.append(el('span', 'lb-chip cat', it.when_he)); }
       if (it.date) h.append(el('span', 'd', day(it.date)));
       if (it.day_topics) { dayBox = el('div', 'hs-day'); cards = null; sec.append(h, dayBox); }   // two topics a day (24 Oct 2026)
@@ -570,7 +598,7 @@ function renderSide() {
   S.items.forEach(it => {
     if (seen.has(it.slot)) return; seen.add(it.slot);
     const b = el('button', 'hq-side-item' + (shown.has(it.slot) ? '' : ' is-dim')); b.type = 'button'; b.dataset.day = it.slot;
-    b.title = (it.day_topics ? it.day_topics.join(' · ') : it.topic_he) + (isTest(it) ? ' · ' + it.post_time : '');   // the day's topics (one line per row, RULES)
+    b.title = (isSticker(it) ? 'קרוסלת מדבקות' : it.day_topics ? it.day_topics.join(' · ') : it.topic_he) + (isTest(it) || isSticker(it) ? ' · ' + it.post_time : '');   // the day's topics (one line per row, RULES)
     b.append(el('span', 'hq-side-ico', ''), el('span', 'hq-side-name', it.date ? day(it.date) : 'יום ' + it.slot),
       el('span', 'hq-side-n', String(S.items.filter(x => x.slot === it.slot && inView(x, filter)).length || '')));
     b.firstChild.innerHTML = ICON_DAY;
@@ -594,7 +622,7 @@ function pickRow(it, removable) {
   const mini = el('span', 'pk-mini ' + it.kind), src = firstImage(it);
   if (src) { const img = el('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; img.onerror = () => img.remove(); mini.append(img); }
   else if (isStory(it)) mini.append(storyCover(it));
-  const tx = el('span'); tx.append(el('span', 't lb-clamp-2', it.cover), el('span', 'm', isTest(it) ? `${day(it.date)} · ${it.topic_he} · ${it.option_he}` : `${it.slot} · ${it.topic_he} · ${it.id}`));
+  const tx = el('span'); tx.append(el('span', 't lb-clamp-2', it.cover), el('span', 'm', isSticker(it) ? `${day(it.date)} · מדבקות · ${it.option_he}` : isTest(it) ? `${day(it.date)} · ${it.topic_he} · ${it.option_he}` : `${it.slot} · ${it.topic_he} · ${it.id}`));
   o.append(mini, tx); row.append(o);
   if (removable) { const x = el('button', 'pk-x', '×'); x.type = 'button'; x.title = 'להוריד מההפקה'; x.setAttribute('aria-label', 'להוריד מההפקה'); x.onclick = () => grade({produce: false}, it.key); row.append(x); }
   else row.append(statusPill(run(it.key)));
@@ -709,7 +737,8 @@ function renderStage() {
   const it = item(cur), st = $('#hs-stage'); st.textContent = ''; orig.clear();
   st.className = 'hs-stage p-' + it.kind;
   if (isTest(it)) return testStage(it, st);
-  st.append(el('div', 'st-eyebrow', it.day_topics ? `${day(it.date)} · יום ${it.slot} מתוך 7 · נושא ${it.lane === 'b' ? 2 : 1} מתוך 2` : `${day(it.date)} · נושא ${it.slot} מתוך 7`), el('h1', 'st-h1', it.topic_he));
+  if (isSticker(it)) return stickerStage(it, st);
+  st.append(el('div', 'st-eyebrow', it.day_topics ? `${day(it.date)} · יום ${it.slot} מתוך 7 · נושא ${it.lane === 'b' ? 2 : 1} מתוך 2` : `${day(it.date)} · נושא ${it.pack_slot || it.slot}`), el('h1', 'st-h1', it.topic_he));
   const chips = el('div', 'st-chips');
   chips.append(el('span', 'lb-chip ' + CHIP[it.kind], KIND[it.kind]));
   chips.append(el('span', 'lb-chip', it.kind === 'reco' ? (it.id === 'reco' ? 'קרוסלה 1' : 'קרוסלה 2') : it.id));
@@ -826,16 +855,78 @@ function testStage(it, st) {
   if (res && res.list && res.list.length) { const ul = el('ul', 'st-errs'); res.list.forEach(x => ul.append(el('li', 'lb-callout ' + (x.warn ? 'warning' : 'danger'), x.text))); bar.append(ul); bar.style.flexDirection = 'row'; ul.style.flexBasis = '100%'; }
   st.append(bar); dirtyBar();
 }
+/* A Sticker List carousel (sticker_list.py, docs/carousel-format-sticker-list.md): the drawn slides (dashed circles until
+   its ChatGPT stickers are in), every text of every slide, the caption and the Facebook text, editable (saved through
+   /api/save-sticker, which draws the slides again); the stickers each slide gets. */
+function stickerStage(it, st) {
+  st.append(el('div', 'st-eyebrow', `${day(it.date)} · ${it.when_he} · ${it.option_he}`), el('h1', 'st-h1', it.title));
+  const chips = el('div', 'st-chips');
+  chips.append(el('span', 'lb-chip tint', 'קרוסלת מדבקות'), el('span', 'lb-chip', it.option_he), el('span', 'lb-chip', `${it.rows.length} שקופיות`));
+  if (it.angle_he) chips.append(el('span', 'lb-chip', it.angle_he));
+  chips.append(el('span', 'lb-chip ' + (it.stickers_ready ? 'success' : 'warning'), it.stickers_ready ? 'המדבקות מוכנות' : 'המדבקות ייווצרו ב-ChatGPT בהפקה'));
+  st.append(chips);
+  const ab = el('p', 'st-story'); ab.style.marginTop = 'var(--sp-3)'; ab.append(el('b', null, 'מה זה'), document.createTextNode(it.about_he)); st.append(ab);
+  st.append(editable('p', 'st-title', it.title, 'title', null, 'כותרת פנימית'));
+  const probs = (it.lint || []).filter(x => x.level === 'ERROR').map(x => `${x.path}: ${x.message}`).concat(it.render_problems || []);
+  if (probs.length) { const ul = el('ul', 'st-errs'); probs.slice(0, 8).forEach(t => ul.append(el('li', 'lb-callout warning', t))); st.append(ul); }
+  const grid = el('div', 'st-imgs');
+  (it.images || []).forEach((src, n) => { const b = el('button', 'st-img'); b.type = 'button'; const img = el('img'); img.src = src; img.alt = 'שקופית ' + (n + 1); img.loading = n < 6 ? 'eager' : 'lazy'; b.append(img); b.onclick = () => zoom(n); grid.append(b); });
+  if (!(it.images || []).length) grid.append(el('p', 'in-keys', 'השקופיות עוד לא צוירו'));
+  st.append(grid);
+  const sec = el('section', 'st-sec'); const h = el('h2', null, 'טקסט השקופיות'); h.append(el('span', 'hint', 'לוחצים ומקלידים. בלי נקודות. בשמירה השקופיות נבנות מחדש')); sec.append(h);
+  const rows = el('div', 'st-rows');
+  it.rows.forEach(s => {
+    const r = el('div', 'st-r'); r.append(el('span', 'num', String(s.n)));
+    const fs = el('div', 'fs'); fs.append(el('div', 'lay', s.role));
+    s.fields.forEach(([path, name, value]) => { const row = el('div', 'f'); const e = editable('div', null, value || '', path, null, ''); row.append(el('span', null, name), e); fs.append(row); });
+    if (s.sticker) fs.append(el('p', 'in-keys', 'מדבקה: ' + s.sticker));
+    r.append(fs); rows.append(r);
+  });
+  sec.append(rows); st.append(sec);
+  const cap = el('section', 'st-sec'); const ch = el('h2', null, 'כיתוב'); ch.append(el('span', 'hint', 'הבטחה ואימוג׳י, טיפ, כל הרשימה ״1 ...״, שורת שליחה עם 💌, האשטגים בסוף')); cap.append(ch);
+  cap.append(editable('div', 'lb-textblock is-boxed', it.caption, 'caption', null, 'כיתוב')); st.append(cap);
+  const fb = el('section', 'st-sec'); const fh = el('h2', null, 'הטקסט לפייסבוק'); fh.append(el('span', 'hint', 'ריק: הכיתוב בלי ההאשטגים. הקישור לאתר נוסף לבד בסוף')); fb.append(fh, editable('div', 'lb-textblock is-boxed', it.fb_text, 'fb_text', null, 'טקסט לפייסבוק')); st.append(fb);
+  const r = run(it.key);
+  if (r && r.status === 'done') {
+    const pv = el('section', 'st-sec'); pv.id = 'st-postiz'; const ph = el('h2', null, 'איך זה ייראה באינסטגרם ובפייסבוק'); ph.append(el('span', 'hint', 'באינסטגרם כל שקופית היא וידאו של 4 שניות'));
+    const wrap = el('div', 'pv-wrap'); pv.append(ph, wrap); st.append(pv); postizCards(it.key, wrap);
+  }
+  const bar = el('div', 'st-save'); bar.id = 'st-save'; bar.hidden = true;
+  const msg = el('span', 'msg'); msg.id = 'st-save-msg';
+  const undo = el('button', 'lb-btn ghost sm', 'ביטול'); undo.id = 'st-undo'; undo.type = 'button'; undo.onclick = () => { delete lastSave[cur]; renderStage(); };
+  const save = el('button', 'lb-btn sm', 'שמירה'); save.id = 'st-save-btn'; save.type = 'button'; save.onclick = () => saveEdits();
+  bar.append(msg, undo, save);
+  const res = lastSave[cur];
+  if (res && res.list && res.list.length) { const ul = el('ul', 'st-errs'); res.list.forEach(x => ul.append(el('li', 'lb-callout ' + (x.warn ? 'warning' : 'danger'), x.text))); bar.append(ul); bar.style.flexDirection = 'row'; ul.style.flexBasis = '100%'; }
+  st.append(bar); dirtyBar();
+}
+/* Producing a Sticker List carousel: its 12 stickers come from one ChatGPT sheet made through Claude in Chrome (Yarin,
+   11 Dec 2026), no cost per picture. Pressing produce queues it; it waits in "מחכה למדבקות" until a Claude session makes
+   the sheet; pressing again (or the session itself) records the slides. */
+function stickerProd(it, r, box, btns) {
+  const errs = (it.lint || []).filter(x => x.level === 'ERROR');
+  if (r) box.append(statusPill(r));
+  if (r && r.error) box.append(el('pre', 'lb-callout danger', r.error));
+  if (!it.stickers_ready) {
+    box.append(el('p', 'in-keys', r ? 'מחכה למדבקות מ-ChatGPT. לכתוב ל-Claude: ״תכין מדבקות ל-' + it.id + '״. Claude מכין את הגיליון ב-ChatGPT בכרום, גוזר אותו, ואז מקליט את השקופיות.'
+      : 'מדבקות חדשות לקרוסלה הזו (12 חפצים לפי הנושא) נוצרות ב-ChatGPT בכרום, בלי עלות. הנייר, הסלוטייפ ואייקוני השקופית האחרונה נשארים קבועים. אחרי המדבקות השקופיות מוקלטות כסרטונים של 4 שניות וה-ZIP נבנה לבד.'));
+    const d = el('details', 'in-keys'); d.append(el('summary', null, 'הבקשה ל-ChatGPT')); const pre = el('pre', 'lb-textblock is-boxed', it.prompt); pre.dir = 'ltr'; pre.style.whiteSpace = 'pre-wrap'; d.append(pre); box.append(d);
+  } else box.append(el('p', 'in-keys', 'המדבקות מוכנות. הלחיצה מקליטה את השקופיות כסרטונים של 4 שניות ובונה כיתוב, טקסט לפייסבוק ו-ZIP, בלי עלות.'));
+  if (errs.length) { const ul = el('ul', 'st-errs'); errs.slice(0, 4).forEach(x => ul.append(el('li', 'lb-callout danger', `${x.path}: ${x.message}`))); box.append(ul); }
+  const go = el('button', 'lb-btn', r ? (it.stickers_ready ? 'להמשיך: להקליט את השקופיות' : 'לבדוק שוב') : 'להפיק עכשיו'); go.type = 'button'; go.disabled = errs.length > 0;
+  go.onclick = () => act('start'); btns.append(go); box.append(btns);
+}
 async function saveEdits() {
   const it = item(cur), ch = edits();
   if (!ch.length || saving) return true;
-  saving = true; $('#st-save-msg').textContent = it.kind === 'reco' || isTest(it) ? 'שומר ובונה את השקופיות מחדש...' : 'שומר...'; $('#st-save-btn').disabled = true;
+  saving = true; $('#st-save-msg').textContent = ownSave(it) ? 'שומר ובונה את השקופיות מחדש...' : 'שומר...'; $('#st-save-btn').disabled = true;
   try {
-    const j = isTest(it) ? await post('/api/save-test', {key: it.key, edits: ch})
+    const j = isSticker(it) ? await post('/api/save-sticker', {key: it.key, edits: ch})
+            : isTest(it) ? await post('/api/save-test', {key: it.key, edits: ch})
             : it.kind === 'reco' ? await post('/api/save-reco', {date: it.date, format: it.format, edits: ch})
                                  : await post('/api/save', {date: it.date, edits: ch.map(e => ({option: it.id, ...e}))});
-    const mine = (j.errors || []).filter(e => it.kind === 'reco' || isTest(it) || (e.path || '').includes(it.id)).concat((j.render_problems || []).map(t => ({message: t})));
-    const warns = (j.warnings || []).filter(e => it.kind === 'reco' || isTest(it) || (e.path || '').includes(it.id)).filter(e => !/rights_unverified/.test(e.message || ''));
+    const mine = (j.errors || []).filter(e => ownSave(it) || (e.path || '').includes(it.id)).concat((j.render_problems || []).map(t => ({message: t})));
+    const warns = (j.warnings || []).filter(e => ownSave(it) || (e.path || '').includes(it.id)).filter(e => !/rights_unverified/.test(e.message || ''));
     lastSave[it.key] = {msg: mine.length ? `נשמר עם גיבוי · ${mine.length} לתיקון` : 'נשמר עם גיבוי', list: mine.map(e => ({text: e.message})).concat(warns.slice(0, 4).map(e => ({text: e.message, warn: true})))};
     await refresh(); renderGrid(); renderPicks(); renderStage(); renderProd(); toast(mine.length ? 'נשמר. יש מה לתקן, מתחת לשקופיות' : (run(it.key) || {}).status === 'done' ? 'נשמר. ״ייצוא מחדש אחרי עריכה״ בצד מעדכן את השקופיות' : 'נשמר');
     return true;
@@ -886,6 +977,7 @@ function renderProd() {
   const h = el('h2', null, 'הפקה'); box.append(h);
   const btns = el('div', 'in-btns');
   const blocked = (!r || ['failed', 'done'].includes(r.status)) && blockers(it, box);
+  if (isSticker(it) && (!r || r.status === 'stickers')) { stickerProd(it, r, box, btns); return; }
   if (!r && isTest(it)) {   // test batch: pressing produce is the permission for this carousel's budget (Yarin, 10 Nov 2026)
     const b = it.budget || {};
     box.append(el('p', 'in-keys', b.images ? `${b.images} ${b.images === 1 ? 'תמונה תיווצר' : 'תמונות ייווצרו'} דרך ה-API של OpenAI (${b.model}, איכות ${b.quality}), הערכה ${'$' + Number(b.usd).toFixed(4)}, תקציב עד ${usd(b.budget_usd)}. הלחיצה על להפיק היא האישור שלך לתקציב הזה, לקרוסלה הזו בלבד. אחר כך השקופיות, הכיתוב וה-ZIP נבנים לבד.`

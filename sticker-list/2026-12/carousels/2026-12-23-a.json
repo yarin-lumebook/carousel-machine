@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-23-a",
+  "date": "2026-12-23",
+  "option": "a",
+  "title": "6 משפטים שעוזרים כשהם לא רוצים ללכת לגן",
+  "angle_he": "במקום לשכנע ולהתווכח, משפטים קטנים לבוקר שבו הם לא רוצים ללכת לגן",
+  "topic_id": "gan-refusal-morning",
+  "cover": {
+    "line1": "משפטים שעוזרים",
+    "line2": "כשהם לא רוצים לגן",
+    "sticker": {
+      "what_he": "פינת גן עם וו, מעיל ותיק אוכל",
+      "prompt": "a cute little kindergarten cubby with a hook holding a tiny yellow raincoat and a lunch bag",
+      "motion": "breathe"
+    },
+    "number": "6"
+  },
+  "number_object": {
+    "what_he": "תג עגול תכלת מלבד",
+    "prompt": "a big round puffy light blue felt badge with a stitched rim and a plain empty centre, seen from the front"
+  },
+  "intro": {
+    "title": "למה שכנוע לא עובד?",
+    "rows": [
+      "הבוקר כבר לחוץ ועמוס",
+      "הם רוצים להרגיש שרואים",
+      "ויכוח רק מחזק את הסירוב"
+    ],
+    "body": "משפט אחד רגוע\nעושה את הדרך לגן קלה יותר",
+    "sticker": {
+      "what_he": "מגפי גשם קטנים ליד הדלת",
+      "prompt": "a pair of small shiny red rain boots standing side by side on a doormat",
+      "motion": "wobble"
+    }
+  },
+  "items": [
+    {
+      "line": "אני רואה שקשה לך הבוקר",
+      "label": "קודם רואים",
+      "body": "לפני כל שכנוע, פשוט לראות\nככה הם מרגישים פחות לבד",
+      "sticker": {
+        "what_he": "כרית צמר רכה בצורת לב",
+        "prompt": "a soft knitted pink cushion shaped like a heart with stitched edges",
+        "motion": "beat"
+      }
+    },
+    {
+      "line": "מה הכי קשה לך בבוקר הזה?",
+      "label": "שואלים בשקט",
+      "body": "לפעמים זה בכלל לא הגן\nאלא משהו קטן שאפשר לפתור",
+      "sticker": {
+        "what_he": "כוס קקאו חמה",
+        "prompt": "a small round mug of warm cocoa with a marshmallow floating on top",
+        "motion": "breathe"
+      }
+    },
+    {
+      "line": "מה נכניס לתיק שיזכיר לך את הבית?",
+      "label": "משהו מהבית",
+      "body": "חפץ קטן בכיס עושה הרבה\nהוא מחזיק את הבית קרוב",
+      "sticker": {
+        "what_he": "מחזיק מפתחות של דובי",
+        "prompt": "a tiny plush teddy bear keychain with a little metal ring",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "אבוא לקחת אותך אחרי המנוחה",
+      "label": "מתי חוזרים",
+      "body": "זמן ברור מרגיע יותר מ״עוד מעט״\nוכדאי לעמוד בו בדיוק",
+      "sticker": {
+        "what_he": "שעון יד צעצוע",
+        "prompt": "a colourful toy wristwatch with a big round dial and a green strap",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "מותר להתגעגע, ואחר כך גם לשחק",
+      "label": "גם וגם",
+      "body": "געגוע ושמחה יכולים לבוא יחד\nהם לא צריכים לבחור ביניהם",
+      "sticker": {
+        "what_he": "פתק מקופל עם לב",
+        "prompt": "a little folded paper love note sealed with a red heart sticker",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "נעשה את הנשיקה שלנו בשער?",
+      "label": "פרידה קבועה",
+      "body": "פרידה קצרה שחוזרת כל בוקר\nככה הם יודעים מה בא אחריה",
+      "sticker": {
+        "what_he": "שער עץ קטן",
+        "prompt": "a small wooden garden gate painted white with a little heart cut out",
+        "motion": "pop"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "קופסת מיץ עם קש",
+      "prompt": "a small juice box with a bendy straw and a fruit picture"
+    },
+    {
+      "what_he": "מכונית צעצוע אדומה",
+      "prompt": "a small shiny red toy car with round black wheels"
+    },
+    {
+      "what_he": "ציור מגולגל קשור בחוט",
+      "prompt": "a small rolled paper drawing tied with a blue string"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nעם בוקר כזה",
+    "sub": "שגם להם יהיה בוקר קל יותר"
+  },
+  "caption": "6 משפטים שעוזרים כשהם לא רוצים ללכת לגן 🎒\n\nבמקום לשכנע, קודם לראות אותם, ואז ללכת יחד\n\n1 אני רואה שקשה לך הבוקר\n2 מה הכי קשה לך בבוקר הזה?\n3 מה נכניס לתיק שיזכיר לך את הבית?\n4 אבוא לקחת אותך אחרי המנוחה\n5 מותר להתגעגע, ואחר כך גם לשחק\n6 נעשה את הנשיקה שלנו בשער?\n\nשלחו את הפוסט להורה עם בוקר כזה 💌\n\n#הורות #גן #בוקרטוב #פרידהבגן #לומיבוק",
+  "fb_text": ""
+}

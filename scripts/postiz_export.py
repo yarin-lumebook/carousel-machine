@@ -56,6 +56,18 @@ def slides_of(run_dir):
     return drive_export.final_slides(run_dir)
 
 
+def media_of(run_dir):
+    """What Instagram gets: the slides, or for a Sticker List carousel its 4 second NN.mp4 per slide (sticker_list.py,
+    11 Dec 2026; Instagram carousels take video slides). Facebook keeps slide 1 as a picture."""
+    import sticker_list
+    if sticker_list.is_sticker_run(run_dir):
+        vids = sticker_list.final_videos(run_dir)
+        if not vids:
+            raise ValueError("חסרים סרטוני השקופיות של קרוסלת המדבקות: לייצא מחדש")
+        return vids
+    return slides_of(run_dir)
+
+
 def _plain(frozen):
     """The option as a parent reads it: a story option's slides without the ## label, > card and **emphasis** markup
     (story-format.md section 3), so the Facebook text never shows the asterisks. Other options are returned as they are."""
@@ -71,6 +83,11 @@ def texts(run_dir):
     and save emojis as in postiz-text.json (hand written) or the option's post_text (the pipeline's, since 26 Oct 2026).
     The Facebook text is facebook/facebook.txt when the run has one. No caption disclaimer since 26 Nov 2026: an old one is taken off."""
     run_dir = Path(run_dir)
+    import sticker_list
+    if sticker_list.is_sticker_run(run_dir):   # written whole, emojis included; no period, so no disclaimer (the format's rule)
+        cap = (run_dir / "final" / "caption.txt").read_text(encoding="utf-8").strip()
+        fb = lib.fb_post_path(run_dir)
+        return {"caption": cap, "fb_text": fb.read_text(encoding="utf-8").strip() if fb.exists() else cap}
     option = _plain(lib.read_json(run_dir / "approved.json"))
     own = run_dir / "final" / "postiz-text.json"
     caption = lib.strip_disclaimer((run_dir / "final" / "caption.txt").read_text(encoding="utf-8")).strip()
@@ -189,7 +206,7 @@ def _upload(path, tries=4):
             time.sleep(15 * (n + 1))
 
 
-def payload(run_dir, paths, when=None, draft=False, now=None):
+def payload(run_dir, paths, when=None, draft=False, now=None, fb_path=None):
     """The posts:create body: one post with an Instagram carousel and a Facebook post (slide 1 with its own text, or
     with the written slides on an older run)."""
     run_dir = Path(run_dir)
@@ -214,7 +231,7 @@ def payload(run_dir, paths, when=None, draft=False, now=None):
              "value": [{"content": text["caption"], "image": [image(p, i) for i, p in enumerate(paths)]}],
              "settings": {"__type": "instagram", "post_type": "post"}},
             {"integration": {"id": cfg["facebook"]},
-             "value": [{"content": text["fb_text"], "image": [image(paths[0], 0)]}],
+             "value": [{"content": text["fb_text"], "image": [image(fb_path or paths[0], 0)]}],
              "settings": {"__type": "facebook", "post_type": "post"}},
         ],
     }
@@ -226,6 +243,8 @@ def campaign_of(run_dir):
     opt = a.get("option") or {}
     if a.get("test_batch"):
         return "test-" + str(a.get("type") or "carousel"), None
+    if a.get("sticker_batch"):
+        return "sticker-" + str(a.get("topic") or "list"), a.get("option_id")
     t = a.get("topic")
     topic = opt.get("topic_id") or (t.get("id") if isinstance(t, dict) else t)
     return ("car-" + str(topic)) if topic else ("car-" + str(a.get("date", ""))), a.get("option_id") or opt.get("id")
@@ -275,19 +294,21 @@ def send(run_dir, when=None, draft=False, dry_run=False, again=False, replacing=
 
 def _send(run_dir, when=None, draft=False, dry_run=False, replacing=()):
     run_dir = Path(run_dir).resolve()
-    slides = slides_of(run_dir)
+    slides = media_of(run_dir)
+    fb_still = slides_of(run_dir)[0] if slides and slides[0].suffix == ".mp4" else None   # a sticker carousel: Facebook gets slide 1 as a picture
     if not slides or not (run_dir / "final" / "caption.txt").exists():
         raise ValueError("אין עדיין שקופיות וכיתוב לקרוסלה הזאת")
     when = parse_when(when) if when else None
     if when and not draft and when < lib.now_local() + dt.timedelta(minutes=5):
         raise ValueError("השעה שנבחרה כבר עברה או קרובה מדי. בחרו שעה מאוחרת יותר")
     if dry_run:
-        return payload(run_dir, [str(p) for p in slides], when, draft)
+        return payload(run_dir, [str(p) for p in slides], when, draft, fb_path=str(fb_still) if fb_still else None)
     old = lib.read_json(run_dir / "postiz.json") if (run_dir / "postiz.json").exists() else {}
-    slides_stamp = stamp(slides)
-    same = old.get("media_stamp") == slides_stamp and len(old.get("media") or []) == len(slides)
+    slides_stamp = stamp(slides + ([fb_still] if fb_still else []))
+    same = old.get("media_stamp") == slides_stamp and len(old.get("media") or []) == len(slides) and (not fb_still or old.get("fb_media"))
     paths = old["media"] if same else [_upload(p) for p in slides]
-    body = payload(run_dir, paths, when, draft)
+    fb_media = (old.get("fb_media") if same else _upload(fb_still)) if fb_still else None
+    body = payload(run_dir, paths, when, draft, fb_path=fb_media)
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
         json.dump(body, f, ensure_ascii=False)
     try:
@@ -302,6 +323,8 @@ def _send(run_dir, when=None, draft=False, dry_run=False, replacing=()):
         os.unlink(f.name)
     record = {"sent_at": lib.now_local().isoformat(timespec="seconds"), "date": body["date"], "status": body["type"],
               "slides": len(paths), "media": paths, "media_stamp": slides_stamp, "result": created}
+    if fb_media:
+        record["fb_media"] = fb_media
     if old.get("result"):
         # a second send makes a second post in Postiz: keep the earlier sends, so their post ids are not lost and the
         # extra post can still be found and deleted (audit of 08 Nov 2026: the old record used to be overwritten)

@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-18-b",
+  "date": "2026-12-18",
+  "option": "b",
+  "title": "6 משפטים לרגע שהאחים רבים",
+  "angle_he": "לא שופטים ולא בוחרים צד, עוזרים להם לפתור לבד",
+  "topic_id": "siblings-fight-sentences",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים כשהם רבים",
+    "line2": "עם האחים",
+    "sticker": {
+      "what_he": "שתי מכוניות צעצוע מתנגשות",
+      "prompt": "two small toy cars, one red and one blue, bumped into each other nose to nose",
+      "motion": "wobble"
+    }
+  },
+  "number_object": {
+    "what_he": "קופסת עוגיות עגולה",
+    "prompt": "a big round blue biscuit tin seen from the front, with a plain empty lid in the centre"
+  },
+  "intro": {
+    "title": "למה לא להיות השופטים?",
+    "rows": [
+      "תמיד מישהו מרגיש מקופח",
+      "הם מחכים שנכריע",
+      "ככה הם לא לומדים לבד"
+    ],
+    "body": "המשפט הנכון מרגיע את שניהם\nבלי לבחור מנצח",
+    "sticker": {
+      "what_he": "משרוקית",
+      "prompt": "a shiny silver whistle hanging on a red cord",
+      "motion": "tilt"
+    }
+  },
+  "items": [
+    {
+      "line": "אני רואה שניים מאוד כועסים",
+      "label": "קודם רואים",
+      "body": "לא מחפשים אשם\nרק אומרים מה רואים",
+      "sticker": {
+        "what_he": "משקפת צעצוע",
+        "prompt": "a pair of round green toy binoculars with a neck strap",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "כל אחד מקבל תור לספר",
+      "label": "תור לכל אחד",
+      "body": "כשכל אחד יודע שישמעו אותו\nהקול יורד מעצמו",
+      "sticker": {
+        "what_he": "מיקרופון",
+        "prompt": "a cute retro silver microphone on a small stand",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "יש בעיה, איך אתם פותרים אותה?",
+      "label": "הם הפותרים",
+      "body": "נותנים להם למצוא פתרון\nוהם מחזיקים בו יותר",
+      "sticker": {
+        "what_he": "חלק פאזל",
+        "prompt": "a single big colourful jigsaw puzzle piece in orange",
+        "motion": "spin"
+      }
+    },
+    {
+      "line": "עם ידיים לא, עם מילים כן",
+      "label": "גבול ברור",
+      "body": "עוצרים מכות מיד וברוגע\nואז נותנים למילים מקום",
+      "sticker": {
+        "what_he": "תמרור עצור",
+        "prompt": "a small round red stop sign on a short pole, soft and puffy",
+        "motion": "wobble"
+      }
+    },
+    {
+      "line": "אתם צריכים רגע לבד?",
+      "label": "רגע הפסקה",
+      "body": "לפעמים צריך קצת מרחק\nלפני שאפשר לדבר",
+      "sticker": {
+        "what_he": "פוף ישיבה",
+        "prompt": "a small cosy purple beanbag chair",
+        "motion": "breathe"
+      }
+    },
+    {
+      "line": "כל אחד מכם אהוב, גם כשאתם רבים",
+      "label": "מה שלא משתנה",
+      "body": "הריב עובר מהר\nאבל המשפט הזה נשאר",
+      "sticker": {
+        "what_he": "כרית לב",
+        "prompt": "a soft red heart shaped pillow with a stitched edge",
+        "motion": "beat"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "יויו",
+      "prompt": "a small shiny yo-yo in yellow and blue with a string"
+    },
+    {
+      "what_he": "סביבון צעצוע",
+      "prompt": "a small colourful wooden spinning top toy with stripes"
+    },
+    {
+      "what_he": "ברווז גומי",
+      "prompt": "a small yellow rubber duck bath toy with an orange beak"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשמכיר את הרגע",
+    "sub": "שגם אצלם יהיה קצת יותר שקט"
+  },
+  "caption": "6 משפטים לרגע שהאחים רבים 🤝\n\nלא שופטים ולא מחפשים אשם, עוזרים להם לפתור לבד\n\n1 אני רואה שניים מאוד כועסים\n2 כל אחד מקבל תור לספר\n3 יש בעיה, איך אתם פותרים אותה?\n4 עם ידיים לא, עם מילים כן\n5 אתם צריכים רגע לבד?\n6 כל אחד מכם אהוב, גם כשאתם רבים\n\nשלחו את הפוסט להורה שמכיר את הרגע הזה 💌\n\n#אחים #הורות #ריביםביןאחים #שיחהעםילדים #לומיבוק",
+  "fb_text": ""
+}

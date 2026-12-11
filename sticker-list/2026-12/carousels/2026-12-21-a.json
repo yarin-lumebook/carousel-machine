@@ -1,0 +1,128 @@
+{
+  "id": "2026-12-21-a",
+  "date": "2026-12-21",
+  "option": "a",
+  "title": "7 משפטים לבוקר לחוץ לפני הגן",
+  "angle_he": "בבוקר לחוץ, משפט רגוע אחד עושה יותר מעוד בקשה",
+  "topic_id": "rushed-morning-sentences",
+  "cover": {
+    "number": "7",
+    "line1": "משפטים לבוקר לחוץ",
+    "line2": "לפני שיוצאים לגן",
+    "sticker": {
+      "what_he": "קערת קורנפלקס",
+      "prompt": "a cute bowl of cornflakes with milk splashing and a spoon",
+      "motion": "bounce"
+    }
+  },
+  "number_object": {
+    "what_he": "ביצת עין",
+    "prompt": "a big round fried egg sunny side up seen from above, the yolk a plain smooth round centre"
+  },
+  "intro": {
+    "title": "למה הבוקר נתקע?",
+    "rows": [
+      "כולנו ממהרים ביחד",
+      "הם לא מרגישים את השעון",
+      "לחץ מאט אותם עוד יותר"
+    ],
+    "body": "משפט מרגיע\nיכול להקל על הבוקר",
+    "sticker": {
+      "what_he": "כוס מיץ תפוזים",
+      "prompt": "a tall glass of orange juice with a striped straw and an orange slice",
+      "motion": "sway"
+    }
+  },
+  "items": [
+    {
+      "line": "יש לנו עשר דקות, מה עושים קודם?",
+      "label": "עוזרים לבחור",
+      "body": "כשהם בוחרים מה לעשות קודם\nקל להם יותר להתחיל לנוע",
+      "sticker": {
+        "what_he": "פנקס עם רשימה",
+        "prompt": "a small notepad with a checklist of three ticked boxes",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "מי מגיע ראשון לנעליים?",
+      "label": "קצת משחק",
+      "body": "משחק קטן עושה את העבודה\nבמקום עוד דרישה או בקשה",
+      "sticker": {
+        "what_he": "שעון עצר",
+        "prompt": "a round green stopwatch with a silver button on top",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "אני רואה שקשה לך לקום היום",
+      "label": "רואים אותם",
+      "body": "לפעמים הם פשוט עייפים\nומשפט חמים עוזר להם לקום",
+      "sticker": {
+        "what_he": "כרית ישנונית",
+        "prompt": "a fluffy white pillow with a sleepy plush face and closed eyes",
+        "motion": "breathe"
+      }
+    },
+    {
+      "line": "לוקחים נשימה וממשיכים",
+      "label": "עוצרים לרגע",
+      "body": "גם הורים צריכים לנשום\nשנייה אחת ואפשר להמשיך",
+      "sticker": {
+        "what_he": "בלון תכלת",
+        "prompt": "a light blue balloon on a curly string",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "החולצה הכחולה או האדומה?",
+      "label": "אפשרות בחירה",
+      "body": "לצמצם אפשרויות לפעמים\nעוזר לבחור מהר יותר",
+      "sticker": {
+        "what_he": "שתי חולצות מקופלות",
+        "prompt": "two small folded t-shirts stacked, one blue and one red",
+        "motion": "wobble"
+      }
+    },
+    {
+      "line": "שרים שיר תוך כדי צחצוח",
+      "label": "שיר בצחצוח",
+      "body": "שרים ביחד ומצחצחים איתם\nככה מקטינים ויכוחים",
+      "sticker": {
+        "what_he": "מברשת שיניים",
+        "prompt": "a small toothbrush with a swirl of toothpaste",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "בדרך נספר מה עושים אחרי הגן",
+      "label": "משהו לחכות לו",
+      "body": "יוצאים מהבית עם חיוך\nוהדרך עוברת מהר יותר",
+      "sticker": {
+        "what_he": "מגלשה צעצוע",
+        "prompt": "a small colourful toy playground slide with a ladder",
+        "motion": "hop"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "פרוסת טוסט",
+      "prompt": "a slice of golden toast with a pat of butter"
+    },
+    {
+      "what_he": "בננה",
+      "prompt": "a ripe yellow banana, cute and chunky"
+    },
+    {
+      "what_he": "מברשת שיניים",
+      "prompt": "a small toothbrush with a swirl of toothpaste"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשרץ כל בוקר",
+    "sub": "שגם אצלם הבוקר יהיה רגוע יותר"
+  },
+  "caption": "7 משפטים לבוקר לחוץ לפני הגן 🥣\n\nבבוקר לחוץ, משפט רגוע אחד עושה יותר מעוד בקשה\n\n1 יש לנו עשר דקות, מה עושים קודם?\n2 מי מגיע ראשון לנעליים?\n3 אני רואה שקשה לך לקום היום\n4 לוקחים נשימה וממשיכים\n5 החולצה הכחולה או האדומה?\n6 שרים שיר תוך כדי צחצוח\n7 בדרך נספר מה עושים אחרי הגן\n\nשלחו את הפוסט להורה שרץ כל בוקר 💌\n\n#בוקרטוב #הורות #גן #שגרתבוקר #לומיבוק",
+  "fb_text": ""
+}

@@ -52,6 +52,7 @@ import grades  # noqa: E402
 import producer  # noqa: E402
 import studio  # noqa: E402
 import test_batch  # noqa: E402
+import sticker_list  # noqa: E402
 import validate_pack  # noqa: E402
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -354,6 +355,9 @@ class Handler(SimpleHTTPRequestHandler):
         # the test batch (test_batch.py, 10 Nov 2026): its draft slides and productions, read only
         if route.startswith("/test-batch/") and ".." not in route and route.rsplit(".", 1)[-1].lower() in ("png", "jpg", "zip", "txt", "md", "json"):
             return super().do_GET()
+        # the Sticker List carousels (sticker_list.py, 11 Dec 2026): draft slides, made stickers and productions, read only
+        if route.startswith("/sticker-list/") and ".." not in route and route.rsplit(".", 1)[-1].lower() in ("png", "jpg", "mp4", "zip", "txt", "md", "json"):
+            return super().do_GET()
         # drafts for the review pages, assets/fonts for the pillar typefaces; nothing else in the pipeline folder is served
         if not self.path.startswith(("/drafts/", "/assets/fonts/", "/assets/brand/")) or ".." in self.path:
             return self.send_error(404)
@@ -425,6 +429,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self.save_reco()
         if self.path == "/api/save-test":
             return self.save_test()
+        if self.path == "/api/save-sticker":
+            return self.save_sticker()
         if self.path in ("/api/grade", "/api/produce-send"):
             return self.grade_api()
         if self.path.startswith("/api/production/"):
@@ -487,6 +493,22 @@ def _save_test(self):
 Handler.save_test = _save_test
 
 
+def _save_sticker(self):
+    """Edits to a Sticker List carousel (sticker_list.save): back up, apply, log the voice edits, lint, draw the slides again."""
+    payload = self.read_payload()
+    if not isinstance(payload, dict):
+        return self.send_json({"error": "bad request"}, 400)
+    key = str(payload.get("key", "")).split("/", 1)[-1]
+    if not sticker_list.KEY_RE.match(key) or not sticker_list.car_path(key).exists():
+        return self.send_json({"error": "unknown sticker carousel"}, 400)
+    result = sticker_list.save(key, payload.get("edits", []))
+    print(f"saved sticker {key}: {result.get('changed', 0)} fields" if "error" not in result else f"save refused: {result['error']}", flush=True)
+    self.send_json(result, 200 if "error" not in result else 400)
+
+
+Handler.save_sticker = _save_sticker
+
+
 def _grade_api(self):
     """The grading page (grade_page.py): save one carousel's grade, or send the picked ones to produce-queue.json."""
     payload = self.read_payload()
@@ -495,10 +517,12 @@ def _grade_api(self):
     if not plan:
         return self.send_json({"error": "unknown batch"}, 400)
     all_items = test_batch.items() if test else grades.items(plan)
+    if not test and plan.get("slots"):   # the Sticker List carousels on the same screen (studio.with_stickers)
+        all_items = all_items + sticker_list.items_between(plan["slots"][0]["date"], plan["slots"][-1]["date"])
     if self.path == "/api/produce-send":
         its = {i["key"]: i for i in all_items}
         started, blocked = [], []
-        for k in grades.pick_unsent(plan["id"]):
+        for k in grades.pick_unsent(plan["id"]) + ([] if test else grades.pick_unsent(sticker_list.ID)):
             if k not in its or producer.get(k):   # one with a production already (re-export is its own button)
                 continue
             try:
@@ -548,6 +572,8 @@ def _item_for_key(key):
     (test-2026-11/2026-11-12-a, test_batch.py)."""
     if str(key).startswith(test_batch.ID + "/"):
         return test_batch.item(key)
+    if str(key).startswith(sticker_list.ID + "/"):
+        return sticker_list.item(key)
     date = str(key).split("/")[0]
     plan = batch.plan_for_date(date)[0] if DATE_RE.match(date) else None
     return next((i for i in grades.items(plan) if i["key"] == key), None) if plan else None

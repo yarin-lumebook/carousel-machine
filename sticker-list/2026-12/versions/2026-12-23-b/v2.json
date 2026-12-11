@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-23-b",
+  "date": "2026-12-23",
+  "option": "b",
+  "title": "6 משפטים במקום ״תיזהר!״ בגינה",
+  "angle_he": "משפטים שמלמדים אותם להסתכל ולחשוב בעצמם, במקום אזהרה כללית",
+  "topic_id": "playground-instead-of-careful",
+  "cover": {
+    "line1": "משפטים במקום לומר",
+    "line2": "״תיזהרו!״",
+    "sticker": {
+      "what_he": "מתקן טיפוס צבעוני עם רשת",
+      "prompt": "a bright colourful playground climbing frame with a red rope net and a little roof",
+      "motion": "rise"
+    },
+    "number": "6"
+  },
+  "number_object": {
+    "what_he": "כדור אדום מלבד",
+    "prompt": "a big round puffy red felt ball with a stitched seam and a plain empty centre, seen from the front"
+  },
+  "intro": {
+    "title": "למה ״תיזהר!״ לא עוזר?",
+    "rows": [
+      "הם לא יודעים ממה בדיוק",
+      "זה מבהיל באמצע הטיפוס",
+      "אחרי עשר פעמים זה רעש"
+    ],
+    "body": "משפט שמראה על מה להסתכל\nשומר עליהם יותר",
+    "sticker": {
+      "what_he": "עץ עגול וירוק",
+      "prompt": "a puffy green tree with a round leafy crown and a brown trunk",
+      "motion": "sway"
+    }
+  },
+  "items": [
+    {
+      "line": "הענף הזה נראה לך יציב?",
+      "label": "בודקים יחד",
+      "body": "שאלה גורמת להם להסתכל בעצמם\nוזה ישמור עליהם גם בלעדינו",
+      "sticker": {
+        "what_he": "ענף עם שני עלים",
+        "prompt": "a small wooden branch with two fresh green leaves",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "איפה הרגל הבאה הולכת?",
+      "label": "צעד אחרי צעד",
+      "body": "ככה הם עוצרים לחשוב רגע\nבלי שהפחד שלנו נכנס להם",
+      "sticker": {
+        "what_he": "אחיזת טיפוס צבעונית",
+        "prompt": "a colourful plastic climbing wall hold shaped like a little rock with bolt hole",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "האבנים פה חלקות מהגשם",
+      "label": "אומרים מה רואים",
+      "body": "במקום אזהרה כללית, פרט אחד\nהם כבר יודעים מה לעשות איתו",
+      "sticker": {
+        "what_he": "אבן חלקה ושלולית",
+        "prompt": "a smooth round grey pebble next to a tiny blue rain puddle",
+        "motion": "wobble"
+      }
+    },
+    {
+      "line": "מה התוכנית שלך לרדת משם?",
+      "label": "חושבים על הסוף",
+      "body": "לטפס קל, לרדת קשה יותר\nכדאי לחשוב על זה כבר למעלה",
+      "sticker": {
+        "what_he": "סולם עץ קטן",
+        "prompt": "a small wooden ladder with four rounded rungs",
+        "motion": "bounce"
+      }
+    },
+    {
+      "line": "אני פה אם צריך עזרה",
+      "label": "קרוב, לא מעל",
+      "body": "הם יודעים שיש על מי לסמוך\nואת הניסיון הם עושים לבד",
+      "sticker": {
+        "what_he": "נדנדה אדומה עם חבלים",
+        "prompt": "a red plastic playground swing seat hanging on two ropes",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "החבל מחזיק אותך טוב?",
+      "label": "מקשיבים לגוף",
+      "body": "ככה הם לומדים להרגיש את הגוף\nולסמוך על מה שהוא אומר",
+      "sticker": {
+        "what_he": "חבל טיפוס מגולגל",
+        "prompt": "a coiled thick climbing rope with a big knot at the end",
+        "motion": "spin"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "תבנית חול בצורת דג",
+      "prompt": "a small orange plastic sand mould shaped like a fish"
+    },
+    {
+      "what_he": "איצטרובל",
+      "prompt": "a small brown pinecone with open scales"
+    },
+    {
+      "what_he": "בקבוק מים כחול",
+      "prompt": "a small blue water bottle with a sport cap"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nמהגינה",
+    "sub": "שגם להם יהיה מה להגיד בגינה"
+  },
+  "caption": "6 משפטים במקום ״תיזהר!״ בגינה 🌳\n\nשאלה שמראה להם על מה להסתכל שומרת יותר מאזהרה כללית\n\n1 הענף הזה נראה לך יציב?\n2 איפה הרגל הבאה הולכת?\n3 האבנים פה חלקות מהגשם\n4 מה התוכנית שלך לרדת משם?\n5 אני פה אם צריך עזרה\n6 החבל מחזיק אותך טוב?\n\nשלחו את הפוסט להורה מהגינה 💌\n\n#הורות #גינתשעשועים #ילדים #משחקבחוץ #לומיבוק",
+  "fb_text": ""
+}

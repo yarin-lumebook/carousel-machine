@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-14-c",
+ "date": "2026-12-14",
+ "option": "c",
+ "title": "6 משפטים במקום ״כל הכבוד״",
+ "angle_he": "להגיד בדיוק מה ראינו, ולא עוד ״כל הכבוד״",
+ "topic_id": "instead-of-well-done",
+ "cover": {
+  "number": "6",
+  "line1": "משפטים שבונים ביטחון",
+  "line2": "במקום ״כל הכבוד״",
+  "sticker": {
+   "what_he": "מגדל טבעות צבעוני",
+   "prompt": "a tall wooden stacking rings toy with rainbow coloured rings",
+   "motion": "wobble"
+  }
+ },
+ "number_object": {
+  "what_he": "עוגיית סוכר עגולה",
+  "prompt": "a large round sugar cookie with a smooth plain cream icing centre and a rim of sprinkles, seen from the front"
+ },
+ "intro": {
+  "title": "מה חסר ב״כל הכבוד״?",
+  "rows": [
+   "הם שומעים את זה כל יום",
+   "זה לא אומר מה ראינו",
+   "זה נגמר תוך שנייה"
+  ],
+  "body": "כשאומרים מה ראינו\nהם יודעים שבאמת הסתכלנו",
+  "sticker": {
+   "what_he": "זכוכית מגדלת",
+   "prompt": "a little magnifying glass with a red handle",
+   "motion": "tilt"
+  }
+ },
+ "items": [
+  {
+   "line": "ראיתי כמה התאמצת על זה",
+   "label": "על המאמץ",
+   "body": "התוצאה לא תמיד בידיים שלהם\nהמאמץ כן",
+   "sticker": {
+    "what_he": "חלק פאזל סגול",
+    "prompt": "a big chunky jigsaw puzzle piece in bright purple",
+    "motion": "spin"
+   }
+  },
+  {
+   "line": "איך הצלחת לעשות את זה?",
+   "label": "שואלים איך",
+   "body": "ככה הם מספרים בעצמם\nמה עבד להם",
+   "sticker": {
+    "what_he": "פטיש עץ צעצוע",
+    "prompt": "a small wooden toy hammer with a bright red head",
+    "motion": "bounce"
+   }
+  },
+  {
+   "line": "לא ויתרת, גם כשהיה קשה",
+   "label": "על ההתמדה",
+   "body": "הם זוכרים את הרגע הקשה\nעכשיו הוא גם רגע של גאווה",
+   "sticker": {
+    "what_he": "אופניים עם גלגלי עזר",
+    "prompt": "a little red toy bicycle with training wheels",
+    "motion": "sway"
+   }
+  },
+  {
+   "line": "מה הכי אהבת במה שעשית?",
+   "label": "מה הם חושבים",
+   "body": "ככה הם לומדים לשפוט לבד\nבלי לחכות למחמאה",
+   "sticker": {
+    "what_he": "פלטת צבעים עם מכחול",
+    "prompt": "a colourful paint palette with blobs of paint and a small brush",
+    "motion": "pop"
+   }
+  },
+  {
+   "line": "ראיתי שעזרת לחבר בלי שביקשו",
+   "label": "רואים נדיבות",
+   "body": "אומרים בדיוק מה ראינו\nוהם יודעים שזה חשוב לנו",
+   "sticker": {
+    "what_he": "כרית לב אדומה",
+    "prompt": "a soft red heart shaped cushion with stitched edges",
+    "motion": "beat"
+   }
+  },
+  {
+   "line": "בפעם הראשונה זה לא הלך, ועכשיו כן",
+   "label": "רואים את הדרך",
+   "body": "מזכירים להם מאיפה התחילו\nכדי שיראו כמה התקדמו",
+   "sticker": {
+    "what_he": "חללית צעצוע",
+    "prompt": "a small toy rocket ship in red and white with round windows",
+    "motion": "fly"
+   }
+  }
+ ],
+ "accents": [
+  {
+   "what_he": "עיפרון עם מחק",
+   "prompt": "a yellow pencil with a pink eraser"
+  },
+  {
+   "what_he": "גליל סלוטייפ צבעוני",
+   "prompt": "a small roll of colourful patterned washi tape"
+  },
+  {
+   "what_he": "גביע זהב צעצוע",
+   "prompt": "a small shiny gold toy trophy cup"
+  }
+ ],
+ "share": {
+  "title": "שלחו להורה\nשרוצה לנסות",
+  "sub": "שגם להם יהיו מילים חדשות"
+ },
+ "caption": "6 משפטים שבונים ביטחון במקום ״כל הכבוד״ 🧩\n\nכשאומרים בדיוק מה ראינו, הם מרגישים שבאמת הסתכלנו\n\n1 ראיתי כמה התאמצת על זה\n2 איך הצלחת לעשות את זה?\n3 לא ויתרת, גם כשהיה קשה\n4 מה הכי אהבת במה שעשית?\n5 ראיתי שעזרת לחבר בלי שביקשו\n6 בפעם הראשונה זה לא הלך, ועכשיו כן\n\nשלחו את הפוסט להורה שרוצה לנסות 💌\n\n#הורות #ביטחוןעצמי #ילדים #חינוך #לומיבוק",
+ "fb_text": ""
+}

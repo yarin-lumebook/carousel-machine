@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-30-c",
+  "date": "2026-12-30",
+  "option": "c",
+  "title": "4 דרכים עצלות ליום אחד",
+  "angle_he": "אפשר להודות שנגמר הכוח ולהמשיך את היום",
+  "topic_id": "tired-parent-days",
+  "cover": {
+    "number": "4",
+    "line1": "דרכים עצלות ליום אחד",
+    "line2": "כשנגמר לכם הכוח",
+    "sticker": {
+      "what_he": "ספל קפה מנומנם",
+      "prompt": "a cute sleepy plush coffee mug with closed eyes and a little curl of steam",
+      "motion": "breathe"
+    }
+  },
+  "number_object": {
+    "what_he": "צלוחית עגולה מלבד",
+    "prompt": "a big round puffy beige felt saucer plate with a stitched edge and a plain empty centre"
+  },
+  "intro": {
+    "title": "למה זה בסדר להגיד שנגמר הכוח?",
+    "rows": [
+      "הם מרגישים את זה בכל מקרה",
+      "גם להורים מותר להתעייף",
+      "יום אחד קצר לא הורס כלום"
+    ],
+    "body": "להודות בעייפות זה לא כישלון\nוזה גם מלמד אותם לדבר על מה שקורה להם",
+    "sticker": {
+      "what_he": "ספה רכה עם שמיכה",
+      "prompt": "a soft cosy sofa with a chunky knitted throw draped over it",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "נגמר לי הכוח, סרט מתחת לשמיכה",
+      "label": "סרט אחד ושקט",
+      "body": "סרט אחד שכולם רואים ביחד\nוזה נחשב ערב משפחתי לגמרי",
+      "sticker": {
+        "what_he": "בקבוק חם עם כיסוי",
+        "prompt": "a hot water bottle with a knitted cover that has a heart on it",
+        "motion": "beat"
+      }
+    },
+    {
+      "line": "נגמר לי הכוח, ארוחה על השטיח",
+      "label": "ארוחה מהמקרר",
+      "body": "לא כל ערב חייב להתחיל במחבת\nוהם בטוחים שזו חגיגה על השטיח",
+      "sticker": {
+        "what_he": "סל פיקניק",
+        "prompt": "a little wicker picnic basket with a red checkered cloth",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "היום שטיפה מהירה ופיג'מה",
+      "label": "שטיפה קצרה",
+      "body": "שטיפה קצרה זה בסדר להיום\nמחר נחזור לשגרה המלאה",
+      "sticker": {
+        "what_he": "ברווז גומי בקצף",
+        "prompt": "a yellow rubber duck floating in a little pile of bath bubbles",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "הסידור מחכה למחר בבוקר",
+      "label": "הבלגן יכול לחכות",
+      "body": "הבלגן של הערב יכול לחכות\nומחר בבוקר נסדר ביחד",
+      "sticker": {
+        "what_he": "כוסות ערימה צבעוניות",
+        "prompt": "a tall stack of colourful plastic stacking cups",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "כרית ירח",
+      "prompt": "a small soft crescent moon cushion in pale yellow"
+    },
+    {
+      "what_he": "כובע צמר",
+      "prompt": "a small knitted beanie hat with a pompom"
+    },
+    {
+      "what_he": "קערת פופקורן",
+      "prompt": "a small striped bowl full of popcorn"
+    },
+    {
+      "what_he": "נעלי בית פרוותיות",
+      "prompt": "a pair of fluffy pink house slippers"
+    },
+    {
+      "what_he": "מנורת לילה פטרייה",
+      "prompt": "a soft night light shaped like a red spotted mushroom"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשצריך את זה הערב",
+    "sub": "שגם להם מותר להגיד שנגמר להם הכוח"
+  },
+  "caption": "4 דרכים עצלות ליום שבו נגמר לנו הכוח ☕\n\nזה בסדר להגיד לילדים שאתם עייפים\nולעשות ערב קל, רק להיום\n\n1 נגמר לי הכוח, סרט מתחת לשמיכה\n2 נגמר לי הכוח, ארוחה על השטיח\n3 היום שטיפה מהירה ופיג'מה\n4 הסידור מחכה למחר בבוקר\n\nשלחו את הפוסט להורה שצריך את זה הערב 💌\n\n#הורות #ילדים #הורותאמיתית #ערבעייף #לומיבוק",
+  "fb_text": ""
+}

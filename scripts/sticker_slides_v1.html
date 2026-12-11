@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Sticker List slides</title>
+<!-- The Sticker List carousel (docs/carousel-format-sticker-list.md, 11 / 12 / 2026), the POC's slides.html made general:
+     sticker_record.mjs opens this page, calls build(deck, n) for one slide, then setT(t) for every frame of the 4 second loop.
+     The deck (sticker_list.deck) holds the copy, the kit's paper and star pieces and this carousel's own stickers; a sticker
+     not made yet is drawn as a dashed placeholder with its Hebrew name (the drafts in Carousel Machine). -->
+<style>
+@font-face { font-family: Heebo; src: url("../assets/fonts/Heebo-Variable.ttf"); font-weight: 100 900; }
+:root { --ink: #1A1424; --body: #3B3346; --purple: #4A1FA0; --deep: #2A1160; --yellow: #FFEA00; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 1080px; background: #000; font-family: Heebo, sans-serif; }
+.slide { width: 1080px; height: 1350px; position: relative; overflow: hidden; }
+.slide > * { position: absolute; }
+img.st { display: block; will-change: transform; }
+.paper-bg .grid { background-image:
+    linear-gradient(rgba(74,31,160,.08) 1.5px, transparent 1.5px), linear-gradient(90deg, rgba(74,31,160,.08) 1.5px, transparent 1.5px),
+    linear-gradient(rgba(74,31,160,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(74,31,160,.035) 1px, transparent 1px);
+  background-size: 135px 135px, 135px 135px, 27px 27px, 27px 27px; }
+.grid { inset: 0; pointer-events: none; }
+.mat-bg .grid, .purple-bg .grid { background-image:
+    linear-gradient(rgba(255,255,255,.10) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.10) 2px, transparent 2px),
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 135px 135px, 135px 135px, 27px 27px, 27px 27px; }
+.purple-bg { background: radial-gradient(circle at 50% 38%, #6B3FD4 0%, #3A1885 48%, #22104F 100%); }
+.purple-bg .tex { inset: 0; pointer-events: none; mix-blend-mode: soft-light; opacity: .35; background-size: cover; background-position: center; }
+.ruler { left: 0; right: 0; height: 22px; opacity: .3; background-image: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 27px); }
+.ruler.top { top: 0; } .ruler.bottom { bottom: 0; transform: scaleY(-1); }
+.paper-bg .ruler { color: var(--purple); } .mat-bg .ruler, .purple-bg .ruler { color: #fff; }
+
+.piece { background-size: 100% 100%; background-repeat: no-repeat; display: grid; place-items: center; text-align: center;
+  filter: drop-shadow(0 12px 14px rgba(0,0,0,.35)); }
+.piece .tx { display: block; text-wrap: balance; }
+.tape { height: auto; filter: drop-shadow(0 3px 4px rgba(0,0,0,.18)); }
+.handle { bottom: 36px; left: 0; right: 0; text-align: center; font-weight: 700; font-size: 24px; direction: ltr; }
+.paper-bg .handle { color: rgba(26,20,36,.55); } .mat-bg .handle, .purple-bg .handle { color: rgba(255,255,255,.75); }
+
+/* a sticker box: the picture is fitted inside, centred; a sticker not made yet is a dashed placeholder with its name */
+.sbox { display: grid; place-items: center; }
+.sbox img.st { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 16px 18px rgba(0,0,0,.28)); }
+.ph { width: 100%; height: 100%; border: 6px dashed rgba(74,31,160,.45); border-radius: 50%; display: grid; place-items: center; text-align: center;
+  padding: 12%; font-weight: 700; font-size: 34px; line-height: 1.2; color: rgba(74,31,160,.75); background: rgba(255,255,255,.35); }
+.mat-bg .ph, .purple-bg .ph { border-color: rgba(255,255,255,.55); color: rgba(255,255,255,.9); background: rgba(255,255,255,.08); }
+
+/* cover */
+.cover .s1 { left: 60px; width: 690px; top: 710px; height: 300px; font-weight: 900; font-size: 88px; line-height: 1.04; padding: 0 50px 8px; }
+.cover .six { left: 720px; top: 710px; width: 310px; height: 300px; filter: drop-shadow(0 18px 22px rgba(0,0,0,.5)); }
+.cover .six img { width: 100%; height: 100%; object-fit: contain; }
+.cover .six .numdisc { position: absolute; }
+.cover .six span { position: absolute; inset: 0; display: grid; place-items: center; padding-top: 22px;
+  font-weight: 900; font-size: 150px; line-height: 1; color: var(--ink); -webkit-text-stroke: 10px #fff; paint-order: stroke fill;
+  text-shadow: 0 6px 10px rgba(80,40,0,.35); }
+.cover .s2 { left: 140px; width: 800px; top: 1040px; height: 200px; font-weight: 900; font-size: 84px; padding: 0 70px 10px; white-space: nowrap; }
+.cover .hero { left: 190px; top: 90px; width: 700px; height: 580px; }
+
+.numstar { filter: drop-shadow(0 14px 18px rgba(0,0,0,.35)); }
+.numstar img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.numdisc { position: absolute; inset: 8%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #FFF59A, #FFD400 60%, #E8A800); box-shadow: inset 0 -8px 14px rgba(150,90,0,.35); }
+.cover .six .numdisc { inset: 6%; }
+.numstar span { position: absolute; inset: 0; display: grid; place-items: center; padding-top: 8%; font-weight: 900; line-height: 1;
+  color: var(--ink); text-shadow: 0 4px 8px rgba(80,40,0,.3); }
+
+/* why now */
+.intro .lamp { left: 400px; top: 90px; width: 280px; height: 300px; }
+.intro .title { top: 420px; left: 60px; right: 60px; height: 190px; display: grid; place-items: center; text-align: center; text-wrap: balance;
+  font-weight: 900; font-size: 88px; line-height: 1.04; color: var(--purple); }
+.intro .rows { top: 640px; left: 50%; transform: translateX(-50%); width: max-content; max-width: 980px; display: grid; gap: 22px; }
+.intro .row { display: flex; align-items: center; gap: 24px; font-weight: 700; font-size: 50px; color: var(--ink); white-space: nowrap; }
+.intro .row .numstar { position: relative; width: 110px; height: 104px; flex: none; }
+.intro .row .numdisc { position: absolute; inset: 8%; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #FFF59A, #FFD400 60%, #E8A800); box-shadow: inset 0 -8px 14px rgba(150,90,0,.35); }
+.cover .six .numdisc { inset: 6%; }
+.numstar span { font-size: 46px; }
+.intro .body { top: 1060px; left: 80px; right: 80px; height: 200px; text-align: center; font-weight: 500; font-size: 46px; line-height: 1.35; color: var(--body); white-space: pre-line; }
+
+/* one item per slide */
+.inner .q { top: 110px; left: 70px; width: 740px; height: 300px; display: flex; align-items: center; text-wrap: balance; font-weight: 900; line-height: 1.04; color: var(--purple); letter-spacing: -1px; }
+.inner .num { left: 820px; top: 150px; width: 200px; height: 190px; }
+.inner .num span { font-size: 112px; }
+.inner .card { left: 60px; right: 60px; top: 440px; height: 380px; padding: 50px 90px 60px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.inner .label { display: inline-block; background: var(--yellow); color: var(--ink); font-weight: 800; font-size: 40px; padding: 4px 22px 8px; border-radius: 12px; margin-bottom: 22px; white-space: nowrap; }
+.inner .body { font-weight: 500; font-size: 44px; line-height: 1.35; color: var(--body); white-space: pre-line; text-align: center; }
+.inner .obj { left: 330px; top: 850px; width: 420px; height: 420px; }
+
+/* share */
+.shareslide .hero { left: 380px; top: 50px; width: 320px; height: 300px; }
+.shareslide .title { top: 380px; left: 40px; right: 40px; height: 300px; display: grid; place-items: center; text-align: center; font-weight: 900; font-size: 120px; line-height: 1.04; color: #fff; letter-spacing: -1.5px; white-space: pre-line; }
+.shareslide .sub { left: 60px; right: 60px; top: 690px; height: 180px; font-weight: 800; font-size: 44px; padding: 0 80px 8px; white-space: nowrap; transform: rotate(-1.5deg); }
+.shareslide .ic { top: 940px; width: 200px; height: 260px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 14px; }
+.shareslide .ic img { position: relative; width: 150px; height: 150px; object-fit: contain; filter: drop-shadow(0 14px 18px rgba(0,0,0,.35)); }
+.shareslide .ic b { font-weight: 700; font-size: 34px; color: rgba(255,255,255,.85); padding: 4px 18px 8px; }
+.shareslide .ic.main img { width: 200px; height: 200px; filter: drop-shadow(0 0 22px rgba(255,214,64,.85)) drop-shadow(0 0 50px rgba(255,214,64,.45)); }
+.shareslide .ic.main b { color: #fff; font-weight: 900; font-size: 38px; text-shadow: 0 0 14px rgba(255,214,64,.95), 0 0 34px rgba(255,214,64,.6); }
+</style>
+</head>
+<body>
+<div id="deck"></div>
+<script>
+const LOOP = 4; // seconds; every motion repeats exactly in this time so the MP4 loops without a jump
+const HANDLE = "@lumebook.il";
+const esc = s => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const frame = `<div class="grid"></div><div class="ruler top"></div><div class="ruler bottom"></div>`;
+window.PROBLEMS = [];
+
+function build(D, n) {
+  const K = D.kit, P = K + "parts/";
+  const st = (src, x, y, w, rot, anim = "", ph = 0) =>
+    `<img class="st" src="${src}" style="left:${x}px;top:${y}px;width:${w}px;--rot:${rot}deg" data-anim="${anim}" data-ph="${ph}">`;
+  const tape = (k, x, y, w, rot) => `<img class="st tape" src="${P}paper-0${k}.png" style="left:${x}px;top:${y}px;width:${w}px;--rot:${rot}deg" data-anim="flutter" data-ph="${(x + y) % 7 / 7}">`;
+  // a sticker in its box, or the dashed placeholder while it is not made yet
+  const sbox = (s, cls, ph = 0) => `<div class="sbox ${cls}">${s && s.src ? `<img class="st" src="${s.src}" style="--rot:0deg" data-anim="${s.motion || "float"}" data-ph="${ph}">` : `<div class="ph">${esc(s ? s.what_he : "")}</div>`}</div>`;
+  // the number object of this carousel (in place of the POC's glitter star; a yellow disc until the sheet is in)
+  const NO = D.stickers.number || {};
+  const numPic = NO.src ? `<img src="${NO.src}">` : `<i class="numdisc"></i>`;
+  const numStar = (num, cls, ph = 0) => `<div class="numstar ${cls}" data-anim="pop" data-ph="${ph}" style="--rot:-6deg">${numPic}<span>${esc(num)}</span></div>`;
+  // the topic accents (in place of the sparkles and small stars); none drawn until the sheet is in
+  const AC = (D.stickers.accents || []).filter(a => a.src);
+  const acc = (k, x, y, w, rot, anim, ph) => AC.length ? st(AC[k % AC.length].src, x, y, w, rot, anim, ph) : "";
+  const piece = (k) => `background-image:url('${P}paper-0${k}.png')`;
+  const paperBg = `background:linear-gradient(rgba(252,246,234,.55),rgba(252,246,234,.55)),url('${K}bg-paper.png') center/cover`;
+  const C = D.copy, total = 2 + C.items.length + 1;
+  let html = "";
+  if (n === 1) {
+    html = `<section class="slide mat-bg cover" style="background:url('${K}bg-mat.png') center/cover">${frame}
+      ${sbox(D.stickers.hero, "hero")}
+      ${acc(0, 50, 290, 140, -14, "tilt", 0)}
+      ${acc(1, 890, 290, 140, 12, "tilt", .5)}
+      ${acc(2, 150, 110, 100, 8, "bounce", .25)}
+      ${acc(0, 830, 100, 110, -8, "bounce", .6)}
+      <div class="piece s1 fit" data-min="60" style="${piece(4)};color:var(--ink);transform:rotate(-2deg)"><span class="tx">${esc(C.cover.line1)}</span></div>
+      <div class="six" data-anim="pop" style="--rot:-6deg">${numPic}<span>${esc(C.cover.number)}</span></div>
+      <div class="piece s2 fit" data-min="56" style="${piece(2)};color:#fff;transform:rotate(1.5deg)"><span class="tx">${esc(C.cover.line2)}</span></div>
+      <div class="handle">${HANDLE}</div></section>`;
+  } else if (n === 2) {
+    html = `<section class="slide paper-bg intro" style="${paperBg}">${frame}
+      ${sbox(D.stickers.intro, "lamp")}
+      ${acc(1, 230, 190, 110, -10, "tilt", .1)}
+      ${acc(2, 740, 190, 110, 10, "tilt", .6)}
+      <div class="title fit" data-min="64">${esc(C.intro.title)}</div>
+      <div class="rows">${C.intro.rows.map((t, i) => `<div class="row">${numStar(i + 1, "", i * .15)}<span>${esc(t)}</span></div>`).join("")}</div>
+      <div class="body fit" data-min="36">${esc(C.intro.body)}</div>
+      <div class="handle">${HANDLE}</div></section>`;
+  } else if (n < total) {
+    const i = n - 3, it = C.items[i];
+    html = `<section class="slide paper-bg inner" style="${paperBg}">${frame}
+      ${numStar(i + 1, "num")}
+      <div class="q fit" data-min="64" style="font-size:${it.line.length > 26 ? 84 : 100}px">״${esc(it.line)}״</div>
+      <div class="piece card fit" data-min="34" style="${piece(4)}"><div class="label">${esc(it.label)}</div><div class="body">${esc(it.body)}</div></div>
+      ${tape(i % 2 ? 6 : 8, 455, 420, 170, i % 2 ? -4 : 4)}
+      ${sbox(D.stickers.items[i], "obj")}
+      ${acc(i, 90, 960, 110, -10, "bounce", .3)}
+      ${acc(i + 1, 880, 960, 110, 10, "bounce", .8)}
+      <div class="handle">${HANDLE}</div></section>`;
+  } else {
+    const IC = { "שמרו": "save-02", "שתפו": "save-03", "הגיבו": "save-04", "עשו לייק": "save-05" };
+    html = `<section class="slide purple-bg shareslide">${frame}<div class="tex" style="background-image:url('${K}bg-paper.png')"></div>
+      ${sbox(D.stickers.hero, "hero", .3)}
+      ${acc(0, 160, 150, 120, -14, "tilt", 0)}
+      ${acc(1, 800, 150, 120, 12, "tilt", .5)}
+      <div class="title fit" data-min="80">${esc(C.share.title)}</div>
+      <div class="piece sub fit" data-min="32" style="${piece(3)};color:var(--ink)"><span class="tx">${esc(C.share.sub)}</span></div>
+      ${["שמרו", "שתפו", "הגיבו", "עשו לייק"].map((k, i) => `<div class="ic${k === "שתפו" ? " main" : ""}" style="right:${95 + i * 230}px"><img class="st" src="${P}${IC[k]}.png" style="--rot:0deg" data-anim="${k === "שתפו" ? "fly" : "bounce"}" data-ph="${i * .12}"><b>${esc(k)}</b></div>`).join("")}
+      <div class="handle">${HANDLE}</div></section>`;
+  }
+  document.getElementById("deck").innerHTML = html;
+  return Promise.all([...document.images].map(i => i.decode().catch(() => window.PROBLEMS.push("picture did not load: " + i.src.split("/").pop()))))
+    .then(() => document.fonts.ready).then(() => { fit(n); setT(0); return window.PROBLEMS; });
+}
+
+// text that does not fit its paper: smaller in steps down to data-min, then reported (make the paper bigger instead, the format's rule)
+function fit(n) {
+  document.querySelectorAll(".fit").forEach(box => {
+    const min = Number(box.dataset.min || 30);
+    const over = () => box.scrollHeight > box.clientHeight + 2 || box.scrollWidth > box.clientWidth + 2 ||
+      [...box.querySelectorAll(".tx,.label,.body")].some(t => t.scrollWidth > box.clientWidth + 2);
+    const kids = [box, ...box.querySelectorAll(".body,.label")];
+    let guard = 0;
+    while (over() && guard++ < 40) {
+      const fs = parseFloat(getComputedStyle(box).fontSize);
+      if (fs <= min) break;
+      kids.forEach(k => { k.style.fontSize = (parseFloat(getComputedStyle(k).fontSize) * 0.95) + "px"; });
+    }
+    if (over()) window.PROBLEMS.push(`slide ${n}: text does not fit (${box.className.replace("fit", "").trim()})`);
+  });
+  // the rows of the why-now slide must stay inside the page
+  const rows = document.querySelector(".intro .rows");
+  if (rows && rows.getBoundingClientRect().width > 1000) window.PROBLEMS.push(`slide ${n}: a reason row is too long`);
+}
+
+const TAU = Math.PI * 2;
+const MOTION = {
+  rise:    p => `translateY(${-28 - 22 * Math.sin(TAU * p)}px) rotate(${4 * Math.sin(TAU * p)}deg)`,
+  breathe: p => `scale(${1 + .02 * Math.sin(TAU * p)})`,
+  twinkle: p => `scale(${1 + .16 * Math.sin(TAU * p * 2)}) rotate(${10 * Math.sin(TAU * p)}deg)`,
+  sparkle: p => `scale(${.7 + .35 * (0.5 + 0.5 * Math.sin(TAU * p * 2))})`,
+  pop:     p => `scale(${1 + .04 * Math.max(0, Math.sin(TAU * p * 2))})`,
+  glow:    p => `scale(${1 + .015 * Math.sin(TAU * p)})`,
+  wobble:  p => `rotate(${7 * Math.sin(TAU * p * 2)}deg) translateY(${-8 * Math.abs(Math.sin(TAU * p * 2))}px)`,
+  tilt:    p => `rotate(${5 * Math.sin(TAU * p)}deg)`,
+  beat:    p => `scale(${1 + .05 * Math.pow(Math.max(0, Math.sin(TAU * p * 2)), 6)})`,
+  hop:     p => `translateY(${-30 * Math.pow(Math.abs(Math.sin(TAU * p)), 1.5)}px)`,
+  sway:    p => `rotate(${6 * Math.sin(TAU * p)}deg) skewX(${4 * Math.sin(TAU * p + 1)}deg)`,
+  float:   p => `translateY(${-18 * Math.sin(TAU * p)}px) rotate(${3 * Math.sin(TAU * p)}deg)`,
+  fly:     p => `translate(${14 * Math.sin(TAU * p)}px, ${-20 * Math.sin(TAU * p + .6)}px) rotate(${4 * Math.sin(TAU * p)}deg)`,
+  bounce:  p => `translateY(${-22 * Math.pow(Math.max(0, Math.sin(TAU * p * 2)), 2)}px)`,
+  spin:    p => `rotate(${12 * Math.sin(TAU * p)}deg) scale(${1 + .03 * Math.sin(TAU * p * 2)})`,
+  flutter: p => `rotate(${1.5 * Math.sin(TAU * p * 2)}deg)`,
+};
+function setT(t) {
+  document.querySelectorAll("[data-anim]").forEach(el => {
+    const f = MOTION[el.dataset.anim];
+    const p = ((t / LOOP) + parseFloat(el.dataset.ph || 0)) % 1;
+    const base = `rotate(${el.style.getPropertyValue("--rot") || "0deg"})`;
+    el.style.transform = f ? `${base} ${f(p)}` : base;
+    if (el.dataset.anim === "glow") el.style.filter = `drop-shadow(0 0 ${30 + 30 * (0.5 + 0.5 * Math.sin(TAU * p))}px rgba(255,190,90,.75))`;
+  });
+}
+window.build = build; window.setT = setT;
+document.title = "ready";
+</script>
+</body>
+</html>

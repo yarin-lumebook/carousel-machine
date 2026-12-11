@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-14-b",
+ "date": "2026-12-14",
+ "option": "b",
+ "title": "6 משפטים כשהם מפחדים בלילה",
+ "angle_he": "במקום להסביר שאין מפלצות, משפט אחד רגוע ליד המיטה",
+ "topic_id": "night-fears",
+ "cover": {
+  "number": "6",
+  "line1": "משפטים שמרגיעים",
+  "line2": "כשמפחדים בלילה",
+  "sticker": {
+   "what_he": "מנורת לילה בצורת פטרייה",
+   "prompt": "a cute glowing mushroom shaped night light lamp with a red spotted cap",
+   "motion": "glow"
+  }
+ },
+ "number_object": {
+  "what_he": "כרית ירח עגולה",
+  "prompt": "a big round plush full moon cushion in pale yellow felt with a plain smooth empty centre, seen from the front"
+ },
+ "intro": {
+  "title": "למה דווקא בלילה?",
+  "rows": [
+   "החושך משנה צורות",
+   "הבית פתאום שקט",
+   "הם לבד במיטה"
+  ],
+  "body": "קול רגוע ומשפט אחד\nעושים הרבה בחושך",
+  "sticker": {
+   "what_he": "מיטה קטנה עם שמיכה",
+   "prompt": "a cozy little bed with a fluffy pillow and a patchwork quilt",
+   "motion": "breathe"
+  }
+ },
+ "items": [
+  {
+   "line": "אני פה איתך, ממש פה",
+   "label": "קודם כל נוכחות",
+   "body": "יד על הגב וקול שקט\nמרגיעים לפני כל הסבר",
+   "sticker": {
+    "what_he": "דובי רך מחבק כרית",
+    "prompt": "a soft brown plush teddy bear hugging a tiny pillow",
+    "motion": "beat"
+   }
+  },
+  {
+   "line": "מה נראה לך שיש שם?",
+   "label": "שואלים קודם",
+   "body": "כשהם מספרים מה מפחיד\nקל יותר לחפש פתרון ביחד",
+   "sticker": {
+    "what_he": "פנס צעצוע כחול",
+    "prompt": "a chunky bright blue toy flashlight with a soft yellow beam of light",
+    "motion": "tilt"
+   }
+  },
+  {
+   "line": "נדליק רגע אור ונבדוק ביחד?",
+   "label": "בודקים ביחד",
+   "body": "לא מבטלים את הפחד\nפשוט מסתכלים עליו יחד",
+   "sticker": {
+    "what_he": "מתג אור עגול",
+    "prompt": "a cute round wall light switch plate in mint green",
+    "motion": "pop"
+   }
+  },
+  {
+   "line": "גם אני פחדתי מהחושך פעם",
+   "label": "לא לבד",
+   "body": "סיפור קטן מהילדות שלכם\nעושה את הפחד פחות מוזר",
+   "sticker": {
+    "what_he": "סוס נדנדה מעץ",
+    "prompt": "a small vintage wooden toy rocking horse with a red saddle",
+    "motion": "sway"
+   }
+  },
+  {
+   "line": "מה יכול לעזור לך להירדם?",
+   "label": "הם בוחרים",
+   "body": "דלת פתוחה, בובה או מנורה\nכשהם בוחרים, קל להם יותר",
+   "sticker": {
+    "what_he": "ארנב פרווה עם אוזניים",
+    "prompt": "a cozy plush bunny toy with long floppy ears",
+    "motion": "hop"
+   }
+  },
+  {
+   "line": "אני בחדר ליד, ואבוא לבדוק עוד מעט",
+   "label": "מבטיחים ומקיימים",
+   "body": "חוזרים לבדוק כמו שאמרתם\nוככה הם לומדים לסמוך",
+   "sticker": {
+    "what_he": "צנצנת גחליליות",
+    "prompt": "a small round glass jar of glowing fireflies with a cork lid",
+    "motion": "glow"
+   }
+  }
+ ],
+ "accents": [
+  {
+   "what_he": "נעלי בית פרוותיות",
+   "prompt": "a small pair of fuzzy lavender slippers"
+  },
+  {
+   "what_he": "כוס חלב חם",
+   "prompt": "a small cup of warm milk with a striped straw"
+  },
+  {
+   "what_he": "ינשוף לבד קטן",
+   "prompt": "a little brown felt toy owl with big round eyes"
+  }
+ ],
+ "share": {
+  "title": "שלחו להורה\nשמכיר את הלילות",
+  "sub": "שגם להם יהיה מה להגיד בחושך"
+ },
+ "caption": "6 משפטים שמרגיעים כשהם מפחדים בלילה 🌙\n\nלא צריך להסביר שאין מפלצות, מספיק להיות שם ולהגיד משפט אחד רגוע\n\n1 אני פה איתך, ממש פה\n2 מה נראה לך שיש שם?\n3 נדליק רגע אור ונבדוק ביחד?\n4 גם אני פחדתי מהחושך פעם\n5 מה יכול לעזור לך להירדם?\n6 אני בחדר ליד, ואבוא לבדוק עוד מעט\n\nשלחו את הפוסט להורה שמכיר את הלילות 💌\n\n#הורות #פחדים #שינה #ילדים #לומיבוק",
+ "fb_text": ""
+}

@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-30-c",
+  "date": "2026-12-30",
+  "option": "c",
+  "title": "4 משפטים לימים שאין לך כוח",
+  "angle_he": "גם בערב עייף אפשר להישאר חמים",
+  "topic_id": "tired-parent-days",
+  "cover": {
+    "number": "4",
+    "line1": "משפטים חמים לימים",
+    "line2": "שאין לך כוח",
+    "sticker": {
+      "what_he": "ספל קפה מנומנם",
+      "prompt": "a cute sleepy plush coffee mug with closed eyes and a little curl of steam",
+      "motion": "breathe"
+    }
+  },
+  "number_object": {
+    "what_he": "צלוחית עגולה מלבד",
+    "prompt": "a big round puffy beige felt saucer plate with a stitched edge and a plain empty centre"
+  },
+  "intro": {
+    "title": "למה זה בסדר להיות עייפים?",
+    "rows": [
+      "הם לא צריכים הורה מושלם",
+      "הם זוכרים את הקרבה",
+      "וחיבוק לא דורש כוח"
+    ],
+    "body": "ערב פשוט וחם\nשווה יותר מערב מושלם",
+    "sticker": {
+      "what_he": "ספה רכה עם שמיכה",
+      "prompt": "a soft cosy sofa with a chunky knitted throw draped over it",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "אין לי הרבה כוח, אבל יש חיבוק",
+      "label": "אומרים את האמת",
+      "body": "הם מרגישים את זה גם ככה\nעדיף שישמעו את זה במילים",
+      "sticker": {
+        "what_he": "בקבוק חם עם כיסוי",
+        "prompt": "a hot water bottle with a knitted cover that has a heart on it",
+        "motion": "beat"
+      }
+    },
+    {
+      "line": "בואו נעשה ערב פיקניק על השטיח",
+      "label": "ערב פשוט",
+      "body": "ארוחה על השטיח במקום שולחן\nוהם בטוחים שזו חגיגה",
+      "sticker": {
+        "what_he": "סל פיקניק",
+        "prompt": "a little wicker picnic basket with a red checkered cloth",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "היום אמבטיה קצרה וחיבוק ארוך",
+      "label": "מקצרים, לא מוותרים",
+      "body": "לא חייבים לעשות הכל היום\nהקשר נשאר גם בגרסה קצרה",
+      "sticker": {
+        "what_he": "ברווז גומי בקצף",
+        "prompt": "a yellow rubber duck floating in a little pile of bath bubbles",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "מחר בבוקר נבנה את המגדל הכי גבוה",
+      "label": "משהו למחר",
+      "body": "הבטחה קטנה למחר\nסוגרת את היום בחיוך",
+      "sticker": {
+        "what_he": "כוסות ערימה צבעוניות",
+        "prompt": "a tall stack of colourful plastic stacking cups",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "כרית ירח",
+      "prompt": "a small soft crescent moon cushion in pale yellow"
+    },
+    {
+      "what_he": "כובע צמר",
+      "prompt": "a small knitted beanie hat with a pompom"
+    },
+    {
+      "what_he": "קערת פופקורן",
+      "prompt": "a small striped bowl full of popcorn"
+    },
+    {
+      "what_he": "נעלי בית פרוותיות",
+      "prompt": "a pair of fluffy pink house slippers"
+    },
+    {
+      "what_he": "מנורת לילה פטרייה",
+      "prompt": "a soft night light shaped like a red spotted mushroom"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשצריך את זה הערב",
+    "sub": "שגם להם יהיה ערב קצת יותר קל"
+  },
+  "caption": "4 משפטים חמים לימים שאין לך כוח ☕\n\nלא צריך ערב מושלם, מספיק ערב פשוט וחם\n\n1 אין לי הרבה כוח, אבל יש חיבוק\n2 בואו נעשה ערב פיקניק על השטיח\n3 היום אמבטיה קצרה וחיבוק ארוך\n4 מחר בבוקר נבנה את המגדל הכי גבוה\n\nשלחו את הפוסט להורה שצריך את זה הערב 💌\n\n#הורות #ילדים #הורותאמיתית #ערבעייף #לומיבוק",
+  "fb_text": ""
+}

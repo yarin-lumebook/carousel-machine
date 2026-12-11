@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-28-b",
+  "date": "2026-12-28",
+  "option": "b",
+  "title": "6 תשובות ל״למה?״ בפעם המאה",
+  "angle_he": "דרכים לענות לשלב ה״למה?״ בלי להיגמר",
+  "topic_id": "endless-why",
+  "cover": {
+    "number": "6",
+    "line1": "דרכים לענות ל״למה?״",
+    "line2": "בפעם המאה",
+    "sticker": {
+      "what_he": "זכוכית מגדלת",
+      "prompt": "a chunky toy magnifying glass with a bright orange handle",
+      "motion": "tilt"
+    }
+  },
+  "number_object": {
+    "what_he": "בועת דיבור עגולה מלבד",
+    "prompt": "a big round puffy teal felt speech bubble with a stitched edge and a plain empty centre"
+  },
+  "intro": {
+    "title": "למה הם שואלים כל כך הרבה?",
+    "rows": [
+      "העולם עוד חדש להם",
+      "ככה הם לומדים",
+      "וככה נשארים איתנו בשיחה"
+    ],
+    "body": "לא כל ״למה?״\nצריך תשובה מושלמת",
+    "sticker": {
+      "what_he": "גלובוס צעצוע",
+      "prompt": "a small colourful toy globe of the world on a wooden stand",
+      "motion": "spin"
+    }
+  },
+  "items": [
+    {
+      "line": "מה דעתך, למה זה ככה?",
+      "label": "מחזירים שאלה",
+      "body": "לפעמים יש להם כבר רעיון\nוהם שמחים שמישהו רוצה לשמוע",
+      "sticker": {
+        "what_he": "נורה רכה מאירה",
+        "prompt": "a soft plush light bulb glowing warm yellow",
+        "motion": "glow"
+      }
+    },
+    {
+      "line": "שאלה טובה, נבדוק את זה ביחד?",
+      "label": "מותר לא לדעת",
+      "body": "לא צריך לדעת הכל\nמחפשים את התשובה ביחד",
+      "sticker": {
+        "what_he": "טלסקופ צעצוע",
+        "prompt": "a small toy telescope in blue and yellow on a little tripod",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "איך אפשר לגלות את זה?",
+      "label": "הופכים לניסוי",
+      "body": "לפעמים מים, קרח וכוס\nעונים יותר טוב ממילים",
+      "sticker": {
+        "what_he": "צנצנת עם קוביות קרח",
+        "prompt": "a clear glass jar filled with water and floating ice cubes",
+        "motion": "bounce"
+      }
+    },
+    {
+      "line": "נכתוב את השאלה ונבדוק בערב?",
+      "label": "שומרים לאחר כך",
+      "body": "כשאין כוח לענות עכשיו\nהשאלה לא הולכת לאיבוד",
+      "sticker": {
+        "what_he": "פנקס ועיפרון",
+        "prompt": "a small spiral notepad with a yellow pencil resting on it",
+        "motion": "wobble"
+      }
+    },
+    {
+      "line": "מה הכי מסקרן אותך בזה?",
+      "label": "מחפשים את הסקרנות",
+      "body": "לפעמים מאחורי ה״למה?״\nיש פשוט רצון לעוד זמן איתנו",
+      "sticker": {
+        "what_he": "חילזון סקרן מבד",
+        "prompt": "a cute plush snail with a swirly orange shell peeking out curiously",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "כמה שאלות טובות שאלת היום",
+      "label": "מפרגנים לסקרנות",
+      "body": "גם כשנגמר הכוח לענות\nשווה להגיד שזה בסדר לשאול",
+      "sticker": {
+        "what_he": "מדליית זהב",
+        "prompt": "a shiny gold medal hanging on a blue ribbon",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "סביבון צבעוני",
+      "prompt": "a small colourful wooden spinning top toy"
+    },
+    {
+      "what_he": "מגנט פרסה",
+      "prompt": "a small red and silver horseshoe magnet"
+    },
+    {
+      "what_he": "בלוט קטן",
+      "prompt": "a small brown acorn with a little cap"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשעונה ״למה?״ כל היום",
+    "sub": "שגם להם יהיה מה לענות"
+  },
+  "caption": "6 דרכים לענות ל״למה?״ בפעם המאה 🔍\n\nלא כל ״למה?״ צריך תשובה, לפעמים מספיק להחזיר שאלה\n\n1 מה דעתך, למה זה ככה?\n2 שאלה טובה, נבדוק את זה ביחד?\n3 איך אפשר לגלות את זה?\n4 נכתוב את השאלה ונבדוק בערב?\n5 מה הכי מסקרן אותך בזה?\n6 כמה שאלות טובות שאלת היום\n\nשלחו את הפוסט להורה שעונה ״למה?״ כל היום 💌\n\n#הורות #ילדים #גילהלמה #שאלותשלילדים #לומיבוק",
+  "fb_text": ""
+}

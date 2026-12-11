@@ -1,0 +1,128 @@
+{
+  "id": "2026-12-18-a",
+  "date": "2026-12-18",
+  "option": "a",
+  "title": "7 שאלות לשולחן של ארוחת שישי",
+  "angle_he": "שאלה אחת על השולחן, וכל המשפחה מספרת",
+  "topic_id": "friday-dinner-questions",
+  "cover": {
+    "number": "7",
+    "line1": "שאלות לארוחת שישי",
+    "line2": "שגם הקטנים עונים עליהן",
+    "sticker": {
+      "what_he": "חלה קלועה על קרש",
+      "prompt": "a braided golden challah bread on a small round wooden cutting board",
+      "motion": "breathe"
+    }
+  },
+  "number_object": {
+    "what_he": "צלחת עגולה לבנה",
+    "prompt": "a big round white dinner plate with a blue rim, seen from above, with a plain empty centre"
+  },
+  "intro": {
+    "title": "למה דווקא בשישי?",
+    "rows": [
+      "כולם סוף סוף ליד השולחן",
+      "אין לחץ של מחר בבוקר",
+      "יש זמן לשמוע עד הסוף"
+    ],
+    "body": "שאלה אחת טובה\nהופכת ארוחה לשיחה",
+    "sticker": {
+      "what_he": "אגרטל עם פרחים",
+      "prompt": "a small glass vase with a bunch of fresh colourful flowers",
+      "motion": "sway"
+    }
+  },
+  "items": [
+    {
+      "line": "מה היה הרגע הכי טוב שלך השבוע?",
+      "label": "הכי טוב בשבוע",
+      "body": "כל אחד בתורו, גם ההורים\nומקשיבים בלי למהר",
+      "sticker": {
+        "what_he": "צנצנת סוכריות",
+        "prompt": "a small glass jar full of colourful round candies with a red lid",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "אם היה לך כוח על, מה הוא היה?",
+      "label": "שאלה מצחיקה",
+      "body": "שאלות דמיון פותחות את כולם\nגם את מי שלא רצה לדבר",
+      "sticker": {
+        "what_he": "גלימת גיבור אדומה",
+        "prompt": "a small red superhero cape with a yellow lightning bolt, flowing in the wind",
+        "motion": "fly"
+      }
+    },
+    {
+      "line": "מי עשה לך משהו נחמד השבוע?",
+      "label": "רגע של תודה",
+      "body": "ככה רואים את הטוב שקרה\nולא רק את מה שהציק",
+      "sticker": {
+        "what_he": "קופסת מתנה עם סרט",
+        "prompt": "a small wrapped gift box with a big pink ribbon bow on top",
+        "motion": "bounce"
+      }
+    },
+    {
+      "line": "מה למדת השבוע שלא ידעתי?",
+      "label": "הם המורים",
+      "body": "הם אוהבים ללמד אותנו\nושמחים לראות שמקשיבים",
+      "sticker": {
+        "what_he": "נורה דולקת",
+        "prompt": "a glowing yellow light bulb with a warm soft light around it",
+        "motion": "glow"
+      }
+    },
+    {
+      "line": "אם היינו יוצאים מחר לטיול, לאן?",
+      "label": "חולמים ביחד",
+      "body": "מתכננים ביחד גם בדמיון\nוכל אחד מקבל מקום להציע",
+      "sticker": {
+        "what_he": "מזוודה קטנה",
+        "prompt": "a small vintage travel suitcase with a leather handle and colourful travel labels",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "מה בא לך שנבשל בשישי הבא?",
+      "label": "בוחרים תפריט",
+      "body": "הם בוחרים מנה אחת\nומחכים לשישי הבא",
+      "sticker": {
+        "what_he": "מזלג וכף",
+        "prompt": "a shiny fork and spoon crossed together, cute and chunky",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "מה מחכה לך בשבוע הבא?",
+      "label": "מסתכלים קדימה",
+      "body": "שומעים ממה הם מתרגשים\nוגם ממה קצת חוששים",
+      "sticker": {
+        "what_he": "לוח שנה שולחני",
+        "prompt": "a small flip desk calendar with a red top and a blank page",
+        "motion": "wobble"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "קערת חומוס",
+      "prompt": "a small bowl of hummus with olive oil and chickpeas on top"
+    },
+    {
+      "what_he": "קנקן לימונדה",
+      "prompt": "a small glass jug of lemonade with lemon slices and mint"
+    },
+    {
+      "what_he": "מזלג וכף",
+      "prompt": "a shiny fork and spoon crossed together, cute and chunky"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nלארוחה הבאה",
+    "sub": "שגם אצלם השולחן יתמלא סיפורים"
+  },
+  "caption": "7 שאלות לשולחן של ארוחת שישי 💬\n\nשאלה אחת על השולחן, וכולם מספרים, גם הקטנים\n\n1 מה היה הרגע הכי טוב שלך השבוע?\n2 אם היה לך כוח על, מה הוא היה?\n3 מי עשה לך משהו נחמד השבוע?\n4 מה למדת השבוע שלא ידעתי?\n5 אם היינו יוצאים מחר לטיול, לאן?\n6 מה בא לך שנבשל בשישי הבא?\n7 מה מחכה לך בשבוע הבא?\n\nשלחו את הפוסט להורה לארוחת השישי הבאה 💌\n\n#ארוחתשישי #הורות #שיחהעםילדים #זמןמשפחה #לומיבוק",
+  "fb_text": ""
+}

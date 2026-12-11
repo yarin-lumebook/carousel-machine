@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-21-c",
+  "date": "2026-12-21",
+  "option": "c",
+  "title": "6 משפטים לרגע של ״עוד סיפור אחד״",
+  "angle_he": "גבול ברור וחם בסוף הערב, בלי ויכוח",
+  "topic_id": "one-more-story-sentences",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים לבקשה",
+    "line2": "״עוד סיפור אחד״",
+    "sticker": {
+      "what_he": "מנורת לילה",
+      "prompt": "a cosy little bedside lamp with a round shade glowing warm yellow",
+      "motion": "glow"
+    }
+  },
+  "number_object": {
+    "what_he": "ירח מלא עגול",
+    "prompt": "a big round puffy pale blue felt full moon disc with a stitched edge and a plain empty centre"
+  },
+  "intro": {
+    "title": "למה ״עוד אחד״ לא נגמר?",
+    "rows": [
+      "לא רוצים להיפרד מהיום",
+      "הם רוצים עוד זמן איתנו",
+      "כל ״כן״ פותח עוד ״עוד״"
+    ],
+    "body": "משפט ברור וחם\nסוגר את הערב בשקט",
+    "sticker": {
+      "what_he": "שמיכת טלאים",
+      "prompt": "a cosy folded patchwork quilt blanket in soft colours",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "עוד סיפור אחד, ואז מכבים אור",
+      "label": "מסכמים מראש",
+      "body": "כשההסכם ברור מההתחלה\nאין על מה להתווכח בסוף",
+      "sticker": {
+        "what_he": "מתג אור",
+        "prompt": "a cute wall light switch plate with a round toggle",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "איזה סיפור נשאיר למחר?",
+      "label": "משאירים למחר",
+      "body": "הסיפור לא נגמר\nהוא רק מחכה לערב הבא",
+      "sticker": {
+        "what_he": "סימנייה עם גדיל",
+        "prompt": "a fabric bookmark ribbon with a soft tassel at the end",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "עכשיו ממציאים סוף בעיניים סגורות",
+      "label": "סיפור בראש",
+      "body": "הדמיון ממשיך את הערב\nוהעיניים כבר נעצמות",
+      "sticker": {
+        "what_he": "כבשה רכה",
+        "prompt": "a fluffy white plush sheep toy with little black feet",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "גם לי בא עוד, זה היה סיפור טוב",
+      "label": "מסכימים איתם",
+      "body": "כשמסכימים עם הרצון\nקל יותר לשמוע את הלא",
+      "sticker": {
+        "what_he": "כוס חלב חם",
+        "prompt": "a small mug of warm milk with a drizzle of honey and a little steam",
+        "motion": "breathe"
+      }
+    },
+    {
+      "line": "מה היה הכי יפה היום?",
+      "label": "שאלה במקום סיפור",
+      "body": "שיחה קצרה בחושך\nנותנת להם עוד רגע איתנו",
+      "sticker": {
+        "what_he": "ינשוף רך",
+        "prompt": "a small soft plush owl toy with big round eyes",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "לילה טוב, אני פה קרוב",
+      "label": "מילה אחרונה",
+      "body": "אותו משפט בכל ערב\nאומר להם שהיום נגמר בטוב",
+      "sticker": {
+        "what_he": "נעלי בית פרוותיות",
+        "prompt": "a pair of fuzzy pink house slippers",
+        "motion": "wobble"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "פיג׳מה מקופלת",
+      "prompt": "a pair of folded striped pajamas in blue and white"
+    },
+    {
+      "what_he": "קופסת נגינה",
+      "prompt": "a small wooden wind up music box with a little crank"
+    },
+    {
+      "what_he": "ארנב רך",
+      "prompt": "a small soft plush bunny toy with long floppy ears"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשקורא כל ערב",
+    "sub": "שגם אצלם הערב ייגמר בשקט"
+  },
+  "caption": "6 משפטים לרגע של ״עוד סיפור אחד״ 🌙\n\nגבול ברור וחם, ואז לילה טוב בלי ויכוח\n\n1 עוד סיפור אחד, ואז מכבים אור\n2 איזה סיפור נשאיר למחר?\n3 עכשיו ממציאים סוף בעיניים סגורות\n4 גם לי בא עוד, זה היה סיפור טוב\n5 מה היה הכי יפה היום?\n6 לילה טוב, אני פה קרוב\n\nשלחו את הפוסט להורה שקורא להם כל ערב 💌\n\n#שעתסיפור #הורות #שגרתשינה #לפנישינה #לומיבוק",
+  "fb_text": ""
+}

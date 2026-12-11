@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-25-b",
+  "date": "2026-12-25",
+  "option": "b",
+  "title": "6 משפטים כשהם מתביישים מול אורחים",
+  "angle_he": "במקום ״תגיד שלום!״, משפטים שנותנים להם זמן להתחמם",
+  "topic_id": "shy-with-guests",
+  "cover": {
+    "line1": "משפטים כשהם מתביישים",
+    "line2": "מול אורחים בבית",
+    "sticker": {
+      "what_he": "צלחת עוגיות וקומקום",
+      "prompt": "a cute plate of round chocolate chip cookies next to a small teapot",
+      "motion": "breathe"
+    },
+    "number": "6"
+  },
+  "number_object": {
+    "what_he": "עוגייה עגולה עם מרכז חלק",
+    "prompt": "a big round puffy felt butter cookie with a scalloped edge and a plain empty cream centre, seen from the front"
+  },
+  "intro": {
+    "title": "למה ״תגיד שלום!״ לא עובד?",
+    "rows": [
+      "הם מרגישים שכולם מסתכלים",
+      "לחץ רק מגביר את המבוכה",
+      "הם צריכים זמן להתחמם"
+    ],
+    "body": "קצת סבלנות וכמה מילים\nוהם מצטרפים בזמן שלהם",
+    "sticker": {
+      "what_he": "מתלה מעילים עם צעיף",
+      "prompt": "a small wooden coat stand with a striped scarf and a woolly hat",
+      "motion": "sway"
+    }
+  },
+  "items": [
+    {
+      "line": "זה בסדר לחכות קצת לפני שמדברים",
+      "label": "לוקחים זמן",
+      "body": "יש ילדים שצריכים רגע להתחמם\nזה לא אומר שמשהו לא בסדר",
+      "sticker": {
+        "what_he": "צב רך",
+        "prompt": "a soft plush turtle with a green patterned shell and a calm smile",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "אפשר לנופף במקום להגיד שלום",
+      "label": "בלי מילים",
+      "body": "שלום יכול להיות גם בלי מילים\nזה כבר צעד קטן קדימה",
+      "sticker": {
+        "what_he": "כפפת צמר צהובה",
+        "prompt": "a small yellow knitted mitten with a white snowflake pattern",
+        "motion": "wobble"
+      }
+    },
+    {
+      "line": "רוצה להראות להם את הציור שלך?",
+      "label": "מתחילים מחפץ",
+      "body": "קל יותר לדבר דרך משהו אהוב\nהחפץ עושה חצי מהעבודה",
+      "sticker": {
+        "what_he": "כן ציור עם ציור צבעוני",
+        "prompt": "a small wooden easel holding a colourful painting of a house and a sun",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "אני לידך, לא ממהרים לשום מקום",
+      "label": "קרוב ורגוע",
+      "body": "כשאנחנו רגועים, גם להם קל יותר\nאין פה שום מבחן",
+      "sticker": {
+        "what_he": "כורית ישיבה עגולה",
+        "prompt": "a round puffy floor cushion in teal with a button in the middle",
+        "motion": "breathe"
+      }
+    },
+    {
+      "line": "זה בסדר ככה זה אצלנו",
+      "label": "מגינים עליהם",
+      "body": "במקום לקרוא להם ״ביישנים״\nמשפט שלא מדביק להם תווית",
+      "sticker": {
+        "what_he": "מטרייה אדומה פתוחה",
+        "prompt": "a small open red toy umbrella with a curved wooden handle",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "ראיתי שאמרת להם שלום בסוף",
+      "label": "רואים כל צעד",
+      "body": "גם צעד קטן מצדיק מילה טובה\nבפעם הבאה זה יבוא יותר בקלות",
+      "sticker": {
+        "what_he": "פעמון דלת קטן",
+        "prompt": "a little brass doorbell button on a round wooden plate",
+        "motion": "pop"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "כוס תה עם לימון",
+      "prompt": "a small cup of tea with a lemon slice on the saucer"
+    },
+    {
+      "what_he": "קערית ענבים",
+      "prompt": "a tiny ceramic bowl of green grapes"
+    },
+    {
+      "what_he": "עציץ קטן",
+      "prompt": "a small potted green plant in a terracotta pot"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשמכיר את זה מקרוב",
+    "sub": "שגם להם הביקור הבא יהיה קל יותר"
+  },
+  "caption": "6 משפטים כשהם מתביישים מול אורחים 🙈\n\nבמקום ללחוץ שיגידו שלום, לתת להם זמן להתחמם\n\n1 זה בסדר לחכות קצת לפני שמדברים\n2 אפשר לנופף במקום להגיד שלום\n3 רוצה להראות להם את הציור שלך?\n4 אני לידך, לא ממהרים לשום מקום\n5 זה בסדר ככה זה אצלנו\n6 ראיתי שאמרת להם שלום בסוף\n\nשלחו את הפוסט להורה שמכיר את זה 💌\n\n#הורות #ביישנות #אורחים #ילדים #לומיבוק",
+  "fb_text": ""
+}

@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-25-c",
+  "date": "2026-12-25",
+  "option": "c",
+  "title": "6 משפטים כשהם מצליחים משהו חדש",
+  "angle_he": "במקום ״כל הכבוד!״, משפטים שרואים את הדרך ולא רק את התוצאה",
+  "topic_id": "first-success-praise",
+  "cover": {
+    "line1": "משפטים כשהם מצליחים",
+    "line2": "משהו חדש לגמרי",
+    "sticker": {
+      "what_he": "גביע זהב קטן",
+      "prompt": "a shiny small golden trophy cup with two curly handles on a wooden base",
+      "motion": "rise"
+    },
+    "number": "6"
+  },
+  "number_object": {
+    "what_he": "מדליה עגולה זהובה",
+    "prompt": "a big round puffy gold felt medal with a stitched rim and a plain empty centre, seen from the front"
+  },
+  "intro": {
+    "title": "מה חסר ב״כל הכבוד״?",
+    "rows": [
+      "זה נגמר אחרי שנייה",
+      "הם לא יודעים על מה בדיוק",
+      "המאמץ שלהם נשאר בצד"
+    ],
+    "body": "משפט שמראה מה ראינו\nגורם להם לרצות לנסות שוב",
+    "sticker": {
+      "what_he": "מגדל כוסות צבעוניות",
+      "prompt": "a small tower of colourful plastic stacking cups",
+      "motion": "hop"
+    }
+  },
+  "items": [
+    {
+      "line": "ראיתי כמה ניסית עד שזה הצליח",
+      "label": "המאמץ קודם",
+      "body": "כשמשבחים את הניסיון\nהם ממשיכים לנסות גם כשקשה",
+      "sticker": {
+        "what_he": "אופניים עם גלגלי עזר",
+        "prompt": "a small red bicycle with training wheels and a bell",
+        "motion": "bounce"
+      }
+    },
+    {
+      "line": "איך הרגשת כשזה סוף סוף הצליח?",
+      "label": "שואלים אותם",
+      "body": "ככה הגאווה נשארת שלהם\nולא תלויה במה שאנחנו אומרים",
+      "sticker": {
+        "what_he": "פיצוץ קונפטי",
+        "prompt": "a small party popper bursting colourful paper confetti",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "איך עשית את זה? אני רוצה ללמוד",
+      "label": "הם המורים",
+      "body": "להסביר זה להצליח פעם שנייה\nוהם מרגישים גדולים",
+      "sticker": {
+        "what_he": "נעל עם שרוך קשור",
+        "prompt": "a single blue sneaker with a neatly tied bow lace",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "בשבוע שעבר זה עוד היה קשה לך",
+      "label": "מסתכלים אחורה",
+      "body": "כשרואים את הדרך שעשו\nקל יותר להאמין בפעם הבאה",
+      "sticker": {
+        "what_he": "שרפרף עץ קטן",
+        "prompt": "a small wooden step stool with two steps",
+        "motion": "wobble"
+      }
+    },
+    {
+      "line": "בא לך לספר לסבתא בטלפון?",
+      "label": "חוגגים יחד",
+      "body": "לספר למישהו אהוב מכפיל את השמחה\nוהרגע הזה נשאר גדול",
+      "sticker": {
+        "what_he": "טלפון צעצוע אדום",
+        "prompt": "a little red toy telephone with a curly cord and round buttons",
+        "motion": "beat"
+      }
+    },
+    {
+      "line": "מה הדבר הבא שבא לך לנסות?",
+      "label": "ממשיכים הלאה",
+      "body": "הצלחה אחת פותחת את הבאה\nוהם כבר מחכים לה",
+      "sticker": {
+        "what_he": "מפת אוצר מגולגלת",
+        "prompt": "a small rolled treasure map with a dotted path and a red X",
+        "motion": "fly"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "בלון מסיבה",
+      "prompt": "a small shiny blue party balloon on a curly ribbon"
+    },
+    {
+      "what_he": "קאפקייק עם נר",
+      "prompt": "a small cupcake with pink icing and one candle"
+    },
+    {
+      "what_he": "טיל צעצוע ירוק",
+      "prompt": "a small green toy rocket with round windows"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשגאה בהם",
+    "sub": "שגם להם יהיו מילים לרגע הזה"
+  },
+  "caption": "6 משפטים כשהם מצליחים משהו חדש 🏆\n\nבמקום ״כל הכבוד!״, להגיד מה ראינו בדרך\n\n1 ראיתי כמה ניסית עד שזה הצליח\n2 איך הרגשת כשזה סוף סוף הצליח?\n3 איך עשית את זה? אני רוצה ללמוד\n4 בשבוע שעבר זה עוד היה קשה לך\n5 בא לך לספר לסבתא בטלפון?\n6 מה הדבר הבא שבא לך לנסות?\n\nשלחו את הפוסט להורה שגאה בהם 💌\n\n#הורות #ילדים #הצלחה #ביטחוןעצמי #לומיבוק",
+  "fb_text": ""
+}

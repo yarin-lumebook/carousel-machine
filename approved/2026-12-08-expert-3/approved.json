@@ -96,7 +96,7 @@
         "role": "beat",
         "label": "פעם",
         "headline": "היא טיפסה מעל המעקה",
-        "body": "בת שנתיים וחצי גילתה איך\nמטפסים החוצה ממיטת התינוק.\nלפי קליבלנד קליניק,\nנפילה מהמעקה העליון של מיטת תינוק\nהיא בערך מטר ושלושים וחמישה.",
+        "body": "בת שנתיים וחצי גילתה איך\nמטפסים החוצה ממיטת התינוק.\nלפי קליבלנד קליניק, נפילה מהמעקה\nהיא בערך מטר ושלושים וחמישה.",
         "scene": {
           "action": "The girl swings one leg over the top rail of her crib, grinning, while her mother rushes in through the doorway with open arms.",
           "setting": "The girl's small Israeli bedroom at night: a white wooden crib, a small dresser, a night light shaped like a moon, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
@@ -107,7 +107,7 @@
         "role": "beat",
         "label": "פעם",
         "headline": "ערב אחד, חבטה מהחדר",
-        "body": "רצת לחדר, והיא ישבה על השטיח וצחקה.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשפעוט יודע לטפס החוצה מהמיטה,\nאולי הגיע הזמן **למיטה של גדולים**.",
+        "body": "לפי האקדמיה האמריקאית לרפואת ילדים,\nכשפעוט יודע לטפס החוצה מהמיטה,\nאולי הגיע הזמן **למיטה של גדולים**.",
         "scene": {
           "action": "The girl sits on the rug beside the crib laughing, while her mother kneels next to her with a hand on her chest, relieved.",
           "setting": "The girl's small Israeli bedroom at night: a white wooden crib, a soft rug, a night light shaped like a moon, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
@@ -118,7 +118,7 @@
         "role": "beat",
         "label": "ואז",
         "headline": "בינתיים, המזרן על הרצפה",
-        "body": "עד שהמיטה החדשה מגיעה,\nהמזרן של מיטת התינוק יורד לרצפה.\nואז מיטה נמוכה, בלי סורגים.\nוגם אם היא מתגלגלת החוצה ממיטה כזאת,\nזה בערך 60 סנטימטר, לא **מטר ושלושים**.",
+        "body": "עד שהמיטה מגיעה, המזרן יורד לרצפה.\nואם היא מתגלגלת ממנו, זה 60 סנטימטר,\nלא **מטר ושלושים**.",
         "scene": {
           "action": "The girl lies happily on the crib mattress placed directly on the floor, hugging her rabbit, while her mother tucks a blanket around her.",
           "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
@@ -128,8 +128,8 @@
         "number": 5,
         "role": "beat",
         "label": "ומאז",
-        "headline": "בודקים את החדר מהגובה שלה",
-        "body": "יורדים על הברכיים באמצע החדר,\nומסתכלים מה היא רואה מלמטה.\n## מה בודקים:\nשקעים פתוחים,\nוילונות וחוטים שהיא יכולה להסתבך בהם,\nוחלון שלא נעול.",
+        "headline": "בודקים מהגובה שלה",
+        "body": "יורדים על הברכיים באמצע החדר,\nובודקים שקעים פתוחים, חוטי וילונות,\nוחלון שלא נעול.",
         "scene": {
           "action": "The mother kneels in the middle of the room at the girl's height, looking around toward the window and the socket, the girl copying her on her knees.",
           "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
@@ -140,7 +140,7 @@
         "role": "beat",
         "label": "ומאז",
         "headline": "ומה עם השידה והארון?",
-        "body": "מחברים לקיר את השידה והארון,\nושמים נעילת ילדים על המגירות,\nכדי שלא תטפס עליהן כמו על מדרגות.\n## ועוד דבר:\nמפנים רהיטים וצעצועים גדולים\nשהיא יכולה ליפול עליהם.",
+        "body": "מחברים לקיר את השידה והארון,\nושמים נעילת ילדים על המגירות,\nכדי שלא תטפס עליהן כמו על מדרגות.",
         "scene": {
           "action": "The mother fixes a small dresser to the wall with a strap while the girl hands her the screwdriver handle, both focused.",
           "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
@@ -151,7 +151,7 @@
         "role": "beat",
         "label": "ומאז",
         "headline": "שער בראש המדרגות",
-        "body": "אם היא קמה בלילה ויוצאת מהחדר,\nצריך שער בראש המדרגות.\nויש משפחות ששמות שער גם בדלת החדר.\n> ״בלילה נשארים בחדר שלך״",
+        "body": "אם היא קמה בלילה ויוצאת מהחדר,\nצריך שער בראש המדרגות.\n> ״בלילה נשארים בחדר שלך״",
         "scene": {
           "action": "In the hallway at night the girl stands in her pyjamas behind a closed white safety gate at the top of the stairs, her mother crouching on the other side smiling.",
           "setting": "The hallway of an Israeli home at night: the top of a short staircase with a white safety gate, a soft hallway light, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
@@ -162,7 +162,7 @@
         "role": "beat",
         "label": "מה מחזיר את פעם",
         "headline": "כל מה שאפשר לטפס עליו",
-        "body": "כיסא קטן ליד החלון, ארגז צעצועים,\nערימת כריות.\nכל אחד מהם הוא כמו המעקה של פעם.\n## מה עוזר:\nבכל פעם שמשהו זז בחדר,\nלרדת שוב על הברכיים ולבדוק.",
+        "body": "כיסא ליד החלון, ארגז צעצועים, כריות.\nכל אחד מהם הוא כמו המעקה של פעם.\nוכשמשהו זז בחדר, בודקים שוב מלמטה.",
         "scene": {
           "action": "The girl stands on a small chair by the window reaching for the curtain, and her mother gently lifts her down.",
           "setting": "The girl's small Israeli bedroom at night: a low white toddler bed, a small dresser, a night light shaped like a moon, a window with light curtains, a plain pale wall. The upper third of the frame stays calm: a plain soft wall, no faces or hands there."
@@ -322,9 +322,9 @@
     "brand_on_cta": true,
     "post_text": {
       "caption": "את חוששת שהיא תיפול מהמיטה, עכשיו כשאין לה סורגים? 🌙\nבינתיים המזרן על הרצפה, ואז מיטה נמוכה.\nשידה וארון מחוברים לקיר, ושער בראש המדרגות.\nולבדוק את החדר מהגובה שלה, על הברכיים.\nתשמרי את הפוסט לפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖",
-      "fb_text": "היא טיפסה מעל המעקה 🌙\nבת שנתיים וחצי גילתה איך\nמטפסים החוצה ממיטת התינוק.\nלפי קליבלנד קליניק,\nנפילה מהמעקה העליון של מיטת תינוק\nהיא בערך מטר ושלושים וחמישה.\n\nערב אחד, חבטה מהחדר\nרצת לחדר, והיא ישבה על השטיח וצחקה.\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשפעוט יודע לטפס החוצה מהמיטה,\nאולי הגיע הזמן למיטה של גדולים.\n\nבינתיים, המזרן על הרצפה\nעד שהמיטה החדשה מגיעה,\nהמזרן של מיטת התינוק יורד לרצפה.\nואז מיטה נמוכה, בלי סורגים.\nוגם אם היא מתגלגלת החוצה ממיטה כזאת,\nזה בערך 60 סנטימטר, לא מטר ושלושים.\n\nבודקים את החדר מהגובה שלה\nיורדים על הברכיים באמצע החדר,\nומסתכלים מה היא רואה מלמטה.\nמה בודקים:\nשקעים פתוחים,\nוילונות וחוטים שהיא יכולה להסתבך בהם,\nוחלון שלא נעול.\n\nומה עם השידה והארון?\nמחברים לקיר את השידה והארון,\nושמים נעילת ילדים על המגירות,\nכדי שלא תטפס עליהן כמו על מדרגות.\nועוד דבר:\nמפנים רהיטים וצעצועים גדולים\nשהיא יכולה ליפול עליהם.\n\nשער בראש המדרגות\nאם היא קמה בלילה ויוצאת מהחדר,\nצריך שער בראש המדרגות.\nויש משפחות ששמות שער גם בדלת החדר.\n״בלילה נשארים בחדר שלך״\n\nכל מה שאפשר לטפס עליו\nכיסא קטן ליד החלון, ארגז צעצועים,\nערימת כריות.\nכל אחד מהם הוא כמו המעקה של פעם.\nמה עוזר:\nבכל פעם שמשהו זז בחדר,\nלרדת שוב על הברכיים ולבדוק.\n\nבלי סורגים\nהשמירה עוברת לחדר\nמה שהמעקה עשה פעם,\nעושים עכשיו מיטה נמוכה\nוחדר שבדקת מהגובה שלה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖"
+      "fb_text": "היא טיפסה מעל המעקה 🌙\nבת שנתיים וחצי גילתה איך\nמטפסים החוצה ממיטת התינוק.\nלפי קליבלנד קליניק, נפילה מהמעקה\nהיא בערך מטר ושלושים וחמישה.\n\nערב אחד, חבטה מהחדר\nלפי האקדמיה האמריקאית לרפואת ילדים,\nכשפעוט יודע לטפס החוצה מהמיטה,\nאולי הגיע הזמן למיטה של גדולים.\n\nבינתיים, המזרן על הרצפה\nעד שהמיטה מגיעה, המזרן יורד לרצפה.\nואם היא מתגלגלת ממנו, זה 60 סנטימטר,\nלא מטר ושלושים.\n\nבודקים מהגובה שלה\nיורדים על הברכיים באמצע החדר,\nובודקים שקעים פתוחים, חוטי וילונות\nוחלון שלא נעול.\n\nומה עם השידה והארון?\nמחברים לקיר את השידה והארון,\nושמים נעילת ילדים על המגירות,\nכדי שלא תטפס עליהן כמו על מדרגות.\n\nשער בראש המדרגות\nאם היא קמה בלילה ויוצאת מהחדר,\nצריך שער בראש המדרגות.\n״בלילה נשארים בחדר שלך״\n\nכל מה שאפשר לטפס עליו\nכיסא ליד החלון, ארגז צעצועים, כריות.\nכל אחד מהם הוא כמו המעקה של פעם.\nוכשמשהו זז בחדר, בודקים שוב מלמטה.\n\nבלי סורגים\nהשמירה עוברת לחדר\nמה שהמעקה עשה פעם,\nעושים עכשיו מיטה נמוכה\nוחדר שבדקת מהגובה שלה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא יוצאת מהמיטה בלילה 🔖"
     }
   },
   "copy_style": "story",
-  "frozen_at": "2026-12-03T00:41:18+02:00"
+  "frozen_at": "2026-12-15T17:15:58+02:00"
 }

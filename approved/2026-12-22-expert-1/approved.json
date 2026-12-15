@@ -92,7 +92,7 @@
       {
         "number": 2,
         "role": "beat",
-        "headline": "הלילה הראשון שלה\nבלעדייך",
+        "headline": "הלילה הראשון בלעדייך",
         "body": "היא אוהבת את סבא וסבתא מאוד,\nומכירה אותם טוב ביום.\nאבל לישון שם, במיטה אחרת ובחושך,\nזה **החלק החדש**.\nהנה ארבעה דברים קטנים לעשות לפני.",
         "scene": {
           "action": "The girl sits on the grandparents' sofa between her grandmother and grandpa, looking a little unsure, holding her plush star.",
@@ -103,8 +103,8 @@
         "number": 3,
         "role": "beat",
         "label": "1: קודם צהריים",
-        "headline": "קודם צהריים,\nורק אחר כך לילה",
-        "body": "לפני הלילה, תביאי אותה כמה פעמים\nלביקור קצר אצלם, בלעדייך.\nשעה אחת, אחר כך אחר צהריים שלם.\nככה היא מתרגלת להיות **רחוק ממך**.",
+        "headline": "קודם צהריים, ואז לילה",
+        "body": "תביאי אותה לביקורים קצרים, בלעדייך.\nשעה, ואחר כך אחר צהריים שלם.\nככה היא מתרגלת להיות **רחוק ממך**.",
         "scene": {
           "action": "The girl naps on the grandparents' sofa in the afternoon under a knitted throw while her grandpa reads a newspaper nearby.",
           "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -115,7 +115,7 @@
         "role": "beat",
         "label": "2: הבית בתיק",
         "headline": "מה היא אורזת לתיק לילה?",
-        "body": "השמיכה שלה, הבובה שהיא ישנה איתה,\nואם היא רגילה, גם אור לילה קטן.\nתני לה לבחור ולארוז אותם **בעצמה**.",
+        "body": "השמיכה, הבובה, ואולי אור לילה קטן.\nתני לה לבחור ולארוז אותם **בעצמה**.",
         "scene": {
           "action": "The girl packs her own blanket, plush star and a small night light into an overnight bag on her bed at home, her mother watching.",
           "setting": "The girl's Israeli bedroom at home: a low bed with a star blanket, an open overnight bag, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -126,7 +126,7 @@
         "role": "beat",
         "label": "3: אותו ערב",
         "headline": "אותו ערב, גם אצל סבתא",
-        "body": "מקלחת.\nפיג׳מה.\nצחצוח שיניים.\nאותו ספר מהבית.\nתשלחי לסבתא את הסדר, **בדיוק ככה**.",
+        "body": "מקלחת. פיג׳מה. צחצוח שיניים.\nאותו ספר מהבית.\nתשלחי לסבתא את הסדר, **בדיוק ככה**.",
         "scene": {
           "action": "The grandmother reads the girl's own picture book to her in the guest bed, the girl in star pajamas snuggled under her own blanket.",
           "setting": "The guest bedroom at the grandparents' Israeli apartment: a neat bed with a knitted throw, a small bedside lamp, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -136,8 +136,8 @@
         "number": 6,
         "role": "beat",
         "label": "4: מתי חוזרים",
-        "headline": "להגיד מתי את חוזרת,\nבמילים שהיא מבינה",
-        "body": "״מחר״ זה רחוק לילדה קטנה.\nעדיף זמן שהיא מבינה:\n> ״אני באה בבוקר, אחרי שתישני.״\nואז לבוא בדיוק **כמו שאמרת**.",
+        "headline": "״מחר״ זה רחוק לילדה קטנה",
+        "body": "> ״אני באה בבוקר, אחרי שתישני.״\nואז לבוא בדיוק **כמו שאמרת**.",
         "scene": {
           "action": "The mother kneels in front of the girl at the grandparents' door, mimicking sleep with her hands on her cheek, the girl giggling.",
           "setting": "The grandparents' cosy Israeli apartment: a patterned rug, an armchair, plants on the windowsill, plain pale walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -299,9 +299,9 @@
     },
     "post_text": {
       "caption": "לילה ראשון שלה אצל סבא וסבתא, בלעדייך? יש 4 דברים לעשות לפני. 🌙\nקודם כמה ביקורים קצרים בלעדייך, ורק אחר כך לילה.\nהשמיכה, הבובה ואור הלילה נכנסים איתה לתיק.\nאותו סדר ערב גם אצל סבתא.\nומשפט שהיא מבינה: ״אני באה בבוקר, אחרי שתישני״.\nתשמרי את הפוסט לפעם הבאה שהיא ישנה אצל סבא וסבתא 🔖",
-      "fb_text": "הלילה הראשון שלה\nבלעדייך 🌙\nהיא אוהבת את סבא וסבתא מאוד,\nומכירה אותם טוב ביום.\nאבל לישון שם, במיטה אחרת ובחושך,\nזה החלק החדש.\nהנה ארבעה דברים קטנים לעשות לפני.\n\nקודם צהריים,\nורק אחר כך לילה\nלפני הלילה, תביאי אותה כמה פעמים\nלביקור קצר אצלם, בלעדייך.\nשעה אחת, אחר כך אחר צהריים שלם.\nככה היא מתרגלת להיות רחוק ממך.\n\nמה היא אורזת לתיק לילה?\nהשמיכה שלה, הבובה שהיא ישנה איתה,\nואם היא רגילה, גם אור לילה קטן.\nתני לה לבחור ולארוז אותם בעצמה.\n\nאותו ערב, גם אצל סבתא\nמקלחת.\nפיג׳מה.\nצחצוח שיניים.\nאותו ספר מהבית.\nתשלחי לסבתא את הסדר, בדיוק ככה.\n\nלהגיד מתי את חוזרת,\nבמילים שהיא מבינה\n״מחר״ זה רחוק לילדה קטנה.\nעדיף זמן שהיא מבינה:\n״אני באה בבוקר, אחרי שתישני.״\nואז לבוא בדיוק כמו שאמרת.\n\nפרידה קצרה, בלי לחזור\nחיבוק, נשיקה, ״להתראות״, ויוצאים.\nגם אם היא בוכה בדלת.\nכל חזרה לעוד חיבוק מאריכה את הפרידה.\nוסבא וסבתא יודעים להחזיק את הרגע.\n\nובבוקר, את בדלת\nכמו שאמרת\nכשאת חוזרת בזמן שהבטחת,\nהיא לומדת שאפשר לישון שם בלעדייך,\nכי אמא חוזרת.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא ישנה אצל סבא וסבתא 🔖"
+      "fb_text": "הלילה הראשון בלעדייך\nהיא אוהבת את סבא וסבתא מאוד, 🌙\nומכירה אותם טוב ביום.\nאבל לישון שם, במיטה אחרת ובחושך,\nזה החלק החדש.\nהנה ארבעה דברים קטנים לעשות לפני.\n\nקודם צהריים, ואז לילה\nתביאי אותה לביקורים קצרים, בלעדייך.\nשעה ואחר כך אחר צהריים שלם.\nככה היא מתרגלת להיות רחוק ממך.\n\nמה היא אורזת לתיק לילה?\nהשמיכה הבובה ואולי אור לילה קטן.\nתני לה לבחור ולארוז אותם בעצמה.\n\nאותו ערב, גם אצל סבתא\nמקלחת. פיג׳מה. צחצוח שיניים.\nאותו ספר מהבית.\nתשלחי לסבתא את הסדר, בדיוק ככה.\n\n״מחר״ זה רחוק לילדה קטנה.\n״אני באה בבוקר, אחרי שתישני.״\nואז לבוא בדיוק כמו שאמרת.\n\nפרידה קצרה, בלי לחזור\nחיבוק, נשיקה, ״להתראות״, ויוצאים.\nגם אם היא בוכה בדלת.\nכל חזרה לעוד חיבוק מאריכה את הפרידה.\nוסבא וסבתא יודעים להחזיק את הרגע.\n\nובבוקר, את בדלת\nכמו שאמרת\nכשאת חוזרת בזמן שהבטחת,\nהיא לומדת שאפשר לישון שם בלעדייך,\nכי אמא חוזרת.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא ישנה אצל סבא וסבתא 🔖"
     }
   },
   "copy_style": "story",
-  "frozen_at": "2026-12-03T00:41:19+02:00"
+  "frozen_at": "2026-12-15T17:14:21+02:00"
 }

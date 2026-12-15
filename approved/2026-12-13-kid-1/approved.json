@@ -81,13 +81,13 @@
         "number": 1,
         "role": "hook",
         "headline": "אמא, אחרי חנוכה\nאני לא בוכה בגן\nכי רע לי שם",
-        "body": "רק שכחתי איך נפרדים. מה יעזור לי"
+        "body": "רק שכחתי איך נפרדים, אז מה יעזור לי?"
       },
       {
         "number": 2,
         "role": "beat",
-        "headline": "הבוקר הראשון אחרי חנוכה",
-        "body": "שבוע שלם היינו ביחד בבית.\nסופגניות, פיג׳מות, בלי למהר לשום מקום.\nוהיום, ליד השער של הגן,\nאני נצמדת לך לרגל.\nאני רואה איך את מסתכלת עליי,\nואני יודעת מה את **חושבת**.",
+        "headline": "החזרה לגן אחרי חנוכה",
+        "body": "שבוע שלם היינו ביחד בבית.\nסופגניות, פיג׳מות, בלי למהר לשום מקום.\nועכשיו, ליד השער של הגן, אני נצמדת לך לרגל.\nאני רואה איך את מסתכלת עליי,\nואני יודעת מה את **חושבת**.",
         "scene": {
           "action": "The girl clings to her mother's leg at the kindergarten gate while other children run inside behind them.",
           "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
@@ -96,8 +96,8 @@
       {
         "number": 3,
         "role": "beat",
-        "headline": "״היא כבר הייתה רגילה לגן״",
-        "body": "הייתי. ואז היה לי שבוע שלם איתך.\n## מה יעזור לי:\nשנדבר בערב על הבוקר של מחר,\nמי מחכה לי בגן, ובמה אני **אשחק**.",
+        "headline": "״היא כבר התרגלה לגן״",
+        "body": "התרגלתי. ואז היה לי שבוע שלם איתך.\n## מה יעזור לי:\nשנדבר בערב על הבוקר של מחר,\nמי מחכה לי בגן, ובמה אני **אשחק**.",
         "scene": {
           "action": "The evening before, the mother and girl sit on the sofa looking at a few photos of the girl's kindergarten friends on the mother's phone, the girl smiling.",
           "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
@@ -107,7 +107,7 @@
         "number": 4,
         "role": "beat",
         "headline": "״עוד חיבוק אחד, ואז אלך״",
-        "body": "בכל חיבוק נוסף, הפרידה מתחילה לי מחדש.\n## מה יעזור לי:\nחיבוק אחד, נשיקה, ״ביי״,\nואז את **הולכת**.",
+        "body": "בכל חיבוק נוסף, הפרידה מתחילה לי מחדש.\n## מה יעזור לי:\nחיבוק אחד, נשיקה, ״ביי״, ואז את **הולכת**.",
         "scene": {
           "action": "At the gate the mother gives the girl one warm hug and a kiss on the forehead, already standing to leave.",
           "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
@@ -116,7 +116,7 @@
       {
         "number": 5,
         "role": "beat",
-        "headline": "״אולי אחזור להציץ בה״",
+        "headline": "״אולי אחזור להסתכל\nשהכל בסדר?״",
         "body": "כשאת חוזרת, אני מתחילה לבכות שוב.\n## מה יעזור לי:\nשתלכי כשאמרת שאת הולכת,\nושתחזרי בדיוק **כשהבטחת**.",
         "scene": {
           "action": "The mother walks away down the path without looking back, while inside the yard the girl holds the teacher's hand.",
@@ -127,7 +127,7 @@
         "number": 6,
         "role": "beat",
         "headline": "״אני אבוא בשלוש וחצי״",
-        "body": "אני לא יודעת מתי זה שלוש וחצי.\n## מה יעזור לי:\nמשפט שאני מבינה:\n> ״אני באה אחרי המנוחה, לפני הגינה.״",
+        "body": "אני לא יודעת מתי זה שלוש וחצי.\n## מה יעזור לי:\nמשפט שאני מבינה:\n> ״אני באה אחרי ארוחת הצהריים״",
         "scene": {
           "action": "Kneeling at the girl's eye level at the gate, the mother counts on her fingers as she explains when she will come back.",
           "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
@@ -137,7 +137,7 @@
         "number": 7,
         "role": "beat",
         "headline": "״אולי היא לא מוכנה לחזור״",
-        "body": "אני רק צריכה כמה בקרים.\nאל תוותרי לי על הגן בגלל הבכי,\nותספרי לגננת שקשה לי הבוקר,\nככה היא תדע לעזור לי **להיכנס**.",
+        "body": "אני רק צריכה כמה בקרים. אל תוותרי לי על הגן\nבגלל הבכי, ותספרי לגננת שקשה לי הבוקר,\nככה היא תדע לעזור לי **להיכנס**.",
         "scene": {
           "action": "The mother speaks quietly with the kind kindergarten teacher at the gate while the girl peeks out from behind her coat.",
           "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
@@ -147,7 +147,7 @@
         "number": 8,
         "role": "turn",
         "headline": "אמא, אני אוהבת את הגן שלי",
-        "body": "אחרי שבוע שלם איתך, קשה לי להתחיל שוב.\nאני רק צריכה כמה בקרים\nלזכור איך **נפרדים**.",
+        "body": "אחרי שבוע שלם איתך, קשה לי להתחיל שוב.\nאני רק צריכה כמה בקרים לזכור איך **נפרדים**.",
         "scene": {
           "action": "At pickup the girl runs out of the gate into her mother's open arms, both laughing.",
           "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
@@ -157,15 +157,15 @@
         "number": 9,
         "role": "story_cta",
         "headline": "תשמרי את הפוסט",
-        "body": "לפעם הבאה שהיא חוזרת לגן מחופש",
+        "body": "לפעם הבאה שהיא חוזרת לגן",
         "scene": {
           "action": "Mother and girl walk home hand in hand along a sunny street, the yellow backpack bouncing on the girl's back.",
           "setting": "An Israeli kindergarten entrance and the girl's home: the gate of an Israeli kindergarten on a bright winter morning: a low green metal gate, a sandy yard with a slide, a colourful wall painted with simple flowers; at home a cosy hallway with a coat rack and a small backpack. The upper third of the frame stays calm: a plain soft wall or background, no faces or hands there."
         }
       }
     ],
-    "caption": "אמא, אחרי חנוכה אני בוכה בשער, ולא כי רע לי בגן.\nפשוט שכחתי איך נפרדים.\nתדברי איתי בערב על מי מחכה לי מחר בגן.\nבבוקר תני לי חיבוק אחד, ואז תלכי.\nותגידי לי מתי את באה, במילים שאני מבינה.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש",
-    "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא חוזרת לגן מחופש",
+    "caption": "אמא, אחרי חנוכה אני בוכה בשער, ולא כי רע לי בגן.\nפשוט שכחתי איך נפרדים.\nתדברי איתי בערב על מי מחכה לי מחר בגן.\nבבוקר תני לי חיבוק אחד, ואז תלכי.\nותגידי לי מתי את באה, במילים שאני מבינה.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן",
+    "cta": "תשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן",
     "sources": [
       {
         "id": "src-aap-sep",
@@ -282,10 +282,10 @@
     ],
     "conversion_rationale": "הכריכה אומרת מי מדברת, על מה ומתי: הילדה לאמא, בגן אחרי חנוכה, ולמה היא בוכה בשער. כל שקופית עונה על מחשבה של אמא עם דבר אחד לעשות מחר בבוקר.",
     "post_text": {
-      "caption": "אמא, אחרי חנוכה אני בוכה בשער, ולא כי רע לי בגן. 🎒\nפשוט שכחתי איך נפרדים.\nתדברי איתי בערב על מי מחכה לי מחר בגן.\nבבוקר תני לי חיבוק אחד, ואז תלכי.\nותגידי לי מתי את באה, במילים שאני מבינה.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן מחופש 🔖",
-      "fb_text": "הבוקר הראשון אחרי חנוכה 🎒\nשבוע שלם היינו ביחד בבית.\nסופגניות, פיג׳מות, בלי למהר לשום מקום.\nוהיום, ליד השער של הגן,\nאני נצמדת לך לרגל.\nאני רואה איך את מסתכלת עליי,\nואני יודעת מה את חושבת.\n\n״היא כבר הייתה רגילה לגן״\nהייתי. ואז היה לי שבוע שלם איתך.\nמה יעזור לי:\nשנדבר בערב על הבוקר של מחר,\nמי מחכה לי בגן, ובמה אני אשחק.\n\n״עוד חיבוק אחד, ואז אלך״\nבכל חיבוק נוסף, הפרידה מתחילה לי מחדש.\nמה יעזור לי:\nחיבוק אחד, נשיקה, ״ביי״,\nואז את הולכת.\n\n״אולי אחזור להציץ בה״\nכשאת חוזרת, אני מתחילה לבכות שוב.\nמה יעזור לי:\nשתלכי כשאמרת שאת הולכת,\nושתחזרי בדיוק כשהבטחת.\n\n״אני אבוא בשלוש וחצי״\nאני לא יודעת מתי זה שלוש וחצי.\nמה יעזור לי:\nמשפט שאני מבינה:\n״אני באה אחרי המנוחה, לפני הגינה.״\n\n״אולי היא לא מוכנה לחזור״\nאני רק צריכה כמה בקרים.\nאל תוותרי לי על הגן בגלל הבכי,\nותספרי לגננת שקשה לי הבוקר,\nככה היא תדע לעזור לי להיכנס.\n\nאמא, אני אוהבת את הגן שלי\nאחרי שבוע שלם איתך, קשה לי להתחיל שוב.\nאני רק צריכה כמה בקרים\nלזכור איך נפרדים.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא חוזרת לגן מחופש 🔖"
+      "caption": "אמא, אחרי חנוכה אני בוכה בשער, ולא כי רע לי בגן. 🎒\nפשוט שכחתי איך נפרדים.\nתדברי איתי בערב על מי מחכה לי מחר בגן.\nבבוקר תני לי חיבוק אחד, ואז תלכי.\nותגידי לי מתי את באה, במילים שאני מבינה.\nתשמרי את הפוסט לפעם הבאה שהיא חוזרת לגן 🔖",
+      "fb_text": "החזרה לגן אחרי חנוכה 🎒\nשבוע שלם היינו ביחד בבית.\nסופגניות, פיג׳מות, בלי למהר לשום מקום.\nועכשיו, ליד השער של הגן, אני נצמדת לך לרגל.\nאני רואה איך את מסתכלת עליי,\nואני יודעת מה את חושבת.\n\n״היא כבר התרגלה לגן״\nהתרגלתי. ואז היה לי שבוע שלם איתך.\nמה יעזור לי:\nשנדבר בערב על הבוקר של מחר,\nמי מחכה לי בגן, ובמה אני אשחק.\n\n״עוד חיבוק אחד, ואז אלך״\nבכל חיבוק נוסף, הפרידה מתחילה לי מחדש.\nמה יעזור לי:\nחיבוק אחד, נשיקה, ״ביי״, ואז את הולכת.\n\n״אולי אחזור להסתכל\nשהכל בסדר?״\nכשאת חוזרת, אני מתחילה לבכות שוב.\nמה יעזור לי:\nשתלכי כשאמרת שאת הולכת,\nושתחזרי בדיוק כשהבטחת.\n\n״אני אבוא בשלוש וחצי״\nאני לא יודעת מתי זה שלוש וחצי.\nמה יעזור לי:\nמשפט שאני מבינה:\n״אני באה אחרי ארוחת הצהריים״\n\n״אולי היא לא מוכנה לחזור״\nאני רק צריכה כמה בקרים. אל תוותרי לי על הגן\nבגלל הבכי, ותספרי לגננת שקשה לי הבוקר,\nככה היא תדע לעזור לי להיכנס.\n\nאמא, אני אוהבת את הגן שלי\nאחרי שבוע שלם איתך, קשה לי להתחיל שוב.\nאני רק צריכה כמה בקרים לזכור איך נפרדים.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא חוזרת לגן 🔖"
     }
   },
   "copy_style": "story",
-  "frozen_at": "2026-12-03T13:57:39+02:00"
+  "frozen_at": "2026-12-15T16:11:33+02:00"
 }

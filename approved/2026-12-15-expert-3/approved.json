@@ -95,8 +95,8 @@
         "number": 2,
         "role": "beat",
         "label": "פעם",
-        "headline": "בתספורת הראשונה\nהיא בכתה כבר בדלת",
-        "body": "מכונה מזמזמת, אור חזק מעל המראה,\nוריח חריף של ספריי לשיער.\nלפי שירות הבריאות הבריטי,\nיש ילדים שהמספרה עצמה **קשה להם**:\nהרעש, האורות החזקים והריחות.",
+        "headline": "היא בכתה כבר בדלת",
+        "body": "מכונה מזמזמת, אור חזק, ריח של ספריי.\nלפי שירות הבריאות הבריטי, יש ילדים\nשהמספרה עצמה **קשה להם**.",
         "scene": {
           "action": "The girl stops in the salon doorway holding her mother's hand, her face crumpling into tears, the hair dryer roaring at the counter.",
           "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -118,7 +118,7 @@
         "role": "beat",
         "label": "ואז",
         "headline": "לפני התספורת השנייה",
-        "body": "אמא שלה התחילה להכין אותה שבוע לפני,\nעם כמה עצות קטנות\nשל שירות הבריאות הבריטי.\nוהפעם, היא כבר **ידעה** מה מחכה לה.",
+        "body": "אמא שלה הכינה אותה שבוע לפני,\nעם עצות של שירות הבריאות הבריטי.\nוהפעם, היא כבר **ידעה** מה מחכה לה.",
         "scene": {
           "action": "The mother sits on the sofa with the girl on her lap, both looking at a tablet together, the girl curious.",
           "setting": "A small Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -139,8 +139,8 @@
         "number": 6,
         "role": "beat",
         "label": "ומאז",
-        "headline": "אוזניות עם שיר שהיא אוהבת",
-        "body": "ככה הרעש של המכונה ושל המייבש\nמגיע אליה חלש יותר.\n> ״שמים אוזניות. איזה שיר?״\nוהזמזום נבלע **בשיר שלה**.",
+        "headline": "אוזניות ושיר אהוב",
+        "body": "ככה רעש המכונה מגיע אליה חלש יותר.\n> ״שמים אוזניות. איזה שיר?״\nוהזמזום נבלע **בשיר שלה**.",
         "scene": {
           "action": "The girl sits in the salon chair wearing big soft headphones, swinging her feet and smiling, while the hairdresser trims behind her.",
           "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -162,7 +162,7 @@
         "role": "beat",
         "label": "ואם זה חוזר",
         "headline": "מה יכול להחזיר את הבכי?",
-        "body": "אצלה זה חזר כשהפתיעו אותה מאחורה.\nאז לפני כל כלי אומרים לה:\n> ״עכשיו מסרק, ועכשיו מספריים.״\nואם היא בכל זאת זזה,\nעוצרים רגע, והיא קמה **לזוז** קצת.",
+        "body": "אצלה זה חזר כשהפתיעו אותה מאחורה.\nאז לפני כל כלי אומרים לה:\n> ״עכשיו מסרק, ועכשיו מספריים.״\nואם היא זזה, עוצרים לה **הפסקה** קצרה.",
         "scene": {
           "action": "The girl hops on the salon floor holding her mother's hands in a short break, laughing, the empty chair waiting behind.",
           "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -299,9 +299,9 @@
     "brand_on_cta": true,
     "post_text": {
       "caption": "רעש, אור חזק וריח חריף, ובת 3 בוכה כבר בדלת של המספרה. ✂️\nמצלמים את המספרה ואת הספרית, ומציצים שם יום לפני.\nאוזניות עם שיר שהיא אוהבת, נגד הרעש של המכונה.\nשעון חול ליד המראה, ומשפט קצר לפני כל כלי.\nואם קשה לה, עוצרים רגע וקמים לזוז.\nתשמרי את הפוסט לפעם הבאה שהיא מסתפרת 🔖",
-      "fb_text": "בתספורת הראשונה\nהיא בכתה כבר בדלת ✂️\nמכונה מזמזמת, אור חזק מעל המראה,\nוריח חריף של ספריי לשיער.\nלפי שירות הבריאות הבריטי,\nיש ילדים שהמספרה עצמה קשה להם:\nהרעש, האורות החזקים והריחות.\n\nבכיסא היא רק רצתה לרדת\nהסינר מגרד, השערות נופלות על הצוואר,\nומישהי שהיא לא מכירה\nנוגעת לה בראש מאחורה.\nהיא לא יודעת כמה זמן זה עוד ייקח,\nאז היא זזה ובוכה.\n\nלפני התספורת השנייה\nאמא שלה התחילה להכין אותה שבוע לפני,\nעם כמה עצות קטנות\nשל שירות הבריאות הבריטי.\nוהפעם, היא כבר ידעה מה מחכה לה.\n\nקודם מכירים את המספרה\nמצלמים את המספרה ואת הספרית,\nומסתכלים בתמונות בבית בערב.\nויום לפני עוברים שם, רק להציץ.\nככה מחר זה כבר מקום מוכר.\n\nאוזניות עם שיר שהיא אוהבת\nככה הרעש של המכונה ושל המייבש\nמגיע אליה חלש יותר.\n״שמים אוזניות. איזה שיר?״\nוהזמזום נבלע בשיר שלה.\n\nשעון חול ליד המראה\nשעון חול קטן על השיש\nמראה לה כמה זמן לוקח כל חלק.\nהיא רואה את החול יורד,\nויודעת כמה נשאר.\n\nמה יכול להחזיר את הבכי?\nאצלה זה חזר כשהפתיעו אותה מאחורה.\nאז לפני כל כלי אומרים לה:\n״עכשיו מסרק, ועכשיו מספריים.״\nואם היא בכל זאת זזה,\nעוצרים רגע, והיא קמה לזוז קצת.\n\nאת לא צריכה הכול בפעם אחת\nתבחרי מכאן דבר אחד,\nאת מה שהכי קל לך,\nותתחילי איתו בתספורת הבאה שלה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא מסתפרת 🔖"
+      "fb_text": "היא בכתה כבר בדלת\nמכונה מזמזמת, אור חזק ריח של ספריי ✂️\nלפי שירות הבריאות הבריטי, יש ילדים\nשהמספרה עצמה קשה להם:\n\nבכיסא היא רק רצתה לרדת\nהסינר מגרד, השערות נופלות על הצוואר,\nומישהי שהיא לא מכירה\nנוגעת לה בראש מאחורה.\nהיא לא יודעת כמה זמן זה עוד ייקח,\nאז היא זזה ובוכה.\n\nלפני התספורת השנייה\nאמא שלה הכינה אותה שבוע לפני,\nעם עצות של שירות הבריאות הבריטי.\nוהפעם, היא כבר ידעה מה מחכה לה.\n\nקודם מכירים את המספרה\nמצלמים את המספרה ואת הספרית,\nומסתכלים בתמונות בבית בערב.\nויום לפני עוברים שם, רק להציץ.\nככה מחר זה כבר מקום מוכר.\n\nאוזניות ושיר אהוב\nככה רעש המכונה מגיע אליה חלש יותר.\n״שמים אוזניות. איזה שיר?״\nוהזמזום נבלע בשיר שלה.\n\nשעון חול ליד המראה\nשעון חול קטן על השיש\nמראה לה כמה זמן לוקח כל חלק.\nהיא רואה את החול יורד,\nויודעת כמה נשאר.\n\nמה יכול להחזיר את הבכי?\nאצלה זה חזר כשהפתיעו אותה מאחורה.\nאז לפני כל כלי אומרים לה:\n״עכשיו מסרק, ועכשיו מספריים.״\nואם היא זזה, עוצרים לה הפסקה קצרה.\n\nאת לא צריכה הכול בפעם אחת\nתבחרי מכאן דבר אחד,\nאת מה שהכי קל לך,\nותתחילי איתו בתספורת הבאה שלה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא מסתפרת 🔖"
     }
   },
   "copy_style": "story",
-  "frozen_at": "2026-12-03T00:41:18+02:00"
+  "frozen_at": "2026-12-15T17:13:42+02:00"
 }

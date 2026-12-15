@@ -72,11 +72,13 @@ ROLE_HOOK, ROLE_BEAT, ROLE_TURN, ROLE_CTA = "hook", "beat", "turn", "story_cta"
 ROLES = (ROLE_HOOK, ROLE_BEAT, ROLE_TURN, ROLE_CTA)
 ROLE_LABELS_HE = {ROLE_HOOK: "כריכה", ROLE_BEAT: "שקופית סיפור", ROLE_TURN: "פנייה להורים", ROLE_CTA: "שמירה"}
 LABEL_MAX_CHARS = 28                     # the slide's `label`
-COVER_PILL_MAX_CHARS = 34                # slide 1 body
+COVER_PILL_MAX_CHARS = 40                # slide 1 body (34 until 15 Dec 2026; Yarin: "text should be able to spread out more so it wont hide the charachters")
 COVER_HEADLINE_MAX_LINES, COVER_HEADLINE_LINE_MAX_CHARS = 3, 18
 HEADLINE_MAX_LINES, HEADLINE_LINE_MAX_CHARS = 2, 26
-BODY_LINE_MAX_CHARS, BODY_LINE_MAX_WORDS = 38, 12
-SLIDE_MIN_WORDS, SLIDE_MAX_WORDS = 15, 50   # story slides, headline + body, markup not counted
+BODY_LINE_MAX_CHARS, BODY_LINE_MAX_WORDS = 46, 12   # 38 until 15 Dec 2026: longer lines, fewer of them, so the text ends above the faces
+SLIDE_MIN_WORDS, SLIDE_MAX_WORDS = 12, 50   # story slides, headline + body, markup not counted. 15 until 15 Dec 2026: text at the
+                                            # normal size must end above every face (Yarin: "the text is too small now"), and
+                                            # where a person stands tall in the picture only two short lines fit above
 
 # ---------------------------------------------------------------------------
 # Markup (story-format.md section 3)

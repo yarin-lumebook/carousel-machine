@@ -1,27 +1,27 @@
 {
-  "sent_at": "2026-12-07T20:15:53+02:00",
+  "sent_at": "2026-12-15T18:58:32+02:00",
   "date": "2026-12-20T18:30:00+02:00",
   "status": "schedule",
   "slides": 9,
   "media": [
-    "https://uploads.postiz.com/lyuC3aTuGl.png",
-    "https://uploads.postiz.com/orxTgngygL.png",
-    "https://uploads.postiz.com/l34c8aKtxg.png",
-    "https://uploads.postiz.com/FBplM0yO65.png",
-    "https://uploads.postiz.com/zccYNTKB9R.png",
-    "https://uploads.postiz.com/QhPEoMT7wG.png",
-    "https://uploads.postiz.com/FQcHeIjIFE.png",
-    "https://uploads.postiz.com/SUGCpYK6yO.png",
-    "https://uploads.postiz.com/osidwrlIeK.png"
+    "https://uploads.postiz.com/oiczIKXdOE.png",
+    "https://uploads.postiz.com/3uXdiAgQDg.png",
+    "https://uploads.postiz.com/S5nQkST9PZ.png",
+    "https://uploads.postiz.com/VlgghJpm7W.png",
+    "https://uploads.postiz.com/EzTC3uFUVl.png",
+    "https://uploads.postiz.com/EYMqzRw2La.png",
+    "https://uploads.postiz.com/1MAwFP2Cz5.png",
+    "https://uploads.postiz.com/UJ1AkvuuwF.png",
+    "https://uploads.postiz.com/c49s280qLb.png"
   ],
-  "media_stamp": "44cd69c39dea29f1",
+  "media_stamp": "71dc2590ea3e082d",
   "result": [
     {
-      "postId": "cmxdlcq3c0375pn08m5n5dn5n",
+      "postId": "cmxoy42sz00hbo107fqo6yz0l",
       "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
     },
     {
-      "postId": "cmxdlcq3v0376pn083bbz3c5t",
+      "postId": "cmxoy42th00hco107vcrn7mel",
       "integration": "cmvozzo1daqn2p71c77n17ksr"
     }
   ],
@@ -327,6 +327,47 @@
           }
         ]
       }
+    },
+    {
+      "sent_at": "2026-12-07T20:15:53+02:00",
+      "date": "2026-12-20T18:30:00+02:00",
+      "status": "schedule",
+      "result": [
+        {
+          "postId": "cmxdlcq3c0375pn08m5n5dn5n",
+          "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+        },
+        {
+          "postId": "cmxdlcq3v0376pn083bbz3c5t",
+          "integration": "cmvozzo1daqn2p71c77n17ksr"
+        }
+      ],
+      "replaced": {
+        "date": "2026-12-20T18:30:00+02:00",
+        "status": "schedule",
+        "result": [
+          {
+            "postId": "cmxccck6m097lr107l1uvfgkg",
+            "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
+          },
+          {
+            "postId": "cmxccck6z097mr1075wjguok1",
+            "integration": "cmvozzo1daqn2p71c77n17ksr"
+          }
+        ],
+        "deleted": [
+          {
+            "postId": "cmxccck6m097lr107l1uvfgkg",
+            "ok": true,
+            "answer": "✅ Post cmxccck6m097lr107l1uvfgkg deleted successfully!"
+          },
+          {
+            "postId": "cmxccck6z097mr1075wjguok1",
+            "ok": true,
+            "answer": "✅ Post cmxccck6z097mr1075wjguok1 deleted successfully!"
+          }
+        ]
+      }
     }
   ],
   "replaced": {
@@ -334,24 +375,24 @@
     "status": "schedule",
     "result": [
       {
-        "postId": "cmxccck6m097lr107l1uvfgkg",
+        "postId": "cmxdlcq3c0375pn08m5n5dn5n",
         "integration": "cmvo7dp6v6lbpp71cbe2uydmk"
       },
       {
-        "postId": "cmxccck6z097mr1075wjguok1",
+        "postId": "cmxdlcq3v0376pn083bbz3c5t",
         "integration": "cmvozzo1daqn2p71c77n17ksr"
       }
     ],
     "deleted": [
       {
-        "postId": "cmxccck6m097lr107l1uvfgkg",
+        "postId": "cmxdlcq3c0375pn08m5n5dn5n",
         "ok": true,
-        "answer": "✅ Post cmxccck6m097lr107l1uvfgkg deleted successfully!"
+        "answer": "✅ Post cmxdlcq3c0375pn08m5n5dn5n deleted successfully!"
       },
       {
-        "postId": "cmxccck6z097mr1075wjguok1",
+        "postId": "cmxdlcq3v0376pn083bbz3c5t",
         "ok": true,
-        "answer": "✅ Post cmxccck6z097mr1075wjguok1 deleted successfully!"
+        "answer": "✅ Post cmxdlcq3v0376pn083bbz3c5t deleted successfully!"
       }
     ]
   }

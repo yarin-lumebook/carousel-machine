@@ -96,7 +96,7 @@
         "number": 3,
         "role": "beat",
         "label": "פעם",
-        "headline": "וחיכיתי לתינוק\nהמון זמן",
+        "headline": "וחיכיתי לתינוק המון זמן",
         "body": "ציירתי לו ציור, ובחרתי לו בגד.\nאמרת לי שהוא יבכה הרבה,\nושיהיה לך פחות זמן בשבילי.\nואמרת שתאהבי אותי **כמו קודם**.",
         "scene": {
           "action": "The girl lays a tiny baby outfit on her pregnant mother's belly as they sit on the bed together, both laughing.",
@@ -107,8 +107,8 @@
         "number": 4,
         "role": "beat",
         "label": "ואז",
-        "headline": "ואז נכנסתי לחדר שלך\nבבית החולים",
-        "body": "היו שם סבתא, דודה והמון קולות.\nכולם רכנו על התינוק.\nעמדתי ליד הדלת עם הציור,\nואף אחד לא ראה **אותי**.",
+        "headline": "ואז נכנסתי לחדר שלך",
+        "body": "בבית החולים, סבתא, דודה והמון קולות.\nכולם רכנו על התינוק.\nעמדתי ליד הדלת עם הציור,\nואף אחד לא ראה **אותי**.",
         "scene": {
           "action": "Relatives crowd around the mother and the baby in the hospital room, while the girl stands alone by the door holding a rolled up drawing.",
           "setting": "A bright Israeli maternity ward room: a hospital bed with white sheets, a clear newborn bassinet on wheels, a window with soft daylight, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -118,8 +118,8 @@
         "number": 5,
         "role": "beat",
         "label": "ומאז",
-        "headline": "אני רוצה לגעת בתינוק,\nאבל מפחדת",
-        "body": "## מה את רואה:\nילדה שעומדת רחוק מהעריסה.\n## מה קורה לי בפנים:\nאני רוצה לגעת, ולא יודעת איך.\n## מה יעזור לי:\nשתגידי לי מתי אפשר, ותראי לי איך.",
+        "headline": "אני רוצה לגעת, אבל מפחדת",
+        "body": "## מה יעזור לי:\nשתגידי לי מתי אפשר, ותראי לי איך.",
         "scene": {
           "action": "The girl stands a step away from the bassinet with her hands behind her back, looking at the baby with curiosity.",
           "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -140,8 +140,8 @@
         "number": 7,
         "role": "beat",
         "label": "ומאז",
-        "headline": "כשאת מאכילה אותו,\nאני מחכה בצד",
-        "body": "אני יושבת רחוק ומסתכלת.\n## מה יעזור לי:\nשתקראי לי לשבת צמוד אלייך,\nואולי גם סיפור בזמן שהוא אוכל.\n> ״בואי, יש פה מקום בשבילך״",
+        "headline": "כשאת מאכילה, אני בצד",
+        "body": "## מה יעזור לי:\nשתקראי לי לשבת צמוד אלייך,\nואולי גם סיפור בזמן שהוא אוכל.\n> ״בואי, יש פה מקום בשבילך״",
         "scene": {
           "action": "The mother feeds the baby on the sofa with one arm around the girl, who snuggles against her side.",
           "setting": "The Israeli living room at home: a low sand coloured sofa with a cream throw, a wooden baby bassinet, a soft rug, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -151,8 +151,8 @@
         "number": 8,
         "role": "beat",
         "label": "מה שמחזיר לי את פעם",
-        "headline": "כמה דקות כל יום,\nרק שלנו",
-        "body": "בלי טלפון, ובלי התינוק.\nאני בוחרת: פאזל, ציור או סיפור.\nואז אני שוב הכי **שלך**,\nגם אם רק לרגע.",
+        "headline": "כמה דקות רק שלנו",
+        "body": "כל יום, בלי טלפון ובלי התינוק.\nאני בוחרת: פאזל, ציור או סיפור.\nואז אני שוב הכי **שלך**, גם אם רק לרגע.",
         "scene": {
           "action": "The girl and her mother do a puzzle together at the kitchen table, just the two of them, both smiling.",
           "setting": "The Israeli kitchen at home: cream tiles, a wooden table, a window with soft light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -301,10 +301,10 @@
     "conversion_rationale": "הכריכה אומרת במילים פשוטות מה קרה ולמי: הבת הגדולה חיכתה לפגוש את אח שלה, ונתקעה ליד הדלת. הפנייה לאמא כבר בשורה הקטנה, ובחלק ״ומאז״ יש צעד לכל רגע קשה.",
     "post_text": {
       "caption": "אמא, חיכיתי לאח שלי חודשים, ובבית החולים לא הצלחתי להתקרב אליו. 👶\nתגידי לי מתי אפשר לגעת בו, ותראי לי איך.\nתבקשי מהאורחים לשחק גם איתי.\nותני לי כמה דקות כל יום, רק איתך.\nתשמרי את הפוסט לפעם הבאה שהיא פוגשת תינוק חדש 🔖",
-      "fb_text": "פעם הייתי\nהכי קטנה בבית 👶\nכולם שאלו אותי מה שלומי.\nסבתא הביאה לי במבה,\nואת הקראת לי סיפור כל ערב.\nלא היה לי עם מי להתחלק.\n\nוחיכיתי לתינוק\nהמון זמן\nציירתי לו ציור, ובחרתי לו בגד.\nאמרת לי שהוא יבכה הרבה,\nושיהיה לך פחות זמן בשבילי.\nואמרת שתאהבי אותי כמו קודם.\n\nואז נכנסתי לחדר שלך\nבבית החולים\nהיו שם סבתא, דודה והמון קולות.\nכולם רכנו על התינוק.\nעמדתי ליד הדלת עם הציור,\nואף אחד לא ראה אותי.\n\nאני רוצה לגעת בתינוק,\nאבל מפחדת\nמה את רואה:\nילדה שעומדת רחוק מהעריסה.\nמה קורה לי בפנים:\nאני רוצה לגעת, ולא יודעת איך.\nמה יעזור לי:\nשתגידי לי מתי אפשר, ותראי לי איך.\n\nכולם שואלים רק על התינוק\nכל מי שבא, מסתכל רק עליו.\nמה יעזור לי:\nשתבקשי מהאורחים לשחק גם איתי,\nולשאול אותי על הגן שלי.\n\nכשאת מאכילה אותו,\nאני מחכה בצד\nאני יושבת רחוק ומסתכלת.\nמה יעזור לי:\nשתקראי לי לשבת צמוד אלייך,\nואולי גם סיפור בזמן שהוא אוכל.\n״בואי, יש פה מקום בשבילך״\n\nכמה דקות כל יום,\nרק שלנו\nבלי טלפון, ובלי התינוק.\nאני בוחרת: פאזל, ציור או סיפור.\nואז אני שוב הכי שלך,\nגם אם רק לרגע.\n\nאני לא רחוקה ממנו, אמא\nאני רק צריכה עוד קצת זמן.\nתני לי להתקרב בקצב שלי,\nותראי אותי גם כשהוא בחדר.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא פוגשת תינוק חדש 🔖"
+      "fb_text": "פעם הייתי\nהכי קטנה בבית 👶\nכולם שאלו אותי מה שלומי.\nסבתא הביאה לי במבה,\nואת הקראת לי סיפור כל ערב.\nלא היה לי עם מי להתחלק.\n\nוחיכיתי לתינוק המון זמן\nציירתי לו ציור, ובחרתי לו בגד.\nאמרת לי שהוא יבכה הרבה,\nושיהיה לך פחות זמן בשבילי.\nואמרת שתאהבי אותי כמו קודם.\n\nואז נכנסתי לחדר שלך\nבבית החולים סבתא, דודה והמון קולות.\nכולם רכנו על התינוק.\nעמדתי ליד הדלת עם הציור,\nואף אחד לא ראה אותי.\n\nאני רוצה לגעת אבל מפחדת\nמה יעזור לי:\nשתגידי לי מתי אפשר, ותראי לי איך.\n\nכולם שואלים רק על התינוק\nכל מי שבא, מסתכל רק עליו.\nמה יעזור לי:\nשתבקשי מהאורחים לשחק גם איתי,\nולשאול אותי על הגן שלי.\n\nכשאת מאכילה אני בצד\nמה יעזור לי:\nשתקראי לי לשבת צמוד אלייך,\nואולי גם סיפור בזמן שהוא אוכל.\n״בואי, יש פה מקום בשבילך״\n\nכמה דקות רק שלנו\nכל יום, בלי טלפון, ובלי התינוק.\nאני בוחרת: פאזל, ציור או סיפור.\nואז אני שוב הכי שלך, גם אם רק לרגע.\n\nאני לא רחוקה ממנו, אמא\nאני רק צריכה עוד קצת זמן.\nתני לי להתקרב בקצב שלי,\nותראי אותי גם כשהוא בחדר.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא פוגשת תינוק חדש 🔖"
     },
     "brand_on_cta": true
   },
   "copy_style": "story",
-  "frozen_at": "2026-12-03T00:41:19+02:00"
+  "frozen_at": "2026-12-15T17:14:40+02:00"
 }

@@ -216,6 +216,8 @@ LEXICON_ERRORS = [
     (r"\bפתולוג", "clinical word פתולוגי"),
     (r"\bקוגניטיב|\bנוירולוג|\bמערכת העצבים", "jargon"),
     (r"\bטריגר", "jargon טריגר"),
+    # Yarin, 15 Dec 2026: "dont ever use מנוחה again it sounds unatural" (a kindergarten pickup time is said as אחרי ארוחת הצהריים)
+    (r"מנוח[הת](?![\u05D0-\u05EA])", "the word מנוחה sounds unnatural (say אחרי ארוחת הצהריים, or name another moment of the day)"),
     # fake certainty and guarantees
     (r"\bמוכח|\bהוכח", "fake certainty מוכח"),
     (r"\bמובטח", "guarantee מובטח"),

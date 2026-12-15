@@ -28,7 +28,7 @@ Yarin, 29 Oct 2026, after five carousels built on @lotem_lerner's structure (`me
 Every new pack is a story pack (`"copy_style": "story"`). The full rules are in `carousel/carousel-pipeline/story-format.md`; read it before writing a pack. In short:
 
 - **No list of 8.** Each option has a `structure`: before and after, a letter from the child, the parents' thoughts and the child's answers, one minute slowed down, one day by the clock, or a short list of 3 to 5. At least 4 structures per pack, the three options of a topic all different.
-- **Fuller, linked slides:** 9 or 10 slides (Instagram takes at most 10), 15 to 50 words on each story slide, lines broken by hand (up to 38 characters), small tags, gold labels (`## `), a card with a sentence to say (`> `), gold emphasis (`**`), and shapes that change from slide to slide.
+- **Fuller, linked slides:** 9 or 10 slides (Instagram takes at most 10), 15 to 50 words on each story slide (12 allowed when a person stands tall in the picture, so the text ends above every face at its normal size), lines broken by hand (up to 46 characters, about 36 fit the slide at the normal size), small tags, gold labels (`## `), a card with a sentence to say (`> `), gold emphasis (`**`), and shapes that change from slide to slide.
 - **A picture per slide:** a `scene` on every slide from 2; production makes the cover first, then every other slide from the cover as the reference (from the OpenAI Images API since 03 Nov 2026, with Yarin's budget and yes first; see Mode 2).
 - **The look:** `compose_slides.py --look story`, her text treatment in lumebook.com's palette and its font, Varela Round.
 - Unchanged: two topics, the child's voice to the parents, names and 50/50 gender, sources and claims, the save CTA, the caption.

@@ -1465,8 +1465,8 @@
             {
               "number": 2,
               "role": "beat",
-              "headline": "בן 6, והשן הראשונה שלו\nמתחילה לזוז",
-              "body": "בא לך לגמור עם זה מהר, נכון?\nחוט, משיכה קטנה, וזהו.\nאבל הכי טוב שהשן תיפול לבד,\nכשהשן הקבועה מתחת דוחפת אותה.\nהנה מה שכן **עוזר**.",
+              "headline": "בן 6, והשן שלו זזה",
+              "body": "בא לך למשוך אותה ולגמור עם זה, נכון?\nאבל הכי טוב שהיא תיפול **לבד**,\nכשהשן הקבועה מתחת דוחפת אותה.",
               "scene": {
                 "action": "The mother holds a piece of dental floss with a hopeful grin while the boy leans away on the sofa.",
                 "setting": "The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1487,8 +1487,8 @@
               "number": 4,
               "role": "beat",
               "label": "2: להכין אותו לטיפת דם",
-              "headline": "להגיד לו את האמת מראש",
-              "body": "אולי דגדוג, אולי טיפה דם,\nוזה נגמר מהר.\nוכשהיא נופלת: מים לשטוף את הפה,\nומגבת קרה על המקום, בעדינות.\n> ״זה נגמר עוד רגע, אני פה״",
+              "headline": "להגיד לו את האמת",
+              "body": "אולי דגדוג, אולי טיפה דם, וזה נגמר מהר.\n> ״זה נגמר עוד רגע, אני פה״",
               "scene": {
                 "action": "The boy rinses at the sink while his mother holds a small folded washcloth ready beside him.",
                 "setting": "The small Israeli bathroom at home: white tiles, a low step stool by the sink, a round mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1498,8 +1498,8 @@
               "number": 5,
               "role": "beat",
               "label": "3: לדעת מתי לבדוק",
-              "headline": "מתי הולכים לרופא השיניים?",
-              "body": "חניכיים אדומות או נפוחות מסביב.\nשן שנפלה אחרי מכה או נפילה.\nשן מאחור שזזה לפני הקדמיות.\nדם או כאב שלא נעצרים אחרי בערך שעה.",
+              "headline": "מתי לרופא השיניים?",
+              "body": "חניכיים אדומות או נפוחות מסביב,\nשן שנפלה ממכה, שן מאחור שזזה ראשונה,\nאו דם וכאב שלא נעצרים אחרי בערך שעה.",
               "scene": {
                 "action": "The boy and his mother sit calmly in a bright dental clinic waiting area, the boy holding a toy car.",
                 "setting": "A bright Israeli dental clinic waiting area: a few chairs, a plant, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1510,7 +1510,7 @@
               "role": "beat",
               "label": "ואחרי שהיא נופלת",
               "headline": "לשמוח איתו בגדול",
-              "body": "השן הראשונה היא רגע מרגש,\nגם לו וגם לך.\nתגידי לו שזה חלק מלגדול.\nוהוא ממשיך לצחצח כרגיל,\nפעמיים ביום, שתי דקות.",
+              "body": "השן הראשונה היא רגע מרגש, לו וגם לך.\nתגידי לו שזה חלק מלגדול.\nומצחצחים פעמיים ביום, שתי דקות.",
               "scene": {
                 "action": "The boy grins with a gap in his smile while his mother cheers and hugs him on the sofa.",
                 "setting": "The Israeli home: a living room with a low sand coloured sofa, a soft rug, a wooden shelf with a few picture books, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1521,7 +1521,7 @@
               "role": "beat",
               "label": "ואם הוא בלע אותה",
               "headline": "שן שנבלעה זה לא נורא",
-              "body": "השן פשוט עוברת בגוף.\nוהשן הקבועה תתחיל להופיע\nתוך כמה שבועות,\nותגדל עד הסוף רק בעוד כמה חודשים.",
+              "body": "השן פשוט עוברת בגוף.\nוהשן הקבועה תופיע תוך כמה שבועות,\nותגדל עד הסוף רק בעוד כמה חודשים.",
               "scene": {
                 "action": "At the dinner table the boy looks surprised with his hand on his tummy while his mother smiles and pats his shoulder.",
                 "setting": "The Israeli kitchen at home: cream tiles, a wooden dinner table with plates, a window with soft evening light, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
@@ -1676,7 +1676,7 @@
           "conversion_rationale": "הכריכה אומרת בפשטות על איזו שן מדובר, מה לא לעשות ולמה (זיהום), ומה מקבלים: שלושה דברים, כל אחד בשקופית משלו.",
           "post_text": {
             "caption": "משיכה של שן שמתנדנדת יכולה לגרום לזיהום. 🦷\nיש 3 דברים שעובדים יותר טוב.\nלנדנד כן, למשוך לא, ולתת לה ליפול לבד.\nלהגיד לו מראש שאולי תהיה טיפה דם, ושזה נגמר מהר.\nולדעת מתי הולכים לרופא השיניים.\nתשמרי את הפוסט לפעם הבאה שיש לו שן מתנדנדת 🔖",
-            "fb_text": "בן 6, והשן הראשונה שלו\nמתחילה לזוז 🦷\nבא לך לגמור עם זה מהר, נכון?\nחוט, משיכה קטנה, וזהו.\nאבל הכי טוב שהשן תיפול לבד,\nכשהשן הקבועה מתחת דוחפת אותה.\nהנה מה שכן עוזר.\n\nלתת לשן ליפול לבד\nמותר לו לנדנד אותה עם הלשון.\nמשיכה יכולה לגרום לזיהום.\nזה יכול לקחת עד כמה שבועות,\nוזה בסדר גמור.\n\nלהגיד לו את האמת מראש\nאולי דגדוג, אולי טיפה דם,\nוזה נגמר מהר.\nוכשהיא נופלת: מים לשטוף את הפה,\nומגבת קרה על המקום, בעדינות.\n״זה נגמר עוד רגע, אני פה״\n\nמתי הולכים לרופא השיניים?\nחניכיים אדומות או נפוחות מסביב.\nשן שנפלה אחרי מכה או נפילה.\nשן מאחור שזזה לפני הקדמיות.\nדם או כאב שלא נעצרים אחרי בערך שעה.\n\nלשמוח איתו בגדול\nהשן הראשונה היא רגע מרגש,\nגם לו וגם לך.\nתגידי לו שזה חלק מלגדול.\nוהוא ממשיך לצחצח כרגיל,\nפעמיים ביום, שתי דקות.\n\nשן שנבלעה זה לא נורא\nהשן פשוט עוברת בגוף.\nוהשן הקבועה תתחיל להופיע\nתוך כמה שבועות,\nותגדל עד הסוף רק בעוד כמה חודשים.\n\nפחות למשוך, יותר להכין\nהוא לא צריך שמישהו יוציא לו את השן.\nהוא צריך לדעת מה הולך לקרות,\nושאת לידו כשזה קורה.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לו שן מתנדנדת 🔖"
+            "fb_text": "בן 6, והשן שלו זזה\nבא לך למשוך אותה ולגמור עם זה נכון? 🦷\nאבל הכי טוב שהיא תיפול לבד,\nכשהשן הקבועה מתחת דוחפת אותה.\n\nלתת לשן ליפול לבד\nמותר לו לנדנד אותה עם הלשון.\nמשיכה יכולה לגרום לזיהום.\nזה יכול לקחת עד כמה שבועות,\nוזה בסדר גמור.\n\nלהגיד לו את האמת\nאולי דגדוג, אולי טיפה דם, וזה נגמר מהר.\n״זה נגמר עוד רגע, אני פה״\n\nמתי לרופא השיניים?\nחניכיים אדומות או נפוחות מסביב.\nשן שנפלה ממכה, שן מאחור שזזה ראשונה,\nאו דם וכאב שלא נעצרים אחרי בערך שעה.\n\nלשמוח איתו בגדול\nהשן הראשונה היא רגע מרגש, לו וגם לך.\nתגידי לו שזה חלק מלגדול.\nומצחצחים פעמיים ביום, שתי דקות.\n\nשן שנבלעה זה לא נורא\nהשן פשוט עוברת בגוף.\nוהשן הקבועה תופיע תוך כמה שבועות,\nותגדל עד הסוף רק בעוד כמה חודשים.\n\nפחות למשוך, יותר להכין\nהוא לא צריך שמישהו יוציא לו את השן.\nהוא צריך לדעת מה הולך לקרות,\nושאת לידו כשזה קורה.\n\nתשמרי את הפוסט\nלפעם הבאה שיש לו שן מתנדנדת 🔖"
           },
           "brand_on_cta": true
         },

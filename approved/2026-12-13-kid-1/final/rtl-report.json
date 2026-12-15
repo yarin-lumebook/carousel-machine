@@ -12,9 +12,9 @@
     "headSize": 96,
     "bodySize": 48,
     "splits": 0,
-    "clearance": 3,
+    "clearance": 4,
     "height": 475,
-    "maxH": 478,
+    "maxH": 479,
     "contrast": 0,
     "contrastAfter": 0,
     "contrastFix": "veil",
@@ -42,7 +42,7 @@
         "overflow": false
       },
       {
-        "text": "רק שכחתי איך נפרדים. מה יעזור לי",
+        "text": "רק שכחתי איך נפרדים, אז מה יעזור לי?",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
@@ -63,8 +63,8 @@
     "headSize": 84,
     "bodySize": 50,
     "splits": 0,
-    "clearance": 279,
-    "height": 621,
+    "clearance": 442,
+    "height": 458,
     "maxH": 900,
     "contrast": 0,
     "contrastAfter": 0,
@@ -72,7 +72,7 @@
     "font": true,
     "blocks": [
       {
-        "text": "הבוקר הראשון אחרי חנוכה",
+        "text": "החזרה לגן אחרי חנוכה",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
@@ -93,14 +93,7 @@
         "overflow": false
       },
       {
-        "text": "והיום, ליד השער של הגן,",
-        "direction": "rtl",
-        "textAlign": "center",
-        "mixed": false,
-        "overflow": false
-      },
-      {
-        "text": "אני נצמדת לך לרגל.",
+        "text": "ועכשיו, ליד השער של הגן, אני נצמדת לך לרגל.",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
@@ -135,8 +128,8 @@
     "headSize": 84,
     "bodySize": 50,
     "splits": 0,
-    "clearance": 392,
-    "height": 508,
+    "clearance": 490,
+    "height": 410,
     "maxH": 900,
     "contrast": 0,
     "contrastAfter": 0,
@@ -144,14 +137,14 @@
     "font": true,
     "blocks": [
       {
-        "text": "״היא כבר הייתה רגילה לגן״",
+        "text": "״היא כבר התרגלה לגן״",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
         "overflow": false
       },
       {
-        "text": "הייתי. ואז היה לי שבוע שלם איתך.",
+        "text": "התרגלתי. ואז היה לי שבוע שלם איתך.",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
@@ -193,8 +186,8 @@
     "headSize": 84,
     "bodySize": 50,
     "splits": 0,
-    "clearance": 490,
-    "height": 410,
+    "clearance": 555,
+    "height": 345,
     "maxH": 900,
     "contrast": 0,
     "contrastAfter": 0,
@@ -223,14 +216,7 @@
         "overflow": false
       },
       {
-        "text": "חיבוק אחד, נשיקה, ״ביי״,",
-        "direction": "rtl",
-        "textAlign": "center",
-        "mixed": false,
-        "overflow": false
-      },
-      {
-        "text": "ואז את הולכת.",
+        "text": "חיבוק אחד, נשיקה, ״ביי״, ואז את הולכת.",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
@@ -251,8 +237,8 @@
     "headSize": 84,
     "bodySize": 50,
     "splits": 0,
-    "clearance": 490,
-    "height": 410,
+    "clearance": 392,
+    "height": 508,
     "maxH": 900,
     "contrast": 0,
     "contrastAfter": 0,
@@ -260,7 +246,14 @@
     "font": true,
     "blocks": [
       {
-        "text": "״אולי אחזור להציץ בה״",
+        "text": "״אולי אחזור להסתכל",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "שהכל בסדר?״",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
@@ -346,7 +339,7 @@
         "overflow": false
       },
       {
-        "text": "״אני באה אחרי המנוחה, לפני הגינה.״",
+        "text": "״אני באה אחרי ארוחת הצהריים״",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
@@ -367,8 +360,8 @@
     "headSize": 84,
     "bodySize": 50,
     "splits": 0,
-    "clearance": 410,
-    "height": 490,
+    "clearance": 573,
+    "height": 327,
     "maxH": 900,
     "contrast": 0,
     "contrastAfter": 0,
@@ -383,21 +376,14 @@
         "overflow": false
       },
       {
-        "text": "אני רק צריכה כמה בקרים.",
+        "text": "אני רק צריכה כמה בקרים. אל תוותרי לי על הגן",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
         "overflow": false
       },
       {
-        "text": "אל תוותרי לי על הגן בגלל הבכי,",
-        "direction": "rtl",
-        "textAlign": "center",
-        "mixed": false,
-        "overflow": false
-      },
-      {
-        "text": "ותספרי לגננת שקשה לי הבוקר,",
+        "text": "בגלל הבכי, ותספרי לגננת שקשה לי הבוקר,",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
@@ -425,8 +411,8 @@
     "headSize": 84,
     "bodySize": 50,
     "splits": 0,
-    "clearance": 475,
-    "height": 425,
+    "clearance": 541,
+    "height": 359,
     "maxH": 900,
     "contrast": 0,
     "contrastAfter": 0,
@@ -448,14 +434,7 @@
         "overflow": false
       },
       {
-        "text": "אני רק צריכה כמה בקרים",
-        "direction": "rtl",
-        "textAlign": "center",
-        "mixed": false,
-        "overflow": false
-      },
-      {
-        "text": "לזכור איך נפרדים.",
+        "text": "אני רק צריכה כמה בקרים לזכור איך נפרדים.",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
@@ -476,8 +455,8 @@
     "headSize": 84,
     "bodySize": 56,
     "splits": 0,
-    "clearance": 145,
-    "height": 375,
+    "clearance": 243,
+    "height": 277,
     "maxH": 520,
     "contrast": 0,
     "contrastAfter": 0,
@@ -492,7 +471,7 @@
         "overflow": false
       },
       {
-        "text": "לפעם הבאה שהיא חוזרת לגן מחופש",
+        "text": "לפעם הבאה שהיא חוזרת לגן",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,

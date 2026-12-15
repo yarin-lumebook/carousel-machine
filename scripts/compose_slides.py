@@ -382,7 +382,7 @@ body.single .slide:not(.on){display:none}
 .art{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}
 .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,5,24,.62) 0,rgba(11,5,24,.56) 18%,rgba(11,5,24,.42) 32%,rgba(11,5,24,.26) 42%,rgba(11,5,24,.12) 51%,rgba(11,5,24,.04) 58%,rgba(11,5,24,0) 64%)} /* 03 Dec 2026, Yarin: more translucent, only the top half, fading smoothly */
 .cover .veil{background:linear-gradient(180deg,rgba(11,5,24,.6) 0,rgba(11,5,24,.5) 15%,rgba(11,5,24,.34) 27%,rgba(11,5,24,.18) 38%,rgba(11,5,24,.07) 47%,rgba(11,5,24,0) 55%)}
-.copy{position:absolute;top:70px;left:70px;right:70px;direction:rtl;text-align:center}
+.copy{position:absolute;top:70px;left:50px;right:50px;direction:rtl;text-align:center} /* 70px sides until 15 Dec 2026 (Yarin: "text should be able to spread out more so it wont hide the charachters") */
 .h,.t{text-wrap:balance;-webkit-text-stroke:.022em currentColor;paint-order:stroke fill;text-shadow:0 2px 22px rgba(11,5,24,.7)}
 .h{line-height:1.16;letter-spacing:-.005em}
 .h .ln{display:block}
@@ -463,14 +463,61 @@ STORY_JS = """
 const q = new URLSearchParams(location.search), one = q.get('s');
 if (one) { document.body.classList.add('single'); document.querySelector('.slide[data-n="' + one + '"]').classList.add('on'); }
 const WIDE = '.h,.t,.ln,.pill,.say,.tag,.btn';
+// The ink of the copy as boxes in slide pixels (the slide is 1080 x 1350 at scale 1): every run of text (its own width, not
+// the full-width line it sits in) and every yellow box, number disc and highlight
+function inkBoxes(s, c) {
+  const o = s.getBoundingClientRect(), r = document.createRange(), out = [];
+  const push = b => { if (b.width > 0 && b.height > 0) out.push([b.left - o.left, b.top - o.top, b.right - o.left, b.bottom - o.top]); };
+  const w = document.createTreeWalker(c, NodeFilter.SHOW_TEXT);
+  for (let n = w.nextNode(); n; n = w.nextNode()) {
+    if (!n.textContent.trim()) continue;
+    r.selectNodeContents(n); [...r.getClientRects()].forEach(push);
+  }
+  c.querySelectorAll('.pill,.btn,.em,.num').forEach(el => push(el.getBoundingClientRect()));
+  return out;
+}
+function covers(s, c, boxes) {
+  if (!boxes.length) return false;
+  return inkBoxes(s, c).some(([a0, b0, a1, b1]) => boxes.some(([x0, y0, x1, y1]) => a1 > x0 && a0 < x1 && b1 > y0 && b0 < y1));
+}
+function intoPx(s, c, boxes) {   // how far (px) the text runs down into the highest box it touches: what shortening must win back
+  let worst = 0;
+  inkBoxes(s, c).forEach(([a0, b0, a1, b1]) => boxes.forEach(([x0, y0, x1, y1]) => {
+    if (a1 > x0 && a0 < x1 && b1 > y0 && b0 < y1) worst = Math.max(worst, Math.round(b1 - y0));
+  }));
+  return worst;
+}
 function fit(s) {
-  // the whole copy block shrinks in steps of 2px until it ends above data-maxh and no line runs past the sides
+  // The normal size first, as before 15 Dec 2026: the copy block shrinks in steps of 2px only until it ends above
+  // data-maxh and no line runs past the sides. Then the people guard (Yarin, 15 Dec 2026: "text should be able to spread
+  // out more so it wont hide the charachters", then "the text is too small now"): to keep every head clear (data-heads,
+  // hair to chin), else every face (data-faces, brows to chin), the size may drop at most data-gshrink px below normal.
+  // When neither holds, the size stays normal, data-clear is 'covers' and data-into says how many px the text runs into
+  // a face: those words get shortened (never smaller text). data-hair: px the text runs into a head (hair) at the end.
   const c = s.querySelector('.copy'), maxH = Number(c.dataset.maxh), min = Number(c.dataset.min);
-  let k = Number(c.dataset.max);
+  const heads = JSON.parse(c.dataset.heads || '[]'), faces = JSON.parse(c.dataset.faces || '[]');
   const over = () => c.scrollHeight > maxH || [...c.querySelectorAll(WIDE)].some(e => e.scrollWidth > e.clientWidth + 1);
-  c.style.fontSize = k + 'px';
-  while (over() && k > min) { k -= 2; c.style.fontSize = k + 'px'; }
-  c.dataset.fit = over() ? 'overflow' : 'ok'; c.dataset.size = k;
+  const size = k => { c.style.fontSize = k + 'px'; };
+  let k = Number(c.dataset.max);
+  size(k);
+  while (over() && k > min) { k -= 2; size(k); }
+  const normal = k, floor = Math.max(min, normal - Number(c.dataset.gshrink || 4));
+  const attempt = boxes => {
+    let j = normal;
+    size(j);
+    while ((over() || covers(s, c, boxes)) && j > floor) { j -= 2; size(j); }
+    return !(over() || covers(s, c, boxes));
+  };
+  let clear = 'none';
+  if (heads.length) {
+    if (attempt(heads)) clear = 'heads';
+    else if (attempt(faces)) clear = 'faces';
+    else { size(normal); clear = 'covers'; }
+  }
+  c.dataset.clear = clear; c.dataset.normal = normal;
+  c.dataset.into = clear === 'covers' ? intoPx(s, c, faces) : 0;
+  c.dataset.hair = intoPx(s, c, heads);
+  c.dataset.fit = over() ? 'overflow' : 'ok'; c.dataset.size = parseInt(c.style.fontSize);
 }
 (async () => {
   try { await document.fonts.ready; } catch (e) {}
@@ -485,7 +532,8 @@ function fit(s) {
         text: el.textContent, direction: getComputedStyle(el).direction, textAlign: getComputedStyle(el).textAlign,
         mixed: /[A-Za-z0-9]/.test(el.textContent), overflow: el.scrollWidth > el.clientWidth + 1 }));
       return { n: Number(s.dataset.n), lang: document.documentElement.lang, htmlDir: document.documentElement.dir,
-               direction: cs.direction, textAlign: cs.textAlign, fit: c.dataset.fit, push: 0, clear: 'ok', dark: true,
+               direction: cs.direction, textAlign: cs.textAlign, fit: c.dataset.fit, push: 0, clear: c.dataset.clear || 'none', dark: true,
+               into: Number(c.dataset.into || 0), hair: Number(c.dataset.hair || 0), normalSize: Number(c.dataset.normal || k),
                headSize: k, bodySize: Math.round(k * (s.classList.contains('cover') ? .5 : s.classList.contains('cta') ? .67 : .6)),
                splits: 0, clearance: Math.round(Number(c.dataset.maxh) - c.scrollHeight), height: c.scrollHeight, maxH: Number(c.dataset.maxh),
                contrast: 0, contrastAfter: 0, contrastFix: 'veil', font, blocks };
@@ -718,6 +766,39 @@ def booklet_html(booklet, files, uid=""):
             f'<div class="bk3">{top}</div>')
 
 
+HEAD_GAP = 16   # px between the text and a head or face (text stroke and shadow reach a few px past the letters)
+
+
+def story_people_boxes(paths):
+    """{path: {"heads": [[x0, y0, x1, y1], ...], "faces": [...]}} in slide pixels (1080 x 1350; the pictures are the
+    same 4:5 shape) for every face Apple Vision finds (scripts/face_boxes.swift), one run for all the pictures. A head
+    box runs from the top of the hair (the higher of the person outline and 0.55 face heights above the brows, as on
+    the cover) down to the chin, 15% wider than the face each side for the hair; a face box from just above the brows
+    down to the chin. Yarin, 15 Dec 2026: "text should be able to spread out more so it wont hide the charachters".
+    Empty when Vision is not available."""
+    paths = [str(p) for p in paths]
+    try:
+        out = subprocess.run(["swift", str(Path(__file__).with_name("face_boxes.swift")), *paths],
+                             capture_output=True, text=True, timeout=600).stdout
+        info = json.loads(out)
+    except Exception:
+        return {}
+    W, H, g = 1080, 1350, HEAD_GAP
+    res = {}
+    for p in paths:
+        heads, faces = [], []
+        for f in (info.get(p) or {}).get("faces") or []:
+            top = f["y"] - f["h"] * 0.55
+            if f.get("top") is not None:
+                top = min(top, f["top"])
+            x0, x1, bottom = f["x"] * W, (f["x"] + f["w"]) * W, (f["y"] + f["h"]) * H
+            pad = f["w"] * W * 0.15
+            heads.append([round(x0 - pad - g), round(top * H - g), round(x1 + pad + g), round(bottom)])
+            faces.append([round(x0 - g), round((f["y"] - f["h"] * 0.12) * H - g), round(x1 + g), round(bottom)])
+        res[p] = {"heads": heads, "faces": faces}
+    return res
+
+
 def cover_face_limit(path):
     """The y in slide pixels (of 1350) that every text block and graphic on the cover must end above, so nothing covers the
     child's head (Yarin, 03 Dec 2026: "Never let graphics hide the kid's face on the first slide", then "Never let text or
@@ -740,7 +821,7 @@ def cover_face_limit(path):
     return int(top * 1350) - 16
 
 
-def story_slide_html(v, s, img_src, last, booklet_files=None, face_limit=None):
+def story_slide_html(v, s, img_src, last, booklet_files=None, face_limit=None, people=None):
     n = s["number"]
     head, body = s.get("headline", ""), (s.get("body") or "").strip()
     cls, inner = "", []
@@ -787,8 +868,12 @@ def story_slide_html(v, s, img_src, last, booklet_files=None, face_limit=None):
         extra = booklet_html(v["booklet"], booklet_files)
     disc = ("", "")   # no disclaimer on the slides since 03 Dec 2026: it is the last paragraph of the Instagram caption
     arrow = ARROW if n < last else ""   # the swipe arrow is back on every slide but the last (Yarin, 03 Dec 2026)
+    guard = ""
+    if people and not extra:   # every slide but the booklet CTA keeps its text off the people's heads (15 Dec 2026)
+        guard = (f' data-heads="{esc(json.dumps(people.get("heads", [])))}"'
+                 f' data-faces="{esc(json.dumps(people.get("faces", [])))}"')
     return (f'<section class="slide {cls}" data-n="{n}"><img class="art" src="{img_src}" alt=""><div class="veil"{veil_style}></div>'
-            f'{disc[0]}<div class="copy" data-max="{mx}" data-min="{mn}" data-maxh="{max_h}" style="font-size:{mx}px">'
+            f'{disc[0]}<div class="copy" data-max="{mx}" data-min="{mn}" data-maxh="{max_h}"{guard} style="font-size:{mx}px">'
             + "".join(inner) + "</div>" + extra + f'{disc[1]}{arrow}</section>')
 
 
@@ -805,7 +890,9 @@ def build_story_html(frozen, images, out_dir):
             raise SystemExit(f"the option has a booklet but {bdir} lacks booklet.png or kid.png (scripts/booklet_cta.py)")
         files = {"booklet": rel(bdir / "booklet.png", out_dir), "kid": rel(bdir / "kid.png", out_dir), "booklet_path": bdir / "booklet.png"}
     face_limit = cover_face_limit(images[1]) if images.get(1) else None
-    sections = "".join(story_slide_html(v, s, rel(images[s["number"]], out_dir), last, files, face_limit) for s in v["slides"])
+    people = story_people_boxes(images[s["number"]] for s in v["slides"])
+    sections = "".join(story_slide_html(v, s, rel(images[s["number"]], out_dir), last, files, face_limit,
+                                        people.get(str(images[s["number"]]))) for s in v["slides"])
     return ('<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">'
             f'<title>{esc(frozen["date"])} {esc(v["id"])}</title><style>{css}</style></head>'
             f'<body dir="rtl" class="look-story structure-{esc(v.get("structure") or "story")}">{sections}'

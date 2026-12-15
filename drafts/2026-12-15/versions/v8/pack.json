@@ -1,0 +1,1835 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-15",
+  "generated_at": "2026-12-01T17:15:00+02:00",
+  "format": "one_topic_mix",
+  "copy_style": "story",
+  "cta_style": "save_for_later",
+  "voice_style": "to_parents",
+  "cast": "mom_child",
+  "topic": {
+    "id": "first-haircut",
+    "title_he": "התספורת הראשונה",
+    "reason": "חודש דצמבר מוקדש לדבר חדש בחיים של הילד, יום שלישי 15 / 12 / 2026 בתוכנית. התספורת הראשונה היא רגע שכמעט כל משפחה עוברת, ויש עליו עצות מעשיות ממרפאות בעיסוק במערכת הבריאות הבריטית (NHS Wales, Whittington Health, קראתי היום). אין צורך בחיבור לאירוע RTM ביום הזה."
+  },
+  "voice": {
+    "status": "calibrated",
+    "approved_samples": 44,
+    "note": "מכויל על העריכות של ירין בעמוד הסקירה: שורות קצרות ומדוברות, משפט להגיד במירכאות, ופעולה אחת ברורה בכל שקופית."
+  },
+  "product_facts": [
+    {
+      "id": "site-preview",
+      "fact": "Parents see a free preview before paying",
+      "quote": "רואים תצוגה מקדימה בחינם.",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-star",
+      "fact": "The child's name appears in the text and the child stars in every illustration",
+      "quote": "השם שלהם מופיע בטקסט והם מככבים בכל האיורים",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "site-photo",
+      "fact": "Parents upload a photo of the child and add the name",
+      "quote": "העלו תמונה של ילדכם והוסיפו את השם",
+      "url": "https://lumebook.com/IL/he",
+      "checked_at": "2026-12-01"
+    }
+  ],
+  "hook_slate": {
+    "kid": [
+      {
+        "id": "k1",
+        "formula": "child-letter",
+        "family": "child_pov",
+        "hook": "אמא, מחר אני\nמסתפרת פעם ראשונה\nומפחדת מהמספריים\nמה עוזר לי לשבת בכיסא",
+        "slide2": "אמא שלי,\nמחר אני מסתפרת בפעם הראשונה.\nאת אומרת ״זה כיף, זה כלום״,\nאבל אני עוד לא יודעת מה זה מספרה.\nאז כתבתי לך מה יעזור לי.",
+        "slide2_move": "scene_restart",
+        "mechanism": "perspective_shift",
+        "awareness_stage": "problem_aware",
+        "gap": "Tomorrow scissors come close to her head and she has never seen a salon: what helps a three year old not be scared in the chair?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 7 give what helps her, one request a slide: play salon at home, a peek the day before, words for each tool, a mirror, a break.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 1
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-1",
+        "note": "Letter formula graded 4 before; new topic."
+      },
+      {
+        "id": "k2",
+        "formula": "moment-time",
+        "family": "moment",
+        "hook": "אמא, 16:00 במספרה\nומשהו מזמזם לי\nליד האוזן\nמה עוזר לי בתספורת הראשונה",
+        "slide2": "במספרה שמים עליי סינר\nהכיסא גבוה, והסינר מגרד לי בצוואר.\nיש פה ריח של שמפו ורעש של מייבש.\nואת עומדת מאחוריי, אמא,\nאז אני רואה אותך רק במראה.",
+        "slide2_move": "zoom_in",
+        "mechanism": "recognition",
+        "awareness_stage": "problem_aware",
+        "gap": "Something buzzes right by his ear in the high chair and he does not know what it is: what helps him in the first minute?",
+        "payoff_slide": 4,
+        "answer": "Slide 4 lets him hold the clippers first so the buzz becomes a tickle; slides 5 to 7 add words for each tool, a song and a break.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-2"
+      },
+      {
+        "id": "k3",
+        "formula": "child-not-because",
+        "family": "child_pov",
+        "hook": "אמא, אני לא זזה\nבתספורת כדי לעצבן\nהשערות עוקצות לי\nומה עוזר לי לשבת מול המספריים",
+        "slide2": "במספרה את מחייכת אליי\nואני בכיסא, מחפשת איך לרדת ממנו.\nאני רואה איך את מסתכלת עליי במראה,\nואני יודעת מה את חושבת.\nאז הנה מה קורה לי באמת.",
+        "slide2_move": "other_side",
+        "mechanism": "reframe",
+        "awareness_stage": "solution_aware",
+        "gap": "If she wriggles near the scissors because the falling hair stings, not to annoy, what helps her sit to the end?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 names the stinging hair and gives a soft towel from home; slides 4 to 7 add a sand timer, holding the clippers, a plan for after and words for each tool.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "kid-3"
+      },
+      {
+        "id": "k4",
+        "formula": "child-question",
+        "family": "child_quote",
+        "hook": "״זה יכאב לי?״\nאני שואלת את זה\nלפני כל תספורת",
+        "slide2": "המספריים נראים לי חדים\nואף אחד לא מסביר לי מה הם עושים\nאני רק שומעת קליק קליק ליד האוזן",
+        "slide2_move": "zoom_in",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "problem_aware",
+        "gap": "What answer helps a child who asks if the haircut will hurt?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 would show the tools first and say what comes next.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 1,
+          "usefulness": 1,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Not used: the cover does not say what the viewer gets."
+      }
+    ],
+    "expert": [
+      {
+        "id": "e1",
+        "formula": "numbered-small-things",
+        "family": "gentle_outcome",
+        "hook": "תספורת ראשונה\nלבן 3 שלא יושב רגע\nומספריים ליד הראש?\n5 דברים קטנים שאפשר לעשות",
+        "slide2": "יש ילדים שתספורת קשה להם\nלפי שירות הבריאות הבריטי,\nזה יכול להיות בגלל המגע של המספריים,\nהשערות שנופלות על העור,\nאו הרעש, האורות והריחות במספרה.\nאז הנה 5 דברים קטנים שאפשר לעשות.",
+        "slide2_move": "promise",
+        "mechanism": "practical_utility",
+        "awareness_stage": "solution_aware",
+        "gap": "Scissors near the head of a three year old who cannot sit still: which five small things help, before and in the chair?",
+        "payoff_slide": 3,
+        "answer": "Slides 3 to 7 give the five things, one a slide; slide 8 adds that a short break to move is fine.",
+        "factual_claim": true,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 1,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-1"
+      },
+      {
+        "id": "e2",
+        "formula": "practical-question",
+        "family": "practical_question",
+        "hook": "תספורת ראשונה\nויד זרה על הראש\nאיך מכינים בן 3?\nיום התספורת, שעה אחרי שעה",
+        "slide2": "מספרים לו מה יקרה היום\nבארוחת הבוקר, במילים פשוטות:\n״היום בצהריים הולכים להסתפר.״\nוגם מה יהיה אחרי:\nגלידה בגינה, רק את והוא.",
+        "slide2_move": "first_answer",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "solution_aware",
+        "gap": "The first time a hand he does not know touches his head at the salon: how do you prepare a three year old, hour by hour?",
+        "payoff_slide": 2,
+        "answer": "Slide 2 starts the day by telling him in the morning; every slide after it is one more step of the preparation.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 1,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-2",
+        "note": "practical-question was graded 5 before."
+      },
+      {
+        "id": "e3",
+        "formula": "stop-one-thing",
+        "family": "reframe",
+        "hook": "תפסיקי להגיד\n״זה לא כואב״\nיש משפט שעוזר יותר",
+        "slide2": "כולנו אומרות ״זה לא כואב״ בכיסא\nוהילד ממשיך להתפתל\nכי הוא עדיין לא יודע מה עומד לקרות",
+        "slide2_move": "first_answer",
+        "mechanism": "reframe",
+        "awareness_stage": "problem_aware",
+        "gap": "Which sentence helps more than saying it does not hurt?",
+        "payoff_slide": 3,
+        "answer": "Slide 3 would give the sentence that names the next tool.",
+        "factual_claim": false,
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 1,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 1,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "",
+        "note": "Not used: the source does not discuss the sentence it replaces."
+      },
+      {
+        "id": "e4",
+        "formula": "nobody-tells",
+        "family": "surprising_statement",
+        "slide2_move": "first_answer",
+        "mechanism": "honest_curiosity",
+        "awareness_stage": "problem_aware",
+        "answer": "Slide 2 names what is hard in the salon itself (noise, bright lights, smells, from the NHS source); slides 5 to 8 give what helps: pictures and a peek, headphones, a sand timer, words for each tool and a break.",
+        "factual_claim": true,
+        "hook": "מה שלא מספרים לך\nעל תספורת ראשונה\nשל בת 3\nהרעש והאורות יכולים להלחיץ אותה",
+        "slide2": "בתספורת הראשונה\nהיא בכתה כבר בדלת\nמכונה מזמזמת, אור חזק מעל המראה,\nוריח חריף של ספריי לשיער.\nלפי שירות הבריאות הבריטי,\nיש ילדים שהמספרה עצמה קשה להם:\nהרעש, האורות החזקים והריחות.",
+        "payoff_slide": 2,
+        "gap": "What about the salon itself, the noise, the bright lights and the smells, can upset a three year old, and what helps her sit through it?",
+        "score": {
+          "stopping_power": 2,
+          "specificity": 2,
+          "parent_relevance": 2,
+          "honest_curiosity": 2,
+          "emotional_truth": 2,
+          "swipe_promise": 2,
+          "usefulness": 2,
+          "topic_fit": 2,
+          "lumebook_fit": 2,
+          "freshness": 2
+        },
+        "fail_checks": {
+          "clickbait": false,
+          "unsupported_claim": false,
+          "unfulfilled_promise": false,
+          "blames_parent": false
+        },
+        "used_by": "expert-3"
+      }
+    ]
+  },
+  "directions": [
+    {
+      "id": "kid",
+      "label_he": "הילד מספר לאמא",
+      "versions": [
+        {
+          "id": "kid-1",
+          "title": "אמא, מחר אני מסתפרת פעם ראשונה ומפחדת מהמספריים",
+          "angle": "ילדה בת 3 כותבת לאמא מכתב ערב התספורת הראשונה: משחק מספרה בבית עם בובה, הצצה במספרה יום לפני, לשמוע מה הכלי הבא, מראה מולה, הפסקה לזוז וגלידה בסוף.",
+          "target_parent": "אמא לילדה בת 2 עד 4 לפני התספורת הראשונה במספרה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-letter",
+            "gap": "Tomorrow scissors come close to her head and she has never seen a salon: what helps a three year old not be scared in the chair?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k1",
+            "mechanism": "perspective_shift",
+            "slide2_move": "scene_restart"
+          },
+          "structure": "letter",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 3-year-old Israeli girl with long curly light brown hair down past her shoulders, warm olive skin, big hazel eyes and a round face; about 95 cm tall.",
+            "parent": "Her mother, early thirties, olive skin, dark hair in a low ponytail, kind brown eyes, relaxed and smiling.",
+            "wardrobe": "Girl: a yellow cotton dress with small white dots and white sneakers, holding a soft rag doll. Mother: a light denim shirt over a white tee and beige trousers."
+          },
+          "image": {
+            "beat": "worried and curious on the eve of her first haircut",
+            "action": "The girl faces the viewer and looks straight into the camera with huge wide eyes, raised eyebrows and a dramatic pout, holding a long curl of her own hair out to the side with one hand and her rag doll with the other; her mother is small and soft in the background on the sofa.",
+            "setting": "A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall, late afternoon.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft warm window light from the left, lighting the plain wall above her.",
+            "wardrobe_objects": "A soft rag doll and a small plastic comb on the rug.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream living room wall above the sofa"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, מחר אני\nמסתפרת פעם ראשונה\nומפחדת מהמספריים",
+              "body": "מה עוזר לי לשבת בכיסא"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "אמא שלי,",
+              "body": "מחר אני מסתפרת בפעם הראשונה.\nאת אומרת ״זה כיף, זה כלום״,\nאבל אני עוד לא יודעת מה זה מספרה.\nאז כתבתי לך מה יעזור לי.",
+              "scene": {
+                "action": "The girl sits on the rug hugging her doll, looking up at her mother with a worried little frown while her mother smiles at her.",
+                "setting": "A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "",
+              "body": "קודם, תשחקי איתי מספרה בבית.\nאת המספרת, אני מחזיקה מסרק,\nוהבובה שלי יושבת על הכיסא.\nככה המספרה כבר **משחק** שאני מכירה.",
+              "scene": {
+                "action": "The girl combs her doll's hair on a small stool while her mother pretends to snip with her fingers, both laughing.",
+                "setting": "A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "",
+              "body": "ואם אפשר, נעבור שם יום לפני.\nרק להציץ ולראות את הכיסא הגבוה,\nולשמוע איך המייבש עושה רעש.\nככה מחר זה כבר מקום **שאני מכירה**.",
+              "scene": {
+                "action": "The girl holds her mother's hand at the open door of a small hair salon, peeking in curiously at the empty child chair.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "",
+              "body": "ומחר בכיסא, תגידי לי מה בא:\n> ״עכשיו מסרק, ואחר כך מספריים.״\nכשאני יודעת מה עומד לקרות,\nאני לא צריכה **לנחש**.",
+              "scene": {
+                "action": "The girl sits in the child chair wrapped in a soft cape while her mother crouches beside her and holds up a comb to show her.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "",
+              "body": "ותשימי אותי מול המראה.\nאני רוצה לראות מה קורה לשיער שלי,\nולא רק להרגיש משהו מאחורה.\nבמראה אני רואה **שזה רק שיער**.",
+              "scene": {
+                "action": "The girl looks into the big mirror with curious eyes as the hairdresser trims the ends of her hair, her mother smiling behind her.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "",
+              "body": "ואם אני מתחילה לזוז ולבכות בכיסא,\nתני לי לקום רגע ולקפוץ קצת.\nאחר כך אני חוזרת לכיסא,\nואפשר **להמשיך** מאיפה שעצרנו.",
+              "scene": {
+                "action": "The girl hops down from the chair and jumps on the spot holding her mother's hands, half crying and half laughing.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "headline": "",
+              "body": "ותגידי לי כבר בבוקר מה נעשה אחרי:\nגלידה בגינה, רק את ואני.\nככה יש לי **למה לחכות**,\nגם כשהמספריים ליד האוזן.\n**אוהבת, הבת שלך**",
+              "scene": {
+                "action": "The girl proudly shows her new short haircut in the mirror, hugging her doll, her mother kneeling beside her.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא מסתפרת",
+              "scene": {
+                "action": "The girl and her mother sit on a park bench eating ice cream in warm afternoon light, the girl touching her new haircut.",
+                "setting": "A small leafy Israeli neighbourhood park with a wooden bench and soft trees. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, מחר אני מסתפרת בפעם הראשונה, והמספריים יהיו ממש ליד הראש שלי.\nתשחקי איתי מספרה בבית, ואם אפשר, נעבור שם יום לפני.\nבכיסא, תגידי לי מה בא עכשיו, ותשימי אותי מול המראה.\nואם קשה לי, תני לי לקום רגע ולחזור.\nותגידי לי כבר בבוקר שאחרי נלך לגלידה.\nתשמרי את הפוסט לפעם הבאה שהיא מסתפרת",
+          "post_text": {
+            "caption": "אמא, מחר אני מסתפרת בפעם הראשונה, והמספריים יהיו ממש ליד הראש שלי. ✂️\nתשחקי איתי מספרה בבית, ואם אפשר, נעבור שם יום לפני.\nבכיסא, תגידי לי מה בא עכשיו, ותשימי אותי מול המראה.\nואם קשה לי, תני לי לקום רגע ולחזור.\nותגידי לי כבר בבוקר שאחרי נלך לגלידה.\nתשמרי את הפוסט לפעם הבאה שהיא מסתפרת 🔖",
+            "fb_text": "אמא שלי, ✂️\nמחר אני מסתפרת בפעם הראשונה.\nאת אומרת ״זה כיף, זה כלום״,\nאבל אני עוד לא יודעת מה זה מספרה.\nאז כתבתי לך מה יעזור לי.\n\nקודם, תשחקי איתי מספרה בבית.\nאת המספרת, אני מחזיקה מסרק,\nוהבובה שלי יושבת על הכיסא.\nככה המספרה כבר משחק שאני מכירה.\n\nואם אפשר, נעבור שם יום לפני.\nרק להציץ ולראות את הכיסא הגבוה,\nולשמוע איך המייבש עושה רעש.\nככה מחר זה כבר מקום שאני מכירה.\n\nומחר בכיסא, תגידי לי מה בא:\n״עכשיו מסרק, ואחר כך מספריים.״\nכשאני יודעת מה עומד לקרות,\nאני לא צריכה לנחש.\n\nותשימי אותי מול המראה.\nאני רוצה לראות מה קורה לשיער שלי,\nולא רק להרגיש משהו מאחורה.\nבמראה אני רואה שזה רק שיער.\n\nואם אני מתחילה לזוז ולבכות בכיסא,\nתני לי לקום רגע ולקפוץ קצת.\nאחר כך אני חוזרת לכיסא,\nואפשר להמשיך מאיפה שעצרנו.\n\nותגידי לי כבר בבוקר מה נעשה אחרי:\nגלידה בגינה, רק את ואני.\nככה יש לי למה לחכות,\nגם כשהמספריים ליד האוזן.\nאוהבת, הבת שלך\n\nתשמרי את הפוסט\nלפעם הבאה שהיא מסתפרת 🔖"
+          },
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא מסתפרת",
+          "sources": [
+            {
+              "id": "src-whittington",
+              "title": "Hair Care (Self-care advice for parents and carers)",
+              "publisher": "Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS)",
+              "url": "https://www.whittington.nhs.uk/default.asp?c=48405",
+              "accessed": "2026-12-01",
+              "quote": "Haircuts and brushing hair can be really challenging. The scalp can be a sensitive area to touch but there can also be many other sensory challenges, e.g. the smell of hair products, the sound of the scissors etc. ... a social story (a SaLT can support you in how to make one) ... take pictures of the salon and hairdresser before and visiting the environment before ... Role play haircuts at home prior to the appointment e.g. using dolls making it fun. ... Consider bringing in their own towel or cape from home if they are sensitive to certain textures or materials",
+              "supports": "A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them."
+            },
+            {
+              "id": "src-ctm",
+              "title": "Helping your child get their hair cut (Occupational Therapy for Children)",
+              "publisher": "Cwm Taf Morgannwg University Health Board, NHS Wales",
+              "url": "https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/",
+              "accessed": "2026-12-01",
+              "quote": "Some children find haircuts uncomfortable or upsetting. This may be because of: The feel of brushes, scissors, clippers, or hair falling on their skin ... The salon environment (noise, bright lights, strong smells) ... Encourage your child to move their body beforehand (for example, walking to the hairdresser). ... If using clippers, let your child hold them first to feel the vibration, or use a vibrating toy. Tell your child what tool will be used next (brush, scissors, or clippers). Plan a fun activity afterwards so they have something to look forward to. Use a visual timer to show how long each part will take. Use a mirror so your child can see what is happening. Allow movement breaks if needed. Use distractions that work for your child (tablet, toy, video). Use headphones with music they like or to reduce noise.",
+              "supports": "Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "מחר אני מסתפרת בפעם הראשונה ועוד לא יודעת מה זה מספרה",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "The imagined voice of this one girl; no statement about children in general."
+            },
+            {
+              "slide": 3,
+              "wording_he": "לשחק מספרה בבית עם הבובה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health: role play haircuts at home prior to the appointment, using dolls, making it fun."
+            },
+            {
+              "slide": 4,
+              "wording_he": "להציץ במספרה יום לפני",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health: visiting the environment before (and pictures of the salon and hairdresser)."
+            },
+            {
+              "slide": 5,
+              "wording_he": "להגיד מה הכלי הבא: ״עכשיו מסרק, ואחר כך מספריים.״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: tell your child what tool will be used next (brush, scissors, or clippers)."
+            },
+            {
+              "slide": 6,
+              "wording_he": "מראה מולי כדי לראות מה קורה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: use a mirror so your child can see what is happening."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לקום רגע ולקפוץ, ולחזור לכיסא",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: allow movement breaks if needed."
+            },
+            {
+              "slide": 8,
+              "wording_he": "לספר כבר בבוקר מה עושים אחרי: גלידה בגינה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: plan a fun activity afterwards so they have something to look forward to. Replaces the recap of slides 3 to 7."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על התספורת, לפני שהולכים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי מדבר ועל מה: הילדה לאמא, ערב התספורת הראשונה, והפחד מהמספריים. אחר כך מכתב עם דבר אחד בכל שקופית, בלי רשימת סיכום.",
+          "brand_on_cta": true
+        },
+        {
+          "id": "kid-2",
+          "title": "אמא, 16:00 במספרה ומשהו מזמזם לי ליד האוזן",
+          "angle": "ילד בן 3, בדקה הראשונה בכיסא: הסינר, המכונה שמזמזמת, להחזיק אותה ביד לפני, לשמוע מה בא, שיר שהוא אוהב והפסקה לקפוץ.",
+          "target_parent": "אמא לילד בן 2 עד 4 שבוכה או מתפתל בכיסא של המספרה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "moment",
+          "hook": {
+            "formula": "moment-time",
+            "gap": "Something buzzes right by his ear in the high chair and he does not know what it is: what helps him in the first minute?",
+            "payoff_slide": 4,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k2",
+            "mechanism": "recognition",
+            "slide2_move": "zoom_in"
+          },
+          "structure": "one_minute",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 3-year-old Israeli boy with thick shaggy dark brown hair falling into his eyes, light olive skin, round brown eyes and chubby cheeks; about 97 cm tall.",
+            "parent": "His mother, early thirties, olive skin, black hair in a messy bun, warm smile.",
+            "wardrobe": "Boy: a green striped T-shirt and navy shorts under a big grey salon cape. Mother: a rust knit sweater and jeans."
+          },
+          "image": {
+            "beat": "shocked in the barber chair as the clippers come close",
+            "action": "The boy faces the viewer and looks straight into the camera with an open-mouthed gasp and huge wide eyes, sitting in the child chair under a big grey cape, his shaggy hair falling over his forehead; his mother is small and soft in the background.",
+            "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Bright soft daylight from the salon window, an even light on the plain wall behind.",
+            "wardrobe_objects": "A big grey salon cape, a small comb on the counter.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale salon wall above the mirror"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, 16:00 במספרה\nומשהו מזמזם לי\nליד האוזן",
+              "body": "מה עוזר לי בתספורת הראשונה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "הדקה מתחילה",
+              "headline": "במספרה שמים עליי סינר",
+              "body": "הכיסא גבוה, והסינר מגרד לי בצוואר.\nיש פה ריח של שמפו ורעש של מייבש.\nואת עומדת מאחוריי, אמא,\nאז אני רואה אותך רק **במראה**.",
+              "scene": {
+                "action": "The boy sits stiffly in the child chair under a big cape, eyes darting to his mother's reflection in the mirror.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "עשר שניות",
+              "headline": "משהו מזמזם לי ליד האוזן",
+              "body": "## מה את רואה:\nשאני מסובב את הראש ובוכה.\n## מה קורה לי בפנים:\nאני לא יודע מה זה הדבר הזה,\nוהוא עושה רעש **ממש קרוב** אליי.",
+              "scene": {
+                "action": "The boy twists away from the buzzing clippers in the hairdresser's hand, his face scrunched, tears starting.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "עשרים שניות",
+              "headline": "תני לי להחזיק את המכונה",
+              "body": "לפני שהיא נוגעת לי בראש,\nתני לי להחזיק אותה ביד רגע.\nככה אני מרגיש שהיא רק רועדת,\nואז זה כבר לא רעש מוזר,\nזה **רק דגדוג**.",
+              "scene": {
+                "action": "The boy holds the switched on clippers in both hands with a surprised smile, his mother crouching beside him.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "שלושים שניות",
+              "headline": "תגידי לי כל פעם מה בא",
+              "body": "## מה יעזור לי לשמוע:\n> ״עכשיו מסרק, ואחר כך מספריים.״\nככה שום דבר לא מפתיע אותי מאחורה,\nואני יודע מה **מחכה לי**.",
+              "scene": {
+                "action": "His mother leans in and shows the boy a comb before the hairdresser uses it, the boy watching and listening.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "ארבעים שניות",
+              "headline": "שימי לי שיר שאני אוהב",
+              "body": "בטלפון שלך, או פשוט תשירי איתי.\nאני מסתכל עלייך ושר את המילים,\nושוכח לרגע את המספריים.\nככה **הזמן עובר** לי מהר יותר.",
+              "scene": {
+                "action": "The boy sings along happily looking at his mother, who sings with him, while the hairdresser trims the back of his hair.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "דקה",
+              "headline": "תני לי לקום רגע מהכיסא",
+              "body": "אם אני מתחיל לזוז ולבכות,\nלא חייבים לגמור הכול עכשיו.\nתני לי לקום, לקפוץ שלוש קפיצות,\nואז לחזור לכיסא **כשאני מוכן**.",
+              "scene": {
+                "action": "The boy hops on the salon floor holding his mother's hands, the cape still on, the empty chair waiting behind him.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "בערב",
+              "headline": "בערב אני מראה לכולם\nאת השיער החדש",
+              "body": "״תראו איזה שיער של ילד גדול!״\n## מה יעזור לי בפעם הבאה:\nללכת ברגל עד המספרה,\nולקפוץ ולרוץ קצת בדרך.\nאולי ככה יהיה לי **קל יותר** לשבת.",
+              "scene": {
+                "action": "At home in the evening the boy grins at himself in the bathroom mirror, touching his short hair, his mother smiling in the doorway.",
+                "setting": "A small Israeli home bathroom with a round mirror and soft towels. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא מסתפר",
+              "scene": {
+                "action": "The boy sits beside his mother on the sofa in warm evening light, his mother stroking his short new haircut.",
+                "setting": "A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall, evening. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, בתספורת הראשונה משהו מזמזם לי באוזן, ואני לא יודע מה זה.\nתני לי להחזיק את המכונה ביד לפני שהיא נוגעת בי.\nתגידי לי מה בא עכשיו, ותשימי לי שיר שאני אוהב.\nואם קשה לי, תני לי לקום רגע ולחזור כשאני מוכן.\nובפעם הבאה, נלך ברגל עד המספרה ונקפוץ קצת בדרך.\nתשמרי את הפוסט לפעם הבאה שהוא מסתפר",
+          "post_text": {
+            "caption": "אמא, בתספורת הראשונה משהו מזמזם לי באוזן, ואני לא יודע מה זה. ✂️\nתני לי להחזיק את המכונה ביד לפני שהיא נוגעת בי.\nתגידי לי מה בא עכשיו, ותשימי לי שיר שאני אוהב.\nואם קשה לי, תני לי לקום רגע ולחזור כשאני מוכן.\nובפעם הבאה, נלך ברגל עד המספרה ונקפוץ קצת בדרך.\nתשמרי את הפוסט לפעם הבאה שהוא מסתפר 🔖",
+            "fb_text": "במספרה שמים עליי סינר ✂️\nהכיסא גבוה, והסינר מגרד לי בצוואר.\nיש פה ריח של שמפו ורעש של מייבש.\nואת עומדת מאחוריי, אמא,\nאז אני רואה אותך רק במראה.\n\nמשהו מזמזם לי ליד האוזן\nמה את רואה:\nשאני מסובב את הראש ובוכה.\nמה קורה לי בפנים:\nאני לא יודע מה זה הדבר הזה,\nוהוא עושה רעש ממש קרוב אליי.\n\nתני לי להחזיק את המכונה\nלפני שהיא נוגעת לי בראש,\nתני לי להחזיק אותה ביד רגע.\nככה אני מרגיש שהיא רק רועדת,\nואז זה כבר לא רעש מוזר,\nזה רק דגדוג.\n\nתגידי לי כל פעם מה בא\nמה יעזור לי לשמוע:\n״עכשיו מסרק, ואחר כך מספריים.״\nככה שום דבר לא מפתיע אותי מאחורה,\nואני יודע מה מחכה לי.\n\nשימי לי שיר שאני אוהב\nבטלפון שלך, או פשוט תשירי איתי.\nאני מסתכל עלייך ושר את המילים,\nושוכח לרגע את המספריים.\nככה הזמן עובר לי מהר יותר.\n\nתני לי לקום רגע מהכיסא\nאם אני מתחיל לזוז ולבכות,\nלא חייבים לגמור הכול עכשיו.\nתני לי לקום, לקפוץ שלוש קפיצות,\nואז לחזור לכיסא כשאני מוכן.\n\nבערב אני מראה לכולם\nאת השיער החדש\n״תראו איזה שיער של ילד גדול!״\nמה יעזור לי בפעם הבאה:\nללכת ברגל עד המספרה,\nולקפוץ ולרוץ קצת בדרך.\nאולי ככה יהיה לי קל יותר לשבת.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא מסתפר 🔖"
+          },
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא מסתפר",
+          "sources": [
+            {
+              "id": "src-ctm",
+              "title": "Helping your child get their hair cut (Occupational Therapy for Children)",
+              "publisher": "Cwm Taf Morgannwg University Health Board, NHS Wales",
+              "url": "https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/",
+              "accessed": "2026-12-01",
+              "quote": "Some children find haircuts uncomfortable or upsetting. This may be because of: The feel of brushes, scissors, clippers, or hair falling on their skin ... The salon environment (noise, bright lights, strong smells) ... Encourage your child to move their body beforehand (for example, walking to the hairdresser). ... If using clippers, let your child hold them first to feel the vibration, or use a vibrating toy. Tell your child what tool will be used next (brush, scissors, or clippers). Plan a fun activity afterwards so they have something to look forward to. Use a visual timer to show how long each part will take. Use a mirror so your child can see what is happening. Allow movement breaks if needed. Use distractions that work for your child (tablet, toy, video). Use headphones with music they like or to reduce noise.",
+              "supports": "Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard."
+            },
+            {
+              "id": "src-whittington",
+              "title": "Hair Care (Self-care advice for parents and carers)",
+              "publisher": "Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS)",
+              "url": "https://www.whittington.nhs.uk/default.asp?c=48405",
+              "accessed": "2026-12-01",
+              "quote": "Haircuts and brushing hair can be really challenging. The scalp can be a sensitive area to touch but there can also be many other sensory challenges, e.g. the smell of hair products, the sound of the scissors etc. ... a social story (a SaLT can support you in how to make one) ... take pictures of the salon and hairdresser before and visiting the environment before ... Role play haircuts at home prior to the appointment e.g. using dolls making it fun. ... Consider bringing in their own towel or cape from home if they are sensitive to certain textures or materials",
+              "supports": "A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "הסינר מגרד, ריח של שמפו ורעש של מייבש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: some children find haircuts upsetting because of the feel of the tools or hair on their skin and the salon environment (noise, bright lights, strong smells). Said as this boy's feeling."
+            },
+            {
+              "slide": 4,
+              "wording_he": "להחזיק את המכונה ביד לפני שהיא נוגעת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: if using clippers, let your child hold them first to feel the vibration."
+            },
+            {
+              "slide": 5,
+              "wording_he": "להגיד מה הכלי הבא: ״עכשיו מסרק, ואחר כך מספריים.״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: tell your child what tool will be used next."
+            },
+            {
+              "slide": 6,
+              "wording_he": "שיר שאני אוהב בטלפון, או לשיר איתי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: use distractions that work for your child (tablet, toy, video) and music they like."
+            },
+            {
+              "slide": 7,
+              "wording_he": "לקום רגע ולחזור לכיסא",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: allow movement breaks if needed."
+            },
+            {
+              "slide": 8,
+              "wording_he": "ללכת ברגל עד המספרה ולקפוץ קצת בדרך",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: encourage your child to move their body beforehand (for example, walking to the hairdresser). Said as a maybe for this one boy; replaces the recap of slides 4 to 7."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על התספורת, לפני שהולכים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי מדבר ואיפה: הילד לאמא, בכיסא של המספרה, משהו מזמזם ליד האוזן, והפס אומר שזאת התספורת הראשונה. אחר כך דקה אחת, דבר אחד בכל עשר שניות.",
+          "brand_on_cta": true
+        },
+        {
+          "id": "kid-3",
+          "title": "אמא, אני לא זזה בתספורת כדי לעצבן, השערות עוקצות לי",
+          "angle": "ילדה בת 4 עונה למחשבות של אמא בזמן התספורת: הסינר מגרד, היא לא יודעת כמה זמן נשאר, המכונה זרה לה, היא צריכה למה לחכות ומה בא עכשיו.",
+          "target_parent": "אמא לילדה בת 3 עד 5 שבוכה במספרה ואמא לא מבינה למה.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "child_pov",
+          "hook": {
+            "formula": "child-not-because",
+            "gap": "If she wriggles near the scissors because the falling hair stings, not to annoy, what helps her sit to the end?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "k3",
+            "mechanism": "reframe",
+            "slide2_move": "other_side"
+          },
+          "structure": "thoughts_answers",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 4-year-old Israeli girl with thick straight black hair down to the middle of her back, light brown skin, dark almond eyes and a small gap in her front teeth; about 103 cm tall.",
+            "parent": "Her mother, mid thirties, light brown skin, short wavy black hair, round glasses, warm and patient.",
+            "wardrobe": "Girl: a lilac long sleeve top, grey leggings and pink sneakers. Mother: a mustard cardigan over a white tee and dark jeans."
+          },
+          "image": {
+            "beat": "tearful but defiant in the salon chair",
+            "action": "The girl faces the viewer and looks straight into the camera with a dramatic pout, puffed cheeks and big wet eyes, arms crossed over a stiff salon cape, her long black hair spread over her shoulders; her mother is small and soft in the background.",
+            "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Soft bright daylight from the salon window, gentle on the plain wall.",
+            "wardrobe_objects": "A stiff grey salon cape, a small sand timer on the counter.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale salon wall above the mirror"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "אמא, אני לא זזה\nבתספורת כדי לעצבן\nהשערות עוקצות לי",
+              "body": "ומה עוזר לי לשבת מול המספריים"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "במספרה את מחייכת אליי",
+              "body": "ואני בכיסא, מחפשת איך לרדת ממנו.\nאני רואה איך את מסתכלת עליי במראה,\nואני יודעת מה את חושבת.\nאז הנה מה **קורה לי** באמת.",
+              "scene": {
+                "action": "The girl sits in the child chair looking at her mother's smiling reflection in the mirror, her own face tense and her hands gripping the armrests.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "headline": "״זה רק שיער, מה הסיפור?״",
+              "body": "הסינר מגרד, והשערות נופלות לי\nעל הצוואר ועוקצות כמו **נמלים** קטנות.\n## מה יעזור לי:\nמגבת רכה שלנו מהבית, במקום הסינר.",
+              "scene": {
+                "action": "The girl wriggles and scratches her neck under the stiff cape while her mother pulls a soft pink towel from her bag.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "headline": "״למה היא לא יושבת בשקט?״",
+              "body": "כי אני לא יודעת כמה זה עוד ייקח.\n## מה יעזור לי:\nשעון חול קטן מול העיניים.\nככה אני רואה **כמה נשאר**, וקל לי לשבת.",
+              "scene": {
+                "action": "The girl watches a small sand timer on the counter in front of her, calmer now, while the hairdresser combs her hair.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "headline": "״אולי נחכה עוד שנה?״",
+              "body": "לא צריך לחכות.\nאני רק צריכה להכיר את המכונה.\n## מה יעזור לי:\nלהחזיק אותה ביד רגע לפני,\nולהרגיש שהיא **רק רועדת**.",
+              "scene": {
+                "action": "The girl holds the buzzing clippers in her hands with a surprised giggle, her mother leaning in beside her.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "headline": "״בטח תהיה דרמה בכל מקרה״",
+              "body": "קל לי יותר כשיש לי למה לחכות.\n## מה יעזור לי:\nשתגידי לי מראש מה נעשה אחרי:\nגן שעשועים, או **גלידה בכוס**.",
+              "scene": {
+                "action": "The girl in the chair listens wide eyed and smiling as her mother whispers in her ear and points out the window toward a playground.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "headline": "״איך היא תירגע עכשיו?״",
+              "body": "## מה יעזור לי:\nשתגידי לי מה בא, כל פעם מחדש:\n> ״עכשיו מסרק, ועוד מעט מספריים.״\nככה אני **מוכנה** לכל רגע.",
+              "scene": {
+                "action": "Her mother crouches beside the chair holding up a comb for the girl to see, the girl nodding seriously.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "אני לא בוכה סתם, אמא",
+              "body": "אני פשוט עוד לא מכירה את המספרה.\nוכשאת רגועה ומסבירה לי מה קורה,\nגם אני נרגעת,\nויוצאת עם **תספורת חדשה**.",
+              "scene": {
+                "action": "The girl jumps down from the chair grinning, touching her new shoulder length haircut, and runs into her mother's arms.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא מסתפרת",
+              "scene": {
+                "action": "The girl and her mother walk hand in hand out of the salon into warm afternoon light, the girl swinging her new haircut.",
+                "setting": "A quiet Israeli street outside a small hair salon, soft trees and a plain pale building wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "אמא, כשהשערות נופלות לי על הצוואר הן עוקצות, אז אני זזה בכיסא.\nתביאי לי מגבת רכה מהבית, ותשימי מולי שעון חול קטן.\nתני לי להחזיק את המכונה לפני, ותגידי לי מה נעשה אחרי.\nובכיסא, תגידי לי מה בא עכשיו, כל פעם מחדש.\nתשמרי את הפוסט לפעם הבאה שהיא מסתפרת",
+          "post_text": {
+            "caption": "אמא, כשהשערות נופלות לי על הצוואר הן עוקצות, אז אני זזה בכיסא. ✂️\nתביאי לי מגבת רכה מהבית, ותשימי מולי שעון חול קטן.\nתני לי להחזיק את המכונה לפני, ותגידי לי מה נעשה אחרי.\nובכיסא, תגידי לי מה בא עכשיו, כל פעם מחדש.\nתשמרי את הפוסט לפעם הבאה שהיא מסתפרת 🔖",
+            "fb_text": "במספרה את מחייכת אליי ✂️\nואני בכיסא, מחפשת איך לרדת ממנו.\nאני רואה איך את מסתכלת עליי במראה,\nואני יודעת מה את חושבת.\nאז הנה מה קורה לי באמת.\n\n״זה רק שיער, מה הסיפור?״\nהסינר מגרד, והשערות נופלות לי\nעל הצוואר ועוקצות כמו נמלים קטנות.\nמה יעזור לי:\nמגבת רכה שלנו מהבית, במקום הסינר.\n\n״למה היא לא יושבת בשקט?״\nכי אני לא יודעת כמה זה עוד ייקח.\nמה יעזור לי:\nשעון חול קטן מול העיניים.\nככה אני רואה כמה נשאר, וקל לי לשבת.\n\n״אולי נחכה עוד שנה?״\nלא צריך לחכות.\nאני רק צריכה להכיר את המכונה.\nמה יעזור לי:\nלהחזיק אותה ביד רגע לפני,\nולהרגיש שהיא רק רועדת.\n\n״בטח תהיה דרמה בכל מקרה״\nקל לי יותר כשיש לי למה לחכות.\nמה יעזור לי:\nשתגידי לי מראש מה נעשה אחרי:\nגן שעשועים, או גלידה בכוס.\n\n״איך היא תירגע עכשיו?״\nמה יעזור לי:\nשתגידי לי מה בא, כל פעם מחדש:\n״עכשיו מסרק, ועוד מעט מספריים.״\nככה אני מוכנה לכל רגע.\n\nאני לא בוכה סתם, אמא\nאני פשוט עוד לא מכירה את המספרה.\nוכשאת רגועה ומסבירה לי מה קורה,\nגם אני נרגעת,\nויוצאת עם תספורת חדשה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא מסתפרת 🔖"
+          },
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא מסתפרת",
+          "sources": [
+            {
+              "id": "src-ctm",
+              "title": "Helping your child get their hair cut (Occupational Therapy for Children)",
+              "publisher": "Cwm Taf Morgannwg University Health Board, NHS Wales",
+              "url": "https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/",
+              "accessed": "2026-12-01",
+              "quote": "Some children find haircuts uncomfortable or upsetting. This may be because of: The feel of brushes, scissors, clippers, or hair falling on their skin ... The salon environment (noise, bright lights, strong smells) ... Encourage your child to move their body beforehand (for example, walking to the hairdresser). ... If using clippers, let your child hold them first to feel the vibration, or use a vibrating toy. Tell your child what tool will be used next (brush, scissors, or clippers). Plan a fun activity afterwards so they have something to look forward to. Use a visual timer to show how long each part will take. Use a mirror so your child can see what is happening. Allow movement breaks if needed. Use distractions that work for your child (tablet, toy, video). Use headphones with music they like or to reduce noise.",
+              "supports": "Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard."
+            },
+            {
+              "id": "src-whittington",
+              "title": "Hair Care (Self-care advice for parents and carers)",
+              "publisher": "Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS)",
+              "url": "https://www.whittington.nhs.uk/default.asp?c=48405",
+              "accessed": "2026-12-01",
+              "quote": "Haircuts and brushing hair can be really challenging. The scalp can be a sensitive area to touch but there can also be many other sensory challenges, e.g. the smell of hair products, the sound of the scissors etc. ... a social story (a SaLT can support you in how to make one) ... take pictures of the salon and hairdresser before and visiting the environment before ... Role play haircuts at home prior to the appointment e.g. using dolls making it fun. ... Consider bringing in their own towel or cape from home if they are sensitive to certain textures or materials",
+              "supports": "A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 3,
+              "wording_he": "השערות על הצוואר מגרדות, ומגבת רכה מהבית במקום הסינר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm",
+                "src-whittington"
+              ],
+              "supports": "NHS Wales: hair falling on the skin can make haircuts upsetting; Whittington Health: bring the child's own towel or cape from home if they are sensitive to textures."
+            },
+            {
+              "slide": 4,
+              "wording_he": "שעון חול קטן שמראה כמה נשאר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: use a visual timer to show how long each part will take."
+            },
+            {
+              "slide": 5,
+              "wording_he": "להחזיק את המכונה רגע לפני",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: if using clippers, let your child hold them first to feel the vibration."
+            },
+            {
+              "slide": 6,
+              "wording_he": "לספר מראש מה עושים אחרי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: plan a fun activity afterwards so they have something to look forward to."
+            },
+            {
+              "slide": 7,
+              "wording_he": "להגיד מה בא עכשיו: ״עכשיו מסרק, ועוד מעט מספריים.״",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: tell your child what tool will be used next."
+            },
+            {
+              "slide": 8,
+              "wording_he": "אני לא בוכה סתם, אני עוד לא מכירה את המספרה",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "The girl's imagined feeling on the turn slide, no fact and no recap."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על התספורת, לפני שהולכים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת מי מדבר ועל מה: הילדה לאמא, בתספורת, ולמה היא זזה ליד המספריים. אחר כך ארבע מחשבות של אמא ותשובה עם פתרון קטן לכל אחת.",
+          "brand_on_cta": true
+        }
+      ]
+    },
+    {
+      "id": "expert",
+      "label_he": "גישה מקצועית מבוססת מקורות",
+      "versions": [
+        {
+          "id": "expert-1",
+          "title": "תספורת ראשונה לבן 3 שלא יושב רגע, ומספריים ליד הראש?",
+          "angle": "רשימה קצרה של חמישה דברים מעשיים מעצות של מרפאות בעיסוק במערכת הבריאות הבריטית, על בן 3: משחק מספרה עם בובות, הצצה לפני, להחזיק את המכונה, להגיד מה הכלי הבא עם מראה, ומשהו כיף לאחרי.",
+          "target_parent": "אמא לילד בן 2 עד 4 לפני התספורת הראשונה, או אחרי תספורת שהלכה קשה.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "gentle_outcome",
+          "hook": {
+            "formula": "numbered-small-things",
+            "gap": "Scissors near the head of a three year old who cannot sit still: which five small things help, before and in the chair?",
+            "payoff_slide": 3,
+            "score": {
+              "specific": 2,
+              "feeling": 1,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e1",
+            "mechanism": "practical_utility",
+            "slide2_move": "promise"
+          },
+          "structure": "short_list",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "character_anchor": {
+            "child": "A 3-year-old Israeli boy with soft wavy chestnut hair grown long over his ears, fair olive skin, big green brown eyes and freckles on his nose; about 96 cm tall.",
+            "parent": "His mother, early thirties, olive skin, long dark straight hair, a calm smile.",
+            "wardrobe": "Boy: a red T-shirt with a small rocket and blue denim shorts. Mother: a sage green linen shirt and white trousers."
+          },
+          "image": {
+            "beat": "giant delighted surprise holding the clippers",
+            "action": "The boy faces the viewer and looks straight into the camera with a giant open-mouthed grin and raised eyebrows, holding a pair of hair clippers up near his cheek with both hands, his long wavy hair over his ears; his mother is small and soft in the background.",
+            "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Bright soft daylight from the salon window, even on the plain wall.",
+            "wardrobe_objects": "Hair clippers in his hands, a small teddy bear on the counter.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale salon wall above the mirror"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "תספורת ראשונה\nלבן 3 שלא יושב רגע\nומספריים ליד הראש?",
+              "body": "5 דברים קטנים שאפשר לעשות"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "headline": "יש ילדים שתספורת קשה להם",
+              "body": "לפי שירות הבריאות הבריטי,\nזה יכול להיות בגלל המגע של המספריים,\nהשערות שנופלות על העור,\nאו הרעש, האורות והריחות במספרה.\nאז הנה 5 דברים קטנים שאפשר לעשות.",
+              "scene": {
+                "action": "A little boy sits stiffly in a big salon chair, his mother watching from the side with a gentle, slightly worried face.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "1: משחקים מספרה בבית",
+              "headline": "יומיים לפני, משחקים מספרה",
+              "body": "הוא מסרק את הדובי, את מרססת מים,\nוהדובי יושב על הכיסא עם מגבת.\nככה כשמגיעים למספרה,\nזה כבר **משחק שהוא מכיר**.",
+              "scene": {
+                "action": "The boy combs a teddy bear's fur on a small stool while his mother sprays water from a little bottle, both laughing on the rug.",
+                "setting": "A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "2: מציצים במספרה לפני",
+              "headline": "אפשר לעבור במספרה\nיום לפני?",
+              "body": "כן, רק להגיד שלום ולראות את הכיסא.\nואפשר גם לצלם את המספרה,\nולהסתכל בתמונות בבית **בערב**.",
+              "scene": {
+                "action": "The boy and his mother stand at the open door of a small hair salon, the boy waving shyly at the friendly hairdresser inside.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "3: להחזיק את המכונה",
+              "headline": "קודם ביד, ורק אז בראש",
+              "body": "יש מכונת תספורת?\nקודם תני לו להחזיק אותה.\nשירגיש איך היא רועדת.\nאפשר גם צעצוע **שרוטט**.\nורק אחר כך בראש.",
+              "scene": {
+                "action": "The boy holds the buzzing clippers in both hands with wide delighted eyes while the hairdresser kneels beside him.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "4: מה בא עכשיו",
+              "headline": "בכיסא, אומרים לו מה בא",
+              "body": "לפני כל כלי, משפט אחד קצר:\n> ״עכשיו מסרק, ואחר כך מספריים.״\nושמים אותו מול המראה,\nכדי **שיראה** מה קורה לשיער שלו.",
+              "scene": {
+                "action": "The boy sits in the chair facing a big mirror, watching closely as his mother shows him a comb before the hairdresser uses it.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "5: משהו כיף לאחרי",
+              "headline": "מספרים לו מה יהיה אחרי",
+              "body": "גן שעשועים, גלידה בכוס,\nאו ביקור אצל סבתא.\nכשהוא יודע מה מחכה לו בסוף,\nיש לו **למה לחכות**.",
+              "scene": {
+                "action": "The boy in the salon chair listens with a big hopeful smile as his mother mimes licking an ice cream cone.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "turn",
+              "headline": "ואם הוא קם מהכיסא באמצע?",
+              "body": "זה בסדר. נותנים לו לקום רגע,\nלקפוץ קצת, ולחזור לכיסא.\nלא צריך לגמור הכול בבת אחת,\n**ממשיכים** כשהוא מוכן.",
+              "scene": {
+                "action": "The boy hops off the chair for a short break, holding his mother's hands and laughing, the hairdresser waiting patiently.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא מסתפר",
+              "scene": {
+                "action": "The boy sits beside his mother on a park bench eating ice cream, proudly touching his short new haircut in warm light.",
+                "setting": "A small leafy Israeli neighbourhood park with a wooden bench and soft trees. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "בן 3 בכיסא של המספרה, זז כל הזמן, והמספריים ממש ליד הראש?\nיומיים לפני, משחקים מספרה בבית עם הדובי.\nמציצים במספרה יום לפני, רק להגיד שלום.\nנותנים לו להחזיק את המכונה ולהרגיש איך היא רועדת.\nבכיסא אומרים לו מה בא, ומספרים מראש מה מחכה אחרי.\nתשמרי את הפוסט לפעם הבאה שהוא מסתפר",
+          "post_text": {
+            "caption": "בן 3 בכיסא של המספרה, זז כל הזמן, והמספריים ממש ליד הראש? ✂️\nיומיים לפני, משחקים מספרה בבית עם הדובי.\nמציצים במספרה יום לפני, רק להגיד שלום.\nנותנים לו להחזיק את המכונה ולהרגיש איך היא רועדת.\nבכיסא אומרים לו מה בא, ומספרים מראש מה מחכה אחרי.\nתשמרי את הפוסט לפעם הבאה שהוא מסתפר 🔖",
+            "fb_text": "יש ילדים שתספורת קשה להם ✂️\nלפי שירות הבריאות הבריטי,\nזה יכול להיות בגלל המגע של המספריים,\nהשערות שנופלות על העור,\nאו הרעש, האורות והריחות במספרה.\nאז הנה 5 דברים קטנים שאפשר לעשות.\n\nיומיים לפני, משחקים מספרה\nהוא מסרק את הדובי, את מרססת מים,\nוהדובי יושב על הכיסא עם מגבת.\nככה כשמגיעים למספרה,\nזה כבר משחק שהוא מכיר.\n\nאפשר לעבור במספרה\nיום לפני?\nכן, רק להגיד שלום ולראות את הכיסא.\nואפשר גם לצלם את המספרה,\nולהסתכל בתמונות בבית בערב.\n\nקודם ביד, ורק אז בראש\nיש מכונת תספורת?\nקודם תני לו להחזיק אותה.\nשירגיש איך היא רועדת.\nאפשר גם צעצוע שרוטט.\nורק אחר כך בראש.\n\nבכיסא, אומרים לו מה בא\nלפני כל כלי, משפט אחד קצר:\n״עכשיו מסרק, ואחר כך מספריים.״\nושמים אותו מול המראה,\nכדי שיראה מה קורה לשיער שלו.\n\nמספרים לו מה יהיה אחרי\nגן שעשועים, גלידה בכוס,\nאו ביקור אצל סבתא.\nכשהוא יודע מה מחכה לו בסוף,\nיש לו למה לחכות.\n\nואם הוא קם מהכיסא באמצע?\nזה בסדר. נותנים לו לקום רגע,\nלקפוץ קצת, ולחזור לכיסא.\nלא צריך לגמור הכול בבת אחת,\nממשיכים כשהוא מוכן.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא מסתפר 🔖"
+          },
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא מסתפר",
+          "sources": [
+            {
+              "id": "src-ctm",
+              "title": "Helping your child get their hair cut (Occupational Therapy for Children)",
+              "publisher": "Cwm Taf Morgannwg University Health Board, NHS Wales",
+              "url": "https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/",
+              "accessed": "2026-12-01",
+              "quote": "Some children find haircuts uncomfortable or upsetting. This may be because of: The feel of brushes, scissors, clippers, or hair falling on their skin ... The salon environment (noise, bright lights, strong smells) ... Encourage your child to move their body beforehand (for example, walking to the hairdresser). ... If using clippers, let your child hold them first to feel the vibration, or use a vibrating toy. Tell your child what tool will be used next (brush, scissors, or clippers). Plan a fun activity afterwards so they have something to look forward to. Use a visual timer to show how long each part will take. Use a mirror so your child can see what is happening. Allow movement breaks if needed. Use distractions that work for your child (tablet, toy, video). Use headphones with music they like or to reduce noise.",
+              "supports": "Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard."
+            },
+            {
+              "id": "src-whittington",
+              "title": "Hair Care (Self-care advice for parents and carers)",
+              "publisher": "Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS)",
+              "url": "https://www.whittington.nhs.uk/default.asp?c=48405",
+              "accessed": "2026-12-01",
+              "quote": "Haircuts and brushing hair can be really challenging. The scalp can be a sensitive area to touch but there can also be many other sensory challenges, e.g. the smell of hair products, the sound of the scissors etc. ... a social story (a SaLT can support you in how to make one) ... take pictures of the salon and hairdresser before and visiting the environment before ... Role play haircuts at home prior to the appointment e.g. using dolls making it fun. ... Consider bringing in their own towel or cape from home if they are sensitive to certain textures or materials",
+              "supports": "A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "זה יכול להיות בגלל מגע, שערות על העור, רעש, אורות וריחות",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm",
+                "src-whittington"
+              ],
+              "supports": "NHS Wales: some children find haircuts uncomfortable or upsetting because of the feel of the tools or hair on the skin and the salon environment (noise, bright lights, strong smells)."
+            },
+            {
+              "slide": 3,
+              "wording_he": "משחק מספרה בבית עם בובות",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health: role play haircuts at home prior to the appointment, using dolls, making it fun."
+            },
+            {
+              "slide": 4,
+              "wording_he": "ביקור קצר במספרה לפני, ותמונות שלה",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health: take pictures of the salon and hairdresser before and visit the environment before."
+            },
+            {
+              "slide": 5,
+              "wording_he": "להחזיק את המכונה ולהרגיש את הרטט, או צעצוע שרוטט",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: if using clippers, let your child hold them first to feel the vibration, or use a vibrating toy."
+            },
+            {
+              "slide": 6,
+              "wording_he": "להגיד מה הכלי הבא, ומראה מולו",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: tell your child what tool will be used next; use a mirror so your child can see what is happening."
+            },
+            {
+              "slide": 7,
+              "wording_he": "משהו כיף לאחרי, כדי שיהיה למה לחכות",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: plan a fun activity afterwards so they have something to look forward to."
+            },
+            {
+              "slide": 8,
+              "wording_he": "אם הוא קם באמצע, נותנים לו לזוז רגע וממשיכים כשהוא מוכן",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: allow movement breaks if needed. The turn slide now gives this one tip instead of a recap."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על התספורת, לפני שהולכים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת על מה מדובר במילים פשוטות: תספורת ראשונה, בן 3 שלא יושב, מספריים ליד הראש, וחמישה דברים קטנים, כל אחד בשקופית משלו.",
+          "brand_on_cta": true
+        },
+        {
+          "id": "expert-2",
+          "title": "תספורת ראשונה ויד זרה על הראש: איך מכינים בן 3?",
+          "angle": "יום התספורת הראשונה של בן 3, לפי השעון: מספרים בבוקר, משחק בובות, הליכה ברגל, מראה ומילים בכיסא, הפסקה, גלידה וערב גאה. כל שעה עם עצה ממערכת הבריאות הבריטית.",
+          "target_parent": "אמא לילד בן 2 עד 4 שמתכננת תספורת ראשונה ורוצה תוכנית ליום.",
+          "awareness_stage": "solution_aware",
+          "hook_family": "practical_question",
+          "hook": {
+            "formula": "practical-question",
+            "gap": "The first time a hand he does not know touches his head at the salon: how do you prepare a three year old, hour by hour?",
+            "payoff_slide": 2,
+            "score": {
+              "specific": 2,
+              "feeling": 1,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e2",
+            "mechanism": "honest_curiosity",
+            "slide2_move": "first_answer"
+          },
+          "structure": "one_day",
+          "child_gender": "boy",
+          "addressee": "mom",
+          "child_name": "",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "character_anchor": {
+            "child": "A 3-year-old Israeli boy with fine sandy blond curls grown long down to his neck, fair skin with rosy cheeks, light brown eyes; about 98 cm tall.",
+            "parent": "His mother, early thirties, fair olive skin, auburn hair in a loose braid, freckles, a warm easy smile.",
+            "wardrobe": "Boy: a light blue T-shirt with a whale, beige shorts and blue sandals. Mother: a white linen shirt and olive trousers."
+          },
+          "image": {
+            "beat": "excited and a little scared on haircut day",
+            "action": "The boy faces the viewer and looks straight into the camera with huge wide eyes and a big open-mouthed gasp, both hands pressed on top of his long blond curls; his mother is small and soft in the background holding a comb.",
+            "setting": "A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall, morning.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Bright soft morning light from the window, gentle on the plain wall.",
+            "wardrobe_objects": "A small comb in his mother's hand, a teddy bear on the sofa.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale cream living room wall"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "תספורת ראשונה\nויד זרה על הראש\nאיך מכינים בן 3?",
+              "body": "יום התספורת, שעה אחרי שעה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "08:00, בבוקר",
+              "headline": "מספרים לו מה יקרה היום",
+              "body": "בארוחת הבוקר, במילים פשוטות:\n> ״היום בצהריים הולכים להסתפר.״\nוגם מה יהיה **אחרי**:\nגלידה בגינה, רק את והוא.",
+              "scene": {
+                "action": "The boy eats breakfast at the kitchen table while his mother sits beside him, smiling and showing with her fingers a little snip in the air.",
+                "setting": "A bright Israeli home kitchen with a wooden table and a plain pale wall, morning. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "10:00, בסלון",
+              "headline": "משחקים מספרה עם הדובי",
+              "body": "הוא מסרק את הדובי, את מרססת מים,\nושמה עליו מגבת כמו סינר.\nלפי שירות הבריאות הבריטי,\nמשחק תספורת בבית, עם בובות,\nהוא אחת הדרכים להתכונן, **בכיף**.",
+              "scene": {
+                "action": "The boy and his mother kneel on the rug giving a teddy bear a pretend haircut, a small towel over the bear's shoulders.",
+                "setting": "A small sunny Israeli apartment living room with a soft rug, a low sofa and a plain pale wall The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "11:30, בדרך",
+              "headline": "הולכים למספרה ברגל",
+              "body": "קופצים על המדרכה, רצים עד הפינה.\nכדאי לתת לו להזיז את הגוף\n**לפני** שהוא יושב בכיסא.",
+              "scene": {
+                "action": "The boy hops along a sunny Israeli sidewalk holding his mother's hand, both laughing, on the way to the salon.",
+                "setting": "A sunny Israeli neighbourhood sidewalk with low trees and pale building walls. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "12:00, בכיסא",
+              "headline": "מושיבים אותו מול המראה",
+              "body": "שיראה מה קורה לשיער שלו.\nולפני כל כלי, אומרים לו מה בא:\n> ״עכשיו מסרק, ועכשיו מספריים.״",
+              "scene": {
+                "action": "The boy sits in the child chair facing a big mirror, his mother beside him holding up a comb so he can see it first.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "12:10, באמצע",
+              "headline": "התחיל לזוז ולבכות?",
+              "body": "עוצרים לרגע. הוא קם, קופץ קצת,\nוחוזר לכיסא.\nואפשר גם לשים לו בטלפון\nשיר שהוא **אוהב**.",
+              "scene": {
+                "action": "The boy stands next to the salon chair taking a sip of water, his mother holding the cup, the hairdresser waiting with a smile.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "12:30, אחרי",
+              "headline": "אחרי התספורת, גלידה",
+              "body": "עכשיו מגיע מה שסיפרת לו בבוקר:\nגלידה בגינה, רק את והוא.\nככה לתספורת יש סוף ברור,\nוסוף **מתוק**.",
+              "scene": {
+                "action": "The boy sits on a park bench next to his mother licking an ice cream, his short new haircut shining in the sun.",
+                "setting": "A small leafy Israeli neighbourhood park with a wooden bench. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "19:00, באמבטיה",
+              "headline": "בערב הוא מסתכל במראה",
+              "body": "״אמא, תראי איזה שיער של ילד גדול!״\nובפעם הבאה, הוא כבר יודע\nמה מחכה לו **במספרה**.",
+              "scene": {
+                "action": "In the evening the boy stands on a step stool grinning at himself in the bathroom mirror, his mother laughing behind him.",
+                "setting": "A small Israeli home bathroom with a round mirror and soft towels, evening. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהוא מסתפר",
+              "scene": {
+                "action": "The boy is tucked into bed in soft pyjamas, his mother stroking his short new hair, warm night light.",
+                "setting": "A cosy Israeli child's bedroom with a small bed and a soft night light. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "caption": "מישהי זרה נוגעת לו בראש בפעם הראשונה? ככה מכינים אותו.\nבבוקר מספרים לו מה יקרה, ומה מחכה אחרי.\nמשחקים מספרה עם הדובי, והולכים ברגל עד המספרה.\nבכיסא, מראה מולו, ומשפט קצר לפני כל כלי.\nואם קשה לו, הפסקה קטנה, ובסוף גלידה כמו שאמרת.\nתשמרי את הפוסט לפעם הבאה שהוא מסתפר",
+          "post_text": {
+            "caption": "מישהי זרה נוגעת לו בראש בפעם הראשונה? ככה מכינים אותו. ✂️\nבבוקר מספרים לו מה יקרה, ומה מחכה אחרי.\nמשחקים מספרה עם הדובי, והולכים ברגל עד המספרה.\nבכיסא, מראה מולו, ומשפט קצר לפני כל כלי.\nואם קשה לו, הפסקה קטנה, ובסוף גלידה כמו שאמרת.\nתשמרי את הפוסט לפעם הבאה שהוא מסתפר 🔖",
+            "fb_text": "מספרים לו מה יקרה היום ✂️\nבארוחת הבוקר, במילים פשוטות:\n״היום בצהריים הולכים להסתפר.״\nוגם מה יהיה אחרי:\nגלידה בגינה, רק את והוא.\n\nמשחקים מספרה עם הדובי\nהוא מסרק את הדובי, את מרססת מים,\nושמה עליו מגבת כמו סינר.\nלפי שירות הבריאות הבריטי,\nמשחק תספורת בבית, עם בובות,\nהוא אחת הדרכים להתכונן, בכיף.\n\nהולכים למספרה ברגל\nקופצים על המדרכה, רצים עד הפינה.\nכדאי לתת לו להזיז את הגוף\nלפני שהוא יושב בכיסא.\n\nמושיבים אותו מול המראה\nשיראה מה קורה לשיער שלו.\nולפני כל כלי, אומרים לו מה בא:\n״עכשיו מסרק, ועכשיו מספריים.״\n\nהתחיל לזוז ולבכות?\nעוצרים לרגע. הוא קם, קופץ קצת,\nוחוזר לכיסא.\nואפשר גם לשים לו בטלפון\nשיר שהוא אוהב.\n\nאחרי התספורת, גלידה\nעכשיו מגיע מה שסיפרת לו בבוקר:\nגלידה בגינה, רק את והוא.\nככה לתספורת יש סוף ברור,\nוסוף מתוק.\n\nבערב הוא מסתכל במראה\n״אמא, תראי איזה שיער של ילד גדול!״\nובפעם הבאה, הוא כבר יודע\nמה מחכה לו במספרה.\n\nתשמרי את הפוסט\nלפעם הבאה שהוא מסתפר 🔖"
+          },
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהוא מסתפר",
+          "sources": [
+            {
+              "id": "src-ctm",
+              "title": "Helping your child get their hair cut (Occupational Therapy for Children)",
+              "publisher": "Cwm Taf Morgannwg University Health Board, NHS Wales",
+              "url": "https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/",
+              "accessed": "2026-12-01",
+              "quote": "Some children find haircuts uncomfortable or upsetting. This may be because of: The feel of brushes, scissors, clippers, or hair falling on their skin ... The salon environment (noise, bright lights, strong smells) ... Encourage your child to move their body beforehand (for example, walking to the hairdresser). ... If using clippers, let your child hold them first to feel the vibration, or use a vibrating toy. Tell your child what tool will be used next (brush, scissors, or clippers). Plan a fun activity afterwards so they have something to look forward to. Use a visual timer to show how long each part will take. Use a mirror so your child can see what is happening. Allow movement breaks if needed. Use distractions that work for your child (tablet, toy, video). Use headphones with music they like or to reduce noise.",
+              "supports": "Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard."
+            },
+            {
+              "id": "src-whittington",
+              "title": "Hair Care (Self-care advice for parents and carers)",
+              "publisher": "Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS)",
+              "url": "https://www.whittington.nhs.uk/default.asp?c=48405",
+              "accessed": "2026-12-01",
+              "quote": "Haircuts and brushing hair can be really challenging. The scalp can be a sensitive area to touch but there can also be many other sensory challenges, e.g. the smell of hair products, the sound of the scissors etc. ... a social story (a SaLT can support you in how to make one) ... take pictures of the salon and hairdresser before and visiting the environment before ... Role play haircuts at home prior to the appointment e.g. using dolls making it fun. ... Consider bringing in their own towel or cape from home if they are sensitive to certain textures or materials",
+              "supports": "A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "לספר מראש מה מחכה אחרי",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: plan a fun activity afterwards so they have something to look forward to."
+            },
+            {
+              "slide": 3,
+              "wording_he": "משחק תספורת בבית עם בובות, דרך להתכונן בכיף",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health: role play haircuts at home prior to the appointment, using dolls, making it fun."
+            },
+            {
+              "slide": 4,
+              "wording_he": "ללכת ברגל ולהזיז את הגוף לפני הכיסא",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: encourage your child to move their body beforehand (for example, walking to the hairdresser). No outcome promised."
+            },
+            {
+              "slide": 5,
+              "wording_he": "מראה מולו, ולהגיד מה הכלי הבא",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: use a mirror so your child can see what is happening; tell your child what tool will be used next."
+            },
+            {
+              "slide": 6,
+              "wording_he": "הפסקה לקום ולקפוץ, ושיר שהוא אוהב",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: allow movement breaks if needed; use distractions that work for your child and music they like."
+            },
+            {
+              "slide": 7,
+              "wording_he": "גלידה אחרי, כמו שאמרת",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: plan a fun activity afterwards."
+            },
+            {
+              "slide": 8,
+              "wording_he": "בערב הוא מסתכל במראה, ובפעם הבאה יודע מה מחכה לו",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "This one boy's evening, no fact and no recap."
+            },
+            {
+              "slide": 9,
+              "wording_he": "סיפור על התספורת, לפני שהולכים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result."
+            },
+            {
+              "slide": 9,
+              "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת על מה מדובר: תספורת ראשונה, יד זרה על הראש של בן 3, ואיך מכינים אותו. אחר כך יום אחד לפי השעון, פעולה אחת בכל שעה.",
+          "brand_on_cta": true
+        },
+        {
+          "id": "expert-3",
+          "title": "מה שלא מספרים לך על תספורת ראשונה של בת 3",
+          "angle": "ילדה בת 3 בכתה כבר בדלת של המספרה: רעש, אור חזק וריחות. לפני התספורת השנייה אמא שלה עשתה כמה דברים קטנים מעצות של שירות הבריאות הבריטי: תמונות והצצה לפני, אוזניות עם שיר, שעון חול, מילים לפני כל כלי והפסקה לזוז.",
+          "target_parent": "אמא לילדה בת 2 עד 5 שהתספורת הראשונה שלה נגמרה בבכי, או שעוד לפניה.",
+          "awareness_stage": "problem_aware",
+          "hook_family": "surprising_statement",
+          "expert_frame": {
+            "type": "evidence_based_take"
+          },
+          "hook": {
+            "formula": "nobody-tells",
+            "gap": "What about the salon itself, the noise, the bright lights and the smells, can upset a three year old, and what helps her sit through it?",
+            "payoff_slide": 2,
+            "score": {
+              "specific": 2,
+              "feeling": 2,
+              "honest_gap": 2,
+              "short_spoken": 2,
+              "filters": 2,
+              "not_an_ad": 2
+            },
+            "slate_id": "e4",
+            "mechanism": "honest_curiosity",
+            "slide2_move": "first_answer"
+          },
+          "structure": "before_after",
+          "child_gender": "girl",
+          "addressee": "mom",
+          "child_name": "",
+          "character_anchor": {
+            "child": "A 3-year-old Israeli girl with thick dark brown curly hair down to her shoulders, warm light brown skin, big dark eyes and a small gap between her front teeth; about 95 cm tall.",
+            "parent": "Her mother, mid thirties, light brown skin, a short black bob and small gold hoop earrings, calm and warm.",
+            "wardrobe": "Girl: a yellow long-sleeved top with small white dots and denim overalls. Mother: a soft blue knit sweater and black trousers."
+          },
+          "image": {
+            "beat": "startled by the noise of the salon",
+            "action": "The girl faces the viewer and looks straight into the camera with wide eyes, raised eyebrows and an open-mouthed gasp, both hands pressed over her ears; behind her, soft and small, her mother crouches by the salon chair next to a hair dryer on the counter.",
+            "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall.",
+            "camera": "Child eye level, close head-and-shoulders shot, the face large in the lower half of the frame.",
+            "lighting": "Bright soft daylight from the salon window, even on the plain wall.",
+            "wardrobe_objects": "A hair dryer and a spray bottle on the counter, a small sand timer by the mirror.",
+            "text_zone": {
+              "edge": "top",
+              "percent": 45,
+              "surface": "plain pale salon wall above the mirror"
+            }
+          },
+          "slides": [
+            {
+              "number": 1,
+              "role": "hook",
+              "headline": "מה שלא מספרים לך\nעל תספורת ראשונה\nשל בת 3",
+              "body": "הרעש והאורות יכולים להלחיץ אותה"
+            },
+            {
+              "number": 2,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "היא בכתה כבר בדלת",
+              "body": "מכונה מזמזמת, אור חזק, ריח של ספריי.\nלפי שירות הבריאות הבריטי, יש ילדים\nשהמספרה עצמה **קשה להם**.",
+              "scene": {
+                "action": "The girl stops in the salon doorway holding her mother's hand, her face crumpling into tears, the hair dryer roaring at the counter.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 3,
+              "role": "beat",
+              "label": "פעם",
+              "headline": "בכיסא היא רק רצתה לרדת",
+              "body": "הסינר מגרד, השערות נופלות על הצוואר,\nומישהי שהיא לא מכירה נוגעת\nלה בראש מאחורה. היא לא יודעת\n**כמה זמן** זה עוד ייקח, אז היא זזה ובוכה.",
+              "scene": {
+                "action": "The girl twists in the high salon chair under a big cape, reaching towards her mother, the hairdresser waiting with a comb.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 4,
+              "role": "beat",
+              "label": "ואז",
+              "headline": "לפני התספורת השנייה",
+              "body": "אמא שלה הכינה אותה שבוע לפני,\nעם עצות של שירות הבריאות הבריטי.\nוהפעם, היא כבר **ידעה** מה מחכה לה.",
+              "scene": {
+                "action": "The mother sits on the sofa with the girl on her lap, both looking at a tablet together, the girl curious.",
+                "setting": "A small Israeli apartment living room in the evening with a soft rug, a low sofa, a warm lamp and a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 5,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "קודם מכירים את המספרה",
+              "body": "מצלמים את המספרה ואת הספרית,\nומסתכלים בתמונות בבית בערב.\nויום לפני עוברים שם, רק להציץ.\nככה מחר זה כבר **מקום מוכר**.",
+              "scene": {
+                "action": "The girl and her mother peek in through the salon's glass door from the street, the girl waving shyly at the hairdresser inside.",
+                "setting": "The street outside a small neighbourhood hair salon in Israel: a glass door, a potted plant, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 6,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "אוזניות ושיר אהוב",
+              "body": "ככה רעש המכונה מגיע אליה חלש יותר.\n> ״שמים אוזניות. איזה שיר?״\nוהזמזום נבלע **בשיר שלה**.",
+              "scene": {
+                "action": "The girl sits in the salon chair wearing big soft headphones, swinging her feet and smiling, while the hairdresser trims behind her.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 7,
+              "role": "beat",
+              "label": "ומאז",
+              "headline": "שעון חול ליד המראה",
+              "body": "שעון חול קטן על השיש מראה לה כמה זמן\nלוקח כל חלק. היא רואה את החול יורד,\nויודעת **כמה נשאר**.",
+              "scene": {
+                "action": "The girl watches a small sand timer on the counter in front of the mirror, her mother pointing at it, the hairdresser combing.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 8,
+              "role": "beat",
+              "label": "ואם זה חוזר",
+              "headline": "מה יכול להחזיר את הבכי?",
+              "body": "אצלה זה חזר כשהפתיעו אותה מאחורה.\nאז לפני כל כלי אומרים לה:\n> ״עכשיו מסרק, ועכשיו מספריים.״\nואם היא זזה, עוצרים לה **הפסקה** קצרה.",
+              "scene": {
+                "action": "The girl hops on the salon floor holding her mother's hands in a short break, laughing, the empty chair waiting behind.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 9,
+              "role": "turn",
+              "headline": "את לא צריכה הכול בפעם אחת",
+              "body": "תבחרי מכאן דבר אחד, את מה שהכי קל לך,\nותתחילי איתו בתספורת הבאה **שלה**.",
+              "scene": {
+                "action": "The girl admires her new short curls in the salon mirror, beaming, her mother hugging her from behind.",
+                "setting": "A small bright neighbourhood hair salon in Israel: one child-height chair, a large mirror, a hair dryer on the counter, a plain pale wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            },
+            {
+              "number": 10,
+              "role": "story_cta",
+              "headline": "תשמרי את הפוסט",
+              "body": "לפעם הבאה שהיא מסתפרת",
+              "scene": {
+                "action": "The girl walks home holding her mother's hand and an ice cream cone, both smiling in the warm afternoon light.",
+                "setting": "A quiet tree-lined Israeli street in the late afternoon, a low stone wall and a plain pale building wall. The upper third of the frame stays calm: a plain soft background, no faces or hands there."
+              }
+            }
+          ],
+          "cta": "תשמרי את הפוסט\nלפעם הבאה שהיא מסתפרת",
+          "caption": "רעש, אור חזק וריח חריף, ובת 3 בוכה כבר בדלת של המספרה.\nמצלמים את המספרה ואת הספרית, ומציצים שם יום לפני.\nאוזניות עם שיר שהיא אוהבת, נגד הרעש של המכונה.\nשעון חול ליד המראה, ומשפט קצר לפני כל כלי.\nואם קשה לה, עוצרים רגע וקמים לזוז.\nתשמרי את הפוסט לפעם הבאה שהיא מסתפרת",
+          "sources": [
+            {
+              "id": "src-ctm",
+              "title": "Helping your child get their hair cut (Occupational Therapy for Children)",
+              "publisher": "Cwm Taf Morgannwg University Health Board, NHS Wales",
+              "url": "https://ctmuhb.nhs.wales/services/occupational-therapy-for-children/hair-cutting/",
+              "accessed": "2026-12-01",
+              "quote": "Some children find haircuts uncomfortable or upsetting. This may be because of: The feel of brushes, scissors, clippers, or hair falling on their skin ... The salon environment (noise, bright lights, strong smells) ... Encourage your child to move their body beforehand (for example, walking to the hairdresser). ... If using clippers, let your child hold them first to feel the vibration, or use a vibrating toy. Tell your child what tool will be used next (brush, scissors, or clippers). Plan a fun activity afterwards so they have something to look forward to. Use a visual timer to show how long each part will take. Use a mirror so your child can see what is happening. Allow movement breaks if needed. Use distractions that work for your child (tablet, toy, video). Use headphones with music they like or to reduce noise.",
+              "supports": "Why some children find a haircut hard (touch, hair on the skin, noise, lights, smells), and the tips: moving the body before (walking there), holding the clippers first or a vibrating toy, saying which tool comes next, a fun plan for afterwards, a visual timer, a mirror, movement breaks, distractions and music. Written by NHS children's occupational therapists for parents of children who find haircuts hard."
+            },
+            {
+              "id": "src-whittington",
+              "title": "Hair Care (Self-care advice for parents and carers)",
+              "publisher": "Whittington Health NHS Trust, Islington Additional Needs and Disability Service (IANDS)",
+              "url": "https://www.whittington.nhs.uk/default.asp?c=48405",
+              "accessed": "2026-12-01",
+              "quote": "Haircuts and brushing hair can be really challenging. The scalp can be a sensitive area to touch but there can also be many other sensory challenges, e.g. the smell of hair products, the sound of the scissors etc. ... a social story (a SaLT can support you in how to make one) ... take pictures of the salon and hairdresser before and visiting the environment before ... Role play haircuts at home prior to the appointment e.g. using dolls making it fun. ... Consider bringing in their own towel or cape from home if they are sensitive to certain textures or materials",
+              "supports": "A social story to prepare for the haircut, visiting the salon and taking pictures of it before, role play with dolls at home, bringing the child's own towel or cape from home. NHS advice written for families of young children with additional needs; used here as practical tips, never as a statement that every child needs them."
+            }
+          ],
+          "claims": [
+            {
+              "slide": 2,
+              "wording_he": "יש ילדים שהמספרה עצמה קשה להם: הרעש, האורות החזקים והריחות",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales children's occupational therapists: some children find haircuts uncomfortable or upsetting, among the reasons the salon environment (noise, bright lights, strong smells)."
+            },
+            {
+              "slide": 3,
+              "wording_he": "הסינר מגרד והשערות נופלות על הצוואר",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm",
+                "src-whittington"
+              ],
+              "supports": "NHS Wales: the feel of hair falling on their skin; Whittington Health: sensitivity to certain textures or materials. Told here as this one child's story."
+            },
+            {
+              "slide": 5,
+              "wording_he": "מצלמים את המספרה ואת הספרית, ומציצים שם יום לפני",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health: take pictures of the salon and hairdresser before and visiting the environment before."
+            },
+            {
+              "slide": 6,
+              "wording_he": "אוזניות עם שיר שהיא אוהבת, נגד הרעש",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: use headphones with music they like or to reduce noise."
+            },
+            {
+              "slide": 7,
+              "wording_he": "שעון שרואים מראה כמה זמן לוקח כל חלק",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: use a visual timer to show how long each part will take."
+            },
+            {
+              "slide": 8,
+              "wording_he": "לפני כל כלי אומרים מה בא, ועוצרים רגע לזוז",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-ctm"
+              ],
+              "supports": "NHS Wales: tell your child what tool will be used next; allow movement breaks if needed."
+            },
+            {
+              "slide": 9,
+              "wording_he": "לבחור דבר אחד ולהתחיל איתו בתספורת הבאה",
+              "kind": "lumebook_wording",
+              "source_ids": [],
+              "supports": "LumeBook wording: start with one of the tips above, no new fact and no recap."
+            },
+            {
+              "slide": 10,
+              "wording_he": "סיפור על התספורת, לפני שהולכים",
+              "kind": "sourced_fact",
+              "source_ids": [
+                "src-whittington"
+              ],
+              "supports": "Whittington Health lists a social story among the ways to prepare a child for a haircut. Supports reading a story about this moment, not a promise of a result."
+            },
+            {
+              "slide": 10,
+              "wording_he": "השמירה, והמותג שמצויר מתחת לכפתור",
+              "kind": "product_fact",
+              "source_ids": [
+                "site-star",
+                "site-photo",
+                "site-preview"
+              ],
+              "supports": "Live site, 2026-12-01: upload a photo and add the name; the name is in the text and the child stars in every illustration; a free preview. The export draws the brand under the save button; the text never names it."
+            }
+          ],
+          "conversion_rationale": "הכריכה אומרת על מה מדובר: תספורת ראשונה של בת 3, ומה שלא מספרים, שהרעש והאורות במספרה יכולים להלחיץ אותה. אחר כך פעם, ואז, ומאז, ודבר אחד להתחיל ממנו.",
+          "brand_on_cta": true,
+          "post_text": {
+            "caption": "רעש, אור חזק וריח חריף, ובת 3 בוכה כבר בדלת של המספרה. ✂️\nמצלמים את המספרה ואת הספרית, ומציצים שם יום לפני.\nאוזניות עם שיר שהיא אוהבת, נגד הרעש של המכונה.\nשעון חול ליד המראה, ומשפט קצר לפני כל כלי.\nואם קשה לה, עוצרים רגע וקמים לזוז.\nתשמרי את הפוסט לפעם הבאה שהיא מסתפרת 🔖",
+            "fb_text": "היא בכתה כבר בדלת\nמכונה מזמזמת, אור חזק ריח של ספריי ✂️\nלפי שירות הבריאות הבריטי, יש ילדים\nשהמספרה עצמה קשה להם:\n\nבכיסא היא רק רצתה לרדת\nהסינר מגרד, השערות נופלות על הצוואר,\nומישהי שהיא לא מכירה נוגעת\nלה בראש מאחורה. היא לא יודעת\nכמה זמן זה עוד ייקח, אז היא זזה ובוכה.\n\nלפני התספורת השנייה\nאמא שלה הכינה אותה שבוע לפני,\nעם עצות של שירות הבריאות הבריטי.\nוהפעם, היא כבר ידעה מה מחכה לה.\n\nקודם מכירים את המספרה\nמצלמים את המספרה ואת הספרית,\nומסתכלים בתמונות בבית בערב.\nויום לפני עוברים שם, רק להציץ.\nככה מחר זה כבר מקום מוכר.\n\nאוזניות ושיר אהוב\nככה רעש המכונה מגיע אליה חלש יותר.\n״שמים אוזניות. איזה שיר?״\nוהזמזום נבלע בשיר שלה.\n\nשעון חול ליד המראה\nשעון חול קטן על השיש מראה לה כמה זמן\nלוקח כל חלק. היא רואה את החול יורד,\nויודעת כמה נשאר.\n\nמה יכול להחזיר את הבכי?\nאצלה זה חזר כשהפתיעו אותה מאחורה.\nאז לפני כל כלי אומרים לה:\n״עכשיו מסרק, ועכשיו מספריים.״\nואם היא זזה, עוצרים לה הפסקה קצרה.\n\nאת לא צריכה הכול בפעם אחת\nתבחרי מכאן דבר אחד, את מה שהכי קל לך,\nותתחילי איתו בתספורת הבאה שלה.\n\nתשמרי את הפוסט\nלפעם הבאה שהיא מסתפרת 🔖"
+          }
+        }
+      ]
+    }
+  ]
+}

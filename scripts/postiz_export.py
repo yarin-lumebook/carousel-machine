@@ -377,6 +377,14 @@ def main():
     run_dir = Path(args.run_dir)
     if not run_dir.is_absolute() and not run_dir.exists():
         run_dir = lib.PIPELINE / run_dir
+    if args.replace and args.dry_run:   # 15 Dec 2026: --replace used to ignore --dry-run and really send (and delete the old post)
+        old = lib.read_json(Path(run_dir).resolve() / "postiz.json")   # the preview shows the date and status a replace keeps
+        when = dt.datetime.fromisoformat(old["date"])
+        if args.at and len(args.at) == 5:
+            when = when.replace(hour=int(args.at[:2]), minute=int(args.at[3:5]), second=0, microsecond=0)
+        print(json.dumps(send(run_dir, when=when.isoformat(), draft=old.get("status") == "draft", dry_run=True),
+                         ensure_ascii=False, indent=2))
+        return
     if args.replace:
         print(json.dumps(replace(run_dir, at=args.at if args.at and len(args.at) == 5 else None), ensure_ascii=False, indent=2))
         return

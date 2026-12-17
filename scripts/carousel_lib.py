@@ -1136,7 +1136,8 @@ def daily_pair_applies(pack):
 # A one_topic_mix pack has ONE topic (a new thing in the child's life, an RTM moment where one fits), a kid direction with
 # kid-1 to kid-3 (the child tells the parents, as since 28 Oct) and an expert direction with expert-1 and expert-2 (an
 # informative voice to the parents, every point sourced), five different structures, the save for later CTA and nothing
-# else, and brand_on_cta on every option (the export draws BRAND_HE under the save button; the text never names it).
+# else, and brand_on_cta on every option (from 30 Nov to 03 Dec 2026 the export drew BRAND_HE under the save button; since
+# 03 Dec 2026, Yarin: "don't write our name on the last slide", nothing names it).
 MIX_FORMAT = "one_topic_mix"
 MIX_OPTION_IDS = {"kid": ("kid-1", "kid-2", "kid-3"), "expert": ("expert-1", "expert-2", "expert-3")}   # expert-3 since 1 Dec 2026 (Yarin: "3 child + 3 expert")
 # A date whose kid-N already holds a grade or a production from an older pack (November's carousels were made from packs
@@ -1553,11 +1554,10 @@ def post_text_issues(path, version):
 
 
 # ---------------------------------------------------------------------------
-# Disclaimers (Yarin, 31 Oct 2026): a small block at the foot of every slide from slide 2 ("i want the disclaimer only
-# from the second slide"; slide 1 is the thumbnail), drawn at export (compose_slides), never written into a pack.
-# The line after the written caption of the Instagram and Facebook posts was dropped on 26 Nov 2026 (Yarin: "remove the
-# disclaimer *לא מהווה ייעוץ רפואי... from all future posts"): captions go out without it. CAPTION_DISCLAIMER stays only
-# so strip_disclaimer can take it off texts written before then (old caption.txt, postiz-text.json, facebook.txt).
+# Disclaimers. Since 03 Dec 2026 SLIDE_DISCLAIMER is the last paragraph of the Instagram caption (with_disclaimer) and is
+# on no slide; the Facebook text carries none. From 31 Oct to 03 Dec 2026 it was drawn at the foot of every slide from
+# slide 2. The short CAPTION_DISCLAIMER line after captions was dropped on 26 Nov 2026 (Yarin: "remove the disclaimer
+# *לא מהווה ייעוץ רפואי... from all future posts"); it stays only so strip_disclaimer can take it off older texts.
 # ---------------------------------------------------------------------------
 
 SLIDE_DISCLAIMER = ("אין במוצג או באמור כדי להוות תחליף לייעוץ רפואי או המלצה לפעולה. בכל ספק יש לפנות לגורם רפואי "

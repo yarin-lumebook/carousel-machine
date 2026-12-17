@@ -650,7 +650,7 @@ def story_option_issues(p, v, last):
             have = str(s.get("label") or "").strip()
             # no את חושבת: / אתם חושבים: label any more (03 Dec 2026, Yarin: "remove אני עונה ... also את חושבת")
             if have:   # no labels at all since 03 Dec 2026 (ואחרונה: went too, Yarin: "delete ואחרונה: from all of them")
-                issues.append(lib.Issue("ERROR", f"{sp(s)}/label", "this thought slide has no label"))
+                issues.append(lib.Issue("ERROR", f"{sp(s)}/label", f"a thought slide carries no label since 03 Dec 2026: remove «{have}»"))
             head = lib.collapse(SL.strip_markup(s.get("headline", "")))
             if not (head.startswith("״") and head.rstrip(".!?").endswith("״")):
                 issues.append(lib.Issue("ERROR", f"{sp(s)}/headline", "the headline is the parent's thought in ״...״", excerpt=head or None))

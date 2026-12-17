@@ -63,11 +63,12 @@ class MixFormat(unittest.TestCase):
                 c["used_by"] = "kid-4"
         self.assertEqual([str(e) for e in errors(pack)], [])
 
-    def test_the_save_slide_draws_the_brand(self):
+    def test_the_save_slide_names_no_brand(self):
+        # Yarin, 03 Dec 2026: "don't write our name on the last slide" (brand_on_cta drew it there from 30 Nov to 03 Dec)
         v = opt(PACK, "expert-1")
         last = len(v["slides"])
         html = compose_slides.story_slide_html(v, v["slides"][-1], "x.png", last, None)
-        self.assertIn(lib.BRAND_HE, html)
+        self.assertNotIn(lib.BRAND_HE, html)
         self.assertNotIn(lib.BRAND_HE, json.dumps([s.get("headline", "") + s.get("body", "") for s in v["slides"]], ensure_ascii=False))
 
 

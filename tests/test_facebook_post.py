@@ -34,7 +34,8 @@ def errors(text):
 
 class FacebookPostRules(unittest.TestCase):
     def test_link_is_the_utm_site_link(self):
-        self.assertEqual(LINK, "https://lumebook.com/IL/he?utm_source=facebook&utm_medium=social")
+        # the medium names the placement since 07 Dec 2026 (shared/tracking/taxonomy.json placement_medium): post
+        self.assertEqual(LINK, "https://lumebook.com/IL/he?utm_source=facebook&utm_medium=post")
 
     def test_good_post_passes_with_or_without_the_old_disclaimer(self):
         self.assertEqual(errors(GOOD), [])
@@ -64,7 +65,7 @@ class FacebookPostRules(unittest.TestCase):
 
 class Disclaimers(unittest.TestCase):
     def test_old_caption_disclaimer_is_taken_off(self):
-        self.assertFalse(hasattr(lib, "with_disclaimer"))   # nothing adds it any more (26 Nov 2026)
+        # the short line of 26 Nov 2026 never goes out again; the slide disclaimer is the caption's last paragraph since 03 Dec
         self.assertEqual(lib.strip_disclaimer("שורה\n\n" + lib.CAPTION_DISCLAIMER), "שורה")
         self.assertEqual(lib.strip_disclaimer("שורה\n\n" + lib.CAPTION_DISCLAIMER + "\n\nקישור"), "שורה\n\nקישור")
         self.assertEqual(lib.strip_disclaimer("שורה"), "שורה")
@@ -73,11 +74,19 @@ class Disclaimers(unittest.TestCase):
         for text in (lib.SLIDE_DISCLAIMER, lib.CAPTION_DISCLAIMER):
             self.assertEqual(lib.forbidden_char_issues("d", text), [])
 
-    def test_slide_disclaimer_from_the_second_slide(self):
+    def test_no_disclaimer_on_the_slides(self):
+        # Yarin, 03 Dec 2026: the disclaimer moved from the slides' foot (31 Oct to 03 Dec) into the Instagram caption
         v = {"structure": "one_day", "slides": []}
         for n in (1, 2, 5, 9):
             html = compose_slides.story_slide_html(v, {"number": n, "headline": "שורה", "body": "גוף"}, "pic.png", 9)
-            self.assertEqual(compose_slides.esc(lib.SLIDE_DISCLAIMER) in html, n > 1, n)
+            self.assertNotIn(compose_slides.esc(lib.SLIDE_DISCLAIMER), html, n)
+
+    def test_the_caption_ends_with_the_disclaimer_once(self):
+        once = lib.with_disclaimer("שורה")
+        self.assertEqual(once, "שורה\n\n" + lib.SLIDE_DISCLAIMER)
+        self.assertEqual(lib.with_disclaimer(once), once)   # never twice
+        self.assertEqual(lib.with_disclaimer("שורה\n#ספרים #ילדים"), "שורה\n\n" + lib.SLIDE_DISCLAIMER + "\n\n#ספרים #ילדים")   # above the hashtags
+        self.assertEqual(lib.with_disclaimer("שורה\n\n" + lib.CAPTION_DISCLAIMER), "שורה\n\n" + lib.SLIDE_DISCLAIMER)   # the old line goes
 
 
 class PostizTexts(unittest.TestCase):
@@ -94,11 +103,13 @@ class PostizTexts(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp, ignore_errors=True)
 
-    def test_neither_text_carries_the_disclaimer(self):
+    def test_only_the_instagram_caption_carries_the_disclaimer(self):
         out = postiz_export.texts(self.run)
         for key in ("caption", "fb_text"):
-            self.assertNotIn(lib.CAPTION_DISCLAIMER, out[key], key)
-            self.assertNotIn("ייעוץ רפואי", out[key], key)
+            self.assertNotIn(lib.CAPTION_DISCLAIMER, out[key], key)   # the old short line of 26 Nov 2026, never again
+        self.assertEqual(out["caption"].count(lib.SLIDE_DISCLAIMER), 1)   # Instagram: its last paragraph since 03 Dec 2026
+        self.assertTrue(out["caption"].endswith(lib.SLIDE_DISCLAIMER))
+        self.assertNotIn("ייעוץ רפואי", out["fb_text"])
 
     def test_own_facebook_text_over_slide_1(self):
         txt = lib.fb_post_path(self.run)

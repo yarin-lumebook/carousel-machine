@@ -107,7 +107,7 @@ class Cover(unittest.TestCase):
 
     def test_cover_pill_and_headline_size(self):
         pack = story_pack()
-        slide(pack, "kid-2", 1)["body"] = "הלילה הראשון שלי בלי מוצץ, מבפנים ומבחוץ"
+        slide(pack, "kid-2", 1)["body"] = "הלילה הראשון שלי בלי מוצץ, מבפנים ומבחוץ, עד הבוקר"   # over the 40 of 15 Dec 2026
         slide(pack, "kid-4", 1)["headline"] = "אמא ואבא, אני יודע היטב\nמה אתם חושבים"
         msgs = messages(pack)
         self.assertIn("the cover pill has", msgs)
@@ -115,11 +115,14 @@ class Cover(unittest.TestCase):
 
 
 class Slides(unittest.TestCase):
-    def test_a_body_line_over_38_characters(self):
+    def test_a_body_line_over_the_limit(self):
+        # 46 characters since 15 Dec 2026 (38 before): longer lines, fewer of them
         pack = story_pack()
         s = slide(pack, "kid-5", 4)
-        s["body"] = s["body"].replace("הנדנדה, החול, החברות.\n", "הנדנדה, החול, החברות, והמגלשה הגדולה בחצר.\n")
-        self.assertIn("kid-5/slide-4/body: line 1 has 42 characters (max 38)", messages(pack))
+        long_line = "הנדנדה, החול, החברות, והמגלשה הגדולה והחדשה בחצר."
+        self.assertGreater(len(long_line), story_lib.BODY_LINE_MAX_CHARS)
+        s["body"] = s["body"].replace("הנדנדה, החול, החברות.\n", long_line + "\n")
+        self.assertIn(f"kid-5/slide-4/body: line 1 has {len(long_line)} characters (max {story_lib.BODY_LINE_MAX_CHARS})", messages(pack))
 
     def test_a_missing_scene(self):
         pack = story_pack()
@@ -142,8 +145,9 @@ class Slides(unittest.TestCase):
         s = slide(pack, "kid-6", 5)
         s["body"] = s["body"] + "\n" + "\n".join(["ועוד משהו קטן שאני רוצה לספר לך עכשיו."] * 4)
         msgs = messages(pack)
-        self.assertIn("kid-6/slide-3: a story slide carries 15 to 50 words", msgs)
-        self.assertIn("kid-6/slide-5: a story slide carries 15 to 50 words", msgs)
+        words = f"a story slide carries {story_lib.SLIDE_MIN_WORDS} to {story_lib.SLIDE_MAX_WORDS} words"   # 12 to 50 since 15 Dec 2026
+        self.assertIn("kid-6/slide-3: " + words, msgs)
+        self.assertIn("kid-6/slide-5: " + words, msgs)
 
     def test_old_cap_of_25_words_is_gone(self):
         self.assertGreater(story_lib.word_count(slide(story_pack(), "kid-4", 2)["headline"], slide(story_pack(), "kid-4", 2)["body"]), lib.SLIDE_MAX_WORDS)
@@ -230,10 +234,11 @@ class Structures(unittest.TestCase):
 
     def test_thoughts_labels(self):
         pack = story_pack()
-        slide(pack, "kid-4", 5)["label"] = "את חושבת:"
+        # no labels on the thought slides since 03 Dec 2026 (Yarin: no את חושבת: / אתם חושבים: / ואחרונה:)
+        slide(pack, "kid-4", 5)["label"] = "אתם חושבים:"
         slide(pack, "kid-4", 6)["headline"] = "נחזיר לו טיטול וזהו"
         msgs = messages(pack)
-        self.assertIn("kid-4/slide-5/label: this thought slide is labelled «אתם חושבים:»", msgs)
+        self.assertIn("kid-4/slide-5/label: a thought slide carries no label since 03 Dec 2026: remove «אתם חושבים:»", msgs)
         self.assertIn("kid-4/slide-6/headline: the headline is the parent's thought", msgs)
 
     def test_before_after_order(self):
@@ -343,7 +348,7 @@ class VoiceLint(unittest.TestCase):
         self.assertTrue(any("max 25" in i.message for i in voice_lint.lint({"s2": body})))
         self.assertEqual([i.message for i in voice_lint.lint({"s2": body}, story=True) if i.level == "ERROR"], [])
         long_line = {"s3": body + "\nוזאת שורה ארוכה מאוד שלא תיכנס לשקופית בשום אופן"}
-        self.assertTrue(any("max 38" in i.message for i in voice_lint.lint(long_line, story=True)))
+        self.assertTrue(any(f"max {story_lib.BODY_LINE_MAX_CHARS}" in i.message for i in voice_lint.lint(long_line, story=True)))
 
 
 if __name__ == "__main__":

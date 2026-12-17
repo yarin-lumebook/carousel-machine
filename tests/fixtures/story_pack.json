@@ -961,8 +961,7 @@
        "scene": {
         "action": "The boy hides behind the sofa hugging his knees, peeking out with an embarrassed face.",
         "setting": "A warm Israeli living room with a grey sofa and toys on the rug."
-       },
-       "label": "אתם חושבים:"
+       }
       },
       {
        "number": 4,
@@ -972,8 +971,7 @@
        "scene": {
         "action": "The boy sits on the floor next to a new baby's bouncer, looking small and thoughtful.",
         "setting": "The living room with a baby bouncer and soft blankets."
-       },
-       "label": "אתם חושבים:"
+       }
       },
       {
        "number": 5,
@@ -983,8 +981,7 @@
        "scene": {
         "action": "The boy sits on his mother's lap in a friendly clinic while a kind doctor smiles at him.",
         "setting": "A calm, bright paediatric clinic room with soft colours."
-       },
-       "label": "אתם חושבים:"
+       }
       },
       {
        "number": 6,
@@ -994,8 +991,7 @@
        "scene": {
         "action": "The boy proudly carries a small potty into his bedroom, his father opening the door for him.",
         "setting": "The boy's bedroom with a low bed and a small rug."
-       },
-       "label": "אתם חושבים:"
+       }
       },
       {
        "number": 7,
@@ -1005,8 +1001,7 @@
        "scene": {
         "action": "The boy builds a tall block tower on the rug, completely absorbed, while his mother watches from the sofa.",
         "setting": "The living room with wooden blocks on a soft rug."
-       },
-       "label": "אתם חושבים:"
+       }
       },
       {
        "number": 8,
@@ -1016,8 +1011,7 @@
        "scene": {
         "action": "The father hugs the boy on the sofa while the mother sits close with a gentle smile.",
         "setting": "The living room in warm evening light."
-       },
-       "label": "אתם חושבים:"
+       }
       },
       {
        "number": 9,
@@ -1027,8 +1021,7 @@
        "scene": {
         "action": "The boy walks toward the bathroom holding both parents' hands, looking brave.",
         "setting": "The apartment hallway leading to an open bathroom door, soft light."
-       },
-       "label": "ואחרונה:"
+       }
       },
       {
        "number": 10,

@@ -104,7 +104,7 @@ def reserve(run, cost, max_usd):
 
 def release(cost):
     with Run.lock:
-        Run.reserved = max(0.0, Run.reserved - cost)
+        Run.reserved = max(0.0, round(Run.reserved - cost, 9))   # no 1e-18 residue left behind (it showed as money in flight)
 
 
 def execute(run, name, max_usd, dry_run, replacement=False, client=None, cfg=None):

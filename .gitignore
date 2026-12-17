@@ -48,3 +48,6 @@ test-batch/**/slides.html
 .DS_Store
 **/.DS_Store
 __pycache__/
+
+# files moved out with LumeBook's tools/safe_delete.py (LUMEBOOK_SAFE_DELETE_ROOT=this folder), never tracked
+_to-delete/

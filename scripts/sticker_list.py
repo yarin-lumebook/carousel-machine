@@ -55,7 +55,7 @@ CARS = HOME / "carousels"
 SLIDES = HOME / "slides"
 RUNS = HOME / "runs"
 VERSIONS = HOME / "versions"
-KIT = lib.ROOT / "media" / "projects" / "2026-12-11-yuvi-style-carousel-poc" / "src" / "chatgpt"
+KIT = lib.PIPELINE / "assets" / "sticker-kit"   # paper pieces (parts/paper-0N.png), the share icons (parts/save-0N.png), bg-mat, bg-paper
 RECORDER = HERE / "sticker_record.mjs"
 LIFT = HERE / "lift_sticker.swift"
 FORMAT = "sticker_list"
@@ -686,7 +686,7 @@ def produce(key, update, sh=None):
     src = [f"# Sticker List · {key} · {car.get('title', '')}", "", "## Pictures", ""]
     for n, b in sheet_slots(car):
         src.append(f"- {n}: {b.get('what_he', '')} · from this carousel's ChatGPT sheet (runs/{key}/chatgpt/)")
-    src.append(f"- paper, tape, share icons: the POC kit, {KIT.relative_to(lib.ROOT)}")
+    src.append(f"- paper, tape, share icons: the sticker kit, {KIT.relative_to(lib.PIPELINE)}")
     (final / "sources.md").write_text("\n".join(src) + "\n", encoding="utf-8")
     zip_path = final / f"{key}.zip"
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:

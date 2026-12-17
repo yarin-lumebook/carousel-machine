@@ -86,8 +86,8 @@ def grades_unsent():
     """True when grades.json has changes main on GitHub does not have yet (the cloud batch reads main)."""
     if not any(g.get("score") for g in grades.load()["grades"].values()):
         return False
-    rel_path = str(grades.GRADES.relative_to(lib.PIPELINE.parents[1]))
-    root = str(lib.PIPELINE.parents[1])
+    rel_path = str(grades.GRADES.relative_to(lib.PIPELINE))
+    root = str(lib.PIPELINE)
     try:
         st = subprocess.run(["git", "status", "--porcelain", "--", rel_path], capture_output=True, text=True, cwd=root, timeout=10).stdout.strip()
         ahead = subprocess.run(["git", "log", "--oneline", "origin/main..HEAD", "--", rel_path], capture_output=True, text=True, cwd=root, timeout=10).stdout.strip()
@@ -98,8 +98,8 @@ def grades_unsent():
 
 def push_grades():
     """Commit grades.json alone and push main, so next Thursday's cloud batch reads them. Only from the button."""
-    root = str(lib.PIPELINE.parents[1])
-    rel_path = str(grades.GRADES.relative_to(lib.PIPELINE.parents[1]))
+    root = str(lib.PIPELINE)
+    rel_path = str(grades.GRADES.relative_to(lib.PIPELINE))
 
     def git(*args, timeout=60):
         p = subprocess.run(["git", *args], capture_output=True, text=True, cwd=root, timeout=timeout)

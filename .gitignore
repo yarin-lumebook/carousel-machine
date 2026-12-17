@@ -1,0 +1,50 @@
+# Carousel Machine. Code, copy, data and docs are tracked. Pictures, video and ZIPs stay on disk only
+# (big, paid for or regenerated; finals go to Drive with the Sunday upload). Same rule as the LumeBook project.
+
+# secrets: keys live in the shell or the Keychain, never in a file here
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*service-account*.json
+
+# OS and tools
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+venv/
+.pytest_cache/
+*.log
+.claude/settings.local.json
+
+# pictures, video, archives: on disk only, except the brand assets, the test fixtures and the sticker kit
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.avif
+*.heic
+*.mp4
+*.mov
+*.zip
+!assets/**
+!tests/fixtures/**
+!assets/sticker-kit/**
+
+# runs waiting for Google Drive for desktop (scripts/drive_export.py), machine state
+drive-pending.json
+# paid production runs: versions/ backups of re-exports stay on disk
+approved/**/versions/
+# the test batch: drawn slides.html stays on disk
+test-batch/**/slides.html
+
+# keep these even inside the exceptions above
+.DS_Store
+**/.DS_Store
+__pycache__/

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Keep Carousel Machine running on this Mac: start it at login on http://localhost:8777/ and restart it if it stops.
 
-    python3 carousel/carousel-pipeline/scripts/hook_studio_login.py install     # write the login item and start it now
-    python3 carousel/carousel-pipeline/scripts/hook_studio_login.py restart     # after editing a Carousel Machine script
-    python3 carousel/carousel-pipeline/scripts/hook_studio_login.py status
-    python3 carousel/carousel-pipeline/scripts/hook_studio_login.py uninstall   # stop it and remove the login item
+    python3 scripts/hook_studio_login.py install     # write the login item and start it now
+    python3 scripts/hook_studio_login.py restart     # after editing a Carousel Machine script
+    python3 scripts/hook_studio_login.py status
+    python3 scripts/hook_studio_login.py uninstall   # stop it and remove the login item
 
 Yarin, 16 Oct 2026: "set Carousel Machine to start at login on port 8777 so I can bookmark it".
 
@@ -29,7 +29,7 @@ PORT = 8777
 PLIST = Path.home() / "Library" / "LaunchAgents" / f"{LABEL}.plist"
 LOG = Path.home() / "Library" / "Logs" / "HookStudio.log"
 SERVER = Path(__file__).resolve().parent / "review_server.py"
-ROOT = SERVER.parents[3]
+ROOT = SERVER.parents[1]   # the Carousel Machine repo
 DOMAIN = f"gui/{os.getuid()}"
 
 

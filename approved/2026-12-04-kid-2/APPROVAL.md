@@ -91,4 +91,4 @@ Pictures are made in ChatGPT in Yarin's own Chrome, by Claude, at no cost (produ
 - The cover waits for Yarin's approval in Carousel Machine; the other slides are made only after it
 - Cost: **$0** (ChatGPT, Yarin's own account)
 
-See `/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-04-kid-2/README.md` for the exact steps.
+See `/Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-04-kid-2/README.md` for the exact steps.

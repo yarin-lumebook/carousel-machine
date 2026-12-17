@@ -28,10 +28,10 @@ Pictures: real ones first (assets.json). A carousel that needs a made picture li
 the lowest the estimate allows (budget()). Pressing produce in Carousel Machine for that carousel is Yarin's permission
 for that budget and that carousel only (his words above); the runner (openai_generate.py --max-usd) refuses anything past it.
 
-    python3 carousel/carousel-pipeline/scripts/test_batch.py status
-    python3 carousel/carousel-pipeline/scripts/test_batch.py lint [KEY ...]
-    python3 carousel/carousel-pipeline/scripts/test_batch.py render [KEY ...]      # all when no key
-    python3 carousel/carousel-pipeline/scripts/test_batch.py budget
+    python3 scripts/test_batch.py status
+    python3 scripts/test_batch.py lint [KEY ...]
+    python3 scripts/test_batch.py render [KEY ...]      # all when no key
+    python3 scripts/test_batch.py budget
 Standard library only (the Carousel Machine server's Python has no Pillow); Chrome draws the slides.
 """
 

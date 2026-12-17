@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Entry point for the nightly review run. No network, no paid calls.
 
-    python3 carousel/carousel-pipeline/scripts/nightly.py start            # before writing pack.json
-    python3 carousel/carousel-pipeline/scripts/nightly.py finish PATH      # after writing pack.json
-    python3 carousel/carousel-pipeline/scripts/nightly.py topics [--date D]
-    python3 carousel/carousel-pipeline/scripts/nightly.py voice
-    python3 carousel/carousel-pipeline/scripts/nightly.py hooks [--date D]   # hook bank evidence and status
-    python3 carousel/carousel-pipeline/scripts/nightly.py week-plan          # plan the weekly batch (16 Oct 2026)
-    python3 carousel/carousel-pipeline/scripts/nightly.py batch-check ID     # check a weekly batch
+    python3 scripts/nightly.py start            # before writing pack.json
+    python3 scripts/nightly.py finish PATH      # after writing pack.json
+    python3 scripts/nightly.py topics [--date D]
+    python3 scripts/nightly.py voice
+    python3 scripts/nightly.py hooks [--date D]   # hook bank evidence and status
+    python3 scripts/nightly.py week-plan          # plan the weekly batch (16 Oct 2026)
+    python3 scripts/nightly.py batch-check ID     # check a weekly batch
 
 start
     New packs are in the story format (story-format.md, Yarin 29 Oct 2026): copy_style "story", a structure per option

@@ -7,8 +7,8 @@ The copy goes through Google Drive for desktop: the folder lives in My Drive, so
 ~/Library/CloudStorage/GoogleDrive-<account>/<My Drive>/LumeBook תוכן and Drive uploads whatever lands there.
 The folder's name and ids are in shared/facts.json (drive_content).
 
-    python3 carousel/carousel-pipeline/scripts/drive_export.py                    # status + flush the waiting list
-    python3 carousel/carousel-pipeline/scripts/drive_export.py approved/DATE-ID   # export one finished run now
+    python3 scripts/drive_export.py                    # status + flush the waiting list
+    python3 scripts/drive_export.py approved/DATE-ID   # export one finished run now
 
 compose_slides.py (kid and expert) and producer.export_reco (games and books) call export() after every export.
 When Drive for desktop is not set up yet, the run is added to drive-pending.json and copied on the next flush.

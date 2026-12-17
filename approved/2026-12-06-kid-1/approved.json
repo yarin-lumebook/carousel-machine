@@ -12,7 +12,7 @@
   },
   "direction": "kid",
   "option_id": "kid-1",
-  "source_pack": "/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/2026-12-06/pack.json",
+  "source_pack": "/Users/yarinbruner/Claude/Projects/CarouselMachine/drafts/2026-12-06/pack.json",
   "voice": {
     "status": "calibrated",
     "approved_samples": 40,

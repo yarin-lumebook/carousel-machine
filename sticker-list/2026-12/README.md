@@ -16,7 +16,7 @@ Mon, Wed, Fri from 14 to 30 / 12 / 2026 (8 days, 24 carousels), options a, b, c,
 ## Producing (no API cost)
 
 1. Yarin presses להפיק עכשיו. With no stickers yet it waits in "מחכה למדבקות מ-ChatGPT"; the box shows the prompt.
-2. In a Claude session: "תכין מדבקות ל-2026-12-14-a". Claude runs `python3 carousel/carousel-pipeline/scripts/sticker_list.py prompt KEY`, pastes it into a new ChatGPT chat through Claude in Chrome (Yarin signed in; words only, no picture attached), downloads the sheet (with Yarin's yes for the download), then `sticker_list.py import KEY SHEET.png`. The sheet is a 4 x 3 grid of 12 objects in a fixed order: hero, number object (the numbers sit on it, in place of the POC's star), why-now object, one per item, topic accents (in place of the sparkles). Check `runs/KEY/stickers/index.jpg` and the redrawn draft.
+2. In a Claude session: "תכין מדבקות ל-2026-12-14-a". Claude runs `python3 scripts/sticker_list.py prompt KEY`, pastes it into a new ChatGPT chat through Claude in Chrome (Yarin signed in; words only, no picture attached), downloads the sheet (with Yarin's yes for the download), then `sticker_list.py import KEY SHEET.png`. The sheet is a 4 x 3 grid of 12 objects in a fixed order: hero, number object (the numbers sit on it, in place of the POC's star), why-now object, one per item, topic accents (in place of the sparkles). Check `runs/KEY/stickers/index.jpg` and the redrawn draft.
 3. Yarin presses "להמשיך: להקליט את השקופיות" (or Claude starts it): every slide becomes `final/NN.png` and `final/NN.mp4` (1080 x 1350, 30 fps, 4 s loop), plus the caption, `facebook/facebook.txt`, alt text and the ZIP.
 4. The Postiz box: Instagram gets the 9 MP4s as the carousel, Facebook gets slide 1 as a picture with its own text and the UTM link (`postiz_export.media_of`).
 
@@ -35,9 +35,9 @@ Kept the same across carousels: the torn paper, the tape and the four share icon
 ## Commands
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/sticker_list.py status
-python3 carousel/carousel-pipeline/scripts/sticker_list.py lint 2026-12-14-a
-python3 carousel/carousel-pipeline/scripts/sticker_list.py render 2026-12-14-a
-python3 carousel/carousel-pipeline/scripts/sticker_list.py prompt 2026-12-14-a
-python3 carousel/carousel-pipeline/scripts/sticker_list.py import 2026-12-14-a ~/Downloads/sheet.png
+python3 scripts/sticker_list.py status
+python3 scripts/sticker_list.py lint 2026-12-14-a
+python3 scripts/sticker_list.py render 2026-12-14-a
+python3 scripts/sticker_list.py prompt 2026-12-14-a
+python3 scripts/sticker_list.py import 2026-12-14-a ~/Downloads/sheet.png
 ```

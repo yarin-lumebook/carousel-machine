@@ -18,9 +18,9 @@ The copy follows the test batch (`../../test-batch/2026-11/README.md`): one mom 
 A carousel file with `"format": "single"` is a one-picture post or ad: one `cta` slide with `headline`, `no` (the usual buy, crossed out in a dashed box), `yes` (the better option, over its photo with a tick) and `body` (the reason to act and the CTA's last line). Up to 34 words.
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/seasonal_batch.py status
-python3 carousel/carousel-pipeline/scripts/seasonal_batch.py lint [KEY ...]
-python3 carousel/carousel-pipeline/scripts/seasonal_batch.py render [KEY ...]
+python3 scripts/seasonal_batch.py status
+python3 scripts/seasonal_batch.py lint [KEY ...]
+python3 scripts/seasonal_batch.py render [KEY ...]
 ```
 
 Keys: `bf-YYYY-MM-DD-a|b` / `hn-YYYY-MM-DD-a|b` (the day it goes out and the option). Not in Carousel Machine: they live in the content calendar, with their own editor.

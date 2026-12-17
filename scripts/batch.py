@@ -3,8 +3,8 @@
 every thursday night", "one pool for the week, dont repeat the same topic twice", and about 10 to 20 percent on things
 that happen in Israel ("holidays or special days, hard or exciting").
 
-    python3 carousel/carousel-pipeline/scripts/nightly.py week-plan      # plan the next batch (writes drafts/batches/ID.json)
-    python3 carousel/carousel-pipeline/scripts/nightly.py batch-check ID # duplicates and gaps across the batch
+    python3 scripts/nightly.py week-plan      # plan the next batch (writes drafts/batches/ID.json)
+    python3 scripts/nightly.py batch-check ID # duplicates and gaps across the batch
 
 Since 18 Oct 2026 (Yarin: "i dont want the games and books carousels anymore", reco_lib.ACTIVE) a batch has no games and
 books carousels: 42 options only. Until then:
@@ -44,7 +44,7 @@ def esc(text):
 # ---------------------------------------------------------------------------
 
 def git(*args, timeout=30):
-    return subprocess.run(["git", "-C", str(lib.ROOT), *args], capture_output=True, text=True, timeout=timeout)
+    return subprocess.run(["git", "-C", str(lib.PIPELINE), *args], capture_output=True, text=True, timeout=timeout)
 
 
 def cloud_refs(fetch=True):
@@ -61,7 +61,7 @@ def cloud_refs(fetch=True):
 def merge_cloud_history(fetch=True, log=print):
     """Add every pack and carousel entry recorded on a cloud branch and missing here to history.json and reco-history.json.
     Returns how many entries were added."""
-    pipe = lib.PIPELINE.relative_to(lib.ROOT).as_posix()
+    pipe = ""   # the repo root is the pipeline since 17 Dec 2026
     packs = lib.load_history(lib.HISTORY)
     cars = rl.load_history(rl.HISTORY)
     have_p = {p["date"] for p in packs.get("packs", [])}
@@ -70,7 +70,7 @@ def merge_cloud_history(fetch=True, log=print):
     for ref in cloud_refs(fetch):
         for name, key, have, data, ident in (("history.json", "packs", have_p, packs, lambda e: e.get("date")),
                                               ("reco-history.json", "carousels", have_c, cars, lambda e: (e.get("date"), e.get("format")))):
-            out = git("show", f"{ref}:{pipe}/{name}")
+            out = git("show", f"{ref}:{pipe}{name}")
             if out.returncode != 0:
                 continue
             try:

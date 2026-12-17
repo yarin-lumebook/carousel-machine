@@ -20,9 +20,20 @@ from pathlib import Path
 
 import story_lib  # the story copy format (story-format.md, 29 Oct 2026)
 
-PIPELINE = Path(__file__).resolve().parents[1]
-# Project root = the nearest folder up that holds lumebook.json (the component registry)
-ROOT = next((p for p in PIPELINE.parents if (p / "lumebook.json").exists()), PIPELINE.parents[1])
+PIPELINE = Path(__file__).resolve().parents[1]   # this repo: the Carousel Machine (its own git repo since 17 Dec 2026)
+
+
+def _lumebook_root():
+    """The LumeBook project folder, which Carousel Machine only READS from: shared/facts.json, shared/brand, shared/design,
+    sites/content-calendar/posting-hours.json, tools/links.py, the Hebrew voice skill and the photos the test batch uses.
+    The first folder that holds lumebook.json: $LUMEBOOK_ROOT, a LumeBook folder next to this repo, then any folder above it
+    (a scratch copy inside a test project). Not found: the sibling path, so the error names where it looked."""
+    env = os.environ.get("LUMEBOOK_ROOT", "").strip()
+    candidates = ([Path(env).expanduser()] if env else []) + [PIPELINE.parent / "Lumebook", *PIPELINE.parents]
+    return next((c for c in candidates if (c / "lumebook.json").exists()), PIPELINE.parent / "Lumebook")
+
+
+ROOT = _lumebook_root()
 DRAFTS = PIPELINE / "drafts"
 APPROVED = PIPELINE / "approved"
 HISTORY = PIPELINE / "history.json"
@@ -137,7 +148,7 @@ HOOK_FAMILIES = {
     "gift": "מתנה לאירוע",
     "objection": "התנגדות",
     "demo": "הדגמה",
-    # Added by the hook strategy research (carousel/carousel-pipeline/research/hook-strategy-2026-10-08.md)
+    # Added by the hook strategy research (research/hook-strategy-2026-10-08.md)
     "normalising": "נרמול שמוריד בושה",
     "analogy": "משל מעולם המבוגרים",
 }
@@ -731,7 +742,7 @@ def cta_issues(path, cta, code_word, legacy=False):
 
 
 # ---------------------------------------------------------------------------
-# Child names (carousel/carousel-pipeline/names.md)
+# Child names (names.md)
 # ---------------------------------------------------------------------------
 
 def load_names(path=NAMES):
@@ -756,7 +767,7 @@ def audience_lines(version):
 
 
 # ---------------------------------------------------------------------------
-# Hook bank (carousel/carousel-pipeline/hook-bank.md)
+# Hook bank (hook-bank.md)
 # ---------------------------------------------------------------------------
 
 HOOK_SCORE_KEYS = ("specific", "feeling", "honest_gap", "short_spoken", "filters", "not_an_ad")
@@ -1838,7 +1849,7 @@ def load_bestsellers(path=None):
 
 # ---------------------------------------------------------------------------
 # The two content pillars (the two directions of every pack). One identity each, used by the review
-# page, the final slide design and the photo direction. Full description: carousel/carousel-pipeline/pillars.md
+# page, the final slide design and the photo direction. Full description: pillars.md
 # ---------------------------------------------------------------------------
 
 PILLARS = {

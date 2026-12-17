@@ -1,5 +1,11 @@
 # Carousel Machine · the LumeBook nightly carousel pipeline
 
+> **Its own repo since 17 Dec 2026** (Yarin: "move the carousel machine and both ways to create a carousel ... to its own separate git/repo cleanly"). Before that it was the folder `carousel/carousel-pipeline/` inside the LumeBook project, and `git log` here still shows that history (pictures and ZIPs were taken out of the history: they stay on disk only, see `.gitignore`). Commands in this manual run from this folder: `python3 scripts/nightly.py start`.
+>
+> **The two ways to make a carousel**, one app on :8777: the child-voice carousels (packs of options, pictures from the OpenAI Images API, `story-format.md`) and the Sticker List (torn paper pieces and stickers, `sticker-list/2026-12/README.md`, `docs/carousel-format-sticker-list.md`). The kit of paper pieces, tape and share icons is `assets/sticker-kit/`. The November test batch, the Black Friday and Hanukkah carousels and the old games and books carousels live here too.
+>
+> **LumeBook is a neighbour, not a part.** This repo reads from the LumeBook folder (`LUMEBOOK_ROOT`, default `../Lumebook`): `shared/facts.json`, `shared/brand`, `shared/design`, `sites/content-calendar/posting-hours.json`, `tools/links.py` and the Hebrew voice skill (`.claude/skills/lumebook-hebrew-voice`, whose learning log this repo writes to). LumeBook reads this repo's runs and drafts back (content calendar, comment words, performance, backup) through `tools/carousel_home.py` and serves its files at `/carousel-machine/`.
+
 Named Hook Studio on 10 Oct 2026, renamed Carousel Machine on 22 Oct 2026 (Yarin: "change hook studio name to carousel machine"). The work goes in this order: the hook (the loudest true cover the topic allows), the content (every slide worth the swipe on its own), the slide design (very large type, one highlighted phrase per slide). Sources and rotation are guardrails. The folder, the skill, the scheduled task, the cloud routine, the login item (`hook_studio_login.py`, `com.yarinbruner.hook-studio`), the `/hook-studio/` path and `hook-studio.html` keep their old names.
 
 Every night at 22:00 Claude prepares six complete Hebrew carousel options on one topic for the next morning. No picture is made until Yarin picks an option. Since 03 Nov 2026 the pictures come from the OpenAI Images API only (fal.ai and ChatGPT in Chrome are retired), and nothing is generated without Yarin's budget and yes (see "Pictures from the OpenAI API" below).
@@ -15,7 +21,7 @@ The Claude side is the project skill `.claude/skills/lumebook-carousel` (both mo
 ## Folder map
 
 ```
-carousel/carousel-pipeline/
+CarouselMachine/
   README.md               this manual
   pack.schema.json        structure of a nightly pack (2 directions x 3 options x 7 slides)
   reco.schema.json        structure of the daily games and books carousel (recommendations.md has the rules)
@@ -49,7 +55,7 @@ DATE is the morning the pack is for. A run at 22:00 on the 7th writes `drafts/<t
 
 Yarin, 16 Oct 2026: "i want the entire carousel engine, editor and producer to be viewed in one place i can easily access no need of talking to you each time", one by one grading with reasons "so you can learn for next weeks batch", picking what to produce "from the tool itself", and "design it better using heebo as the main font, better hierarchy and apple design principles".
 
-**Always on at http://localhost:8777/** (Yarin, 16 Oct 2026: "set Carousel Machine to start at login on port 8777 so I can bookmark it"): the login item `com.yarinbruner.hook-studio` starts `review_server.py --port 8777` at login and again if it stops (`scripts/hook_studio_login.py install|restart|status|uninstall`, log `~/Library/Logs/HookStudio.log`). The server imports its scripts once, so after editing any Carousel Machine script run `python3 carousel/carousel-pipeline/scripts/hook_studio_login.py restart`. Sessions attach with the preview config `hook-studio` instead of starting a second copy; two copies would both write grades.json and productions.json. `carousel-review-editor` still starts one by hand when the login item is off. **One page, no subpages** (Yarin, 17 Oct 2026: "why cant i edit them directly from the local host?" and "i want one page for everything without any subpages"). `scripts/studio.py` builds it. Since 24 Oct 2026 (Yarin: "a grid that shows the first slide of each carousel and only when i click on it the carousel exapnds", and "the side panel to view what carousels i chose to produce with a button to batch produce them"):
+**Always on at http://localhost:8777/** (Yarin, 16 Oct 2026: "set Carousel Machine to start at login on port 8777 so I can bookmark it"): the login item `com.yarinbruner.hook-studio` starts `review_server.py --port 8777` at login and again if it stops (`scripts/hook_studio_login.py install|restart|status|uninstall`, log `~/Library/Logs/HookStudio.log`). The server imports its scripts once, so after editing any Carousel Machine script run `python3 scripts/hook_studio_login.py restart`. Sessions attach with the preview config `hook-studio` instead of starting a second copy; two copies would both write grades.json and productions.json. `carousel-review-editor` still starts one by hand when the login item is off. **One page, no subpages** (Yarin, 17 Oct 2026: "why cant i edit them directly from the local host?" and "i want one page for everything without any subpages"). `scripts/studio.py` builds it. Since 24 Oct 2026 (Yarin: "a grid that shows the first slide of each carousel and only when i click on it the carousel exapnds", and "the side panel to view what carousels i chose to produce with a button to batch produce them"):
 
 - **The grid:** slide 1 of every carousel of the batch, grouped by topic (the final slide 1 once a production is done, otherwise the cover text in the pillar look), each with its grade, production state and a "+ להפקה" button that picks it. Views: הכול, לדירוג, הפקה, לאישור (in the sidebar since 8 Nov 2026). The batch menu at the foot of the sidebar switches to an older batch. A click opens the carousel in a sheet over the grid (הקודם, הבא, סגירה or Esc; leaving saves first) with the editor and, beside it, the grade and production panel
 - **The page, since 8 Nov 2026** (Yarin: "i want the carousel machine to have the same design treatment as the creator map and the reel calendar"): the same shell as those two pages. A page sidebar on the right (glass, `lb-sidebar`) with the views and their counts (כל הקרוסלות, לדירוג, הפקה, מחכות לאישור), the batch's posting days (a click scrolls to that day; days outside the search are dimmed), the batch menu and the cloud buttons; a sticky glass top bar (`lb-topbar lb-edge`) with the view's title, the grading meter, one search (cover, topic, child, option, structure) and "מחכות לאישור"; each day a glass card (`lb-glass-card`); the picks panel a glass panel on the left. On a phone the sidebar is a drawer (תפריט) and the picks open from להפקה. The page scrolls as one, with no scrollbar anywhere.
@@ -108,7 +114,7 @@ What it does: `nightly.py start` (folder, backup, rotation context) → choose a
 Run it by hand any time:
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/nightly.py start
+python3 scripts/nightly.py start
 ```
 
 then ask Claude: "use the lumebook-carousel skill in nightly review mode".
@@ -116,7 +122,7 @@ then ask Claude: "use the lumebook-carousel skill in nightly review mode".
 **Off since 18 Oct 2026 (see section 0).** Up to then every run also wrote one extra carousel of games and books together (Yarin, 14 Oct 2026: "combine the book and games to one carousel. 10-20 slides", then "cap it to 7-9 books and games"): `reco-carousel.json`, a random 7 to 9 suggestions (the LumeBook book counts as one; 10 to 12 slides), at least 3 real games and at least 3 real books for the same one developmental stage, games and books mixed in order (since 16 Oct 2026, never 3 of the same kind in a row), each popular in Israel with Israel-specific evidence, a real product image in the middle of each recommendation slide with a small משחק or ספר word above the title, plain dark plum Heebo text with no colour blocks except on the close slide (Yarin, 14 Oct 2026), and the LumeBook book as the second to last suggestion (its slide shows the cover of the catalogue book whose idea its line states, flat in a white card like the other books since 14 Oct 2026). It follows Carousel Machine too: `X משחקים וספרים לגילאי A-B ש...` with a value ending, a `highlight` on slides 1 and 2, the bold look, and the wordings considered in `hook_alternatives`. It has its own page, `reco.html`, one tab away from `review.html` (the slides scroll sideways on a phone), with the sources, popularity evidence, availability and image rights in dropdowns, and editable there. No image generation, no paid call, nothing posted. Nights up to 13 Oct 2026 have two separate carousels instead (`games-carousel.json`, `books-carousel.json`, 3 to 7 suggestions each, pages `games.html` and `books.html`); they still validate and render. Rules: `recommendations.md`. Check it by hand:
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/nightly.py finish-reco carousel/carousel-pipeline/drafts/DATE
+python3 scripts/nightly.py finish-reco drafts/DATE
 ```
 
 ## 2 · Morning review and selection
@@ -137,7 +143,7 @@ The topic reason and the live-site product facts sit in dropdowns too. The chip 
 **Edit and save from the page.** Start the editor:
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/review_server.py
+python3 scripts/review_server.py
 ```
 
 and open http://localhost:8777 (or start `carousel-review-editor` from Claude Desktop's preview). Click any headline, body line, caption, CTA or option title and type; Enter adds a line. "שמירה" or Cmd+S saves into `pack.json` (the previous version is copied to `versions/vN/` first), rebuilds the page, and lists anything that breaks a rule in Hebrew next to the field, for example "פסיק בשורה 1". Edits are saved even when something still needs fixing, so nothing typed is lost; a pack with errors cannot go to production until it is fixed. Changing the CTA also updates the last slide, the caption's last line and the code word. Every saved change to slide text or the caption is also logged as before and after for the voice skill to learn from (section 7). Opened as a plain file, the page is read only and says how to start the editor.
@@ -187,7 +193,7 @@ The key lives only in the shell environment (Keychain through `~/.zshrc`), so sc
 ## 5 · Final export
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/compose_slides.py carousel/carousel-pipeline/approved/DATE-OPTION
+python3 scripts/compose_slides.py approved/DATE-OPTION
 ```
 
 Output in `final/`: `slides.html` (editable source), `01.png` to `08.png` (1080 x 1350), `contact-sheet.png`, `rtl-check.png` (every line mixing Hebrew with digits or Latin, large), `caption.txt`, `sources.md`, `alt-text.txt` and `DATE-OPTION.zip`. The Hebrew is HTML text on top of the images; the image model never draws letters.
@@ -225,18 +231,18 @@ On everything a parent reads (slide text, caption, CTA, code word):
 
 Arc (Yarin's brief, 10 slides since 14 Oct 2026): 1 hook from the hook bank, 2 explains the idea, 3 to 8 one or two numbered examples each (numbered 1, 2, 3... across the carousel, 6 to 9 in all, Yarin's choice), 9 the recap (nothing that prepares a sale), 10 a short suggestion to help the child with a personalised story where they are the hero, then the CTA. Every option is about one named Israeli girl or boy and talks to mom or both parents, never dad; the CTA follows (כתבי for mom, כתבו for both parents). Each option has ONE picture that depicts the idea, shown behind every slide (older packs: 7 slides, a picture per slide). Every slide before the last records its pull, the examples and the story map to sources, and each option's hook names its formula, the question it opens, where it is answered, and a score of at least 9 of 12 (`hook-bank.md`).
 
-Hooks (since 8 Oct 2026, schema_version 3): before the six options the pack holds a private hook slate of 6 kid and 6 expert candidates (different formulas, 3+ families and 3+ mechanisms per direction), each scored 0 to 2 on ten criteria with four honesty checks; a failing candidate is never used. The six options must use 4+ mechanisms, 4+ sentence shapes, 3+ slide 2 moves and 2+ awareness stages, with no two near-identical openings. Slide 2 must not lean on slide 1. A hook that states a fact about children needs a sourced claim on slide 1 or 2. A trend formula past its review date is blocked. The system never picks a winner. `python3 carousel/carousel-pipeline/scripts/nightly.py hooks` shows each formula's evidence and status. Older version 2 packs still validate with the earlier rules.
+Hooks (since 8 Oct 2026, schema_version 3): before the six options the pack holds a private hook slate of 6 kid and 6 expert candidates (different formulas, 3+ families and 3+ mechanisms per direction), each scored 0 to 2 on ten criteria with four honesty checks; a failing candidate is never used. The six options must use 4+ mechanisms, 4+ sentence shapes, 3+ slide 2 moves and 2+ awareness stages, with no two near-identical openings. Slide 2 must not lean on slide 1. A hook that states a fact about children needs a sourced claim on slide 1 or 2. A trend formula past its review date is blocked. The system never picks a winner. `python3 scripts/nightly.py hooks` shows each formula's evidence and status. Older version 2 packs still validate with the earlier rules.
 
 Structure: exactly kid + expert, 3 options each, 7 slides each with the fixed roles, a named child from `names.md` per option (each different), talking to mom or both parents and never dad, a different hook formula per option, unique ids, a source for every option, a sourced fact in every expert option, a live-site product fact behind the slide 7 hint, product facts checked within 2 days, no topic from the last 14 packs, no code word from the last 14 days, a hook family at most twice per pack and blocked after two selections in 7 days, and an honest voice status.
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/validate_pack.py carousel/carousel-pipeline/drafts/DATE/pack.json
-python3 -m unittest discover -s carousel/carousel-pipeline/tests -v
+python3 scripts/validate_pack.py drafts/DATE/pack.json
+python3 -m unittest discover -s tests -v
 ```
 
 ## 7 · Voice
 
-`voice-profile.md` and `.claude/skills/lumebook-hebrew-voice/`. Status today: fallback (`python3 carousel/carousel-pipeline/scripts/nightly.py voice` shows the live count).
+`voice-profile.md` and `.claude/skills/lumebook-hebrew-voice/`. Status today: fallback (`python3 scripts/nightly.py voice` shows the live count).
 
 The voice learns from your edits. Every save on the review page logs each changed line, before and after, to `.claude/skills/lumebook-hebrew-voice/examples/edits.jsonl`, and every nightly run reads the latest 30 before writing (what you cut, add, split and soften). A rewrite where at least half of the words are yours counts as one of the 15 samples needed to call the voice calibrated; small tweaks and line-break changes count as style signals only. You can also add samples directly: one real message or caption per file in `.claude/skills/lumebook-hebrew-voice/examples/approved/` (template in that folder's README).
 
@@ -281,13 +287,13 @@ Prefix `sudo` when not root. If Chrome sits somewhere unusual, set `CHROME_PATH`
 
 Fonts: nothing to install. The slides load Heebo, Assistant and Rubik with `@font-face` from `assets/fonts/` (copies of `shared/brand/fonts/`, kept equal by `lumebook.py sync`), and those `.ttf` files are in git. Optional safety net for an emoji or symbol in copy: `apt-get install -y fonts-noto-core fonts-noto-color-emoji`.
 
-Check it works: `python3 -m unittest discover carousel/carousel-pipeline/tests` should run the `test_chrome_export_*` and `BoldLook` tests instead of skipping them.
+Check it works: `python3 -m unittest discover tests` should run the `test_chrome_export_*` and `BoldLook` tests instead of skipping them.
 
 ### Seeing the cloud packs on the Mac
 
 The weekly routine pushes each batch to `batch/ID` (section 0); the older nightly routine pushed each night to `nightly/DATE` (`nightly/DATE-2` when that date already had one). Its cloud environment needs network access set to Full; on the default (Trusted) setting it cannot read lumebook.com or the sources and stops without a pack (what happened on 15 Oct 2026).
 
-Opening Carousel Machine (`review_server.py`, or the `carousel-review-editor` preview) brings them down by itself: it runs `scripts/cloud_sync.py` first, which fetches the `batch/*` and `nightly/*` branches, copies the batch plans and each new `drafts/DATE` folder (product images and slide PNGs included) with `git archive`, adds the night to `history.json` and `reco-history.json`, and notes the branch and commit in `drafts/DATE/cloud-source.json`. A folder that already exists here is never overwritten, because it may hold your edits; a newer cloud version is only reported (`cloud_sync.py --force DATE` takes it). The row of dates on every page is redrawn on each load, so the new night shows on the older pages too. Offline it says so and opens what is already here; `--no-cloud` skips the check. To pull without opening the editor: `python3 carousel/carousel-pipeline/scripts/cloud_sync.py`.
+Opening Carousel Machine (`review_server.py`, or the `carousel-review-editor` preview) brings them down by itself: it runs `scripts/cloud_sync.py` first, which fetches the `batch/*` and `nightly/*` branches, copies the batch plans and each new `drafts/DATE` folder (product images and slide PNGs included) with `git archive`, adds the night to `history.json` and `reco-history.json`, and notes the branch and commit in `drafts/DATE/cloud-source.json`. A folder that already exists here is never overwritten, because it may hold your edits; a newer cloud version is only reported (`cloud_sync.py --force DATE` takes it). The row of dates on every page is redrawn on each load, so the new night shows on the older pages too. Offline it says so and opens what is already here; `--no-cloud` skips the check. To pull without opening the editor: `python3 scripts/cloud_sync.py`.
 
 The cloud run starts from `main`, so `week-plan` first merges the history the earlier cloud runs left on their branches; rotation knows every cloud night even when nothing was pushed to `main`.
 

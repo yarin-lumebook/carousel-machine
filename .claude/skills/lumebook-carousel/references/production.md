@@ -1,14 +1,14 @@
 # Production mode, step by step
 
-**Since 03 Nov 2026 the only picture source is the OpenAI Images API, under Yarin's four rules for the key** (always ask for a budget, never exceed it, tell the estimated tokens and cost before generating, create nothing without his explicit permission). The older flows are retired: fal.ai (standing approval $0.50, story cap $1.00, until 30 Oct 2026) and ChatGPT in Chrome (30 Oct to 03 Nov 2026). Their scripts are in `_to-delete/carousel/carousel-pipeline/`. SKILL.md, Mode 2, and `carousel/carousel-pipeline/README.md` section 2b are the main text; this file is the command reference.
+**Since 03 Nov 2026 the only picture source is the OpenAI Images API, under Yarin's four rules for the key** (always ask for a budget, never exceed it, tell the estimated tokens and cost before generating, create nothing without his explicit permission). The older flows are retired: fal.ai (standing approval $0.50, story cap $1.00, until 30 Oct 2026) and ChatGPT in Chrome (30 Oct to 03 Nov 2026). Their scripts are in `_to-delete/`. SKILL.md, Mode 2, and `README.md` section 2b are the main text; this file is the command reference.
 
-Scripts live in `carousel/carousel-pipeline/scripts/`. Run everything that calls OpenAI through `zsh -ic '...'` so `OPENAI_API_KEY` comes from the Keychain, and never print the key.
+Scripts live in `scripts/`. Run everything that calls OpenAI through `zsh -ic '...'` so `OPENAI_API_KEY` comes from the Keychain, and never print the key.
 
 ## 1 · Freeze and estimate (free)
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/prepare_picture_jobs.py carousel/carousel-pipeline/drafts/DATE/pack.json OPTION
-zsh -ic 'python3 carousel/carousel-pipeline/scripts/openai_generate.py carousel/carousel-pipeline/approved/DATE-OPTION plan'
+python3 scripts/prepare_picture_jobs.py drafts/DATE/pack.json OPTION
+zsh -ic 'python3 scripts/openai_generate.py approved/DATE-OPTION plan'
 ```
 
 `prepare_picture_jobs.py` writes `approved/DATE-OPTION/` (approved.json, jobs.json, state.json, APPROVAL.md, README.md) with no network call; refreeze after a copy edit with `--refreeze` (pictures whose prompt did not change are kept). `plan` prints the model, the pictures still to make, the estimated tokens and dollars and the spend so far. Show Yarin both, ask for a budget, wait for a yes.
@@ -37,7 +37,7 @@ Finished slides are skipped, so the same command resumes. They are edits of the 
 ## 4 · Export
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/compose_slides.py RUN_DIR
+python3 scripts/compose_slides.py RUN_DIR
 ```
 
 1080 x 1350 slides, contact sheet, RTL check, caption, sources, alt text and the ZIP. View the contact sheet and the RTL check yourself.

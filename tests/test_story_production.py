@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The story format's render and production (story-format.md sections 4 and 6, 29 Oct 2026). Standard library only.
 
-    python3 -m unittest carousel/carousel-pipeline/tests/test_story_production.py -v
+    python3 -m unittest tests/test_story_production.py -v
 
 No test touches the network, fal.ai, Postiz or the real approved runs. The render test needs Google Chrome.
 """

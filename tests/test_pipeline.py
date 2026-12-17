@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tests for the LumeBook carousel pipeline. Standard library only.
 
-    python3 -m unittest discover -s carousel/carousel-pipeline/tests -v
+    python3 -m unittest discover -s tests -v
 
 The final-renderer test needs Google Chrome and is skipped without it.
 No test touches the network or the real drafts, approved runs or history.

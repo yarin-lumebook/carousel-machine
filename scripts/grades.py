@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Yarin's grades for a weekly batch, the produce picks, and the summary the next batch learns from.
 
-    python3 carousel/carousel-pipeline/scripts/grades.py brief            # what the next batch reads before writing
-    python3 carousel/carousel-pipeline/scripts/grades.py brief --limit 30
+    python3 scripts/grades.py brief            # what the next batch reads before writing
+    python3 scripts/grades.py brief --limit 30
 
 Yarin, 16 Oct 2026: "i want all carousels to be showed one by one with option to grade them and let me explain why
 i think theyre good so you can learn for next weeks batch", and "let me select them quickly from the tool itself and
@@ -214,7 +214,7 @@ def brief(path=None, limit=60):
     """Plain text for the next batch: averages, then every graded carousel with Yarin's reason, best first."""
     rows = [g for g in load(path)["grades"].values() if g.get("score") in SCORES]
     if not rows:
-        return "No grades yet (carousel/carousel-pipeline/grades.json is empty). Write the batch from the skill rules alone."
+        return "No grades yet (grades.json is empty). Write the batch from the skill rules alone."
     rows.sort(key=lambda g: (g.get("batch", ""), g.get("updated_at", "")), reverse=True)
     batches = sorted({g.get("batch", "") for g in rows}, reverse=True)
     reasons = sum(1 for g in rows if g.get("why"))

@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 ROOT = Path("/Users/yarinbruner/Claude/Projects/Lumebook")
-CARS = ROOT / "carousel/carousel-pipeline/seasonal/2026-bf-hanukkah/carousels"
+CARS = ROOT / "seasonal/2026-bf-hanukkah/carousels"
 
 # day, option, icp (internal), book id, cover key, gender, label, headline, book line for the caption, comment word, tagline noun
 POSTS = [

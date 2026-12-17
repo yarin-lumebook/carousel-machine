@@ -2,8 +2,8 @@
 """Produce a carousel from Carousel Machine itself, with no chat in between (Yarin, 16 Oct 2026: "i want the entire
 carousel engine, editor and producer to be viewed in one place i can easily access no need of talking to you each time").
 
-    python3 carousel/carousel-pipeline/scripts/producer.py status          # every production and where it stands
-    python3 carousel/carousel-pipeline/scripts/producer.py export-reco 2026-10-19 reco-2   # games and books ZIP, no cost
+    python3 scripts/producer.py status          # every production and where it stands
+    python3 scripts/producer.py export-reco 2026-10-19 reco-2   # games and books ZIP, no cost
 
 Pictures come from the OpenAI Images API only (03 Nov 2026, Yarin: "disconnect carousel machine from any other image
 generation tool, i want it to use the gpt api from now on"; openai_pictures.py, openai_generate.py). fal.ai and ChatGPT in
@@ -233,7 +233,7 @@ def _sh(args, timeout, env_shell=False):
         cmd = ["zsh", "-ic", " ".join(shlex.quote(str(a)) for a in args)]
     else:
         cmd = [str(a) for a in args]
-    p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, cwd=str(lib.PIPELINE.parents[1]))
+    p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout, cwd=str(lib.PIPELINE))
     return p.returncode, (p.stdout or "") + (p.stderr or "")
 
 

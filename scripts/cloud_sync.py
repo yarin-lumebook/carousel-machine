@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Bring the cloud packs down from GitHub into drafts/.
 
-    python3 carousel/carousel-pipeline/scripts/cloud_sync.py
-    python3 carousel/carousel-pipeline/scripts/cloud_sync.py --force 2026-10-18   # replace a local copy with the cloud's
+    python3 scripts/cloud_sync.py
+    python3 scripts/cloud_sync.py --force 2026-10-18   # replace a local copy with the cloud's
 
 The cloud routine pushes its work to branches: the weekly batch to batch/ID (one drafts/DATE folder per pack, pushed
 after each pack, plus drafts/batches/ID.json), and the older nightly runs to nightly/DATE (nightly/DATE-2 when that date
@@ -34,11 +34,11 @@ import carousel_lib as lib  # noqa: E402
 BRANCH_RE = re.compile(r"^origin/(nightly|batch)/(\d{4}-\d{2}-\d{2})(?:-(\d+))?$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SOURCE_FILE = "cloud-source.json"
-DRAFTS_REL = lib.DRAFTS.relative_to(lib.ROOT).as_posix()
+DRAFTS_REL = lib.DRAFTS.relative_to(lib.PIPELINE).as_posix()
 
 
 def git(*args, timeout=20):
-    return subprocess.run(["git", "-C", str(lib.ROOT), *args], capture_output=True, text=True, timeout=timeout)
+    return subprocess.run(["git", "-C", str(lib.PIPELINE), *args], capture_output=True, text=True, timeout=timeout)
 
 
 def branches():
@@ -67,12 +67,12 @@ def folders_on(ref):
 
 def extract(ref, prefix):
     """Copy one path (a folder or a file) from the branch into the working tree."""
-    out = subprocess.run(["git", "-C", str(lib.ROOT), "archive", "--format=tar", ref, prefix], capture_output=True, timeout=120)
+    out = subprocess.run(["git", "-C", str(lib.PIPELINE), "archive", "--format=tar", ref, prefix], capture_output=True, timeout=120)
     if out.returncode != 0:
         raise RuntimeError(out.stderr.decode("utf-8", "replace").strip() or "git archive failed")
     with tarfile.open(fileobj=io.BytesIO(out.stdout)) as tar:
         members = [m for m in tar.getmembers() if m.name == prefix or m.name.startswith(prefix + "/")]
-        tar.extractall(lib.ROOT, members=members, filter="data")
+        tar.extractall(lib.PIPELINE, members=members, filter="data")
 
 
 def record(folder):

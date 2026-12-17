@@ -20,7 +20,7 @@
   },
   "direction": "kid",
   "option_id": "kid-2",
-  "source_pack": "/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/2026-10-18/versions/freeze-kid-2.json",
+  "source_pack": "/Users/yarinbruner/Claude/Projects/CarouselMachine/drafts/2026-10-18/versions/freeze-kid-2.json",
   "voice": {
     "status": "fallback",
     "approved_samples": 12,

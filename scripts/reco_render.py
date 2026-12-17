@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Render the daily recommendation carousel (games and books together, or the older separate ones) and its review page.
 
-    python3 carousel/carousel-pipeline/scripts/reco_render.py drafts/DATE/reco-carousel.json      # slides + review
-    python3 carousel/carousel-pipeline/scripts/reco_render.py drafts/DATE/games-carousel.json --no-png   # an older night
+    python3 scripts/reco_render.py drafts/DATE/reco-carousel.json      # slides + review
+    python3 scripts/reco_render.py drafts/DATE/games-carousel.json --no-png   # an older night
 
 Slides are HTML and CSS set in Heebo and Assistant, right to left, 1080 x 1350, exported with Google Chrome
 (no image generation, no paid call). Recommendation slides put the real product or cover image in the centre,
@@ -642,7 +642,7 @@ def reco_page(folder, fmt, history=None):
         f'<header class="rp-head"><h1 data-reco="{fmt}" data-field="title">{esc(car["title"])}</h1>{_status_chips(st, car)}'
         f'<span class="rp-count">{len(car["slides"])} שקופיות{_kind_counts(car)}</span></header>',
         '<div class="rp-save"><button class="lb-btn sm" type="button">שמירה (⌘S)</button><span class="savemsg edit-note"></span></div>',
-        '<p class="rp-off">לעריכה: python3 carousel/carousel-pipeline/scripts/review_server.py</p>',
+        '<p class="rp-off">לעריכה: python3 scripts/review_server.py</p>',
         '<div class="rp-slides rp-copy">' + "".join(cards) + '</div>',
         f'<div class="rp-caption" dir="rtl">{_field(fmt, None, "caption", car["caption"], "")}</div>',
         (f'<details class="more"><summary>ניסוחי פתיח שנשקלו (מהשקט לחזק)</summary><div class="inner"><ul class="rp-list">'

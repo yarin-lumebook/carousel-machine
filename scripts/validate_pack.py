@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Validate a nightly carousel pack before anyone sees it.
 
-    python3 carousel/carousel-pipeline/scripts/validate_pack.py PATH/pack.json
-    python3 carousel/carousel-pipeline/scripts/validate_pack.py PATH/pack.json --json
-    python3 carousel/carousel-pipeline/scripts/validate_pack.py PATH/pack.json --no-history
+    python3 scripts/validate_pack.py PATH/pack.json
+    python3 scripts/validate_pack.py PATH/pack.json --json
+    python3 scripts/validate_pack.py PATH/pack.json --no-history
 
 Exit code 0 = valid (warnings may still be printed), 1 = invalid.
 Every punctuation failure names the exact field, line, column and character.

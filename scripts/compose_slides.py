@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Overlay the frozen Hebrew copy on the approved images and export the final carousel.
 
-    python3 carousel/carousel-pipeline/scripts/compose_slides.py RUN_DIR
-    python3 carousel/carousel-pipeline/scripts/compose_slides.py RUN_DIR --placeholders      # no paid images needed
-    python3 carousel/carousel-pipeline/scripts/compose_slides.py RUN_DIR --slides 3 5         # re-export only some slides
+    python3 scripts/compose_slides.py RUN_DIR
+    python3 scripts/compose_slides.py RUN_DIR --placeholders      # no paid images needed
+    python3 scripts/compose_slides.py RUN_DIR --slides 3 5         # re-export only some slides
 
 The image model never renders Hebrew. Every word is HTML text set in Heebo and Assistant
-(SIL Open Font License, in carousel/carousel-pipeline/assets/fonts), right to left.
+(SIL Open Font License, in assets/fonts), right to left.
 
 Writes to RUN_DIR/final/ (or RUN_DIR/final-placeholders/ with --placeholders):
     slides.html          editable source, one <section class="slide" data-n="N"> per slide

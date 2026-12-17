@@ -1,13 +1,13 @@
 # Nightly review mode, step by step
 
-> **Since 24 Oct 2026 (Yarin, after the carousel audit):** a pack holds two topics of two best-selling books and six child-voice options, kid-1 to kid-3 on topics[0] and kid-4 to kid-6 on topics[1], one `kid` direction, hook slate keys `a` and `b`, and since the evening of 24 Oct slide 10 is only the save for later CTA (`תשמרי את הפוסט` as the headline, `לפעם הבאה ש...` as the body; no story line, no `code_word`) and punctuation is back except dashes, semicolons and hyphens. The skill's section "Two topics a day" and the top block of `carousel/carousel-pipeline/cloud-nightly-prompt.md` have the rules; `nightly.py start` prints `pack_shape` and `cta_forms`; a complete passing pack is `carousel/carousel-pipeline/tests/fixtures/two_topic_pack.json`. The JSON skeleton below is the older shape: for a two-topic pack add `format` and `topics`, write one kid direction with six versions (each with `topic_id`), slate keys a and b, and drop `code_word` and `expert_frame`.
+> **Since 24 Oct 2026 (Yarin, after the carousel audit):** a pack holds two topics of two best-selling books and six child-voice options, kid-1 to kid-3 on topics[0] and kid-4 to kid-6 on topics[1], one `kid` direction, hook slate keys `a` and `b`, and since the evening of 24 Oct slide 10 is only the save for later CTA (`תשמרי את הפוסט` as the headline, `לפעם הבאה ש...` as the body; no story line, no `code_word`) and punctuation is back except dashes, semicolons and hyphens. The skill's section "Two topics a day" and the top block of `cloud-nightly-prompt.md` have the rules; `nightly.py start` prints `pack_shape` and `cta_forms`; a complete passing pack is `tests/fixtures/two_topic_pack.json`. The JSON skeleton below is the older shape: for a two-topic pack add `format` and `topics`, write one kid direction with six versions (each with `topic_id`), slate keys a and b, and drop `code_word` and `expert_frame`.
 
 
 Project folder: `/Users/yarinbruner/Claude/Projects/Lumebook`. Use absolute paths in commands so the run works from any working directory.
 
 ## 0 · Guard rails
 
-- No fal.ai calls, no paid tools, no publishing, no messages. This mode only reads, researches and writes files under `carousel/carousel-pipeline/drafts/` and `carousel/carousel-pipeline/history.json`
+- No fal.ai calls, no paid tools, no publishing, no messages. This mode only reads, researches and writes files under `drafts/` and `history.json`
 - Never overwrite a pack by hand. `nightly.py start` moves an existing pack for the same date to `versions/vN/` first
 - Do not select a winner. Do not edit `voice-profile.md` or the example folders
 - Never name LumeBook (לומיבוק, LumeBook) or a catalogue book title in anything a parent reads. The last slide only hints that a book where the child is the hero can help; the comment link leads to the product
@@ -15,7 +15,7 @@ Project folder: `/Users/yarinbruner/Claude/Projects/Lumebook`. Use absolute path
 ## 1 · Start
 
 ```bash
-python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/nightly.py start
+python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/nightly.py start
 ```
 
 Keep the printed JSON: `date`, `generated_at`, `write_pack_to`, `voice`, `voice_note_suggestion`, `topic_shortlist`, `blocked_code_words`, `blocked_hook_families`, `hook_family_use_last_7_days`, `recent_hooks_do_not_repeat`. For the hook slate also keep: `hook_bank` (each formula with evidence, mechanisms, shape, slide 2 moves and status), `blocked_expired_formulas`, `recent_hook_formulas_rotate_away_from`, `published_formulas_last_14_days`, `recent_mechanisms`, `recent_shapes`, `recent_slide2_moves`, `recent_awareness_stages`, `recent_slide2_hooks_do_not_repeat` and `hook_slate_rules`.
@@ -24,11 +24,11 @@ Keep the printed JSON: `date`, `generated_at`, `write_pack_to`, `voice`, `voice_
 
 - `.claude/skills/lumebook-hebrew-voice/SKILL.md` and its `references/fallback-voice.md` (or the approved examples when calibrated)
 - Yarin's recent edits: `recent_voice_edits_learn_from_these` in the start JSON (before and after of each line Yarin changed on the review page). Read every pair and write tonight's copy the way the "after" lines sound
-- `carousel/carousel-pipeline/topic-bank.md`
+- `topic-bank.md`
 - `docs/lumebook-product-brief.md`
 - Playbook `docs/lumebook-instagram-carousel-playbook-he.md`: sections 4.2 (what we may claim about the book), 5 (anatomy), 7 (hook families), 8 (copy rules), 10 (bridge to product), 12 (CTA). Section 19 has worked concepts per topic. Where the playbook says to write לומיבוק or the exact book title on the product slide (8.2, 10.4, section 19 concepts), Yarin's later rule wins: no brand, no title, only the hint that a story where the child is the hero is one option
 - Carousel research v2, "Niche Carousel Teardown" (`research/carousel-research/lumebook-carousel-research.html`, published as https://claude.ai/artifact/B2YkxMHGTeM5T5LLC2wnYU): use it for format ideas when making the three options in a direction genuinely different. What it found in Israeli parenting accounts (6 Oct 2026, engagement signals, not sales data): comment-word carousels pull far more comments than the account's norm; letters told over one repeated photo and "life through the ages" stories get reach and shares; "instead of X, say Y" with illustrated characters and short how-to lists get leads; a story offered as the reward (saraigatt's "לב הקשת") drew more comments than likes. Never use ספר as a code word (MeBook creators use it); the validator blocks it
-- The last three `carousel/carousel-pipeline/drafts/*/pack.json` files, if any, to avoid similar angles
+- The last three `drafts/*/pack.json` files, if any, to avoid similar angles
 
 ## 3 · Topic
 
@@ -52,7 +52,7 @@ For each sourced idea: open the page, read it, copy a verbatim quote, note the p
 
 This is the step that gets the most time. Carousel Machine order (SKILL.md "What comes first"): the hook, then the content, then the slide design. For every candidate write three wordings from calm to loud and keep the loudest that is still true; start from the "Loud formulas" in the hook bank when the topic allows.
 
-Read `carousel/carousel-pipeline/hook-bank.md`: the formula cards, the slate scoring table and the rotation rules. Then write 12 candidates into `hook_slate` (a worked example: `carousel/carousel-pipeline/tests/fixtures/sample_slate_gan_separation.json`):
+Read `hook-bank.md`: the formula cards, the slate scoring table and the rotation rules. Then write 12 candidates into `hook_slate` (a worked example: `tests/fixtures/sample_slate_gan_separation.json`):
 
 ```json
 "hook_slate": {
@@ -136,12 +136,12 @@ Headlines are the story (Yarin, 10 Oct 2026): after writing, read only the ten h
 
 Bold look (packs from 10 Oct 2026 18:30, `bold_look_rules` in the start JSON; the validator enforces all of it): cover headline up to 3 lines of 18 characters, other headlines up to 2 lines of 22, body up to 3 lines of 34, up to 20 words on slides 2 to 9. Since the clean look (14 Oct 2026) only the last slide's `highlight` is painted, so `highlight` is optional on slides 1 to 9 of 10 slide packs; when given it is the 1 to 3 whole words of its headline (on one line, with their prefix letter: "בסיפור אישי", not "סיפור אישי" cut out of "בסיפור") that get the colour block. Each headline of slides 2 to 9 is written like a cover and each example gives something concrete: a sentence to say in quotation marks, a ten second action or a number. If the copy does not fit, cut lines; never keep a connecting or softening line at the cost of the type size.
 
-A complete 10 slide option that passes validation: `carousel/carousel-pipeline/tests/fixtures/ten_slide_option.json` (`version`). A whole pack of the older 7 slide shape: `carousel/carousel-pipeline/tests/fixtures/valid_pack.json`.
+A complete 10 slide option that passes validation: `tests/fixtures/ten_slide_option.json` (`version`). A whole pack of the older 7 slide shape: `tests/fixtures/valid_pack.json`.
 
 ## 7 · Finish and fix
 
 ```bash
-python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/nightly.py finish <write_pack_to>
+python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/nightly.py finish <write_pack_to>
 ```
 
 Errors name the field, line, column and character. Rewrite the failed line into natural Hebrew (a comma usually means two thoughts: make two lines). Then run finish again. Warnings are for judgement; read each and fix the real ones.
@@ -150,7 +150,7 @@ Errors name the field, line, column and character. Rewrite the failed line into 
 
 Yarin, 18 Oct 2026: "i dont want the games and books carousels anymore". Kept for the carousels already made.
 
-One more complete carousel, next to the pack and never instead of it: games and books together (Yarin, 14 Oct 2026: "combine the book and games to one carousel. 10-20 slides", then "cap it to 7-9 books and games"), written to `reco-carousel.json` (`"format": "mixed"`, path in the start JSON under `recommendations.write_to`). It has a random number of suggestions, 7 to 9, drawn by `nightly.py start` (`recommendations.suggestions.tonight`, saved in `reco-slots.json` so a rerun keeps it); the LumeBook book counts as one of them, so N suggestions = N - 1 real products + the LumeBook book, N + 3 slides (10 to 12), the hook is always `X משחקים וספרים לגילאי A-B ש...` with X = N, and the validator refuses any other size. Read `carousel/carousel-pipeline/recommendations.md` first; `carousel/carousel-pipeline/tests/fixtures/reco/reco-carousel.json` is a complete 20-slide example that passes. No image generation and no paid call, ever, and nothing is posted. Nights up to 13 Oct 2026 have `games-carousel.json` and `books-carousel.json` instead; never write those again.
+One more complete carousel, next to the pack and never instead of it: games and books together (Yarin, 14 Oct 2026: "combine the book and games to one carousel. 10-20 slides", then "cap it to 7-9 books and games"), written to `reco-carousel.json` (`"format": "mixed"`, path in the start JSON under `recommendations.write_to`). It has a random number of suggestions, 7 to 9, drawn by `nightly.py start` (`recommendations.suggestions.tonight`, saved in `reco-slots.json` so a rerun keeps it); the LumeBook book counts as one of them, so N suggestions = N - 1 real products + the LumeBook book, N + 3 slides (10 to 12), the hook is always `X משחקים וספרים לגילאי A-B ש...` with X = N, and the validator refuses any other size. Read `recommendations.md` first; `tests/fixtures/reco/reco-carousel.json` is a complete 20-slide example that passes. No image generation and no paid call, ever, and nothing is posted. Nights up to 13 Oct 2026 have `games-carousel.json` and `books-carousel.json` instead; never write those again.
 
 0. Read `recommendations.recent_edits_learn_from_these` (Yarin's edits on reco.html, and on games.html and books.html of older nights: before and after, per slide role and field) and write tonight's copy the way the after lines sound. Never bring back what Yarin removed and do not copy the lines
 1. Pick one stage and theme for the whole carousel: one age range and one skill not in `recommendations.rotation.mixed.blocked_skills` (it already counts the older games and books carousels). Both the games and the books serve that same stage. `hook_structure` is always `count_ages_skill`
@@ -162,14 +162,14 @@ One more complete carousel, next to the pack and never instead of it: games and 
 6. Run finish-reco and fix until it says VALID:
 
 ```bash
-python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/nightly.py finish-reco /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/DATE
+python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/nightly.py finish-reco /Users/yarinbruner/Claude/Projects/CarouselMachine/drafts/DATE
 ```
 
 It renders the deck with Chrome (1080 x 1350 PNGs, up to 20, in `reco/`, each product slide with a small משחק or ספר word above the title, plain plum text with no colour blocks except on the close slide), writes its page `reco.html` (one tab from `review.html`, the slides scroll sideways on a phone), and records `reco-history.json`. A 20-slide render takes about two minutes. Look at the contact sheet (`reco/contact-sheet.png`) yourself before reporting. "valid" is not "publish-ready": any `rights_unverified` image or `available_in_israel` product keeps a carousel not publish-ready, and the report says so.
 
 ## 8 · Report
 
-Final message: the absolute path to `review.html`, then `review.md`, the topic, the six option ids with their child's name and hook, the games and books carousel (stage, size, the game and book titles, valid and publish-ready status, open flags), the voice status (for example "קול ברירת מחדל, 0 מתוך 15 דוגמאות"), and how to edit: `python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/review_server.py`.
+Final message: the absolute path to `review.html`, then `review.md`, the topic, the six option ids with their child's name and hook, the games and books carousel (stage, size, the game and book titles, valid and publish-ready status, open flags), the voice status (for example "קול ברירת מחדל, 0 מתוך 15 דוגמאות"), and how to edit: `python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/review_server.py`.
 
 ## The child tells the parents (28 Oct 2026)
 

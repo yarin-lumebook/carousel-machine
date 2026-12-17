@@ -80,10 +80,10 @@ Times (retimed 11 Nov 2026, Yarin: 4 posting hours a day from the follower activ
 ## Commands
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/test_batch.py status
-python3 carousel/carousel-pipeline/scripts/test_batch.py lint 2026-11-11-a
-python3 carousel/carousel-pipeline/scripts/test_batch.py render 2026-11-11-a
-python3 carousel/carousel-pipeline/scripts/test_batch.py budget
+python3 scripts/test_batch.py status
+python3 scripts/test_batch.py lint 2026-11-11-a
+python3 scripts/test_batch.py render 2026-11-11-a
+python3 scripts/test_batch.py budget
 ```
 
 ## Producing

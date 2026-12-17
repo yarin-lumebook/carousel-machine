@@ -7,14 +7,14 @@ The hard rules are active and enforced by `scripts/validate_pack.py` and `script
 The personal voice is **not calibrated**. Calibration needs at least 15 authentic samples of Yarin's own writing (approved examples, pasted samples, or rewrites made on the review page); there were 0 on 7 Oct 2026. Check the live count with:
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/nightly.py voice
+python3 scripts/nightly.py voice
 ```
 
 Until then every pack uses the documented fallback voice in `.claude/skills/lumebook-hebrew-voice/references/fallback-voice.md`, and the pack and review page say "fallback". The validator fails any pack that claims to be calibrated with fewer than 15 samples.
 
 ## Learning from edits
 
-The easiest way to calibrate: edit the copy on the review page (`python3 carousel/carousel-pipeline/scripts/review_server.py`). Every save logs the before and after of each changed line to `.claude/skills/lumebook-hebrew-voice/examples/edits.jsonl`. A rewrite where at least half of the words are yours counts as one sample; small tweaks and line-break changes are kept as style signals. The nightly writer reads the recent edits before writing.
+The easiest way to calibrate: edit the copy on the review page (`python3 scripts/review_server.py`). Every save logs the before and after of each changed line to `.claude/skills/lumebook-hebrew-voice/examples/edits.jsonl`. A rewrite where at least half of the words are yours counts as one sample; small tweaks and line-break changes are kept as style signals. The nightly writer reads the recent edits before writing.
 
 ## Where samples go
 

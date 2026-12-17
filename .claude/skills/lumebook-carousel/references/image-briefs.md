@@ -11,7 +11,7 @@ The image model (GPT Image 2.5 Flare on fal.ai) gets the brief only after Yarin 
 `carousel_lib.compose_image_prompt()` builds the final English prompt from your fields and always adds:
 
 - the option's character anchor, word for word, on every slide
-- the pillar's photo direction from `PILLARS` in carousel_lib.py (see carousel/carousel-pipeline/pillars.md): kid = child's eye level, close, parent partly in frame, soft violet cast; expert = adult eye level, medium to wide, both in frame, negative space, muted gold daylight. Pick `camera` values that agree with it
+- the pillar's photo direction from `PILLARS` in carousel_lib.py (see pillars.md): kid = child's eye level, close, parent partly in frame, soft violet cast; expert = adult eye level, medium to wide, both in frame, negative space, muted gold daylight. Pick `camera` values that agree with it
 - the style: feature-film 3D animated, cute stylised characters with large expressive eyes and rosy cheeks, warm cinematic light, knit and linen textures; never photo-real (Yarin rejected a photo-real reference on 8 Oct 2026)
 - the palette: cream, plum and violet accents, muted gold, low saturation
 - avoid: glossy ad smiles, exaggerated sadness or tears, stock poses, distorted hands

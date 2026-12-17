@@ -50,7 +50,7 @@ class Run:
         self.jobs = lib.read_json(self.dir / "jobs.json")
         if any("mode" not in j for j in self.jobs.get("jobs", {}).values()):
             raise SystemExit(f"{self.dir.name} was frozen before 03 Nov 2026 (fal or ChatGPT jobs). Freeze it again first, which is free and keeps "
-                             "the pictures already made: python3 carousel/carousel-pipeline/scripts/prepare_picture_jobs.py PATH/pack.json OPTION")
+                             "the pictures already made: python3 scripts/prepare_picture_jobs.py PATH/pack.json OPTION")
         self.state_path = self.dir / "state.json"
         self.state = lib.read_json(self.state_path)
         self.gen = self.dir / "generated-assets"

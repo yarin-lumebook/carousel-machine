@@ -108,10 +108,10 @@ Each entry records the date, format (`mixed`, or `games` / `books` on older nigh
 ## 8 · Commands
 
 ```bash
-python3 carousel/carousel-pipeline/scripts/nightly.py finish-reco carousel/carousel-pipeline/drafts/DATE
-python3 carousel/carousel-pipeline/scripts/reco_lib.py carousel/carousel-pipeline/drafts/DATE/reco-carousel.json
-python3 carousel/carousel-pipeline/scripts/reco_render.py carousel/carousel-pipeline/drafts/DATE/reco-carousel.json
-python3 -m unittest discover -s carousel/carousel-pipeline/tests -v
+python3 scripts/nightly.py finish-reco drafts/DATE
+python3 scripts/reco_lib.py drafts/DATE/reco-carousel.json
+python3 scripts/reco_render.py drafts/DATE/reco-carousel.json
+python3 -m unittest discover -s tests -v
 ```
 
 `finish-reco` validates `reco-carousel.json`, renders the deck (a 20-slide render takes about two minutes), rebuilds `review.html` and `reco.html` and records history when it is valid. On an older night's folder (only `games-carousel.json` and `books-carousel.json`) it finishes those two the same way. It exits 1 on any error, render problem or missing file.

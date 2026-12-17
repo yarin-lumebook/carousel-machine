@@ -16,11 +16,11 @@ Each product must be popular or clearly established in Israel (Israel-specific e
 international popularity), each recommendation slide centres a real product image from an authoritative source,
 and LumeBook is named once, as the second to last suggestion, in the same format as the others. No image generation, no paid API, nothing is posted.
 
-    python3 carousel/carousel-pipeline/scripts/reco_lib.py PATH/reco-carousel.json         # validate one file
-    python3 carousel/carousel-pipeline/scripts/reco_lib.py PATH/games-carousel.json --json
+    python3 scripts/reco_lib.py PATH/reco-carousel.json         # validate one file
+    python3 scripts/reco_lib.py PATH/games-carousel.json --json
 
 The Hebrew hard rules (punctuation, jargon, guarantees, never dad, never AI) come from carousel_lib so there is
-one definition of the voice rules. Format rules: carousel/carousel-pipeline/recommendations.md.
+one definition of the voice rules. Format rules: recommendations.md.
 Standard library only.
 """
 
@@ -1009,8 +1009,8 @@ def start_context(date_str, folder, history=None, fmt=MIXED, formats=NIGHTLY_FOR
         "write_to": str(Path(folder) / FILES[fmt]),
         "format": fmt,
         "images_go_to": str(Path(folder) / ASSETS_DIR),
-        "rules": "carousel/carousel-pipeline/recommendations.md",
-        "example": "carousel/carousel-pipeline/tests/fixtures/reco/reco-carousel.json",
+        "rules": "recommendations.md",
+        "example": "tests/fixtures/reco/reco-carousel.json",
         "skills": {k: v["he"] for k, v in SKILLS.items()},
         "hook_structures": HOOK_STRUCTURES,
         "hook_template": HOOK_TEMPLATE_HE[fmt],

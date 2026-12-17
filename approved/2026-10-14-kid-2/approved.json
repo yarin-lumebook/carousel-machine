@@ -7,7 +7,7 @@
   },
   "direction": "kid",
   "option_id": "kid-2",
-  "source_pack": "/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/drafts/2026-10-14/pack.json",
+  "source_pack": "/Users/yarinbruner/Claude/Projects/CarouselMachine/drafts/2026-10-14/pack.json",
   "voice": {
     "status": "fallback",
     "approved_samples": 10,

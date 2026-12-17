@@ -5,8 +5,8 @@ Pictures are made in ChatGPT in Yarin's Chrome by Claude, free (production.json 
 ## 1 · The cover
 
 ```bash
-python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/chatgpt_pictures.py next            # the prompt, the file name to download as
-python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/chatgpt_pictures.py ingest /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-06-kid-1 slide-01
+python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/chatgpt_pictures.py next            # the prompt, the file name to download as
+python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/chatgpt_pictures.py ingest /Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-06-kid-1 slide-01
 ```
 
 Carousel Machine then shows the picture for approval (or another take with a note, which puts it back in `next`).
@@ -17,4 +17,4 @@ Carousel Machine then shows the picture for approval (or another take with a not
 
 ## Final composition
 
-Carousel Machine runs it by itself after the approval. By hand: `python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/compose_slides.py /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-06-kid-1`. Status: `python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/chatgpt_pictures.py status`
+Carousel Machine runs it by itself after the approval. By hand: `python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/compose_slides.py /Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-06-kid-1`. Status: `python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/chatgpt_pictures.py status`

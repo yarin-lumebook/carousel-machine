@@ -2,7 +2,7 @@
 """Tests for the daily recommendation carousels (scripts/reco_lib.py, scripts/reco_render.py): the combined games and
 books carousel (format mixed, from 14 Oct 2026) and the older separate games and books carousels.
 
-    python3 -m unittest carousel/carousel-pipeline/tests/test_reco.py -v
+    python3 -m unittest tests/test_reco.py -v
 
 games-carousel.json and books-carousel.json are copies of the first real example (drafts/2026-10-08);
 reco-carousel.json (9 suggestions, 12 slides) is assembled from the 13 and 14 Oct drafts. Tests copy them

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The story copy format (carousel/carousel-pipeline/story-format.md, Yarin 29 Oct 2026): constants and helpers that the
+"""The story copy format (story-format.md, Yarin 29 Oct 2026): constants and helpers that the
 validator, nightly start, the renderer and the review pages share.
 
 Yarin, 29 Oct 2026, after the five Lotem-format carousels (media/projects/2026-10-29-lotem-format-carousels/): "i like the

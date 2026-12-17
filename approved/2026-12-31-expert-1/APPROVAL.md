@@ -93,4 +93,4 @@ Nothing has been generated and nothing has been paid for. Generation starts only
 
 ## After approval
 
-See `/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-31-expert-1/README.md` for the exact commands.
+See `/Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-31-expert-1/README.md` for the exact commands.

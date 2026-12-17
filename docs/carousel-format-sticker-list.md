@@ -4,7 +4,7 @@ A numbered list carousel with puffy 3D stickers on a collage of torn paper, grap
 
 Set on 11 / 12 / 2026 from the POC `media/projects/2026-12-11-yuvi-style-carousel-poc/` (Yarin's decisions that day), after studying @yuvi_gabay's latest 12 carousels (`research/yuvi-gabay-carousels-2026-12/README.md`). The POC is the reference build: `src/slides.html`, `src/copy.json`, `src/record.mjs`.
 
-In the Carousel Machine since 11 / 12 / 2026: three options every Monday, Wednesday and Friday from 14 / 12 / 2026, on the same screen as the child-voice carousels (Sun, Tue, Thu), produced and scheduled the same way. How: `carousel/carousel-pipeline/sticker-list/2026-12/README.md`.
+In the Carousel Machine since 11 / 12 / 2026: three options every Monday, Wednesday and Friday from 14 / 12 / 2026, on the same screen as the child-voice carousels (Sun, Tue, Thu), produced and scheduled the same way. How: `sticker-list/2026-12/README.md`.
 
 ## Structure
 

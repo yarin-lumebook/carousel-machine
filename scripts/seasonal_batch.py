@@ -23,15 +23,15 @@ front of the pattern, the words above it (below it on a quote). A carousel with 
 or ad: one `cta` slide with `headline`, `no` (the usual buy, crossed out), `yes` (the better option, over its photo) and
 `body` (the reason to act and the CTA's last line).
 
-    carousel/carousel-pipeline/seasonal/2026-bf-hanukkah/
+    seasonal/2026-bf-hanukkah/
         carousels/KEY.json     bf-YYYY-MM-DD-a|b / hn-YYYY-MM-DD-a|b: the day it goes out and the option; a carousel or a single picture
         slides/KEY/            NN.png, contact-sheet.png, render-report.json, slides.html
         ideas.md               14 written ideas for each holiday
         README.md              the plan, the dates, what waits for Yarin
 
-    python3 carousel/carousel-pipeline/scripts/seasonal_batch.py status
-    python3 carousel/carousel-pipeline/scripts/seasonal_batch.py lint [KEY ...]
-    python3 carousel/carousel-pipeline/scripts/seasonal_batch.py render [KEY ...]
+    python3 scripts/seasonal_batch.py status
+    python3 scripts/seasonal_batch.py lint [KEY ...]
+    python3 scripts/seasonal_batch.py render [KEY ...]
 Standard library only (Chrome draws the slides). Never calls a paid tool and never touches Postiz.
 """
 

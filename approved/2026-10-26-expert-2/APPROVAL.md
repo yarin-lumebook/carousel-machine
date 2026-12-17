@@ -91,8 +91,8 @@ Nothing has been generated and nothing has been paid for. Generation starts only
 ## Slide 7
 
 - The carousel never names the brand or a book title. Slide 7 only hints that a book where the child is the hero is one possible tool; the generated scene shows a child looking at a picture book with a drawing of themselves, with no logo or words.
-- Optional: an unbranded real image can be placed as a card with `--preview-card` (file: `/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-10-26-expert-2/real-assets/preview.png`).
+- Optional: an unbranded real image can be placed as a card with `--preview-card` (file: `/Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-10-26-expert-2/real-assets/preview.png`).
 
 ## After approval
 
-See `/Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-10-26-expert-2/README.md` for the exact commands.
+See `/Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-10-26-expert-2/README.md` for the exact commands.

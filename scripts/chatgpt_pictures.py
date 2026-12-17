@@ -2,10 +2,10 @@
 """Carousel Machine's pictures from ChatGPT in Yarin's own Chrome, made by Claude, free (Yarin, 30 Oct 2026: "disconnect my
 fal account from the carousel machine, use my chatgpt in chrome to create the images so everything will be free").
 
-    python3 carousel/carousel-pipeline/scripts/chatgpt_pictures.py next [RUN_DIR ...]     # JSON: what to make now
-    python3 carousel/carousel-pipeline/scripts/chatgpt_pictures.py ingest RUN_DIR JOB [FILE]
-    python3 carousel/carousel-pipeline/scripts/chatgpt_pictures.py status
-    python3 carousel/carousel-pipeline/scripts/chatgpt_pictures.py qa RUN_DIR JOB pass|fail [--note "..."]   # chat-only runs
+    python3 scripts/chatgpt_pictures.py next [RUN_DIR ...]     # JSON: what to make now
+    python3 scripts/chatgpt_pictures.py ingest RUN_DIR JOB [FILE]
+    python3 scripts/chatgpt_pictures.py status
+    python3 scripts/chatgpt_pictures.py qa RUN_DIR JOB pass|fail [--note "..."]   # chat-only runs
 
 next      Every picture to make now, across the runs Carousel Machine marked "waiting for pictures from ChatGPT"
           (productions.json), or only the run folders given: run dir, job, the full prompt to send, the reference picture
@@ -310,7 +310,7 @@ def cmd_status():
         shown += 1
     if not shown:
         print("no production is waiting for pictures")
-    print(f"picture backend: {lib.picture_backend()} (carousel/carousel-pipeline/production.json)")
+    print(f"picture backend: {lib.picture_backend()} (production.json)")
 
 
 def main():

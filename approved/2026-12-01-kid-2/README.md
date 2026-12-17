@@ -5,25 +5,25 @@
 ## 0 · The estimate
 
 ```bash
-zsh -ic 'python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-01-kid-2 plan'
+zsh -ic 'python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-01-kid-2 plan'
 ```
 
 ## 1 · The cover
 
 ```bash
-zsh -ic 'python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-01-kid-2 run slide-01 --max-usd BUDGET'
+zsh -ic 'python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-01-kid-2 run slide-01 --max-usd BUDGET'
 ```
 
-Inspect `generated-assets/slide-01.png` at full size (the child's face to the viewer, a big expression, hands, no letters), then `python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-01-kid-2 qa slide-01 pass`, or replace it:
+Inspect `generated-assets/slide-01.png` at full size (the child's face to the viewer, a big expression, hands, no letters), then `python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-01-kid-2 qa slide-01 pass`, or replace it:
 
 ```bash
-zsh -ic 'python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-01-kid-2 replace slide-01 --note "what is wrong" --max-usd BUDGET'
+zsh -ic 'python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-01-kid-2 replace slide-01 --note "what is wrong" --max-usd BUDGET'
 ```
 
 ## 2 · The other slides, in parallel
 
 ```bash
-zsh -ic 'python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-01-kid-2 run --max-usd BUDGET'
+zsh -ic 'python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-01-kid-2 run --max-usd BUDGET'
 ```
 
 Finished slides are skipped, so the same command resumes. Inspect each and record `qa slide-NN pass` or `qa slide-NN fail --note "..."`, then `replace slide-NN --note "..." --max-usd BUDGET`.
@@ -31,7 +31,7 @@ Finished slides are skipped, so the same command resumes. Inspect each and recor
 ## 3 · Final composition
 
 ```bash
-python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/compose_slides.py /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-01-kid-2
+python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/compose_slides.py /Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-01-kid-2
 ```
 
-The story look (Varela Round on an ink veil). Writes `final/01.png` to `final/09.png` at 1080 x 1350, the contact sheet, the RTL check, caption, sources, alt text and the ZIP. Layout check with no paid images: `--placeholders`. Status: `python3 /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/Lumebook/carousel/carousel-pipeline/approved/2026-12-01-kid-2 status`
+The story look (Varela Round on an ink veil). Writes `final/01.png` to `final/09.png` at 1080 x 1350, the contact sheet, the RTL check, caption, sources, alt text and the ZIP. Layout check with no paid images: `--placeholders`. Status: `python3 /Users/yarinbruner/Claude/Projects/CarouselMachine/scripts/openai_generate.py /Users/yarinbruner/Claude/Projects/CarouselMachine/approved/2026-12-01-kid-2 status`

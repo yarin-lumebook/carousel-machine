@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Edit a nightly pack from its review page and save it back.
 
-    python3 carousel/carousel-pipeline/scripts/review_server.py              # newest pack
-    python3 carousel/carousel-pipeline/scripts/review_server.py --date 2026-10-08 --port 8777
-    python3 carousel/carousel-pipeline/scripts/review_server.py --no-cloud  # skip the GitHub check
+    python3 scripts/review_server.py              # newest pack
+    python3 scripts/review_server.py --date 2026-10-08 --port 8777
+    python3 scripts/review_server.py --no-cloud  # skip the GitHub check
 
 On start it first brings down any cloud night that is not here yet (cloud_sync.py: the nightly/DATE branches the cloud
 routine pushes), so the newest page may be one the cloud made overnight. The row of dates on every page is redrawn
@@ -30,7 +30,7 @@ shared/brand/fonts (Varela Round, the story look) when the pipeline has no copy.
 productions.json); /api/production/postiz sends a finished one to Postiz, scheduled or as a draft (postiz_export.py). /api/state is
 what the page reloads.
 
-Listens on 127.0.0.1 only. Writes under carousel/carousel-pipeline/drafts/ and approved/, and to grades.json and productions.json.
+Listens on 127.0.0.1 only. Writes under drafts/ and approved/, and to grades.json and productions.json.
 Standard library only.
 """
 
@@ -372,7 +372,7 @@ class Handler(SimpleHTTPRequestHandler):
         name = route[len("/assets/fonts/"):] if route.startswith("/assets/fonts/") else ""
         if not re.fullmatch(r"[\w.-]+\.woff2", name) or (lib.PIPELINE / "assets" / "fonts" / name).exists():
             return None
-        src = lib.PIPELINE.parents[1] / "shared" / "brand" / "fonts" / name
+        src = lib.ROOT / "shared" / "brand" / "fonts" / name
         if not src.is_file():
             return None
         body = src.read_bytes()
@@ -680,7 +680,7 @@ def main():
     producer.recover()
     date = args.date or newest_date()
     if not date:
-        raise SystemExit("no packs in carousel/carousel-pipeline/drafts yet")
+        raise SystemExit("no packs in drafts yet")
     server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     server.default_date = date
     server.pinned_date = bool(args.date)

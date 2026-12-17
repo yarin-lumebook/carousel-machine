@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Lint loose LumeBook Hebrew copy with the same hard rules as the nightly validator.
 
-    python3 carousel/carousel-pipeline/scripts/voice_lint.py copy.json
-    python3 carousel/carousel-pipeline/scripts/voice_lint.py copy.json --cta cta --code-word גן --caption caption --hook hook
-    python3 carousel/carousel-pipeline/scripts/voice_lint.py copy.json --cta cta --addressee mom --caption caption   # save for later CTA
-    python3 carousel/carousel-pipeline/scripts/voice_lint.py copy.txt
+    python3 scripts/voice_lint.py copy.json
+    python3 scripts/voice_lint.py copy.json --cta cta --code-word גן --caption caption --hook hook
+    python3 scripts/voice_lint.py copy.json --cta cta --addressee mom --caption caption   # save for later CTA
+    python3 scripts/voice_lint.py copy.txt
 
 copy.json is a flat object {"field name": "Hebrew text"}. A .txt file is linted as one field.
 --cta names the field holding the CTA, --caption the caption field (its last line must equal the CTA),

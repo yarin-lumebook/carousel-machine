@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Build the Carousel Machine page (its front page) as one self-contained HTML file.
 
-    python3 carousel/carousel-pipeline/scripts/build_hook_studio_page.py [--date 2026-10-11]
+    python3 scripts/build_hook_studio_page.py [--date 2026-10-11]
 
 Reads the pack for the date (default: the newest pack that has a recommendation carousel), the validation state of the
 games and books carousel (reco-carousel.json; games-carousel.json and books-carousel.json on nights up to 13 Oct 2026), the contact sheets, and any approved production run for the same date. Writes
-carousel/carousel-pipeline/hook-studio.html using the LumeBook design system (shared/design). Standard library plus the
+hook-studio.html using the LumeBook design system (shared/design). Standard library plus the
 macOS `sips` tool for shrinking the contact sheets to JPEG.
 """
 import argparse
@@ -20,9 +20,10 @@ import tempfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 PIPE = HERE.parent
-ROOT = PIPE.parent.parent
-sys.path.insert(0, str(ROOT / "shared" / "design"))
 sys.path.insert(0, str(HERE))
+import carousel_lib  # noqa: E402
+ROOT = carousel_lib.ROOT   # the LumeBook folder: the design system is read from there
+sys.path.insert(0, str(ROOT / "shared" / "design"))
 import design  # noqa: E402
 import reco_lib  # noqa: E402
 
@@ -322,11 +323,11 @@ __STRUCTS__
   </div>
   <h3>איפה הכול נמצא</h3>
   <dl class="lb-kv kv-wrap">
-    <dt>החבילות</dt><dd class="lb-ltr">carousel/carousel-pipeline/drafts/DATE/</dd>
-    <dt>ההפקות</dt><dd class="lb-ltr">carousel/carousel-pipeline/approved/DATE-OPTION/final/</dd>
-    <dt>בנק הפתיחים</dt><dd class="lb-ltr">carousel/carousel-pipeline/hook-bank.md</dd>
-    <dt>בנק הנושאים</dt><dd class="lb-ltr">carousel/carousel-pipeline/topic-bank.md</dd>
-    <dt>מדריך מלא</dt><dd class="lb-ltr">carousel/carousel-pipeline/README.md</dd>
+    <dt>החבילות</dt><dd class="lb-ltr">drafts/DATE/</dd>
+    <dt>ההפקות</dt><dd class="lb-ltr">approved/DATE-OPTION/final/</dd>
+    <dt>בנק הפתיחים</dt><dd class="lb-ltr">hook-bank.md</dd>
+    <dt>בנק הנושאים</dt><dd class="lb-ltr">topic-bank.md</dd>
+    <dt>מדריך מלא</dt><dd class="lb-ltr">README.md</dd>
   </dl>
 </section>
 </main>
@@ -343,13 +344,13 @@ document.addEventListener("click", function (e) {
 '''
 
 CMDS = [
-    ("מתחילים לילה: יוצרים תיקייה ומדפיסים הקשר", "python3 carousel/carousel-pipeline/scripts/nightly.py start"),
-    ("בודקים ושומרים חבילה", "python3 carousel/carousel-pipeline/scripts/nightly.py finish carousel/carousel-pipeline/drafts/DATE/pack.json"),
-    ("בודקים ומרנדרים את קרוסלת המשחקים והספרים", "python3 carousel/carousel-pipeline/scripts/nightly.py finish-reco carousel/carousel-pipeline/drafts/DATE"),
-    ("עורכים טקסט בדף הסקירה", "python3 carousel/carousel-pipeline/scripts/review_server.py"),
-    ("מקפיאים אפשרות להפקה, בלי עלות", "python3 carousel/carousel-pipeline/scripts/prepare_picture_jobs.py carousel/carousel-pipeline/drafts/DATE/pack.json kid-2"),
-    ("מרכיבים את השקופיות וה-ZIP", "python3 carousel/carousel-pipeline/scripts/compose_slides.py carousel/carousel-pipeline/approved/DATE-kid-2"),
-    ("תיקון טקסט אחרי יצוא, בלי עלות", 'python3 carousel/carousel-pipeline/scripts/edit_final.py RUN_DIR --slide 2 --body "..."'),
+    ("מתחילים לילה: יוצרים תיקייה ומדפיסים הקשר", "python3 scripts/nightly.py start"),
+    ("בודקים ושומרים חבילה", "python3 scripts/nightly.py finish drafts/DATE/pack.json"),
+    ("בודקים ומרנדרים את קרוסלת המשחקים והספרים", "python3 scripts/nightly.py finish-reco drafts/DATE"),
+    ("עורכים טקסט בדף הסקירה", "python3 scripts/review_server.py"),
+    ("מקפיאים אפשרות להפקה, בלי עלות", "python3 scripts/prepare_picture_jobs.py drafts/DATE/pack.json kid-2"),
+    ("מרכיבים את השקופיות וה-ZIP", "python3 scripts/compose_slides.py approved/DATE-kid-2"),
+    ("תיקון טקסט אחרי יצוא, בלי עלות", 'python3 scripts/edit_final.py RUN_DIR --slide 2 --body "..."'),
 ]
 
 

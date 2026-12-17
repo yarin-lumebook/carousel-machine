@@ -2,7 +2,7 @@
 """Fix an option's validator errors on its own when Yarin presses Produce (Yarin, 22 Oct 2026: "i dont want any more
 errors, let me hit the produce button and youll figure it out youself").
 
-    python3 carousel/carousel-pipeline/scripts/autofix.py 2026-10-22 expert-2      # fix one option now, print what changed
+    python3 scripts/autofix.py 2026-10-22 expert-2      # fix one option now, print what changed
 
 producer.py runs this before freezing an option that still has ERRORs (producer.blocking_errors):
 1. a line that is too long is split at the space that keeps both halves inside the limit (no model call)

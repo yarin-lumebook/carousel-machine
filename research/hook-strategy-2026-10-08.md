@@ -1,6 +1,6 @@
 # LumeBook carousel hook strategy: research and recommendations
 
-Date: 8 Oct 2026. For the nightly carousel pipeline (`carousel/carousel-pipeline/`). Output: the updated `hook-bank.md`, a hook slate step in every nightly pack (`hook_slate`, schema_version 3), new validator rules and tests, and `hook-results.json` for LumeBook's own numbers.
+Date: 8 Oct 2026. For the nightly carousel pipeline (this repo). Output: the updated `hook-bank.md`, a hook slate step in every nightly pack (`hook_slate`, schema_version 3), new validator rules and tests, and `hook-results.json` for LumeBook's own numbers.
 
 Research question: which current hook structures are most likely to stop Israeli parents, create an honest reason to swipe, and attract the right audience for LumeBook?
 
@@ -202,7 +202,7 @@ External trends do not prove that a hook converts. Only LumeBook's own numbers c
 
 ## 10. Verification (8 Oct 2026)
 
-- **Existing tests:** all 75 pass. **New tests:** 20 in `HookStrategy`. Total 95, all passing (`python3 -m unittest discover -s carousel/carousel-pipeline/tests`)
+- **Existing tests:** all 75 pass. **New tests:** 20 in `HookStrategy`. Total 95, all passing (`python3 -m unittest discover -s tests`)
 - **Existing packs:** `tests/fixtures/valid_pack.json` and `drafts/2026-10-08/pack.json` stay VALID as schema_version 2, with history
 - **Sample hook slate:** `tests/fixtures/sample_slate_gan_separation.json`, topic `gan-separation`. Merged with the fixture's six options it validates as a schema_version 3 pack (the test builds it as `load_v3()`):
   - 6 kid and 6 expert candidates, 6 different formulas per direction, 4 families and 4 mechanisms in kid, 5 families and 5 mechanisms in expert

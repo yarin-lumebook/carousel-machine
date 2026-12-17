@@ -25,7 +25,7 @@ Nothing here is "proven". "Frequently observed", "high-performing" and "caused b
 - The video content of Mosseri's Reels cannot be read. Only captions were read, plus direct quotes in news reports.
 - I found no second reputable outlet, independent of Mashable, that quotes the slide-2 re-show. All other hits were marketing blogs repeating the same line (see P1 and section 4).
 
-**Path note.** The brief's original paths were outdated. The existing notes are in `research/carousel-playbook-research/`, and this file is at `carousel/carousel-pipeline/research/notes/`, as the coordinator corrected.
+**Path note.** The brief's original paths were outdated. The existing notes are in `research/carousel-playbook-research/`, and this file is at `research/notes/`, as the coordinator corrected.
 
 ---
 

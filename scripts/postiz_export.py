@@ -8,15 +8,15 @@ post: slide 1 with the text of slides 2 to the last written out. Neither ends wi
 saved as a draft (then it waits in Postiz until she schedules it there). Without a time it is the carousel's own day at
 default_hour (shared/facts.json postiz).
 
-    python3 carousel/carousel-pipeline/scripts/postiz_export.py approved/DATE-ID --dry-run                    # show what would be sent
-    python3 carousel/carousel-pipeline/scripts/postiz_export.py approved/DATE-ID --at 2026-10-27T20:30         # schedule it
-    python3 carousel/carousel-pipeline/scripts/postiz_export.py approved/DATE-ID --draft                      # a draft only
+    python3 scripts/postiz_export.py approved/DATE-ID --dry-run                    # show what would be sent
+    python3 scripts/postiz_export.py approved/DATE-ID --at 2026-10-27T20:30         # schedule it
+    python3 scripts/postiz_export.py approved/DATE-ID --draft                      # a draft only
 
 The words always come from caption.txt and the slides; their punctuation and the two emojis (hook, and 🔖 on the CTA; Yarin,
 26 Oct 2026) from the option's post_text, which the pipeline writes since 26 Oct 2026, or a hand written
 RUN_DIR/final/postiz-text.json ({"caption": ..., "fb_text": ...}), so a later edit keeps them (carousel_lib.post_texts).
 
-    python3 carousel/carousel-pipeline/scripts/postiz_export.py approved/DATE-ID --replace                    # send it again at the same time, then delete the old post
+    python3 scripts/postiz_export.py approved/DATE-ID --replace                    # send it again at the same time, then delete the old post
 
 Carousel Machine calls send() from its "לתזמן" and "טיוטה בלבד" buttons (review_server.py /api/production/postiz).
 The result is kept in RUN_DIR/postiz.json, with a stamp of the slides it uploaded: changed slides are uploaded again.

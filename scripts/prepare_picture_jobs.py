@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Freeze one chosen option and prepare its OpenAI picture jobs. Makes no network calls and spends nothing.
 
-    python3 carousel/carousel-pipeline/scripts/prepare_picture_jobs.py PATH/pack.json kid-2
-    python3 carousel/carousel-pipeline/scripts/prepare_picture_jobs.py PATH/pack.json kid-2 --refreeze
+    python3 scripts/prepare_picture_jobs.py PATH/pack.json kid-2
+    python3 scripts/prepare_picture_jobs.py PATH/pack.json kid-2 --refreeze
 
 (Called prepare_fal_jobs.py until 03 Nov 2026, when Carousel Machine moved to the OpenAI Images API only.)
 
-Creates carousel/carousel-pipeline/approved/DATE-OPTION/ with
+Creates approved/DATE-OPTION/ with
     approved.json   frozen copy and visual briefs (never silently overwritten)
     jobs.json       one picture job per image (mode generate or edit, model, prompt, estimate), checked against openai_models.json
     state.json      per-job status, attempts, QA result and replacement count (resume point)

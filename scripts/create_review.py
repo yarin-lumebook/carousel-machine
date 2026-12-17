@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn a pack.json into review.html (main) and review.md (portable fallback).
 
-    python3 carousel/carousel-pipeline/scripts/create_review.py PATH/pack.json
+    python3 scripts/create_review.py PATH/pack.json
 
 Right to left: lang="he" dir="rtl", direction rtl, right aligned. The page chrome uses the LumeBook design system
 (shared/design: tokens, lb- components, light and dark from the system appearance since 16 Nov 2026), inlined so the file
@@ -25,10 +25,10 @@ from carousel_lib import esc  # noqa: E402
 
 
 def _project_root():
-    for folder in Path(__file__).resolve().parents:
-        if (folder / "lumebook.json").exists():
-            return folder
-    raise SystemExit("create_review.py: no lumebook.json above this script, so the LumeBook project root is unknown")
+    """The LumeBook folder (design system and facts live there); see carousel_lib._lumebook_root."""
+    if not (lib.ROOT / "shared" / "design").is_dir():
+        raise SystemExit(f"create_review.py: no LumeBook project at {lib.ROOT}. Set LUMEBOOK_ROOT to its folder.")
+    return lib.ROOT
 
 
 ROOT = _project_root()
@@ -734,7 +734,7 @@ def build_html(pack):
         f'<div class="lb-row"><h1>{esc(" · ".join(t["title_he"] for t in lib.pack_topics(pack)))}</h1>{vchip}</div>',
         f'<details class="lb-disclosure"><summary>על הנושא</summary><div class="lb-disclosure-body"><p class="lead" dir="auto">{esc(chr(10).join(t["reason"] for t in lib.pack_topics(pack)))}</p>'
         f'<div class="legend">{"".join(legend)}</div></div></details>',
-        '<p class="edit-note" id="edit-note" hidden>לעריכה: <code>python3 carousel/carousel-pipeline/scripts/review_server.py</code></p>',
+        '<p class="edit-note" id="edit-note" hidden>לעריכה: <code>python3 scripts/review_server.py</code></p>',
         '</header>',
         '<div class="lb-callout" id="save-result" role="status" hidden></div>',
     ]

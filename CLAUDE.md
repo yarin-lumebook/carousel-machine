@@ -17,3 +17,7 @@ The LumeBook carousel engine (Hebrew, RTL): child-voice carousels and the Sticke
 - Ask Yarin before posting anything to Postiz and never send twice; register every send in the LumeBook content calendar. Links come from LumeBook's `links.make`, never hand-built.
 - Never delete files: move them with LumeBook's tool pointed at this repo, from this folder: `LUMEBOOK_SAFE_DELETE_ROOT="$PWD" python3 ../Lumebook/tools/safe_delete.py move PATH --why "..."` (they go to `_to-delete/`, not in git, listed in its README; only when GitHub has the file).
 - Commit or push only when Yarin asks; LumeBook's midnight job (`tools/nightly_commit.py`) also commits and pushes this repo every night. The repo signs as `yarin-lumebook` (`348252277+yarin-lumebook@users.noreply.github.com`); never use the personal `yarinbruner` identity. The repo is never linked to Vercel.
+
+## This repo is public (since 17 Dec 2026)
+
+Anyone can read every file and every past commit. Never commit keys or tokens, real children's or customers' names, creators' personal details, phone numbers or emails, or internal sales figures. Real people in assets get a role, not a name (sapir-son, ellinore-girl).

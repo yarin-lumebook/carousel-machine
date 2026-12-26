@@ -1,0 +1,25 @@
+{
+  "name": "s038",
+  "slots": [
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "p2",
+      "prompt": "two shawarma wraps on a car dashboard at night"
+    },
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "p3",
+      "prompt": "a sealed blank love letter with a flower on a white pillow"
+    },
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "p4",
+      "prompt": "a fridge door with a blank yellow sticky note and magnets"
+    },
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "p5",
+      "prompt": "a wooden cabin porch with two chairs and a green view"
+    }
+  ]
+}

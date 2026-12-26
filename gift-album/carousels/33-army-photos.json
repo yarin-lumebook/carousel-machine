@@ -1,0 +1,130 @@
+{
+ "id": "33-army-photos",
+ "product": "album",
+ "title": "7 תמונות מהצבא שרק הצוות מבין",
+ "topic_id": "army-photos",
+ "look_he": "תמונות מודפסות",
+ "when_he": "כל השנה",
+ "tags": [
+  "חיילים"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#1E5148",
+   "head": "7 תמונות מהצבא\n==שרק הצוות מבין==",
+   "chiptext": "לכל אחת יש סיפור",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "1",
+   "head": "הזריחה\nשאף אחד לא ביקש",
+   "line": "חמש בבוקר, בלי סיבה",
+   "img": "pic:p1"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "2",
+   "head": "הקפה\nשהתהפך",
+   "line": "שר הקפה לא דיבר יומיים",
+   "img": "pic:p2"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "3",
+   "head": "כולם ישנים\nחוץ ממי שצילם",
+   "line": "עד היום לא גילו מי זה",
+   "img": "pic:p3"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "4",
+   "head": "הכלב\nשאימץ אתכם",
+   "line": "הגיע ביום הראשון ונשאר",
+   "img": "pic:p4"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "5",
+   "head": "חצי אצבע\nוחצי חבר",
+   "line": "הצלם מאוד השתדל",
+   "img": "pic:p5"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "6",
+   "head": "הקופסה מאמא\nשל מישהו",
+   "line": "דקה אחרי זה כבר ריקה",
+   "img": "pic:p6"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "7",
+   "head": "היום\nהאחרון",
+   "line": "כולם מחייכים, אחד בוכה",
+   "img": "pic:p7"
+  },
+  {
+   "t": "product",
+   "bg": "#1E5148",
+   "head": "מהקבוצה בטלפון\nלאלבום אחד",
+   "line": "אוספים מכולם, מעלים, מאשרים",
+   "img": "lib:store/album-hero-in-hands.png",
+   "pos": "50% 40%"
+  },
+  {
+   "t": "share",
+   "bg": "mat",
+   "head": "שלחו לקבוצה\nשל הצוות",
+   "line": "ושכל אחד ישלח אחת",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "תמונת צוות בטלפון",
+   "prompt": "a hand holding a phone that shows a sunny group photo of young friends in plain olive t shirts, a backpack and dog behind"
+  },
+  "p1": {
+   "what_he": "זריחה ומישהו מפהק",
+   "prompt": "a yawning young man in a plain olive t shirt wrapped in a blanket at sunrise in the desert"
+  },
+  "p2": {
+   "what_he": "קפה על החול",
+   "prompt": "a small coffee pot tipped over in the sand, a man holding his head in his hands"
+  },
+  "p3": {
+   "what_he": "ערימה של ישנים",
+   "prompt": "six young men in plain t shirts asleep in funny positions on bags under a tree"
+  },
+  "p4": {
+   "what_he": "כלב בין תיקים",
+   "prompt": "a scruffy friendly dog lying proudly on a pile of olive backpacks"
+  },
+  "p5": {
+   "what_he": "אצבע על העדשה",
+   "prompt": "a bad phone photo, a big blurry finger over half the frame and half a smiling young man"
+  },
+  "p6": {
+   "what_he": "ידיים בתוך קופסה",
+   "prompt": "many hands grabbing schnitzels from one plastic food box outdoors"
+  },
+  "p7": {
+   "what_he": "תמונת סיום",
+   "prompt": "a group of eight young friends in plain olive t shirts posing arm in arm, one wiping a tear, no weapons, no badges"
+  }
+ },
+ "caption": "7 תמונות מהצבא שרק הצוות מבין 🎖️\n\n1 הזריחה שאף אחד לא ביקש\n2 הקפה שהתהפך\n3 כולם ישנים חוץ ממי שצילם\n4 הכלב שאימץ אתכם\n5 חצי אצבע וחצי חבר\n6 הקופסה מאמא של מישהו\n7 היום האחרון\n\nשלחו לקבוצה של הצוות 💌\n\n#חיילים #מתנתשחרור #אלבוםתמונות",
+ "fb_text": ""
+}

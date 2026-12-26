@@ -1,0 +1,113 @@
+{
+ "id": "17-mother-in-law-gifts",
+ "product": "gift",
+ "title": "5 מתנות לחמות שעדיף להשאיר בחנות",
+ "topic_id": "mother-in-law-gifts",
+ "look_he": "המתנה ומה שהיא אומרת",
+ "when_he": "כל השנה",
+ "tags": [
+  "מתנות גרועות",
+  "משפחה"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#0E5A5A",
+   "head": "5 מתנות לחמות\n==שעדיף להשאיר בחנות==",
+   "chiptext": "ומה היא אומרת עליהן",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "say",
+   "bg": "#0E5A5A",
+   "num": "1",
+   "head": "קרם נגד\nקמטים",
+   "line": "״ראיתם עליי משהו?״",
+   "img": "pic:p1",
+   "label": "מה היא אומרת"
+  },
+  {
+   "t": "say",
+   "bg": "#0E5A5A",
+   "num": "2",
+   "head": "סיר חדש",
+   "line": "״הסיר שלי לא טוב לכם?״",
+   "img": "pic:p2",
+   "label": "מה היא אומרת"
+  },
+  {
+   "t": "say",
+   "bg": "#0E5A5A",
+   "num": "3",
+   "head": "סבון ידיים",
+   "line": "״יופי, יש לי כבר שלושים״",
+   "img": "pic:p3",
+   "label": "מה היא אומרת"
+  },
+  {
+   "t": "say",
+   "bg": "#0E5A5A",
+   "num": "4",
+   "head": "משקל מטבח",
+   "line": "״אני שמה לפי העין״",
+   "img": "pic:p4",
+   "label": "מה היא אומרת"
+  },
+  {
+   "t": "say",
+   "bg": "#0E5A5A",
+   "num": "5",
+   "head": "שובר לספא",
+   "line": "״יפה, נלך כולנו״",
+   "img": "pic:p5",
+   "label": "מה היא אומרת"
+  },
+  {
+   "t": "product",
+   "bg": "#0E5A5A",
+   "head": "אז מה היא כן תשמור?",
+   "line": "ספר שלם עליה\nעם הסיפורים מהשולחן שלה",
+   "img": "lib:store/P01.jpg",
+   "pos": "50% 45%",
+   "chip": 1
+  },
+  {
+   "t": "share",
+   "bg": "#0E5A5A",
+   "head": "שלחו לחתן\nשמתלבט",
+   "line": "הוא עומד עכשיו מול הקרמים",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "חמות עם קרם נגד קמטים",
+   "prompt": "an elegant woman in her sixties holding a small jar of face cream she just unwrapped, one eyebrow raised, her nervous son in law smiling beside her"
+  },
+  "p1": {
+   "what_he": "קרם עם סרט",
+   "prompt": "a luxury face cream jar with a gift ribbon on a kitchen table"
+  },
+  "p2": {
+   "what_he": "סיר חדש ליד סיר ותיק",
+   "prompt": "a shiny new pot with a gift bow on a stove beside a very old beloved pot"
+  },
+  "p3": {
+   "what_he": "ארון מלא סבונים",
+   "prompt": "an open bathroom cabinet packed with dozens of unopened soaps"
+  },
+  "p4": {
+   "what_he": "משקל והיא שופכת קמח",
+   "prompt": "an older woman's hand pouring flour freely past an unused kitchen scale with a gift ribbon"
+  },
+  "p5": {
+   "what_he": "שובר בתוך מעטפה",
+   "prompt": "a plain blank gift envelope and a rolled white towel on a table beside a glass of tea"
+  }
+ },
+ "caption": "5 מתנות לחמות שעדיף להשאיר בחנות 🎁\n\n1 קרם נגד קמטים\n2 סיר חדש\n3 סבון ידיים\n4 משקל מטבח\n5 שובר לספא\n\nשלחו לחתן שמתלבט 💌\n\n#מתנהלחמות #מתנהלאמא #ספרמתנה",
+ "fb_text": ""
+}

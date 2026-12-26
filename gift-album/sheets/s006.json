@@ -1,0 +1,25 @@
+{
+  "name": "s006",
+  "slots": [
+    {
+      "id": "9-bad-gifts-her",
+      "pic": "p1",
+      "prompt": "a new vacuum cleaner with a big red gift bow standing on a living room rug"
+    },
+    {
+      "id": "9-bad-gifts-her",
+      "pic": "p2",
+      "prompt": "a flat glass bathroom scale tied with a pink gift ribbon on bathroom tiles"
+    },
+    {
+      "id": "9-bad-gifts-her",
+      "pic": "p3",
+      "prompt": "a gym bag, running shoes and a small dumbbell tied together with a gift ribbon on a bed"
+    },
+    {
+      "id": "9-bad-gifts-her",
+      "pic": "p4",
+      "prompt": "a man in his thirties on a sofa happily playing with a new game controller, torn gift wrap everywhere, his partner behind him with crossed arms"
+    }
+  ]
+}

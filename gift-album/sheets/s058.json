@@ -1,0 +1,25 @@
+{
+  "name": "s058",
+  "slots": [
+    {
+      "id": "38-grandma-opens-album",
+      "pic": "p1",
+      "prompt": "a grandmother with one pair of glasses on her head and another in her hand, looking for a third, album on her lap"
+    },
+    {
+      "id": "38-grandma-opens-album",
+      "pic": "p2",
+      "prompt": "a grandmother pointing at a photo in an album and looking at her husband with a flirty smile"
+    },
+    {
+      "id": "38-grandma-opens-album",
+      "pic": "p3",
+      "prompt": "a grandmother holding the hand of her adult grandson, thinking hard with a finger on her lips, he waits laughing"
+    },
+    {
+      "id": "38-grandma-opens-album",
+      "pic": "p4",
+      "prompt": "a close up of an old hand resting on one photo in an album, a young hand holding the other hand"
+    }
+  ]
+}

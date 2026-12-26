@@ -1,0 +1,25 @@
+{
+  "name": "s004",
+  "slots": [
+    {
+      "id": "5-dad-has-everything",
+      "pic": "p5",
+      "prompt": "an old acoustic guitar on a workbench with new strings, an older man's hands tuning it"
+    },
+    {
+      "id": "8-choose-50",
+      "pic": "c",
+      "prompt": "a tired smiling woman in her thirties on a sofa at night, her face lit by the phone she is scrolling, blanket over her knees"
+    },
+    {
+      "id": "8-choose-50",
+      "pic": "p1",
+      "prompt": "a baby girl laughing out loud on a kitchen floor, close up"
+    },
+    {
+      "id": "8-choose-50",
+      "pic": "p2",
+      "prompt": "a grandfather hiding his face from the camera with his hand, laughing"
+    }
+  ]
+}

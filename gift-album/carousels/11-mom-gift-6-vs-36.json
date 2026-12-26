@@ -1,0 +1,175 @@
+{
+ "id": "11-mom-gift-6-vs-36",
+ "product": "gift",
+ "title": "מתנה לאמא בגיל 6 מול גיל 36",
+ "topic_id": "mom-gift-6-vs-36",
+ "look_he": "פעם מול היום",
+ "when_he": "יום ההולדת של אמא, יום המשפחה 07 / 02 / 2027",
+ "tags": [
+  "פעם מול היום",
+  "אמא",
+  "יום המשפחה"
+ ],
+ "slides": [
+  {
+   "t": "coverSplit",
+   "bg": "#0B5D5A",
+   "head": "מתנה לאמא\n==בגיל 6 מול גיל 36==",
+   "a": {
+    "who": "גיל 6",
+    "img": "pic:c1"
+   },
+   "b": {
+    "who": "גיל 36",
+    "img": "pic:c2"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#F2B632",
+    "fg": "#1A1424",
+    "who": "גיל 6",
+    "text": "שרשרת\nממקרוני",
+    "img": "pic:p1"
+   },
+   "b": {
+    "bg": "#0B5D5A",
+    "fg": "#fff",
+    "who": "גיל 36",
+    "text": "שרשרת עם\nפתק החלפה",
+    "img": "pic:p2"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#F2B632",
+    "fg": "#1A1424",
+    "who": "גיל 6",
+    "text": "פרחים מהגינה\nשל השכנה",
+    "img": "pic:p3"
+   },
+   "b": {
+    "bg": "#0B5D5A",
+    "fg": "#fff",
+    "who": "גיל 36",
+    "text": "משלוח פרחים\nשהזמנו מהאוטו",
+    "img": "pic:p4"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#F2B632",
+    "fg": "#1A1424",
+    "who": "גיל 6",
+    "text": "דף שלם\nבטושים",
+    "img": "pic:p5"
+   },
+   "b": {
+    "bg": "#0B5D5A",
+    "fg": "#fff",
+    "who": "גיל 36",
+    "text": "הודעה אחת\nולב",
+    "img": "pic:p6"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#F2B632",
+    "fg": "#1A1424",
+    "who": "גיל 6",
+    "text": "קורנפלקס\nבמיטה",
+    "img": "pic:p7"
+   },
+   "b": {
+    "bg": "#0B5D5A",
+    "fg": "#fff",
+    "who": "גיל 36",
+    "text": "שובר לארוחת\nבוקר",
+    "img": "pic:p8"
+   }
+  },
+  {
+   "t": "full",
+   "bg": "#0B5D5A",
+   "head": "ומה היא שמרה\n==שלושים שנה?==",
+   "line": "לא את השובר",
+   "img": "pic:o"
+  },
+  {
+   "t": "product",
+   "head": "אפשר שוב להכין לה\nמשהו שנשאר במגירה",
+   "line": "ספר שלם עליה, במילים שלכם",
+   "img": "lib:store/P03.jpg",
+   "pos": "50% 30%",
+   "chip": 1,
+   "bg": "#0B5D5A"
+  },
+  {
+   "t": "share",
+   "bg": "#0B5D5A",
+   "head": "שלחו לאמא",
+   "line": "ותשאלו מה עוד יש במגירה",
+   "prints": [
+    "pic:p1",
+    "pic:p8",
+    "pic:p5"
+   ]
+  }
+ ],
+ "pictures": {
+  "c1": {
+   "what_he": "ילדה נותנת לאמא שרשרת ממקרוני",
+   "prompt": "a proud six year old girl giving her mother a macaroni necklace in a kitchen, mother touched"
+  },
+  "c2": {
+   "what_he": "היא בת 36 עם שקית מתנה",
+   "prompt": "a woman of thirty six in work clothes hurrying up apartment stairs with a small gift bag, phone between shoulder and ear"
+  },
+  "p1": {
+   "what_he": "שרשרת ממקרוני",
+   "prompt": "a childish necklace made of painted macaroni on a wooden table, close up"
+  },
+  "p2": {
+   "what_he": "שרשרת בקופסה",
+   "prompt": "a thin gold necklace in an open jewellery box with a small blank slip of paper, close up"
+  },
+  "p3": {
+   "what_he": "פרחים מהגינה של השכנה",
+   "prompt": "a small child's hands holding a messy bunch of garden flowers with roots still on"
+  },
+  "p4": {
+   "what_he": "משלוח פרחים בדלת",
+   "prompt": "a wrapped flower delivery standing alone on a doormat outside an apartment door"
+  },
+  "p5": {
+   "what_he": "ציור של ילדה בטושים",
+   "prompt": "a childish felt pen drawing of a mother and child holding hands with hearts, markers around it, no writing"
+  },
+  "p6": {
+   "what_he": "הודעה עם לב",
+   "prompt": "a hand holding a phone that shows only one big red heart on a white screen"
+  },
+  "p7": {
+   "what_he": "קורנפלקס במיטה",
+   "prompt": "a breakfast tray on a bed with a spilled bowl of cornflakes and a wild flower in a glass"
+  },
+  "p8": {
+   "what_he": "שובר ליד קפה",
+   "prompt": "a plain blank white envelope with a ribbon beside a cup of coffee on a cafe table"
+  },
+  "o": {
+   "what_he": "המגירה של אמא",
+   "prompt": "an open bedside drawer with an old macaroni necklace and a pile of children's drawings, an older woman's hand reaching in"
+  }
+ },
+ "caption": "מתנה לאמא בגיל 6 מול גיל 36 🌼\n\nאז שרשרת ממקרוני, היום שרשרת עם פתק החלפה\nאז פרחים מהגינה של השכנה, היום משלוח\nאז דף שלם בטושים, היום הודעה אחת ולב\n\nנחשו מה היא שמרה שלושים שנה\n\nשלחו לאמא 💌\n\n#מתנהלאמא #יוםהמשפחה #ספרמתנה",
+ "fb_text": ""
+}

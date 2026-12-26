@@ -1,0 +1,25 @@
+{
+  "name": "s030",
+  "slots": [
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "p5",
+      "prompt": "a couple in silhouette at a sea sunset"
+    },
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "p6",
+      "prompt": "a couple emptying a beach bag on the sand in the dark, searching with phone lights"
+    },
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "p7",
+      "prompt": "two children running happily along a beach"
+    },
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "p8",
+      "prompt": "a car back seat covered in sand, one small shoe and shells"
+    }
+  ]
+}

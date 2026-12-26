@@ -84,7 +84,8 @@ def texts(run_dir):
     The Facebook text is facebook/facebook.txt when the run has one. No caption disclaimer since 26 Nov 2026: an old one is taken off."""
     run_dir = Path(run_dir)
     import sticker_list
-    if sticker_list.is_sticker_run(run_dir):   # written whole, emojis included; no period, so no disclaimer (the format's rule)
+    import gift_album
+    if sticker_list.is_sticker_run(run_dir) or gift_album.is_run(run_dir):   # written whole, emojis included; no period, so no disclaimer (the format's rule)
         cap = (run_dir / "final" / "caption.txt").read_text(encoding="utf-8").strip()
         fb = lib.fb_post_path(run_dir)
         return {"caption": cap, "fb_text": fb.read_text(encoding="utf-8").strip() if fb.exists() else cap}
@@ -243,6 +244,8 @@ def campaign_of(run_dir):
     opt = a.get("option") or {}
     if a.get("test_batch"):
         return "test-" + str(a.get("type") or "carousel"), None
+    if a.get("product") in ("gift", "album"):   # gift-<topic> or album-<topic>, as the link scheme asks (shared/tracking/taxonomy.json)
+        return f'{a["product"]}-{a.get("topic") or "carousel"}', None
     if a.get("sticker_batch"):
         return "sticker-" + str(a.get("topic") or "list"), a.get("option_id")
     t = a.get("topic")

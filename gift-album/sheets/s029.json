@@ -1,0 +1,25 @@
+{
+  "name": "s029",
+  "slots": [
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "p1",
+      "prompt": "a smiling family selfie in front of a green valley"
+    },
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "p2",
+      "prompt": "a small boy crying on a hiking trail, his father holding a melted ice cream"
+    },
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "p3",
+      "prompt": "a beautiful country breakfast table seen from above"
+    },
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "p4",
+      "prompt": "a family eating tuna sandwiches off the hood of a dusty car at the side of a road"
+    }
+  ]
+}

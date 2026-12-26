@@ -1,0 +1,25 @@
+{
+  "name": "s025",
+  "slots": [
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "c",
+      "prompt": "a glamorous aunt in her sixties with big earrings pointing playfully at the camera at an evening wedding, dance floor behind"
+    },
+    {
+      "id": "31-hour-before-shabbat",
+      "pic": "c",
+      "prompt": "a hectic family apartment on a Friday afternoon, mother cooking, father ironing a white shirt, kids running with wet hair, warm light"
+    },
+    {
+      "id": "32-before-2026-ends",
+      "pic": "c",
+      "prompt": "a family at home in the evening, a mother photographing her husband and two kids in pajamas in a messy cosy living room with her phone"
+    },
+    {
+      "id": "33-army-photos",
+      "pic": "c",
+      "prompt": "a hand holding a phone that shows a sunny group photo of young friends in plain olive t shirts, a backpack and dog behind"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+ "id": "18-friend-17-vs-47",
+ "product": "gift",
+ "title": "מתנה לחבר בגיל 17 מול גיל 47",
+ "topic_id": "friend-17-vs-47",
+ "look_he": "פעם מול היום",
+ "when_he": "כל השנה",
+ "tags": [
+  "פעם מול היום",
+  "ימי הולדת"
+ ],
+ "slides": [
+  {
+   "t": "coverSplit",
+   "bg": "#1F4E8C",
+   "head": "מתנה לחבר\n==בגיל 17 מול גיל 47==",
+   "a": {
+    "who": "גיל 17",
+    "img": "pic:c1"
+   },
+   "b": {
+    "who": "גיל 47",
+    "img": "pic:c2"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#F2B632",
+    "fg": "#1A1424",
+    "who": "גיל 17",
+    "text": "דיסק שצרבנו\nכל הלילה",
+    "img": "pic:p1"
+   },
+   "b": {
+    "bg": "#1F4E8C",
+    "fg": "#fff",
+    "who": "גיל 47",
+    "text": "קישור\nלפלייליסט",
+    "img": "pic:p2"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#F2B632",
+    "fg": "#1A1424",
+    "who": "גיל 17",
+    "text": "חולצה\nשל להקה",
+    "img": "pic:p3"
+   },
+   "b": {
+    "bg": "#1F4E8C",
+    "fg": "#fff",
+    "who": "גיל 47",
+    "text": "כרית\nאורתופדית",
+    "img": "pic:p4"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#F2B632",
+    "fg": "#1A1424",
+    "who": "גיל 17",
+    "text": "נסיעה לים\nבלי כסף",
+    "img": "pic:p5"
+   },
+   "b": {
+    "bg": "#1F4E8C",
+    "fg": "#fff",
+    "who": "גיל 47",
+    "text": "שובר לבית קפה\nבלי זמן",
+    "img": "pic:p6"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#F2B632",
+    "fg": "#1A1424",
+    "who": "גיל 17",
+    "text": "ברכה של\nשלושה עמודים",
+    "img": "pic:p7"
+   },
+   "b": {
+    "bg": "#1F4E8C",
+    "fg": "#fff",
+    "who": "גיל 47",
+    "text": "״מזל טוב אח״\nעם בלון",
+    "img": "pic:p8"
+   }
+  },
+  {
+   "t": "full",
+   "bg": "#1F4E8C",
+   "head": "ומה נשאר\n==מכל השנים?==",
+   "line": "הסיפורים שרק שניכם מספרים",
+   "img": "pic:o"
+  },
+  {
+   "t": "product",
+   "bg": "#1F4E8C",
+   "head": "ספר שלם על החבר הזה",
+   "line": "עם הסיפורים מגיל 17\nשלא מספרים ליד הילדים",
+   "img": "lib:store/U07.jpg",
+   "pos": "50% 26%",
+   "chip": 1
+  },
+  {
+   "t": "share",
+   "bg": "#1F4E8C",
+   "head": "שלחו לחבר\nמהתיכון",
+   "line": "ותשאלו אם הדיסק עוד אצלו",
+   "prints": [
+    "pic:c1",
+    "pic:c2"
+   ]
+  }
+ ],
+ "pictures": {
+  "c1": {
+   "what_he": "שני נערים עם דיסק",
+   "prompt": "an authentic 1990s film snapshot of two seventeen year old boys laughing in a teenage bedroom, one handing the other a compact disc"
+  },
+  "c2": {
+   "what_he": "שני חברים בני 47",
+   "prompt": "two men of forty seven at a cafe, one giving the other a small gift bag, both laughing, greying beards"
+  },
+  "p1": {
+   "what_he": "דיסק צרוב",
+   "prompt": "a burned compact disc in a slim case with a hand drawn cover without letters, on a school desk"
+  },
+  "p2": {
+   "what_he": "אוזניות וטלפון",
+   "prompt": "a phone with earbuds on a car dashboard, screen shows only coloured shapes"
+  },
+  "p3": {
+   "what_he": "חולצה שחורה מקומטת",
+   "prompt": "a worn black band style t shirt with an abstract print and no letters on a bed"
+  },
+  "p4": {
+   "what_he": "כרית עם סרט",
+   "prompt": "an ergonomic neck pillow with a gift ribbon on an office chair"
+  },
+  "p5": {
+   "what_he": "נערים על החוף",
+   "prompt": "an authentic 1990s film snapshot of teenage boys asleep on beach sand with backpacks"
+  },
+  "p6": {
+   "what_he": "כוס קפה ומעטפה",
+   "prompt": "a cold untouched coffee beside a blank gift envelope and a laptop"
+  },
+  "p7": {
+   "what_he": "דפים מקופלים",
+   "prompt": "a thick stack of folded notebook pages with doodles and unreadable scribbles"
+  },
+  "p8": {
+   "what_he": "טלפון עם בלון",
+   "prompt": "a hand holding a phone that shows only one red balloon on a white screen"
+  },
+  "o": {
+   "what_he": "חברים צוחקים עד דמעות",
+   "prompt": "two men in their late forties laughing until they cry on a balcony at night"
+  }
+ },
+ "caption": "מתנה לחבר בגיל 17 מול גיל 47 💿\n\nדיסק שצרבנו כל הלילה מול קישור לפלייליסט\nחולצה של להקה מול כרית אורתופדית\nנסיעה לים בלי כסף מול שובר לבית קפה בלי זמן\nברכה של שלושה עמודים מול ״מזל טוב אח״ עם בלון\n\nשלחו לחבר מהתיכון 💌\n\n#חברים #מתנהלחבר #ספרמתנה",
+ "fb_text": ""
+}

@@ -65,7 +65,7 @@ SLIDES_HE = "מייצר את התמונות של השקופיות"
 BUSY = ("queued", "fixing", "preparing", "generating", "composing", "exporting")
 APPROVAL = "approval"   # waiting for Yarin's budget and explicit yes; not BUSY, so a restart keeps it
 STATUS_HE = {"queued": "בתור", "fixing": "מתקן את הטקסט", "preparing": "מקפיא את הטקסט", "generating": "מייצר תמונה", "review": "מחכה לאישור שלך",
-             APPROVAL: "מחכה לתקציב ולאישור שלך", "composing": "מרכיב שקופיות", "exporting": "מייצא", "stickers": "מחכה למדבקות מ-ChatGPT", "done": "מוכן לפרסום", "failed": "נעצר"}
+             APPROVAL: "מחכה לתקציב ולאישור שלך", "composing": "מרכיב שקופיות", "exporting": "מייצא", "stickers": "מחכה למדבקות מ-ChatGPT", "pictures": "מחכה לתמונות מ-ChatGPT", "done": "מוכן לפרסום", "failed": "נעצר"}
 STAGE_HE = {"cover": "התמונה (או השער)", "slides": "שאר התמונות של השקופיות", "redo": "תמונה אחרת"}
 # The image model sometimes declines a harmless family scene (18 Oct 2026: expert-1 of 20 Oct twice; the same
 # cover wording passed for kid-1, so the trigger is unknown). Rewording the scene and trying again got it through.
@@ -440,6 +440,16 @@ def _work(key, item, action, note=None):
                 return
             _update(key, status="done", status_he=None, done_at=now_iso(), run_dir=rel(run_dir), spent_usd=0, **outputs(run_dir))
             return
+        if item["kind"] in ("gift", "album"):   # gift books and photo albums (gift_album.py, 25 Dec 2026): pictures from ChatGPT, no cost
+            import gift_album
+            _update(key, status="preparing", status_he="בודק תמונות", error=None, warning=None)
+            try:
+                run_dir = gift_album.produce(item["id"], update=lambda **f: _update(key, **f), sh=_sh)
+            except gift_album.NeedsPictures:
+                _update(key, status="pictures", status_he=STATUS_HE["pictures"], run_dir=rel(gift_album.RUNS / item["id"]), spent_usd=0)
+                return
+            _update(key, status="done", status_he=None, done_at=now_iso(), run_dir=rel(run_dir), spent_usd=0, **outputs(run_dir))
+            return
         if item["kind"] == "test":   # the test batch (test_batch.py, 10 Nov 2026): pressing produce is the permission for its budget
             import test_batch
             _update(key, status="preparing", error=None, warning=None)
@@ -506,7 +516,7 @@ def blocking_errors(item):
     """The ERRORs that stop producing one kid or expert option (validate_pack.option_errors), as {slide, path, message}.
     Games and books carousels are an export of finished slides and are never blocked; test batch carousels show their
     own checks in the page (test_batch.lint)."""
-    if item.get("kind") in ("reco", "test", "sticker"):
+    if item.get("kind") in ("reco", "test", "sticker", "gift", "album"):
         return []
     import validate_pack
     path = lib.DRAFTS / item["date"] / "pack.json"

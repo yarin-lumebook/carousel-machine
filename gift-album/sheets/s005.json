@@ -1,0 +1,25 @@
+{
+  "name": "s005",
+  "slots": [
+    {
+      "id": "8-choose-50",
+      "pic": "p3",
+      "prompt": "two kids in t shirts and shorts running into shallow sea water, splashes everywhere"
+    },
+    {
+      "id": "8-choose-50",
+      "pic": "p4",
+      "prompt": "a messy breakfast table with two small children in pajamas, cereal everywhere"
+    },
+    {
+      "id": "8-choose-50",
+      "pic": "p5",
+      "prompt": "a family of five squeezed on one sofa taking a selfie, one blinking"
+    },
+    {
+      "id": "9-bad-gifts-her",
+      "pic": "c",
+      "prompt": "a woman in her thirties with a frozen polite smile looking at a vacuum cleaner with a big red gift bow, her partner beside her very proud of himself, living room"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "s044",
+  "slots": [
+    {
+      "id": "26-last-minute",
+      "pic": "p5",
+      "prompt": "a man in a nice shirt holding a half wilted bouquet at a petrol station at night, looking doubtful"
+    },
+    {
+      "id": "26-last-minute",
+      "pic": "p6",
+      "prompt": "a man and a woman at a friend's apartment door with empty hands and very innocent smiles"
+    },
+    {
+      "id": "27-which-grandpa",
+      "pic": "p1",
+      "prompt": "a grandfather at a workbench fixing a toaster with wire, glasses on the tip of his nose"
+    },
+    {
+      "id": "27-which-grandpa",
+      "pic": "p2",
+      "prompt": "a grandfather in a flat cap laughing with a vegetable seller at an open air market"
+    }
+  ]
+}

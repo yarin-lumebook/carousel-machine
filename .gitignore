@@ -44,6 +44,11 @@ approved/**/versions/
 # the test batch: drawn slides.html stays on disk
 test-batch/**/slides.html
 
+# gift books and albums: the drawn drafts are rebuilt from carousels/ (gift_album.py render)
+gift-album/slides/
+gift-album/versions/
+gift-album/runs/**/versions/
+
 # keep these even inside the exceptions above
 .DS_Store
 **/.DS_Store

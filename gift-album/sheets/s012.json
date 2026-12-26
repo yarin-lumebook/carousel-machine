@@ -1,0 +1,25 @@
+{
+  "name": "s012",
+  "slots": [
+    {
+      "id": "12-wedding-then-now",
+      "pic": "p2",
+      "prompt": "a small modern espresso machine with two cups in a tiny kitchen"
+    },
+    {
+      "id": "12-wedding-then-now",
+      "pic": "p3",
+      "prompt": "an old folded greeting card with pressed flowers and a fountain pen, no readable writing"
+    },
+    {
+      "id": "12-wedding-then-now",
+      "pic": "p4",
+      "prompt": "a hand holding a phone at a wedding table, the screen shows only a red heart"
+    },
+    {
+      "id": "12-wedding-then-now",
+      "pic": "p5",
+      "prompt": "a heavy crystal bowl on a doily inside a glass display cabinet"
+    }
+  ]
+}

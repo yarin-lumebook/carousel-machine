@@ -1,0 +1,171 @@
+{
+ "id": "39-album-1986-vs-today",
+ "product": "album",
+ "title": "איך הכינו אלבום ב 1986 ואיך היום",
+ "topic_id": "album-1986-vs-today",
+ "look_he": "שתי תמונות זו מול זו",
+ "when_he": "כל השנה",
+ "tags": [
+  "פעם מול היום"
+ ],
+ "slides": [
+  {
+   "t": "coverSplit",
+   "bg": "#3B2A6B",
+   "head": "איך הכינו אלבום\n==ב 1986 ואיך היום?==",
+   "a": {
+    "who": "1986",
+    "img": "pic:c1"
+   },
+   "b": {
+    "who": "היום",
+    "img": "pic:c2"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#E3B778",
+    "fg": "#1A1424",
+    "who": "1986",
+    "text": "24 תמונות\nלכל הטיול",
+    "img": "pic:p1"
+   },
+   "b": {
+    "bg": "#3B2A6B",
+    "fg": "#fff",
+    "who": "היום",
+    "text": "240\nרק מהחניה",
+    "img": "pic:p2"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#E3B778",
+    "fg": "#1A1424",
+    "who": "1986",
+    "text": "שבועיים מחכים\nשיפתחו",
+    "img": "pic:p3"
+   },
+   "b": {
+    "bg": "#3B2A6B",
+    "fg": "#fff",
+    "who": "היום",
+    "text": "שתי דקות\nמעלים",
+    "img": "pic:p4"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#E3B778",
+    "fg": "#1A1424",
+    "who": "1986",
+    "text": "חצי מהן\nיצאו שרופות",
+    "img": "pic:p5"
+   },
+   "b": {
+    "bg": "#3B2A6B",
+    "fg": "#fff",
+    "who": "היום",
+    "text": "14 כמעט זהות\nבוחרים אחת",
+    "img": "pic:p6"
+   }
+  },
+  {
+   "t": "split",
+   "vs": 1,
+   "a": {
+    "bg": "#E3B778",
+    "fg": "#1A1424",
+    "who": "1986",
+    "text": "דבק\nעל השטיח",
+    "img": "pic:p7"
+   },
+   "b": {
+    "bg": "#3B2A6B",
+    "fg": "#fff",
+    "who": "היום",
+    "text": "מאשרים עיצוב\nעל הספה",
+    "img": "pic:p8"
+   }
+  },
+  {
+   "t": "full",
+   "bg": "#3B2A6B",
+   "head": "ומה לא השתנה?",
+   "line": "כולם מצטופפים לראות",
+   "img": "pic:o"
+  },
+  {
+   "t": "product",
+   "bg": "#3B2A6B",
+   "head": "מהטלפון\nלאלבום מודפס",
+   "line": "מעלים, מאשרים\nומקבלים עד הבית",
+   "img": "lib:store/album-hero-in-hands.png",
+   "pos": "50% 40%"
+  },
+  {
+   "t": "share",
+   "bg": "#3B2A6B",
+   "head": "שלחו למי\nשגדל עם פילם",
+   "line": "ותשאלו על מה בזבז תמונה",
+   "prints": [
+    "pic:c1",
+    "pic:c2"
+   ]
+  }
+ ],
+ "pictures": {
+  "c1": {
+   "what_he": "אמא מדביקה תמונות",
+   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a woman on a carpet surrounded by printed photos, gluing them into a big album"
+  },
+  "c2": {
+   "what_he": "אותו דבר מהטלפון",
+   "prompt": "a woman in her thirties lying on a sofa choosing photos on her phone, relaxed, feet up"
+  },
+  "p1": {
+   "what_he": "מצלמת פילם",
+   "prompt": "an old film camera and two rolls of film on a wooden table"
+  },
+  "p2": {
+   "what_he": "כולם מצלמים",
+   "prompt": "a father photographing his two kids in a parking lot from a funny low angle with his phone"
+  },
+  "p3": {
+   "what_he": "מעטפה מחנות צילום",
+   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a boy and his mother eagerly opening an envelope of printed photos outside a small shop"
+  },
+  "p4": {
+   "what_he": "העלאה מהטלפון",
+   "prompt": "a hand holding a phone with a grid of colourful family photos, coffee beside it"
+  },
+  "p5": {
+   "what_he": "תמונות שרופות",
+   "prompt": "a few overexposed ruined printed photos fanned out on a table"
+  },
+  "p6": {
+   "what_he": "14 תמונות דומות",
+   "prompt": "many nearly identical printed photos of the same smiling toddler laid out in rows"
+  },
+  "p7": {
+   "what_he": "פינות ודבק",
+   "prompt": "a glue bottle tipped over on a patterned carpet among printed photos and scissors"
+  },
+  "p8": {
+   "what_he": "קפה וטלפון",
+   "prompt": "a woman's socks on a coffee table, phone and coffee in hand, smiling"
+  },
+  "o": {
+   "what_he": "כולם סביב אלבום",
+   "prompt": "a family of three generations crowding around one open photo album on a sofa"
+  }
+ },
+ "caption": "איך הכינו אלבום ב 1986 ואיך היום? 🎞️\n\n24 תמונות לכל הטיול מול 240 רק מהחניה\nשבועיים מחכים שיפתחו מול שתי דקות מעלים\nחצי מהן יצאו שרופות מול 14 כמעט זהות בוחרים אחת\nדבק על השטיח מול מאשרים עיצוב על הספה\n\nשלחו למי שגדל עם פילם 💌\n\n#פעםוהיום #אלבוםתמונות #משפחה",
+ "fb_text": ""
+}

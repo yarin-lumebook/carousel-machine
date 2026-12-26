@@ -1,0 +1,25 @@
+{
+  "name": "s035",
+  "slots": [
+    {
+      "id": "19-soldier-friday-lines",
+      "pic": "p3",
+      "prompt": "a mother at an apartment door already asking something while her son of twenty still carries his big bag"
+    },
+    {
+      "id": "19-soldier-friday-lines",
+      "pic": "p4",
+      "prompt": "an uncle in his fifties telling a heroic story with big hand movements, a young man of twenty nodding patiently"
+    },
+    {
+      "id": "19-soldier-friday-lines",
+      "pic": "p5",
+      "prompt": "a whole family at a dinner table staring with curiosity at an embarrassed young man of twenty"
+    },
+    {
+      "id": "20-dad-love",
+      "pic": "p1",
+      "prompt": "a father in his sixties standing at a window at night watching a small car leave the street"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+ "id": "19-soldier-friday-lines",
+ "product": "gift",
+ "title": "5 משפטים שכל חייל שומע בשישי",
+ "topic_id": "soldier-friday-lines",
+ "look_he": "מה אומרים לו ומה הוא עונה",
+ "when_he": "כל השנה",
+ "tags": [
+  "חיילים",
+  "מסורתיים"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#3F4A1F",
+   "head": "5 משפטים\n==שכל חייל שומע בשישי==",
+   "chiptext": "עוד לפני שהוריד את התיק",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "say",
+   "bg": "#3F4A1F",
+   "num": "1",
+   "head": "״רזית״",
+   "line": "״עליתי שלושה קילו״",
+   "img": "pic:p1",
+   "label": "מה הוא עונה"
+  },
+  {
+   "t": "say",
+   "bg": "#3F4A1F",
+   "num": "2",
+   "head": "״מה אתה\nעושה שם?״",
+   "line": "״כלום, רגיל״",
+   "img": "pic:p2",
+   "label": "מה הוא עונה"
+  },
+  {
+   "t": "say",
+   "bg": "#3F4A1F",
+   "num": "3",
+   "head": "״מתי אתה חוזר?״",
+   "line": "״אמא, רק הגעתי״",
+   "img": "pic:p3",
+   "label": "מה הוא עונה"
+  },
+  {
+   "t": "say",
+   "bg": "#3F4A1F",
+   "num": "4",
+   "head": "״אצלנו\nהיה יותר קשה״",
+   "line": "״כן דוד, סיפרת״",
+   "img": "pic:p4",
+   "label": "מה הוא עונה"
+  },
+  {
+   "t": "say",
+   "bg": "#3F4A1F",
+   "num": "5",
+   "head": "״יש לך מישהי?״",
+   "line": "״תעבירי חומוס״",
+   "img": "pic:p5",
+   "label": "מה הוא עונה"
+  },
+  {
+   "t": "product",
+   "bg": "#3F4A1F",
+   "head": "ספר שלם על החייל שלכם",
+   "line": "מתנת שחרור\nעם כל מה שהוא לא מספר בשישי",
+   "img": "lib:store/U02.jpg",
+   "pos": "38% 40%",
+   "chip": 1
+  },
+  {
+   "t": "share",
+   "bg": "#3F4A1F",
+   "head": "שלחו לחייל\nשלכם",
+   "line": "ותראו אם הוא עונה לפני שישי",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "חייל וכל המשפחה מדברת",
+   "prompt": "a tired smiling young man of twenty in a plain olive uniform without badges standing in a living room with a huge bag on his back, his whole family talking to him at once"
+  },
+  "p1": {
+   "what_he": "סבתא בודקת אותו",
+   "prompt": "a grandmother holding the face of her tall grandson of twenty in both hands, worried, he is smiling"
+  },
+  "p2": {
+   "what_he": "אבא שואל בסלון",
+   "prompt": "a father on a sofa leaning in curiously to his son of twenty who shrugs"
+  },
+  "p3": {
+   "what_he": "אמא ליד הדלת",
+   "prompt": "a mother at an apartment door already asking something while her son of twenty still carries his big bag"
+  },
+  "p4": {
+   "what_he": "הדוד מספר",
+   "prompt": "an uncle in his fifties telling a heroic story with big hand movements, a young man of twenty nodding patiently"
+  },
+  "p5": {
+   "what_he": "כל השולחן מסתכל",
+   "prompt": "a whole family at a dinner table staring with curiosity at an embarrassed young man of twenty"
+  }
+ },
+ "caption": "5 משפטים שכל חייל שומע בשישי 🎒\n\n1 ״רזית״\n2 ״מה אתה עושה שם?״\n3 ״מתי אתה חוזר?״\n4 ״אצלנו היה יותר קשה״\n5 ״יש לך מישהי?״\n\nשלחו לחייל שלכם 💌\n\n#חיילים #מתנתשחרור #ספרמתנה",
+ "fb_text": ""
+}

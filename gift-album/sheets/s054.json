@@ -1,0 +1,25 @@
+{
+  "name": "s054",
+  "slots": [
+    {
+      "id": "34-first-year-together",
+      "pic": "p2",
+      "prompt": "a burnt pan in a sink and an open pizza box, a young couple laughing behind"
+    },
+    {
+      "id": "34-first-year-together",
+      "pic": "p3",
+      "prompt": "a visibly crooked wall shelf with one plant, a young man proudly pointing at it"
+    },
+    {
+      "id": "34-first-year-together",
+      "pic": "p4",
+      "prompt": "a young couple completely soaked in rain on a hike, laughing"
+    },
+    {
+      "id": "34-first-year-together",
+      "pic": "p5",
+      "prompt": "a nervous young man sitting very straight at a dinner table between his girlfriend's parents"
+    }
+  ]
+}

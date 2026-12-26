@@ -1,0 +1,25 @@
+{
+  "name": "s007",
+  "slots": [
+    {
+      "id": "9-bad-gifts-her",
+      "pic": "p5",
+      "prompt": "a basket of soaps wrapped in cellophane with a small blank white card on a table"
+    },
+    {
+      "id": "10-gifts-at-40",
+      "pic": "p1",
+      "prompt": "a crumpled brightly coloured novelty t shirt with no print at the bottom of a messy closet"
+    },
+    {
+      "id": "10-gifts-at-40",
+      "pic": "p2",
+      "prompt": "a big shiny gold coffee mug full of pens on a cluttered office desk"
+    },
+    {
+      "id": "10-gifts-at-40",
+      "pic": "p3",
+      "prompt": "a small boy running in a yard with a joke walking stick that has a bicycle horn on it"
+    }
+  ]
+}

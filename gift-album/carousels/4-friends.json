@@ -1,0 +1,115 @@
+{
+ "id": "4-friends",
+ "product": "gift",
+ "title": "מי זה מי בחבורה שלכם?",
+ "topic_id": "friends",
+ "look_he": "כריכות לדוגמה",
+ "when_he": "כל השנה, ימי הולדת",
+ "tags": [],
+ "slides": [
+  {
+   "t": "coverBooks",
+   "bg": "#FF5A3C",
+   "fg": "#fff",
+   "head": "מי זה מי\nבחבורה שלכם?",
+   "pill": "7 חברים שיש בכל קבוצה",
+   "covers": [
+    "lib:covers/S35.jpg",
+    "lib:covers/S30.jpg",
+    "lib:covers/S31.jpg",
+    "lib:covers/S37.jpg",
+    "lib:covers/S42.jpg"
+   ]
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S31.jpg",
+   "num": 1,
+   "head": "זה שמשלם על כולם",
+   "line": "יש לו הכול, חוץ מהיכולת\nלתת לאחרים לשלם",
+   "bg": "#B3261E",
+   "fg": "#fff"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S30.jpg",
+   "num": 2,
+   "head": "זה עם האוטו",
+   "line": "הבעלים החוקי\nשל האוטו הציבורי",
+   "bg": "#F0A04B",
+   "fg": "#2A1508"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S35.jpg",
+   "num": 3,
+   "head": "זו שעברה לתל אביב",
+   "line": "הביאה אוטו, עציץ\nוסטנדרטים של חניה",
+   "bg": "#1F6A8C",
+   "fg": "#fff"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S37.jpg",
+   "num": 4,
+   "head": "זו שמכבה את האור",
+   "line": "רווקה, עסוקה\nולא מחכה שיצילו אותה",
+   "bg": "#1C2458",
+   "fg": "#fff"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S21.jpg",
+   "num": 5,
+   "head": "החבר מהיסודי",
+   "line": "חבר ילדות\nעם זיכרון סלקטיבי",
+   "bg": "#D9BE8C",
+   "fg": "#23374A"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S22.jpg",
+   "num": 6,
+   "head": "זו שמארגנת הכול",
+   "line": "יש לה קלסר חירום\nגם לסוף שבוע בצימר",
+   "bg": "#A81E62",
+   "fg": "#fff"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S42.jpg",
+   "num": 7,
+   "head": "השלושה שלא התבגרו",
+   "line": "בני 45\nבחבורה מגיל 16",
+   "bg": "#F6CF3F",
+   "fg": "#2A1508"
+  },
+  {
+   "t": "product",
+   "bg": "#1A1424",
+   "head": "ספר שלם\nעל אחד מהחבורה",
+   "line": "עם הבדיחות שרק אתם מבינים",
+   "img": "lib:store/S31p.jpg",
+   "pos": "50% 30%",
+   "chip": 1
+  },
+  {
+   "t": "shareBooks",
+   "bg": "#FF5A3C",
+   "fg": "#fff",
+   "head": "שלחו לקבוצה\nושכל אחד יגיד מי הוא",
+   "covers": [
+    "lib:covers/S31.jpg",
+    "lib:covers/S30.jpg",
+    "lib:covers/S35.jpg",
+    "lib:covers/S37.jpg",
+    "lib:covers/S21.jpg",
+    "lib:covers/S22.jpg",
+    "lib:covers/S42.jpg"
+   ]
+  }
+ ],
+ "pictures": {},
+ "caption": "מי זה מי בחבורה שלכם? 👀\n\n1 זה שמשלם על כולם\n2 זה עם האוטו\n3 זו שעברה לתל אביב\n4 זו שמכבה את האור\n5 החבר מהיסודי\n6 זו שמארגנת הכול\n7 השלושה שלא התבגרו\n\nכל אחד מהם הוא ספר לדוגמה אמיתי באתר שלנו\n\nשלחו לקבוצה ושכל אחד יגיד מי הוא 💌\n\n#חברים #מתנהלחבר #ספרמתנה",
+ "fb_text": ""
+}

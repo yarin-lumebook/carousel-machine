@@ -1,0 +1,25 @@
+{
+  "name": "s051",
+  "slots": [
+    {
+      "id": "31-hour-before-shabbat",
+      "pic": "p3",
+      "prompt": "three hands with spoons reaching into one pot on a stove, the cook protesting"
+    },
+    {
+      "id": "31-hour-before-shabbat",
+      "pic": "p4",
+      "prompt": "a bedroom chair buried under a mountain of clothes, a man searching in it"
+    },
+    {
+      "id": "31-hour-before-shabbat",
+      "pic": "p5",
+      "prompt": "a grandmother in a festive blouse on the phone beside a set dinner table"
+    },
+    {
+      "id": "31-hour-before-shabbat",
+      "pic": "p6",
+      "prompt": "a beautifully set family dinner table with a white tablecloth in golden late light, nobody there yet, no candles"
+    }
+  ]
+}

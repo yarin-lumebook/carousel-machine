@@ -1,0 +1,25 @@
+{
+  "name": "s021",
+  "slots": [
+    {
+      "id": "17-mother-in-law-gifts",
+      "pic": "c",
+      "prompt": "an elegant woman in her sixties holding a small jar of face cream she just unwrapped, one eyebrow raised, her nervous son in law smiling beside her"
+    },
+    {
+      "id": "18-friend-17-vs-47",
+      "pic": "c1",
+      "prompt": "an authentic 1990s film snapshot of two seventeen year old boys laughing in a teenage bedroom, one handing the other a compact disc"
+    },
+    {
+      "id": "18-friend-17-vs-47",
+      "pic": "c2",
+      "prompt": "two men of forty seven at a cafe, one giving the other a small gift bag, both laughing, greying beards"
+    },
+    {
+      "id": "19-soldier-friday-lines",
+      "pic": "c",
+      "prompt": "a tired smiling young man of twenty in a plain olive uniform without badges standing in a living room with a huge bag on his back, his whole family talking to him at once"
+    }
+  ]
+}

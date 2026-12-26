@@ -1,0 +1,25 @@
+{
+  "name": "s036",
+  "slots": [
+    {
+      "id": "21-mom-packs",
+      "pic": "p1",
+      "prompt": "an open olive duffel bag on a bed with neatly folded socks, food containers and a small folded blank note"
+    },
+    {
+      "id": "22-office-types",
+      "pic": "p1",
+      "prompt": "a man in his forties leaning in an office kitchenette with a coffee, telling a long story to a colleague"
+    },
+    {
+      "id": "22-office-types",
+      "pic": "p2",
+      "prompt": "an open office drawer full of chocolate, a woman's hand guarding it"
+    },
+    {
+      "id": "22-office-types",
+      "pic": "p3",
+      "prompt": "two office workers side by side, a woman wrapped in a scarf and blanket and a man in a t shirt fanning himself"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "s052",
+  "slots": [
+    {
+      "id": "33-army-photos",
+      "pic": "p1",
+      "prompt": "a yawning young man in a plain olive t shirt wrapped in a blanket at sunrise in the desert"
+    },
+    {
+      "id": "33-army-photos",
+      "pic": "p2",
+      "prompt": "a small coffee pot tipped over in the sand, a man holding his head in his hands"
+    },
+    {
+      "id": "33-army-photos",
+      "pic": "p3",
+      "prompt": "six young men in plain t shirts asleep in funny positions on bags under a tree"
+    },
+    {
+      "id": "33-army-photos",
+      "pic": "p4",
+      "prompt": "a scruffy friendly dog lying proudly on a pile of olive backpacks"
+    }
+  ]
+}

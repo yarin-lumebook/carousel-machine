@@ -1,0 +1,125 @@
+{
+ "id": "36-parents-before-kids",
+ "product": "album",
+ "title": "6 תמונות של ההורים לפני שהיו הורים",
+ "topic_id": "parents-before-kids",
+ "look_he": "תמונות ישנות",
+ "when_he": "לפני יום המשפחה, 07 / 02 / 2027",
+ "tags": [
+  "פעם מול היום",
+  "יום המשפחה"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#2F5B45",
+   "head": "6 תמונות של ההורים\n==לפני שהיו הורים==",
+   "chiptext": "תבקשו לראות אותן",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "note",
+   "bg": "floral",
+   "num": "1",
+   "head": "עם השיער\nההוא",
+   "line": "אבא אומר שזה היה יפה\nאמא לא מגיבה",
+   "img": "pic:p1",
+   "label": "זאת הייתה האופנה"
+  },
+  {
+   "t": "note",
+   "bg": "floral",
+   "num": "2",
+   "head": "על הקטנוע\nבלי קסדה",
+   "line": "אותם אנשים שמבקשים מכם\nלכתוב כשמגיעים",
+   "img": "pic:p2",
+   "label": "״אני? אף פעם״"
+  },
+  {
+   "t": "note",
+   "bg": "floral",
+   "num": "3",
+   "head": "עם החברים\nשלא הכרתם",
+   "line": "כאן מתחיל סיפור\nשעוד לא שמעתם",
+   "img": "pic:p3",
+   "label": "מי זה?"
+  },
+  {
+   "t": "note",
+   "bg": "floral",
+   "num": "4",
+   "head": "בדירה\nהראשונה",
+   "line": "חדר אחד, שני כיסאות\nוהמון אורחים",
+   "img": "pic:p4",
+   "label": "מזרן וארגז"
+  },
+  {
+   "t": "note",
+   "bg": "floral",
+   "num": "5",
+   "head": "הנשיקה\nשלא ידעו שצולמה",
+   "line": "הם מובכים\nאתם עוד יותר",
+   "img": "pic:p5",
+   "label": "״תעבור הלאה״"
+  },
+  {
+   "t": "note",
+   "bg": "floral",
+   "num": "6",
+   "head": "האחרונה\nבלעדיכם",
+   "line": "הם עוד לא ידעו\nכמה ישנו אז",
+   "img": "pic:p6",
+   "label": "חודש לפני"
+  },
+  {
+   "t": "product",
+   "bg": "#2F5B45",
+   "head": "שהארגז לא יחזור\nלבוידעם",
+   "line": "מצלמים את הישנות בטלפון\nומכינים מהן אלבום",
+   "img": "lib:store/album-hero-in-hands.png",
+   "pos": "50% 40%"
+  },
+  {
+   "t": "share",
+   "bg": "floral",
+   "head": "שלחו לאחים\nשלכם",
+   "line": "ותפתחו את הארגז בשישי",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "ההורים בני 20",
+   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a very cool young couple in their twenties in sunglasses leaning on an old car by the sea"
+  },
+  "p1": {
+   "what_he": "תסרוקת של פעם",
+   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young man with very big curly hair and a moustache leaning on a small old car"
+  },
+  "p2": {
+   "what_he": "זוג על קטנוע",
+   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple riding a scooter by the sea, hair flying, laughing"
+  },
+  "p3": {
+   "what_he": "חבורה על החוף",
+   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a group of eight young friends around a guitar on a beach at sunset"
+  },
+  "p4": {
+   "what_he": "דירה ראשונה של פעם",
+   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple sitting on a mattress in a nearly empty apartment with a crate as a table"
+  },
+  "p5": {
+   "what_he": "נשיקה ברחוב",
+   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple in a quick sweet kiss on a street, seen from far away, fully dressed"
+  },
+  "p6": {
+   "what_he": "זוג לפני לידה",
+   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a pregnant young woman and her husband asleep on a sofa in daylight"
+  }
+ },
+ "caption": "6 תמונות של ההורים לפני שהיו הורים 📷\n\n1 עם השיער ההוא\n2 על הקטנוע בלי קסדה\n3 עם החברים שלא הכרתם\n4 בדירה הראשונה\n5 הנשיקה שלא ידעו שצולמה\n6 האחרונה בלעדיכם\n\nשלחו לאחים שלכם 💌\n\n#ההורים #תמונותישנות #אלבוםתמונות",
+ "fb_text": ""
+}

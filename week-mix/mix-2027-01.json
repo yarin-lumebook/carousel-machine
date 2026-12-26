@@ -1,0 +1,261 @@
+{
+ "id": "mix-2027-01",
+ "title_he": "ינואר 2027 · שלושת המוצרים",
+ "_about": "Written 25 Dec 2026. Sunday and Thursday kids (December's unpicked options, one topic a day, plus unpicked sticker lists), Monday and Wednesday gift books, Tuesday albums. The first album goes out on 29 / 12 / 2026, before the new year.",
+ "days": [
+  {
+   "date": "2026-12-29",
+   "product": "album",
+   "time": "09:30",
+   "options": [
+    "gift-album/1-photos-2026",
+    "gift-album/32-before-2026-ends",
+    "gift-album/35-trip-posted-vs-real"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "product": "kid",
+   "time": "18:30",
+   "options": [
+    "2026-12-08/expert-3"
+   ],
+   "about": "מיטה של גדולים"
+  },
+  {
+   "date": "2027-01-04",
+   "product": "gift",
+   "time": "18:30",
+   "options": [
+    "gift-album/4-friends",
+    "gift-album/10-gifts-at-40",
+    "gift-album/24-becoming-mom",
+    "gift-album/20-dad-love",
+    "gift-album/22-office-types"
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "product": "album",
+   "time": "18:30",
+   "options": [
+    "gift-album/8-choose-50",
+    "gift-album/13-soldier-home",
+    "gift-album/31-hour-before-shabbat",
+    "gift-album/37-where-photos-vanish",
+    "gift-album/39-album-1986-vs-today"
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "product": "gift",
+   "time": "18:30",
+   "options": [
+    "gift-album/6-grandma-story",
+    "gift-album/14-team-roles",
+    "gift-album/17-mother-in-law-gifts",
+    "gift-album/18-friend-17-vs-47",
+    "gift-album/30-aunt-at-weddings"
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "product": "kid",
+   "time": "18:30",
+   "options": [
+    "2026-12-10/kid-2",
+    "2026-12-10/kid-3",
+    "2026-12-10/expert-1",
+    "2026-12-10/expert-2",
+    "2026-12-10/expert-3",
+    "sticker-2026-12/2026-12-14-b",
+    "sticker-2026-12/2026-12-16-c"
+   ],
+   "about": "סערה בלילה"
+  },
+  {
+   "date": "2027-01-10",
+   "product": "kid",
+   "time": "18:30",
+   "options": [
+    "2026-12-15/kid-1",
+    "2026-12-15/kid-2",
+    "2026-12-15/kid-3",
+    "2026-12-15/expert-1",
+    "2026-12-15/expert-2",
+    "sticker-2026-12/2026-12-18-c"
+   ],
+   "about": "תספורת"
+  },
+  {
+   "date": "2027-01-11",
+   "product": "gift",
+   "time": "18:30",
+   "options": [
+    "gift-album/5-dad-has-everything",
+    "gift-album/16-grandma-dictionary",
+    "gift-album/25-sister-knows",
+    "gift-album/26-last-minute",
+    "gift-album/19-soldier-friday-lines"
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "product": "album",
+   "time": "18:30",
+   "options": [
+    "gift-album/33-army-photos",
+    "gift-album/38-grandma-opens-album",
+    "gift-album/12-wedding-then-now"
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "product": "gift",
+   "time": "18:30",
+   "options": [
+    "gift-album/15-friday-table",
+    "gift-album/27-which-grandpa",
+    "gift-album/28-release-gift",
+    "gift-album/29-voice-notes",
+    "gift-album/21-mom-packs"
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "product": "kid",
+   "time": "18:30",
+   "options": [
+    "2026-12-17/kid-1",
+    "2026-12-17/kid-2",
+    "2026-12-17/kid-3",
+    "2026-12-17/expert-1",
+    "2026-12-17/expert-2",
+    "2026-12-17/expert-3",
+    "sticker-2026-12/2026-12-23-c"
+   ],
+   "about": "בייביסיטר"
+  },
+  {
+   "date": "2027-01-17",
+   "product": "kid",
+   "time": "18:30",
+   "options": [
+    "2026-12-20/kid-1",
+    "2026-12-20/kid-2",
+    "2026-12-20/kid-3",
+    "2026-12-20/expert-2",
+    "2026-12-20/expert-3",
+    "sticker-2026-12/2026-12-28-a"
+   ],
+   "about": "עוברים דירה"
+  },
+  {
+   "date": "2027-01-18",
+   "product": "gift",
+   "time": "18:30",
+   "options": [
+    "gift-album/3-questions-mom"
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "product": "album",
+   "time": "18:30",
+   "options": [
+    "gift-album/7-grandma-photos",
+    "gift-album/36-parents-before-kids"
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "product": "gift",
+   "time": "18:30",
+   "options": [
+    "gift-album/11-mom-gift-6-vs-36"
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "product": "kid",
+   "time": "18:30",
+   "options": [
+    "2026-12-22/kid-1",
+    "2026-12-22/kid-2",
+    "2026-12-22/kid-3",
+    "2026-12-22/expert-2",
+    "2026-12-22/expert-3",
+    "sticker-2026-12/2026-12-21-c"
+   ],
+   "about": "לילה אצל סבא וסבתא"
+  },
+  {
+   "date": "2027-01-24",
+   "product": "kid",
+   "time": "18:30",
+   "options": [
+    "2026-12-24/kid-1",
+    "2026-12-24/kid-2",
+    "2026-12-24/expert-1",
+    "2026-12-24/expert-2",
+    "2026-12-24/expert-3",
+    "sticker-2026-12/2026-12-25-a"
+   ],
+   "about": "אח או אחות חדשים"
+  },
+  {
+   "date": "2027-01-25",
+   "product": "gift",
+   "time": "18:30",
+   "options": [
+    "gift-album/2-husbands",
+    "gift-album/23-anniversary-1-vs-25"
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "product": "album",
+   "time": "18:30",
+   "options": [
+    "gift-album/34-first-year-together"
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "product": "gift",
+   "time": "18:30",
+   "options": [
+    "gift-album/9-bad-gifts-her"
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "product": "kid",
+   "time": "18:30",
+   "options": [
+    "2026-12-27/kid-1",
+    "2026-12-27/kid-2",
+    "2026-12-27/kid-3",
+    "2026-12-27/expert-1",
+    "2026-12-27/expert-3",
+    "sticker-2026-12/2026-12-25-c"
+   ],
+   "about": "שן מתנדנדת"
+  },
+  {
+   "date": "2027-01-31",
+   "product": "kid",
+   "time": "18:30",
+   "options": [
+    "2026-12-29/kid-1",
+    "2026-12-29/kid-2",
+    "2026-12-29/kid-3",
+    "2026-12-29/expert-1",
+    "2026-12-29/expert-3",
+    "sticker-2026-12/2026-12-28-c",
+    "sticker-2026-12/2026-12-21-b"
+   ],
+   "about": "חבר בא לבקר"
+  }
+ ]
+}

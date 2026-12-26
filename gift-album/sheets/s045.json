@@ -1,0 +1,25 @@
+{
+  "name": "s045",
+  "slots": [
+    {
+      "id": "27-which-grandpa",
+      "pic": "p3",
+      "prompt": "a grandfather secretly passing a candy to a small girl behind her mother's back"
+    },
+    {
+      "id": "27-which-grandpa",
+      "pic": "p4",
+      "prompt": "a grandfather asleep in an armchair holding the TV remote firmly on his chest"
+    },
+    {
+      "id": "27-which-grandpa",
+      "pic": "p5",
+      "prompt": "a grandfather telling a dramatic story with wide arms to three grandchildren on a rug"
+    },
+    {
+      "id": "27-which-grandpa",
+      "pic": "p6",
+      "prompt": "a proud grandfather showing a photo on his phone to a neighbour in a stairwell"
+    }
+  ]
+}

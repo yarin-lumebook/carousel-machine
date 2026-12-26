@@ -1,0 +1,25 @@
+{
+  "name": "s001",
+  "slots": [
+    {
+      "id": "3-questions-mom",
+      "pic": "p1",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a teenage girl tiptoeing into a kitchen at night, her mother in a robe waiting at the table"
+    },
+    {
+      "id": "3-questions-mom",
+      "pic": "p2",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a shy young couple on a first date at a small outdoor cafe table"
+    },
+    {
+      "id": "3-questions-mom",
+      "pic": "p3",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a happy young woman on a city street holding shopping bags and a vinyl record"
+    },
+    {
+      "id": "3-questions-mom",
+      "pic": "p4",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of two young women friends on a beach bench laughing so hard they hold their stomachs"
+    }
+  ]
+}

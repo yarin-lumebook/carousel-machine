@@ -1,0 +1,25 @@
+{
+  "name": "s026",
+  "slots": [
+    {
+      "id": "34-first-year-together",
+      "pic": "c",
+      "prompt": "a young couple on the floor of an almost empty first apartment eating pizza from the box, boxes around, laughing"
+    },
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "c1",
+      "prompt": "a perfect smiling family of four posing in front of a mountain view, sunny"
+    },
+    {
+      "id": "35-trip-posted-vs-real",
+      "pic": "c2",
+      "prompt": "the same kind of family of four a second later, one child crying, one running away, parents arguing over a map, mountain view"
+    },
+    {
+      "id": "36-parents-before-kids",
+      "pic": "c",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a very cool young couple in their twenties in sunglasses leaning on an old car by the sea"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "s039",
+  "slots": [
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "p6",
+      "prompt": "a couple in their fifties fast asleep on a sofa in an empty quiet living room in daylight"
+    },
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "p7",
+      "prompt": "a small open jewellery box with earrings held behind a man's back"
+    },
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "p8",
+      "prompt": "a woman in her fifties in bed choosing something on her phone while her husband snores"
+    },
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "o",
+      "prompt": "a couple in their fifties laughing hard together while washing dishes"
+    }
+  ]
+}

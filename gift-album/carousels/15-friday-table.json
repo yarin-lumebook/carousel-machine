@@ -1,0 +1,113 @@
+{
+ "id": "15-friday-table",
+ "product": "gift",
+ "title": "מי יושב איפה בשולחן שישי",
+ "topic_id": "friday-table",
+ "look_he": "תמונה גדולה",
+ "when_he": "ימי חמישי ושישי בבוקר, לא בשבת",
+ "tags": [
+  "מסורתיים",
+  "משפחה"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#7C2D12",
+   "head": "מי יושב איפה\n==בשולחן שישי==",
+   "chiptext": "ולמה אסור להחליף",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "full",
+   "bg": "#7C2D12",
+   "num": "1",
+   "head": "הכיסא של אבא",
+   "label": "בראש השולחן",
+   "line": "אף אחד לא אמר שאסור\nפשוט אף אחד לא יושב שם",
+   "img": "pic:p1"
+  },
+  {
+   "t": "full",
+   "bg": "#7C2D12",
+   "num": "2",
+   "head": "הכיסא של אמא",
+   "label": "הכי קרוב למטבח",
+   "line": "מוכן, מסודר, עם מפית\nהיא עוד לא ישבה עליו",
+   "img": "pic:p2"
+  },
+  {
+   "t": "full",
+   "bg": "#7C2D12",
+   "num": "3",
+   "head": "הדוד ששר",
+   "label": "בקצה השני",
+   "line": "מתחיל בשיר שכולם מכירים\nוממשיך לבד",
+   "img": "pic:p3"
+  },
+  {
+   "t": "full",
+   "bg": "#7C2D12",
+   "num": "4",
+   "head": "שולחן הילדים",
+   "label": "כיסאות פלסטיק",
+   "line": "אצל אחרים עד גיל 12\nאצלנו עד החתונה",
+   "img": "pic:p4"
+  },
+  {
+   "t": "full",
+   "bg": "#7C2D12",
+   "num": "5",
+   "head": "סבתא",
+   "label": "איפה שיש נכד",
+   "line": "בודקת מי עוד לא אכל\nואז מגישה גם למי שאכל",
+   "img": "pic:p5"
+  },
+  {
+   "t": "product",
+   "head": "כל שולחן כזה הוא ספר",
+   "line": "ספר שלם על אמא, על סבתא\nאו על הדוד ששר",
+   "img": "lib:store/P01.jpg",
+   "pos": "50% 45%",
+   "chip": 1,
+   "bg": "#7C2D12"
+  },
+  {
+   "t": "share",
+   "bg": "#7C2D12",
+   "head": "שלחו למי\nשבא בשישי",
+   "line": "ושישמור על המקום שלו",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "שולחן שישי עמוס",
+   "prompt": "a big crowded family dinner table with many homemade dishes, three generations, seen slightly from above, warm evening light"
+  },
+  "p1": {
+   "what_he": "הכיסא של אבא",
+   "prompt": "an empty old armchair at the head of a set family dinner table"
+  },
+  "p2": {
+   "what_he": "אמא עומדת ליד הכיסא",
+   "prompt": "a mother in her fifties standing beside her own empty chair at a full dinner table, serving everyone"
+  },
+  "p3": {
+   "what_he": "הדוד ששר",
+   "prompt": "a round uncle in his fifties singing with closed eyes at a dinner table, others smiling"
+  },
+  "p4": {
+   "what_he": "שולחן הילדים",
+   "prompt": "three grown men in their thirties squeezed on small plastic chairs at a low kids table beside the main dinner table"
+  },
+  "p5": {
+   "what_he": "סבתא מגישה עוד",
+   "prompt": "a grandmother putting more food on her adult grandson's full plate, he is laughing and protesting"
+  }
+ },
+ "caption": "מי יושב איפה בשולחן שישי 🍲\n\n1 אבא בראש השולחן\n2 אמא הכי קרוב למטבח, בעמידה\n3 הדוד ששר בקצה השני\n4 שולחן הילדים, אצלנו עד החתונה\n5 סבתא איפה שיש נכד\n\nשלחו למי שבא בשישי 💌\n\n#שולחןשישי #שבתבבית #משפחה",
+ "fb_text": ""
+}

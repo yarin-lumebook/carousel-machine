@@ -1,0 +1,25 @@
+{
+  "name": "s056",
+  "slots": [
+    {
+      "id": "36-parents-before-kids",
+      "pic": "p4",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple sitting on a mattress in a nearly empty apartment with a crate as a table"
+    },
+    {
+      "id": "36-parents-before-kids",
+      "pic": "p5",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple in a quick sweet kiss on a street, seen from far away, fully dressed"
+    },
+    {
+      "id": "36-parents-before-kids",
+      "pic": "p6",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a pregnant young woman and her husband asleep on a sofa in daylight"
+    },
+    {
+      "id": "37-where-photos-vanish",
+      "pic": "p1",
+      "prompt": "a messy drawer full of old dead phones and tangled chargers"
+    }
+  ]
+}

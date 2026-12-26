@@ -52,7 +52,9 @@ import grades  # noqa: E402
 import producer  # noqa: E402
 import studio  # noqa: E402
 import test_batch  # noqa: E402
+import gift_album  # noqa: E402
 import sticker_list  # noqa: E402
+import week_mix  # noqa: E402
 import validate_pack  # noqa: E402
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -328,7 +330,7 @@ class Handler(SimpleHTTPRequestHandler):
                 return
             query = dict(part.split("=", 1) for part in self.path.partition("?")[2].split("&") if "=" in part)
             wanted = query.get("batch", "")
-            return self.send_html(studio.app_page(wanted if wanted_batch(wanted) else None))
+            return self.send_html(studio.app_page(wanted if wanted_batch(wanted) else week_mix.current()))   # opens on the three products (25 Dec 2026)
         if route == "/api/state":
             query = dict(part.split("=", 1) for part in self.path.partition("?")[2].split("&") if "=" in part)
             wanted = query.get("batch", "")
@@ -357,6 +359,9 @@ class Handler(SimpleHTTPRequestHandler):
             return super().do_GET()
         # the Sticker List carousels (sticker_list.py, 11 Dec 2026): draft slides, made stickers and productions, read only
         if route.startswith("/sticker-list/") and ".." not in route and route.rsplit(".", 1)[-1].lower() in ("png", "jpg", "mp4", "zip", "txt", "md", "json"):
+            return super().do_GET()
+        # gift books and photo albums (gift_album.py, 25 Dec 2026): draft slides, productions, read only
+        if route.startswith(("/gift-album/slides/", "/gift-album/runs/")) and ".." not in route and route.rsplit(".", 1)[-1].lower() in ("png", "jpg", "zip", "txt", "md", "json"):
             return super().do_GET()
         # drafts for the review pages, assets/fonts for the pillar typefaces; nothing else in the pipeline folder is served
         if not self.path.startswith(("/drafts/", "/assets/fonts/", "/assets/brand/")) or ".." in self.path:
@@ -431,6 +436,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self.save_test()
         if self.path == "/api/save-sticker":
             return self.save_sticker()
+        if self.path == "/api/save-gift-album":
+            return self.save_gift_album()
         if self.path in ("/api/grade", "/api/produce-send"):
             return self.grade_api()
         if self.path.startswith("/api/production/"):
@@ -474,7 +481,7 @@ Handler.save_reco = _save_reco
 
 def wanted_batch(wanted):
     """A batch id the page may open: a monthly or weekly plan, or the test batch (test_batch.ID)."""
-    return wanted == test_batch.ID or bool(BATCH_RE.match(wanted) and batch.load(wanted))
+    return wanted == test_batch.ID or bool(week_mix.load(wanted)) or bool(BATCH_RE.match(wanted) and batch.load(wanted))
 
 
 def _save_test(self):
@@ -509,9 +516,35 @@ def _save_sticker(self):
 Handler.save_sticker = _save_sticker
 
 
+def _save_gift_album(self):
+    """Edits to a gift book or album carousel (gift_album.save): back up, apply, log the voice edits, lint, draw the slides again."""
+    payload = self.read_payload()
+    if not isinstance(payload, dict):
+        return self.send_json({"error": "bad request"}, 400)
+    key = str(payload.get("key", "")).split("/", 1)[-1]
+    if not gift_album.KEY_RE.match(key) or not gift_album.car_path(key).exists():
+        return self.send_json({"error": "unknown carousel"}, 400)
+    result = gift_album.save(key, payload.get("edits", []))
+    print(f"saved gift/album {key}: {result.get('changed', 0)} fields" if "error" not in result else f"save refused: {result['error']}", flush=True)
+    self.send_json(result, 200 if "error" not in result else 400)
+
+
+Handler.save_gift_album = _save_gift_album
+
+
+def _start(item):
+    """producer.start, and for an option of a mixed month the day it goes out (week_mix.py), so it stays on that day and the
+    content calendar shows it there."""
+    day = week_mix.plan_date_of(item["key"])
+    rec = producer.start(item)
+    return producer._update(item["key"], plan_date=day) if day and rec.get("plan_date") != day else rec
+
+
 def _grade_api(self):
     """The grading page (grade_page.py): save one carousel's grade, or send the picked ones to produce-queue.json."""
     payload = self.read_payload()
+    if isinstance(payload, dict) and week_mix.load(payload.get("batch")):
+        return self.grade_mix(payload, week_mix.load(payload["batch"]))
     test = isinstance(payload, dict) and payload.get("batch") == test_batch.ID
     plan = {"id": test_batch.ID} if test else (batch.load(payload.get("batch", "")) if isinstance(payload, dict) and BATCH_RE.match(str(payload.get("batch", ""))) else None)
     if not plan:
@@ -526,7 +559,7 @@ def _grade_api(self):
             if k not in its or producer.get(k):   # one with a production already (re-export is its own button)
                 continue
             try:
-                started.append(producer.start(its[k]))
+                started.append(_start(its[k]))
             except producer.Blocked as exc:
                 blocked.append({"key": k, "errors": exc.errors})
         grades.unsend([b["key"] for b in blocked])
@@ -548,6 +581,37 @@ def _grade_api(self):
 
 
 Handler.grade_api = _grade_api
+
+
+def _grade_mix(self, payload, plan):
+    """The same two actions for a month of the three products (week_mix.py): its options come from several batches, so each is
+    looked up by its own key and keeps the grade it has everywhere else."""
+    keys = {k for d in week_mix.layout(plan)[0] for k in d["options"]}
+    if self.path == "/api/produce-send":
+        started, blocked = [], []
+        for k in grades.pick_unsent(plan["id"], keys_in=keys):
+            item = week_mix.original(k)
+            if not item or producer.get(k):
+                continue
+            try:
+                started.append(_start(item))
+            except producer.Blocked as exc:
+                blocked.append({"key": k, "errors": exc.errors})
+        grades.unsend([b["key"] for b in blocked])
+        for r in started:
+            print(f"production started: {r['key']}", flush=True)
+        return self.send_json({"started": started, "blocked": blocked, "grades": {k: v for k, v in grades.load()["grades"].items() if k in keys}})
+    key = str(payload.get("key", ""))
+    item = week_mix.original(key) if key in keys else None
+    if not item:
+        return self.send_json({"error": "unknown carousel"}, 400)
+    score, produce = payload.get("score"), payload.get("produce")
+    if score is not None and score not in grades.SCORES:
+        return self.send_json({"error": "score must be 1 to 5"}, 400)
+    return self.send_json({"entry": grades.upsert(item, score=score, why=payload.get("why"), produce=None if produce is None else bool(produce))})
+
+
+Handler.grade_mix = _grade_mix
 
 
 def set_image_action(item, text):
@@ -574,6 +638,8 @@ def _item_for_key(key):
         return test_batch.item(key)
     if str(key).startswith(sticker_list.ID + "/"):
         return sticker_list.item(key)
+    if str(key).startswith(gift_album.ID + "/"):
+        return week_mix.original(key)
     date = str(key).split("/")[0]
     plan = batch.plan_for_date(date)[0] if DATE_RE.match(date) else None
     return next((i for i in grades.items(plan) if i["key"] == key), None) if plan else None
@@ -591,7 +657,7 @@ def _production_api(self):
     action = self.path.rsplit("/", 1)[-1]
     try:
         if action == "start":
-            rec = producer.start(item)
+            rec = _start(item)
         elif action == "approve":
             rec = producer.approve(key, item)
         elif action == "redo":
@@ -609,7 +675,7 @@ def _production_api(self):
             if len(text) < 20:
                 return self.send_json({"error": "תארו את הסצנה במשפט או שניים"}, 400)
             set_image_action(item, text)
-            rec = producer.start(item)
+            rec = _start(item)
         elif action == "reveal":
             rec = producer.get(key) or {}
             target = rec.get("zip") or rec.get("run_dir")

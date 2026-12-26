@@ -1,0 +1,25 @@
+{
+  "name": "s034",
+  "slots": [
+    {
+      "id": "18-friend-17-vs-47",
+      "pic": "p8",
+      "prompt": "a hand holding a phone that shows only one red balloon on a white screen"
+    },
+    {
+      "id": "18-friend-17-vs-47",
+      "pic": "o",
+      "prompt": "two men in their late forties laughing until they cry on a balcony at night"
+    },
+    {
+      "id": "19-soldier-friday-lines",
+      "pic": "p1",
+      "prompt": "a grandmother holding the face of her tall grandson of twenty in both hands, worried, he is smiling"
+    },
+    {
+      "id": "19-soldier-friday-lines",
+      "pic": "p2",
+      "prompt": "a father on a sofa leaning in curiously to his son of twenty who shrugs"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "s017",
+  "slots": [
+    {
+      "id": "14-team-roles",
+      "pic": "p5",
+      "prompt": "a group sitting bored on their bags in a parking lot while one man points at his watch"
+    },
+    {
+      "id": "14-team-roles",
+      "pic": "p6",
+      "prompt": "a man dancing outdoors with a small portable speaker on his shoulder, friends laughing"
+    },
+    {
+      "id": "15-friday-table",
+      "pic": "c",
+      "prompt": "a big crowded family dinner table with many homemade dishes, three generations, seen slightly from above, warm evening light"
+    },
+    {
+      "id": "15-friday-table",
+      "pic": "p1",
+      "prompt": "an empty old armchair at the head of a set family dinner table"
+    }
+  ]
+}

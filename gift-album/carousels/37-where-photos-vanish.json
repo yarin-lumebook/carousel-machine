@@ -1,0 +1,111 @@
+{
+ "id": "37-where-photos-vanish",
+ "product": "album",
+ "title": "5 מקומות שתמונות נעלמות בהם",
+ "topic_id": "where-photos-vanish",
+ "look_he": "תמונה גדולה",
+ "when_he": "כל השנה",
+ "tags": [
+  "תמונות בטלפון"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#2B2D42",
+   "head": "5 מקומות\n==שתמונות נעלמות בהם==",
+   "chiptext": "נחשו איפה שלכם",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "full",
+   "bg": "#2B2D42",
+   "num": "1",
+   "head": "הטלפון הישן\nבמגירה",
+   "line": "שלוש שנים שלמות\nוהמסך לא נדלק",
+   "img": "pic:p1",
+   "label": "אין לו מטען"
+  },
+  {
+   "t": "full",
+   "bg": "#2B2D42",
+   "num": "2",
+   "head": "הקבוצה\nמהחתונה",
+   "line": "שלושה העבירו\nושאר התמונות עוד אצלם",
+   "img": "pic:p2",
+   "label": "כולם הבטיחו"
+  },
+  {
+   "t": "full",
+   "bg": "#2B2D42",
+   "num": "3",
+   "head": "הענן",
+   "line": "הקוד הגיע למספר\nשכבר אין לכם",
+   "img": "pic:p3",
+   "label": "מה הסיסמה?"
+  },
+  {
+   "t": "full",
+   "bg": "#2B2D42",
+   "num": "4",
+   "head": "הדיסק\nמהטיול ב 2009",
+   "line": "ואין בבית אף מכשיר\nשפותח אותו",
+   "img": "pic:p4",
+   "label": "במדף העליון"
+  },
+  {
+   "t": "full",
+   "bg": "#2B2D42",
+   "num": "5",
+   "head": "הטלפון\nשל אחיכם",
+   "line": "זה היה לפני\nשני ימי הולדת",
+   "img": "pic:p5",
+   "label": "״אני שולח, אני שולח״"
+  },
+  {
+   "t": "product",
+   "bg": "#2B2D42",
+   "head": "ממדף בסלון\nתמונות לא נעלמות",
+   "line": "אלבום מודפס\nבלי סיסמה ובלי מטען",
+   "img": "lib:store/album-unboxing.png",
+   "pos": "50% 30%"
+  },
+  {
+   "t": "share",
+   "bg": "#2B2D42",
+   "head": "שלחו לאח\nשחייב לכם תמונות",
+   "line": "הוא יודע מי הוא",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "מחפשת בין טלפונים ישנים",
+   "prompt": "a woman in her thirties sitting on the floor surrounded by old phones, cables, cameras and discs, searching"
+  },
+  "p1": {
+   "what_he": "מגירה עם טלפונים ישנים",
+   "prompt": "a messy drawer full of old dead phones and tangled chargers"
+  },
+  "p2": {
+   "what_he": "כולם מצלמים בחתונה",
+   "prompt": "a crowd of wedding guests all filming the dance floor with raised phones"
+  },
+  "p3": {
+   "what_he": "אישה מתוסכלת מול מחשב",
+   "prompt": "a frustrated woman in her forties in front of a laptop holding her head, night"
+  },
+  "p4": {
+   "what_he": "דיסקים מאובקים",
+   "prompt": "a dusty spindle of blank discs and an old camera on a high shelf"
+  },
+  "p5": {
+   "what_he": "אח עם טלפון",
+   "prompt": "a man in his thirties on a sofa grinning guiltily with his phone, his sister pointing at him"
+  }
+ },
+ "caption": "5 מקומות שתמונות נעלמות בהם 🔍\n\n1 הטלפון הישן במגירה\n2 הקבוצה מהחתונה\n3 הענן\n4 הדיסק מהטיול ב 2009\n5 הטלפון של אחיכם\n\nשלחו לאח שחייב לכם תמונות 💌\n\n#תמונות #אלבוםתמונות #משפחה",
+ "fb_text": ""
+}

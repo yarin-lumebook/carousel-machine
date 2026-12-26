@@ -1,0 +1,25 @@
+{
+  "name": "s022",
+  "slots": [
+    {
+      "id": "20-dad-love",
+      "pic": "c",
+      "prompt": "a man in his sixties in slippers and a robe checking the tyre of his daughter's small car at dawn, she watches from the door with a coffee, touched"
+    },
+    {
+      "id": "21-mom-packs",
+      "pic": "c",
+      "prompt": "a mother in her fifties sitting on an overfull olive duffel bag trying to close it, her son of twenty laughing beside her, bedroom"
+    },
+    {
+      "id": "22-office-types",
+      "pic": "c",
+      "prompt": "six very different colleagues of mixed ages crammed in a small office kitchenette, laughing, coffee mugs in hand"
+    },
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "c1",
+      "prompt": "a young newlywed couple at a candle lit restaurant table holding hands"
+    }
+  ]
+}

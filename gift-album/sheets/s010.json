@@ -1,0 +1,25 @@
+{
+  "name": "s010",
+  "slots": [
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "p5",
+      "prompt": "a childish felt pen drawing of a mother and child holding hands with hearts, markers around it, no writing"
+    },
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "p6",
+      "prompt": "a hand holding a phone that shows only one big red heart on a white screen"
+    },
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "p7",
+      "prompt": "a breakfast tray on a bed with a spilled bowl of cornflakes and a wild flower in a glass"
+    },
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "p8",
+      "prompt": "a plain blank white envelope with a ribbon beside a cup of coffee on a cafe table"
+    }
+  ]
+}

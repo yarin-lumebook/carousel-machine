@@ -1,0 +1,119 @@
+{
+ "id": "25-sister-knows",
+ "product": "gift",
+ "title": "6 דברים שרק אחות יודעת עליכם",
+ "topic_id": "sister-knows",
+ "look_he": "תמונות מודפסות",
+ "when_he": "כל השנה",
+ "tags": [
+  "משפחה"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#5B2A86",
+   "head": "6 דברים\n==שרק אחות יודעת עליכם==",
+   "chiptext": "ועדיין לא סיפרה",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "print",
+   "bg": "confetti",
+   "num": "1",
+   "head": "מי באמת\nשבר את האגרטל",
+   "line": "היא לקחה את זה על עצמה",
+   "img": "pic:p1"
+  },
+  {
+   "t": "print",
+   "bg": "confetti",
+   "num": "2",
+   "head": "איך נראיתם\nבכיתה ח׳",
+   "line": "התמונה אצלה בארון",
+   "img": "pic:p2"
+  },
+  {
+   "t": "print",
+   "bg": "confetti",
+   "num": "3",
+   "head": "למי התקשרתם\nבשתיים בלילה",
+   "line": "והיא ענתה בצלצול הראשון",
+   "img": "pic:p3"
+  },
+  {
+   "t": "print",
+   "bg": "confetti",
+   "num": "4",
+   "head": "איזה סוודר\nלא החזרתם",
+   "line": "היא סופרת את השנים",
+   "img": "pic:p4"
+  },
+  {
+   "t": "print",
+   "bg": "confetti",
+   "num": "5",
+   "head": "מה אמרתם על\nהחתן בהתחלה",
+   "line": "היא תשתוק, בתנאים",
+   "img": "pic:p5"
+  },
+  {
+   "t": "print",
+   "bg": "confetti",
+   "num": "6",
+   "head": "מתי אתם\nעושים הצגה",
+   "line": "מספיק לה ״הלו״ אחד",
+   "img": "pic:p6"
+  },
+  {
+   "t": "product",
+   "bg": "#5B2A86",
+   "head": "ספר שלם על האחות הזאת",
+   "line": "כל מה שהיא יודעת עליכם\nוכל מה שאתם יודעים עליה",
+   "img": "lib:store/P03.jpg",
+   "pos": "50% 30%",
+   "chip": 1
+  },
+  {
+   "t": "share",
+   "bg": "confetti",
+   "head": "שלחו לאחות\nשלכם",
+   "line": "ותבקשו שתמשיך לשתוק",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "שתי אחיות לוחשות",
+   "prompt": "two adult sisters in their thirties on a bed whispering and laughing over an old photo album"
+  },
+  "p1": {
+   "what_he": "אגרטל שבור",
+   "prompt": "a broken vase on a living room floor, two children's legs frozen beside it"
+  },
+  "p2": {
+   "what_he": "תמונת בית ספר מביכה",
+   "prompt": "an awkward 1990s school portrait of a boy of thirteen with braces and a terrible haircut"
+  },
+  "p3": {
+   "what_he": "טלפון בלילה",
+   "prompt": "a woman in her thirties sitting up in bed at night answering her phone, hair messy, caring"
+  },
+  "p4": {
+   "what_he": "אחות עם הסוודר",
+   "prompt": "a woman pointing with outrage at the sweater her sister is wearing, both laughing"
+  },
+  "p5": {
+   "what_he": "לוחשות בחתונה",
+   "prompt": "two sisters in evening dresses whispering at a wedding and hiding their laughter"
+  },
+  "p6": {
+   "what_he": "אחות מרימה גבה",
+   "prompt": "a woman on a video call raising one suspicious eyebrow, kitchen background"
+  }
+ },
+ "caption": "6 דברים שרק אחות יודעת עליכם 🤫\n\n1 מי באמת שבר את האגרטל\n2 איך נראיתם בכיתה ח׳\n3 למי התקשרתם בשתיים בלילה\n4 איזה סוודר לא החזרתם\n5 מה אמרתם על החתן בהתחלה\n6 מתי אתם עושים הצגה\n\nשלחו לאחות שלכם 💌\n\n#אחיות #מתנהלאחות #ספרמתנה",
+ "fb_text": ""
+}

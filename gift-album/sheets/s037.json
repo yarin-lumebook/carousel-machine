@@ -1,0 +1,25 @@
+{
+  "name": "s037",
+  "slots": [
+    {
+      "id": "22-office-types",
+      "pic": "p4",
+      "prompt": "a smiling woman in her fifties carrying a small cake with candles through an office"
+    },
+    {
+      "id": "22-office-types",
+      "pic": "p5",
+      "prompt": "a man in pajamas typing on a laptop in bed at night, his partner covering her eyes from the light"
+    },
+    {
+      "id": "22-office-types",
+      "pic": "p6",
+      "prompt": "a man in his sixties with glasses on his forehead calmly fixing an old printer while young colleagues watch"
+    },
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "p1",
+      "prompt": "a restaurant table with candles and two wine glasses"
+    }
+  ]
+}

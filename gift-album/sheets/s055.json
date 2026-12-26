@@ -1,0 +1,25 @@
+{
+  "name": "s055",
+  "slots": [
+    {
+      "id": "34-first-year-together",
+      "pic": "p6",
+      "prompt": "a young couple half asleep under one blanket on a sofa, bowl of popcorn, TV light"
+    },
+    {
+      "id": "36-parents-before-kids",
+      "pic": "p1",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young man with very big curly hair and a moustache leaning on a small old car"
+    },
+    {
+      "id": "36-parents-before-kids",
+      "pic": "p2",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple riding a scooter by the sea, hair flying, laughing"
+    },
+    {
+      "id": "36-parents-before-kids",
+      "pic": "p3",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a group of eight young friends around a guitar on a beach at sunset"
+    }
+  ]
+}

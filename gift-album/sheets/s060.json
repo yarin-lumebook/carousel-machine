@@ -1,0 +1,25 @@
+{
+  "name": "s060",
+  "slots": [
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p3",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a boy and his mother eagerly opening an envelope of printed photos outside a small shop"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p4",
+      "prompt": "a hand holding a phone with a grid of colourful family photos, coffee beside it"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p5",
+      "prompt": "a few overexposed ruined printed photos fanned out on a table"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p6",
+      "prompt": "many nearly identical printed photos of the same smiling toddler laid out in rows"
+    }
+  ]
+}

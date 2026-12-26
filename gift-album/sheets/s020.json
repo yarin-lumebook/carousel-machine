@@ -1,0 +1,25 @@
+{
+ "name": "s020",
+ "slots": [
+  {
+   "id": "16-grandma-dictionary",
+   "pic": "p4",
+   "prompt": "a grandmother waving away a wrapped gift with a smile while secretly looking at it"
+  },
+  {
+   "id": "16-grandma-dictionary",
+   "pic": "p5",
+   "prompt": "a grandmother looking out of the window beside a dinner table that is already set"
+  },
+  {
+   "id": "32-before-2026-ends",
+   "pic": "p1",
+   "prompt": "a man in pajamas caught mid bite of a sandwich on a sofa, laughing"
+  },
+  {
+   "id": "32-before-2026-ends",
+   "pic": "p2",
+   "prompt": "a fridge door crowded with children's drawings and colourful magnets, no readable text"
+  }
+ ]
+}

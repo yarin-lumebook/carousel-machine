@@ -1,0 +1,25 @@
+{
+  "name": "s050",
+  "slots": [
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "p4",
+      "prompt": "an aunt in her sixties whispering behind her hand at a wedding table, looking around"
+    },
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "p5",
+      "prompt": "an aunt in her sixties putting more food on an already full plate at a wedding table"
+    },
+    {
+      "id": "31-hour-before-shabbat",
+      "pic": "p1",
+      "prompt": "four family members with towels queueing outside one bathroom door, impatient"
+    },
+    {
+      "id": "31-hour-before-shabbat",
+      "pic": "p2",
+      "prompt": "a teenage boy running down apartment stairs in flip flops with a shopping bag"
+    }
+  ]
+}

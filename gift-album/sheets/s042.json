@@ -1,0 +1,25 @@
+{
+  "name": "s042",
+  "slots": [
+    {
+      "id": "25-sister-knows",
+      "pic": "p3",
+      "prompt": "a woman in her thirties sitting up in bed at night answering her phone, hair messy, caring"
+    },
+    {
+      "id": "25-sister-knows",
+      "pic": "p4",
+      "prompt": "a woman pointing with outrage at the sweater her sister is wearing, both laughing"
+    },
+    {
+      "id": "25-sister-knows",
+      "pic": "p5",
+      "prompt": "two sisters in evening dresses whispering at a wedding and hiding their laughter"
+    },
+    {
+      "id": "25-sister-knows",
+      "pic": "p6",
+      "prompt": "a woman on a video call raising one suspicious eyebrow, kitchen background"
+    }
+  ]
+}

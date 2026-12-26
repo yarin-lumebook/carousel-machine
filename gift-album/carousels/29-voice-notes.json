@@ -1,0 +1,112 @@
+{
+ "id": "29-voice-notes",
+ "product": "gift",
+ "title": "5 הודעות קוליות מהחברה הכי טובה",
+ "topic_id": "voice-notes",
+ "look_he": "תמונה גדולה",
+ "when_he": "כל השנה",
+ "tags": [
+  "חברות"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#6A1B5B",
+   "head": "5 הודעות קוליות\n==מהחברה הכי טובה==",
+   "chiptext": "האורך אומר הכול",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "full",
+   "bg": "#6A1B5B",
+   "num": "0:04",
+   "head": "״תתקשרי\nדחוף״",
+   "line": "היא ראתה נעליים\nוהיא צריכה דעה",
+   "img": "pic:p1",
+   "label": "לא דחוף"
+  },
+  {
+   "t": "full",
+   "bg": "#6A1B5B",
+   "num": "1:30",
+   "head": "״לא תאמינו\nמה היה״",
+   "line": "זה עוד מי היה שם\nהסיפור בהודעה הבאה",
+   "img": "pic:p2",
+   "label": "רק ההקדמה"
+  },
+  {
+   "t": "full",
+   "bg": "#6A1B5B",
+   "num": "3:20",
+   "head": "הסיפור\nעצמו",
+   "line": "היא עושה גם אותו\nגם אותה וגם את המלצר",
+   "img": "pic:p3",
+   "label": "עם קולות"
+  },
+  {
+   "t": "full",
+   "bg": "#6A1B5B",
+   "num": "7:45",
+   "head": "״רגע, אני\nבסופר״",
+   "line": "קופה, חניה, מעלית\nואתם איתה כל הדרך",
+   "img": "pic:p4",
+   "label": "כבר פודקאסט"
+  },
+  {
+   "t": "full",
+   "bg": "#6A1B5B",
+   "num": "0:02",
+   "head": "״נו?״",
+   "line": "ואתם עוד באמצע\nההודעה השלישית",
+   "img": "pic:p5",
+   "label": "עברה חצי שעה"
+  },
+  {
+   "t": "product",
+   "bg": "#6A1B5B",
+   "head": "ספר שלם עליה",
+   "line": "כל מה שהיא סיפרה\nחוץ ממה שאסור",
+   "img": "lib:store/U12.jpg",
+   "pos": "42% 20%",
+   "chip": 1
+  },
+  {
+   "t": "share",
+   "bg": "#6A1B5B",
+   "head": "שלחו לחברה\nשמקליטה",
+   "line": "היא תענה בהודעה קולית",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "חברה מקליטה על המרפסת",
+   "prompt": "a woman in her thirties on a balcony recording a very long voice message, dramatic expression, cold coffee beside her"
+  },
+  "p1": {
+   "what_he": "חברה בחנות נעליים",
+   "prompt": "a woman in her thirties in a shoe shop recording a voice message, one shoe on"
+  },
+  "p2": {
+   "what_he": "מדברת בהתרגשות ברחוב",
+   "prompt": "a woman walking on a street talking into her phone with huge hand gestures"
+  },
+  "p3": {
+   "what_he": "עושה פרצופים במטבח",
+   "prompt": "a woman in a kitchen acting out a story into her phone with a funny face"
+  },
+  "p4": {
+   "what_he": "בסופר עם הטלפון",
+   "prompt": "a woman pushing a supermarket trolley, phone between ear and shoulder, mid sentence"
+  },
+  "p5": {
+   "what_he": "חברה מאזינה עם אוזניות",
+   "prompt": "a woman lying on a bed with earphones, overwhelmed and laughing at her phone"
+  }
+ },
+ "caption": "5 הודעות קוליות מהחברה הכי טובה 🎙️\n\n0:04 ״תתקשרי דחוף״\n1:30 ״לא תאמינו מה היה״\n3:20 הסיפור עצמו\n7:45 ״רגע, אני בסופר״\n0:02 ״נו?״\n\nשלחו לחברה שמקליטה 💌\n\n#חברה #מתנהלחברה #ספרמתנה",
+ "fb_text": ""
+}

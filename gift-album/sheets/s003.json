@@ -1,0 +1,25 @@
+{
+  "name": "s003",
+  "slots": [
+    {
+      "id": "5-dad-has-everything",
+      "pic": "p1",
+      "prompt": "four men in their sixties hugging and laughing at a reunion in a garden"
+    },
+    {
+      "id": "5-dad-has-everything",
+      "pic": "p2",
+      "prompt": "a man in his sixties driving with the window open, smiling, sunny road, seen from the passenger seat"
+    },
+    {
+      "id": "5-dad-has-everything",
+      "pic": "p3",
+      "prompt": "two pairs of hands, one old and one young, rolling stuffed vine leaves at a kitchen table with a few blank recipe cards"
+    },
+    {
+      "id": "5-dad-has-everything",
+      "pic": "p4",
+      "prompt": "a father in his sixties and his adult daughter opening a dusty carton full of old photographs on a living room floor"
+    }
+  ]
+}

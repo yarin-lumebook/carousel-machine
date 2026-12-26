@@ -1,0 +1,25 @@
+{
+  "name": "s059",
+  "slots": [
+    {
+      "id": "38-grandma-opens-album",
+      "pic": "p5",
+      "prompt": "a grandmother laughing with tears on an old phone, album open on her knees"
+    },
+    {
+      "id": "38-grandma-opens-album",
+      "pic": "p6",
+      "prompt": "an open family photo album on a living room table between tea glasses and a plate of cookies"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p1",
+      "prompt": "an old film camera and two rolls of film on a wooden table"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p2",
+      "prompt": "a father photographing his two kids in a parking lot from a funny low angle with his phone"
+    }
+  ]
+}

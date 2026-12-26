@@ -1,0 +1,126 @@
+{
+ "id": "27-which-grandpa",
+ "product": "gift",
+ "title": "איזה סבא יש לכם?",
+ "topic_id": "which-grandpa",
+ "look_he": "תמונות מודפסות",
+ "when_he": "כל השנה",
+ "tags": [
+  "סבא",
+  "מסורתיים"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#8A5A2E",
+   "head": "איזה סבא\n==יש לכם?==",
+   "chiptext": "6 סוגים, ויש גם משולבים",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "note",
+   "bg": "kraft",
+   "num": "1",
+   "head": "הסבא\nשמתקן הכול",
+   "line": "חוט ברזל, דבק ושתי דקות\nוזה מחזיק מאז 1988",
+   "img": "pic:p1",
+   "label": "מגירת הברגים"
+  },
+  {
+   "t": "note",
+   "bg": "kraft",
+   "num": "2",
+   "head": "הסבא\nשל השוק",
+   "line": "הולך להביא עגבניות\nוחוזר אחרי שעתיים",
+   "img": "pic:p2",
+   "label": "מכיר את כולם"
+  },
+  {
+   "t": "note",
+   "bg": "kraft",
+   "num": "3",
+   "head": "הסבא\nשל הסוכריות",
+   "line": "אמא אמרה שלא\nסבא לא שמע",
+   "img": "pic:p3",
+   "label": "הכיס השמאלי"
+  },
+  {
+   "t": "note",
+   "bg": "kraft",
+   "num": "4",
+   "head": "הסבא\nשישן בסלון",
+   "line": "תנסו להחליף ערוץ\nהוא יתעורר",
+   "img": "pic:p4",
+   "label": "״אני שומע הכול״"
+  },
+  {
+   "t": "note",
+   "bg": "kraft",
+   "num": "5",
+   "head": "הסבא\nעם הסיפורים",
+   "line": "כל פעם עם פרט חדש\nכל פעם עד הסוף",
+   "img": "pic:p5",
+   "label": "פרק מאה ושתיים"
+  },
+  {
+   "t": "note",
+   "bg": "kraft",
+   "num": "6",
+   "head": "הסבא\nשלא מתרגש",
+   "line": "ואחר כך מראה לכל השכנים\nאת התמונה שלכם",
+   "img": "pic:p6",
+   "label": "״נו, יפה״"
+  },
+  {
+   "t": "product",
+   "bg": "#8A5A2E",
+   "head": "ספר שלם על סבא",
+   "line": "עם הסיפורים שלו\nבמילים שלכם",
+   "img": "lib:store/U05.jpg",
+   "pos": "45% 30%",
+   "chip": 1
+  },
+  {
+   "t": "share",
+   "bg": "kraft",
+   "head": "שלחו לבני\nהדודים",
+   "line": "ותסכמו מי הוא אצלכם",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "סבא עם מברג וסוכריה",
+   "prompt": "a charming Israeli grandfather in his seventies in a plaid shirt with a screwdriver in one hand and a candy in the other, playful look"
+  },
+  "p1": {
+   "what_he": "סבא מתקן",
+   "prompt": "a grandfather at a workbench fixing a toaster with wire, glasses on the tip of his nose"
+  },
+  "p2": {
+   "what_he": "סבא בשוק",
+   "prompt": "a grandfather in a flat cap laughing with a vegetable seller at an open air market"
+  },
+  "p3": {
+   "what_he": "סוכריה מהכיס",
+   "prompt": "a grandfather secretly passing a candy to a small girl behind her mother's back"
+  },
+  "p4": {
+   "what_he": "סבא נרדם מול הטלוויזיה",
+   "prompt": "a grandfather asleep in an armchair holding the TV remote firmly on his chest"
+  },
+  "p5": {
+   "what_he": "סבא מספר",
+   "prompt": "a grandfather telling a dramatic story with wide arms to three grandchildren on a rug"
+  },
+  "p6": {
+   "what_he": "סבא מראה תמונה לשכן",
+   "prompt": "a proud grandfather showing a photo on his phone to a neighbour in a stairwell"
+  }
+ },
+ "caption": "איזה סבא יש לכם? 🔧\n\n1 הסבא שמתקן הכול\n2 הסבא של השוק\n3 הסבא של הסוכריות\n4 הסבא שישן בסלון\n5 הסבא עם הסיפורים\n6 הסבא שלא מתרגש\n\nשלחו לבני הדודים 💌\n\n#סבא #מתנהלסבא #ספרמתנה",
+ "fb_text": ""
+}

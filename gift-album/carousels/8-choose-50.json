@@ -1,0 +1,111 @@
+{
+ "id": "8-choose-50",
+ "product": "album",
+ "title": "3,000 תמונות בטלפון, איך בוחרים 50?",
+ "topic_id": "choose-50",
+ "look_he": "בתוך הטלפון",
+ "when_he": "כל השנה",
+ "tags": [
+  "תמונות בטלפון"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#4B1C7A",
+   "head": "5 צעדים\n==לבחור 50 תמונות==",
+   "chiptext": "מתוך 3,000 שיש בטלפון",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "phone",
+   "bg": "#4B1C7A",
+   "num": "1",
+   "head": "מתחילים מהתמונות\nעם הלב",
+   "label": "המועדפים",
+   "line": "מה שכבר סימנתם פעם\nנכנס ראשון, בלי לחשוב פעמיים",
+   "img": "pic:p1"
+  },
+  {
+   "t": "phone",
+   "bg": "#4B1C7A",
+   "num": "2",
+   "head": "עוברים\nלפי אנשים",
+   "label": "לא לפי תאריכים",
+   "line": "5 תמונות לכל אחד בבית\nגם למי שבורח מהמצלמה",
+   "img": "pic:p2"
+  },
+  {
+   "t": "phone",
+   "bg": "#4B1C7A",
+   "num": "3",
+   "head": "מ 14 זהות\nנשארת אחת",
+   "label": "בלי כפילויות",
+   "line": "לא הכי חדה\nזו שעושה לכם משהו",
+   "img": "pic:p3"
+  },
+  {
+   "t": "phone",
+   "bg": "#4B1C7A",
+   "num": "4",
+   "head": "משאירים\nגם ימים רגילים",
+   "label": "לא רק אירועים",
+   "line": "ארוחת בוקר, סלון הפוך\nהדרך לגן בפיג׳מה",
+   "img": "pic:p4"
+  },
+  {
+   "t": "phone",
+   "bg": "#4B1C7A",
+   "num": "5",
+   "head": "עוצרים\nכשמגיעים לחמישים",
+   "label": "לסיים היום",
+   "line": "אלבום גמור עדיף על מושלם\nהשאר מחכות לשנה הבאה",
+   "img": "pic:p5"
+  },
+  {
+   "t": "product",
+   "head": "אין לכם כוח לבחור?",
+   "line": "מעלים את כולן, ואנחנו בוחרים ומעצבים\nאתם רק מאשרים",
+   "img": "lib:store/album-unboxing.png",
+   "pos": "50% 30%",
+   "bg": "#4B1C7A"
+  },
+  {
+   "t": "share",
+   "bg": "#4B1C7A",
+   "head": "שלחו למי\nשאוגר תמונות",
+   "line": "כולנו מכירים אחד כזה",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "גוללת תמונות על הספה בלילה",
+   "prompt": "a tired smiling woman in her thirties on a sofa at night, her face lit by the phone she is scrolling, blanket over her knees"
+  },
+  "p1": {
+   "what_he": "תינוקת צוחקת בקול",
+   "prompt": "a baby girl laughing out loud on a kitchen floor, close up"
+  },
+  "p2": {
+   "what_he": "סבא מתחבא מהמצלמה",
+   "prompt": "a grandfather hiding his face from the camera with his hand, laughing"
+  },
+  "p3": {
+   "what_he": "ילדים קופצים לים",
+   "prompt": "two kids in t shirts and shorts running into shallow sea water, splashes everywhere"
+  },
+  "p4": {
+   "what_he": "בוקר בפיג׳מה ובבלגן",
+   "prompt": "a messy breakfast table with two small children in pajamas, cereal everywhere"
+  },
+  "p5": {
+   "what_he": "כולם על ספה אחת",
+   "prompt": "a family of five squeezed on one sofa taking a selfie, one blinking"
+  }
+ },
+ "caption": "3,000 תמונות בטלפון, איך בוחרים 50? 📱\n\n1 מתחילים מהתמונות עם הלב\n2 עוברים לפי אנשים, לא לפי תאריכים\n3 מ 14 זהות, נשארת אחת\n4 משאירים גם ימים רגילים\n5 עוצרים כשמגיעים לחמישים\n\nשלחו למי שאוגר תמונות 💌\n\n#אלבוםתמונות #תמונות #משפחה",
+ "fb_text": ""
+}

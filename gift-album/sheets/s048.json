@@ -1,0 +1,25 @@
+{
+  "name": "s048",
+  "slots": [
+    {
+      "id": "29-voice-notes",
+      "pic": "p1",
+      "prompt": "a woman in her thirties in a shoe shop recording a voice message, one shoe on"
+    },
+    {
+      "id": "29-voice-notes",
+      "pic": "p2",
+      "prompt": "a woman walking on a street talking into her phone with huge hand gestures"
+    },
+    {
+      "id": "29-voice-notes",
+      "pic": "p3",
+      "prompt": "a woman in a kitchen acting out a story into her phone with a funny face"
+    },
+    {
+      "id": "29-voice-notes",
+      "pic": "p4",
+      "prompt": "a woman pushing a supermarket trolley, phone between ear and shoulder, mid sentence"
+    }
+  ]
+}

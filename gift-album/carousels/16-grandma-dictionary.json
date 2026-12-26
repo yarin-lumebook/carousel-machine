@@ -1,0 +1,113 @@
+{
+ "id": "16-grandma-dictionary",
+ "product": "gift",
+ "title": "מה סבתא אומרת ומה היא מתכוונת",
+ "topic_id": "grandma-dictionary",
+ "look_he": "עמודי מילון",
+ "when_he": "כל השנה, לא בשבת",
+ "tags": [
+  "מסורתיים",
+  "סבתא"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#1E3A8A",
+   "head": "מה סבתא אומרת\n==ומה היא מתכוונת==",
+   "chiptext": "מילון קצר לנכדים",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "dict",
+   "bg": "",
+   "num": "1",
+   "head": "״אכלת משהו?״",
+   "label": "הכוונה",
+   "line": "אני דואגת לך",
+   "img": "pic:p1"
+  },
+  {
+   "t": "dict",
+   "bg": "",
+   "num": "2",
+   "head": "״בלי עין הרע״",
+   "label": "הכוונה",
+   "line": "אני גאה בך עד השמיים",
+   "img": "pic:p2"
+  },
+  {
+   "t": "dict",
+   "bg": "",
+   "num": "3",
+   "head": "״תיקח לדרך״",
+   "label": "הכוונה",
+   "line": "תחזור עם הקופסאות",
+   "img": "pic:p3"
+  },
+  {
+   "t": "dict",
+   "bg": "",
+   "num": "4",
+   "head": "״לא צריך\nמתנה״",
+   "label": "הכוונה",
+   "line": "תבואו כולכם",
+   "img": "pic:p4"
+  },
+  {
+   "t": "dict",
+   "bg": "",
+   "num": "5",
+   "head": "״בעזרת השם\nבשישי״",
+   "label": "הכוונה",
+   "line": "אני מחכה מיום ראשון",
+   "img": "pic:p5"
+  },
+  {
+   "t": "product",
+   "head": "ומה אומרים אצלכם?",
+   "line": "ספר שלם על סבא או סבתא\nעם כל המשפטים שלהם",
+   "img": "lib:store/U05.jpg",
+   "pos": "45% 30%",
+   "chip": 1,
+   "bg": "#1E3A8A"
+  },
+  {
+   "t": "share",
+   "bg": "#1E3A8A",
+   "head": "שלחו לסבתא",
+   "line": "ותכתבו לה שאכלתם",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "סבתא מרימה אצבע",
+   "prompt": "a loving Israeli grandmother in her seventies in a kitchen, raising one finger as she says something important, amused smile"
+  },
+  "p1": {
+   "what_he": "סבתא ליד הסיר",
+   "prompt": "a grandmother at the stove looking back over her shoulder at the camera, ladle in hand"
+  },
+  "p2": {
+   "what_he": "צביטה בלחי",
+   "prompt": "a grandmother pinching the cheek of her tall adult grandson, both laughing"
+  },
+  "p3": {
+   "what_he": "שקית לדרך",
+   "prompt": "a grandmother at an apartment door pushing a heavy bag of food containers into her granddaughter's hands"
+  },
+  "p4": {
+   "what_he": "לא צריך מתנה",
+   "prompt": "a grandmother waving away a wrapped gift with a smile while secretly looking at it"
+  },
+  "p5": {
+   "what_he": "מחכה ליד החלון",
+   "prompt": "a grandmother looking out of the window beside a dinner table that is already set"
+  }
+ },
+ "caption": "מה סבתא אומרת ומה היא מתכוונת 💙\n\n״אכלת משהו?״ אני דואגת לך\n״בלי עין הרע״ אני גאה בך\n״תיקח לדרך״ תחזור עם הקופסאות\n״לא צריך מתנה״ תבואו כולכם\n״בעזרת השם בשישי״ אני מחכה מיום ראשון\n\nשלחו לסבתא 💌\n\n#סבתא #שולחןשישי #ספרמתנה",
+ "fb_text": ""
+}

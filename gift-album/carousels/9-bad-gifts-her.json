@@ -1,0 +1,113 @@
+{
+ "id": "9-bad-gifts-her",
+ "product": "gift",
+ "title": "5 מתנות שהיא לא תשכח לכם",
+ "topic_id": "bad-gifts-her",
+ "look_he": "המתנה ומה שהיא שמעה",
+ "when_he": "ימי הולדת, לפני ולנטיין",
+ "tags": [
+  "מתנות גרועות",
+  "זוגות"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#A3123F",
+   "head": "5 מתנות\n==שהיא לא תשכח לכם==",
+   "chiptext": "ולא בקטע טוב",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "say",
+   "bg": "#A3123F",
+   "num": "1",
+   "head": "שואב אבק",
+   "label": "מה שהיא שמעה",
+   "line": "״הסלון לא מספיק נקי״",
+   "img": "pic:p1"
+  },
+  {
+   "t": "say",
+   "bg": "#A3123F",
+   "num": "2",
+   "head": "משקל חכם",
+   "label": "מה שהיא שמעה",
+   "line": "״שמתי לב״",
+   "img": "pic:p2"
+  },
+  {
+   "t": "say",
+   "bg": "#A3123F",
+   "num": "3",
+   "head": "מנוי\nלחדר כושר",
+   "label": "מה שהיא שמעה",
+   "line": "״אמרת אחרי החגים״",
+   "img": "pic:p3"
+  },
+  {
+   "t": "say",
+   "bg": "#A3123F",
+   "num": "4",
+   "head": "קונסולה\n״לשנינו״",
+   "label": "מה שהיא שמעה",
+   "line": "״קניתי לעצמי״",
+   "img": "pic:p4"
+  },
+  {
+   "t": "say",
+   "bg": "#A3123F",
+   "num": "5",
+   "head": "מארז סבונים",
+   "label": "הברכה שנשארה בפנים",
+   "line": "״לדינה, באהבה״",
+   "img": "pic:p5"
+  },
+  {
+   "t": "product",
+   "head": "אז מה כן?",
+   "line": "ספר שלם עליה\nעם הדברים שרק אתם יודעים",
+   "img": "lib:store/U12.jpg",
+   "pos": "42% 20%",
+   "chip": 1,
+   "bg": "#A3123F"
+  },
+  {
+   "t": "share",
+   "bg": "#A3123F",
+   "head": "שלחו למי\nשקונה לה מתנה",
+   "line": "לפני שהוא מגיע לשואבים",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "היא מקבלת שואב אבק",
+   "prompt": "a woman in her thirties with a frozen polite smile looking at a vacuum cleaner with a big red gift bow, her partner beside her very proud of himself, living room"
+  },
+  "p1": {
+   "what_he": "שואב אבק עם סרט",
+   "prompt": "a new vacuum cleaner with a big red gift bow standing on a living room rug"
+  },
+  "p2": {
+   "what_he": "משקל עם סרט",
+   "prompt": "a flat glass bathroom scale tied with a pink gift ribbon on bathroom tiles"
+  },
+  "p3": {
+   "what_he": "תיק ספורט עם סרט",
+   "prompt": "a gym bag, running shoes and a small dumbbell tied together with a gift ribbon on a bed"
+  },
+  "p4": {
+   "what_he": "הוא כבר משחק",
+   "prompt": "a man in his thirties on a sofa happily playing with a new game controller, torn gift wrap everywhere, his partner behind him with crossed arms"
+  },
+  "p5": {
+   "what_he": "מארז סבונים עם מעטפה",
+   "prompt": "a basket of soaps wrapped in cellophane with a small blank white card on a table"
+  }
+ },
+ "caption": "5 מתנות שהיא לא תשכח לכם 🎁\n\nולא בקטע טוב\n1 שואב אבק\n2 משקל חכם\n3 מנוי לחדר כושר\n4 קונסולה ״לשנינו״\n5 מארז סבונים עם ברכה למישהי אחרת\n\nשלחו למי שקונה לה מתנה 💌\n\n#מתנהלאישה #יוםהולדת #ספרמתנה",
+ "fb_text": ""
+}

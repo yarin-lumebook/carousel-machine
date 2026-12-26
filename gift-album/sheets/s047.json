@@ -1,0 +1,25 @@
+{
+  "name": "s047",
+  "slots": [
+    {
+      "id": "28-release-gift",
+      "pic": "p5",
+      "prompt": "a neck pillow with a ribbon on a chair"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "p6",
+      "prompt": "a young man asleep standing up against a wall outdoors, mouth open, plain t shirt"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "p7",
+      "prompt": "a mother fixing the collar of her son of twenty one with a big backpack"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "p8",
+      "prompt": "a tight group hug of young friends in plain clothes at a bus stop"
+    }
+  ]
+}

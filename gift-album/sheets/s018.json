@@ -1,0 +1,25 @@
+{
+  "name": "s018",
+  "slots": [
+    {
+      "id": "15-friday-table",
+      "pic": "p2",
+      "prompt": "a mother in her fifties standing beside her own empty chair at a full dinner table, serving everyone"
+    },
+    {
+      "id": "15-friday-table",
+      "pic": "p3",
+      "prompt": "a round uncle in his fifties singing with closed eyes at a dinner table, others smiling"
+    },
+    {
+      "id": "15-friday-table",
+      "pic": "p4",
+      "prompt": "three grown men in their thirties squeezed on small plastic chairs at a low kids table beside the main dinner table"
+    },
+    {
+      "id": "15-friday-table",
+      "pic": "p5",
+      "prompt": "a grandmother putting more food on her adult grandson's full plate, he is laughing and protesting"
+    }
+  ]
+}

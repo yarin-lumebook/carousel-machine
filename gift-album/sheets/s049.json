@@ -1,0 +1,25 @@
+{
+  "name": "s049",
+  "slots": [
+    {
+      "id": "29-voice-notes",
+      "pic": "p5",
+      "prompt": "a woman lying on a bed with earphones, overwhelmed and laughing at her phone"
+    },
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "p1",
+      "prompt": "an aunt in her sixties in an evening dress grabbing the arm of a young single man at a wedding"
+    },
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "p2",
+      "prompt": "a young couple at a wedding smiling politely and very confused at an enthusiastic older woman"
+    },
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "p3",
+      "prompt": "an aunt in her sixties interviewing two adult cousins beside a wedding bar"
+    }
+  ]
+}

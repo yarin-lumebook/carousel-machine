@@ -1,0 +1,25 @@
+{
+  "name": "s041",
+  "slots": [
+    {
+      "id": "24-becoming-mom",
+      "pic": "p5",
+      "prompt": "an open round blue cookie tin full of sewing threads, buttons and needles, a disappointed child's hand above it"
+    },
+    {
+      "id": "24-becoming-mom",
+      "pic": "p6",
+      "prompt": "a small apartment table overloaded with homemade dishes, a woman in her thirties shrugging innocently"
+    },
+    {
+      "id": "25-sister-knows",
+      "pic": "p1",
+      "prompt": "a broken vase on a living room floor, two children's legs frozen beside it"
+    },
+    {
+      "id": "25-sister-knows",
+      "pic": "p2",
+      "prompt": "an awkward 1990s school portrait of a boy of thirteen with braces and a terrible haircut"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "s031",
+  "slots": [
+    {
+      "id": "17-mother-in-law-gifts",
+      "pic": "p1",
+      "prompt": "a luxury face cream jar with a gift ribbon on a kitchen table"
+    },
+    {
+      "id": "17-mother-in-law-gifts",
+      "pic": "p2",
+      "prompt": "a shiny new pot with a gift bow on a stove beside a very old beloved pot"
+    },
+    {
+      "id": "17-mother-in-law-gifts",
+      "pic": "p3",
+      "prompt": "an open bathroom cabinet packed with dozens of unopened soaps"
+    },
+    {
+      "id": "17-mother-in-law-gifts",
+      "pic": "p4",
+      "prompt": "an older woman's hand pouring flour freely past an unused kitchen scale with a gift ribbon"
+    }
+  ]
+}

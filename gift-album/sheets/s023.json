@@ -1,0 +1,25 @@
+{
+  "name": "s023",
+  "slots": [
+    {
+      "id": "23-anniversary-1-vs-25",
+      "pic": "c2",
+      "prompt": "a couple in their fifties eating shawarma in a parked car at night, laughing"
+    },
+    {
+      "id": "24-becoming-mom",
+      "pic": "c",
+      "prompt": "a woman in her thirties and her mother in her sixties standing side by side in a kitchen in exactly the same pose, hands on hips, same expression"
+    },
+    {
+      "id": "25-sister-knows",
+      "pic": "c",
+      "prompt": "two adult sisters in their thirties on a bed whispering and laughing over an old photo album"
+    },
+    {
+      "id": "26-last-minute",
+      "pic": "c",
+      "prompt": "a man in his thirties in a nice shirt running through a mall with several gift bags, checking his watch in panic"
+    }
+  ]
+}

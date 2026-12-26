@@ -1,0 +1,125 @@
+{
+ "id": "38-grandma-opens-album",
+ "product": "album",
+ "title": "מה קורה כשסבתא פותחת אלבום",
+ "topic_id": "grandma-opens-album",
+ "look_he": "תמונה גדולה",
+ "when_he": "כל השנה",
+ "tags": [
+  "סבתא",
+  "מסורתיים"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#7A2432",
+   "head": "מה קורה\n==כשסבתא פותחת אלבום==",
+   "chiptext": "בדיוק בסדר הזה",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2432",
+   "num": "1",
+   "head": "מביאים לה\nאת המשקפיים",
+   "line": "אלה של הטלוויזיה\nהיא צריכה את השניים",
+   "img": "pic:p1",
+   "label": "לא אלה"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2432",
+   "num": "2",
+   "head": "״מי זה\nהחתיך הזה?״",
+   "line": "היא יודעת טוב מאוד\nהיא רוצה שתגידו",
+   "img": "pic:p2",
+   "label": "סבא"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2432",
+   "num": "3",
+   "head": "קוראת לכם\nבשם של אבא",
+   "line": "בסוף היא מגיעה אליכם\nתחכו",
+   "img": "pic:p3",
+   "label": "ואז של הדוד"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2432",
+   "num": "4",
+   "head": "עוצרת\nבעמוד אחד",
+   "line": "לא שואלים כלום\nמחזיקים לה את היד",
+   "img": "pic:p4",
+   "label": "שקט"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2432",
+   "num": "5",
+   "head": "מתקשרת\nלאחותה",
+   "line": "ועכשיו שתיהן צוחקות\nואף אחד לא מבין",
+   "img": "pic:p5",
+   "label": "״את זוכרת?״"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2432",
+   "num": "6",
+   "head": "האלבום נשאר\nעל השולחן",
+   "line": "כל מי שנכנס הביתה\nמקבל סיבוב",
+   "img": "pic:p6",
+   "label": "״אל תסדרו״"
+  },
+  {
+   "t": "product",
+   "bg": "#7A2432",
+   "head": "אלבום שהיא\nתפתח שוב ושוב",
+   "line": "מעלים מהטלפון, מאשרים, וזהו",
+   "img": "lib:store/album-hero-in-hands.png",
+   "pos": "50% 40%"
+  },
+  {
+   "t": "share",
+   "bg": "#7A2432",
+   "head": "שלחו לנכדים\nהאחרים",
+   "line": "ותחליטו מי מביא את המשקפיים",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "סבתא ונכדים עם אלבום",
+   "prompt": "a grandmother in her late seventies on a sofa opening a photo album with shining eyes, two grown grandchildren squeezed beside her"
+  },
+  "p1": {
+   "what_he": "סבתא עם שני זוגות משקפיים",
+   "prompt": "a grandmother with one pair of glasses on her head and another in her hand, looking for a third, album on her lap"
+  },
+  "p2": {
+   "what_he": "סבתא מצביעה על תמונה",
+   "prompt": "a grandmother pointing at a photo in an album and looking at her husband with a flirty smile"
+  },
+  "p3": {
+   "what_he": "סבתא מתבלבלת בשמות",
+   "prompt": "a grandmother holding the hand of her adult grandson, thinking hard with a finger on her lips, he waits laughing"
+  },
+  "p4": {
+   "what_he": "יד על תמונה",
+   "prompt": "a close up of an old hand resting on one photo in an album, a young hand holding the other hand"
+  },
+  "p5": {
+   "what_he": "סבתא צוחקת בטלפון",
+   "prompt": "a grandmother laughing with tears on an old phone, album open on her knees"
+  },
+  "p6": {
+   "what_he": "אלבום בין עוגיות לתה",
+   "prompt": "an open family photo album on a living room table between tea glasses and a plate of cookies"
+  }
+ },
+ "caption": "מה קורה כשסבתא פותחת אלבום 👓\n\n1 מביאים לה את המשקפיים\n2 ״מי זה החתיך הזה?״\n3 קוראת לכם בשם של אבא\n4 עוצרת בעמוד אחד\n5 מתקשרת לאחותה\n6 האלבום נשאר על השולחן\n\nשלחו לנכדים האחרים 💌\n\n#סבתא #נכדים #אלבוםתמונות",
+ "fb_text": ""
+}

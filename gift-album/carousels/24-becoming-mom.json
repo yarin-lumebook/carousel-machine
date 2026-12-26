@@ -1,0 +1,125 @@
+{
+ "id": "24-becoming-mom",
+ "product": "gift",
+ "title": "6 סימנים שהפכתם לאמא שלכם",
+ "topic_id": "becoming-mom",
+ "look_he": "תמונה גדולה",
+ "when_he": "כל השנה",
+ "tags": [
+  "אמא"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#7A2E5D",
+   "head": "6 סימנים\n==שהפכתם לאמא שלכם==",
+   "chiptext": "הרביעי כבר קורה לכם",
+   "img": "pic:c",
+   "pos": "50% 35%"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2E5D",
+   "num": "1",
+   "head": "שקית של\nשקיות",
+   "line": "פעם צחקתם עליה\nהיום יש לכם שתיים כאלה",
+   "img": "pic:p1",
+   "label": "מתחת לכיור"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2E5D",
+   "num": "2",
+   "head": "״קחו סוודר,\nיהיה קר״",
+   "line": "הסתכלו עליכם מוזר\nובסוף ביקשו אותו",
+   "img": "pic:p2",
+   "label": "באמצע יולי"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2E5D",
+   "num": "3",
+   "head": "מכבים אור\nבכל חדר",
+   "line": "המשפט יצא לכם לבד\nוהבית השתתק",
+   "img": "pic:p3",
+   "label": "״לא אצלנו״"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2E5D",
+   "num": "4",
+   "head": "מתקשרים\nסתם",
+   "line": "אין סיבה, אין חדשות\nעשרים דקות",
+   "img": "pic:p4",
+   "label": "״מה נשמע?״"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2E5D",
+   "num": "5",
+   "head": "קופסת עוגיות\nעם חוטים",
+   "line": "מישהו פתח אותה בתקווה\nוקיבל כפתורים",
+   "img": "pic:p5",
+   "label": "הפח הכחול"
+  },
+  {
+   "t": "full",
+   "bg": "#7A2E5D",
+   "num": "6",
+   "head": "״לא הכנתי\nכלום״",
+   "line": "והשולחן לא נסגר\nבדיוק כמו אצלה",
+   "img": "pic:p6",
+   "label": "שבעה סלטים"
+  },
+  {
+   "t": "product",
+   "bg": "#7A2E5D",
+   "head": "הגיע הזמן לספר לה",
+   "line": "ספר שלם על אמא\nעם כל המשפטים שלקחתם ממנה",
+   "img": "lib:store/U01.jpg",
+   "pos": "50% 0%",
+   "chip": 1
+  },
+  {
+   "t": "share",
+   "bg": "#7A2E5D",
+   "head": "שלחו לאחות\nשלכם",
+   "line": "ותשאלו באיזה מספר היא",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "אמא ובת באותה תנוחה",
+   "prompt": "a woman in her thirties and her mother in her sixties standing side by side in a kitchen in exactly the same pose, hands on hips, same expression"
+  },
+  "p1": {
+   "what_he": "שקית מלאה שקיות",
+   "prompt": "a plastic bag stuffed with dozens of folded plastic bags hanging under a kitchen sink"
+  },
+  "p2": {
+   "what_he": "סוודר ביום חם",
+   "prompt": "a woman in her thirties at the door on a bright summer day handing a sweater to a puzzled friend in a tank top"
+  },
+  "p3": {
+   "what_he": "יד על מתג",
+   "prompt": "a hand switching off a light in an empty room while a surprised man still stands inside in the dark"
+  },
+  "p4": {
+   "what_he": "שיחה במטבח",
+   "prompt": "a woman in her thirties on the phone in the kitchen, phone held by her shoulder, stirring a pot, smiling"
+  },
+  "p5": {
+   "what_he": "קופסת עוגיות עם חוטים",
+   "prompt": "an open round blue cookie tin full of sewing threads, buttons and needles, a disappointed child's hand above it"
+  },
+  "p6": {
+   "what_he": "שולחן עמוס",
+   "prompt": "a small apartment table overloaded with homemade dishes, a woman in her thirties shrugging innocently"
+  }
+ },
+ "caption": "6 סימנים שהפכתם לאמא שלכם 🧵\n\n1 שקית של שקיות\n2 ״קחו סוודר, יהיה קר״\n3 מכבים אור בכל חדר\n4 מתקשרים סתם\n5 קופסת עוגיות עם חוטים\n6 ״לא הכנתי כלום״\n\nשלחו לאחות שלכם 💌\n\n#אמא #מתנהלאמא #ספרמתנה",
+ "fb_text": ""
+}

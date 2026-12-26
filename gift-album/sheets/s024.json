@@ -1,0 +1,25 @@
+{
+  "name": "s024",
+  "slots": [
+    {
+      "id": "27-which-grandpa",
+      "pic": "c",
+      "prompt": "a charming Israeli grandfather in his seventies in a plaid shirt with a screwdriver in one hand and a candy in the other, playful look"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "c1",
+      "prompt": "proud parents in their fifties presenting a new suitcase with a bow to the camera in a living room"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "c2",
+      "prompt": "a group of young friends in plain t shirts piling on top of one laughing young man on the grass"
+    },
+    {
+      "id": "29-voice-notes",
+      "pic": "c",
+      "prompt": "a woman in her thirties on a balcony recording a very long voice message, dramatic expression, cold coffee beside her"
+    }
+  ]
+}

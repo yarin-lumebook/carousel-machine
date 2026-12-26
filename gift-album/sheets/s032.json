@@ -1,0 +1,25 @@
+{
+  "name": "s032",
+  "slots": [
+    {
+      "id": "17-mother-in-law-gifts",
+      "pic": "p5",
+      "prompt": "a plain blank gift envelope and a rolled white towel on a table beside a glass of tea"
+    },
+    {
+      "id": "18-friend-17-vs-47",
+      "pic": "p1",
+      "prompt": "a burned compact disc in a slim case with a hand drawn cover without letters, on a school desk"
+    },
+    {
+      "id": "18-friend-17-vs-47",
+      "pic": "p2",
+      "prompt": "a phone with earbuds on a car dashboard, screen shows only coloured shapes"
+    },
+    {
+      "id": "18-friend-17-vs-47",
+      "pic": "p3",
+      "prompt": "a worn black band style t shirt with an abstract print and no letters on a bed"
+    }
+  ]
+}

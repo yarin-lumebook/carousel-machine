@@ -30,7 +30,8 @@ import reco_lib as rl  # noqa: E402
 GRADES = lib.PIPELINE / "grades.json"
 SCORES = (1, 2, 3, 4, 5)
 SCORE_HE = {1: "לא", 2: "חלש", 3: "בסדר", 4: "טוב", 5: "מעולה"}
-KIND_HE = {"kid": lib.PILLARS["kid"]["name_he"], "expert": lib.PILLARS["expert"]["name_he"], "reco": "משחקים וספרים"}
+KIND_HE = {"kid": lib.PILLARS["kid"]["name_he"], "expert": lib.PILLARS["expert"]["name_he"], "reco": "משחקים וספרים",
+           "sticker": "קרוסלת מדבקות", "gift": "ספרי מתנה", "album": "אלבומי תמונות"}
 WHY_MAX = 4000
 _LOCK = threading.Lock()
 
@@ -167,14 +168,15 @@ def unsend(keys, path=None):
             lib.write_json(path or GRADES, data)
 
 
-def pick_unsent(batch_id, path=None):
-    """Mark every picked, not yet started carousel of the batch as sent and return their keys (producer.start runs them)."""
+def pick_unsent(batch_id, path=None, keys_in=None):
+    """Mark every picked, not yet started carousel of the batch as sent and return their keys (producer.start runs them).
+    keys_in: the keys of a mixed month (week_mix.py), whose options come from several batches."""
     with _LOCK:
         data = load(path)
         stamp = now_iso()
         keys = []
         for key, g in sorted(data["grades"].items()):
-            if g.get("batch") == batch_id and g.get("produce") and not g.get("sent_at"):
+            if (key in keys_in if keys_in is not None else g.get("batch") == batch_id) and g.get("produce") and not g.get("sent_at"):
                 g["sent_at"] = stamp
                 keys.append(key)
         if keys:

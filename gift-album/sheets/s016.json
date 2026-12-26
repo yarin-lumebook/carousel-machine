@@ -1,0 +1,25 @@
+{
+  "name": "s016",
+  "slots": [
+    {
+      "id": "14-team-roles",
+      "pic": "p1",
+      "prompt": "a focused man in his thirties brewing coffee on a tiny camping burner outdoors as if it is a ceremony"
+    },
+    {
+      "id": "14-team-roles",
+      "pic": "p2",
+      "prompt": "a man in his thirties kneeling over a backpack with all his things scattered around him outdoors"
+    },
+    {
+      "id": "14-team-roles",
+      "pic": "p3",
+      "prompt": "a man in his thirties sleeping upright on a plastic chair outdoors, mouth open"
+    },
+    {
+      "id": "14-team-roles",
+      "pic": "p4",
+      "prompt": "a man holding an open box of homemade food outdoors while five friends reach in"
+    }
+  ]
+}

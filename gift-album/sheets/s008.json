@@ -1,0 +1,25 @@
+{
+  "name": "s008",
+  "slots": [
+    {
+      "id": "10-gifts-at-40",
+      "pic": "p4",
+      "prompt": "three cheap plastic trophies covered in dust on a shelf"
+    },
+    {
+      "id": "10-gifts-at-40",
+      "pic": "p5",
+      "prompt": "a completely dried dead plant in a cute pot on a sunny windowsill"
+    },
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "c1",
+      "prompt": "a proud six year old girl giving her mother a macaroni necklace in a kitchen, mother touched"
+    },
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "c2",
+      "prompt": "a woman of thirty six in work clothes hurrying up apartment stairs with a small gift bag, phone between shoulder and ear"
+    }
+  ]
+}

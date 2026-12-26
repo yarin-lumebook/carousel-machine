@@ -1,0 +1,25 @@
+{
+  "name": "s002",
+  "slots": [
+    {
+      "id": "3-questions-mom",
+      "pic": "p5",
+      "prompt": "a close up of an older woman's hands stirring a pot beside an open old notebook with blank stained pages"
+    },
+    {
+      "id": "3-questions-mom",
+      "pic": "p6",
+      "prompt": "an authentic faded 1990s film snapshot of a mother and her small child covered in flour, both laughing in a kitchen"
+    },
+    {
+      "id": "3-questions-mom",
+      "pic": "p7",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a cosy family living room at dusk with a patterned sofa, a balcony door open, a family of four squeezed together"
+    },
+    {
+      "id": "5-dad-has-everything",
+      "pic": "c",
+      "prompt": "a man in his sixties at a small birthday table, politely smiling at yet another pair of new socks he has just unwrapped, family around him"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "s015",
+  "slots": [
+    {
+      "id": "13-soldier-home",
+      "pic": "p4",
+      "prompt": "a mother and a small girl tiptoeing past a living room door, the mother with a finger on her lips"
+    },
+    {
+      "id": "13-soldier-home",
+      "pic": "p5",
+      "prompt": "a young Israeli man of twenty with short hair, in a white shirt telling a story at a crowded family dinner table, his father laughing"
+    },
+    {
+      "id": "13-soldier-home",
+      "pic": "p6",
+      "prompt": "a tall tower of plastic food containers beside a packed olive bag at an apartment door at dawn"
+    },
+    {
+      "id": "14-team-roles",
+      "pic": "c",
+      "prompt": "six men and women reservists in their thirties in plain t shirts sitting on the ground in a field around a small coffee burner, laughing, no weapons"
+    }
+  ]
+}

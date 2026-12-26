@@ -1,0 +1,25 @@
+{
+  "name": "s011",
+  "slots": [
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "o",
+      "prompt": "an open bedside drawer with an old macaroni necklace and a pile of children's drawings, an older woman's hand reaching in"
+    },
+    {
+      "id": "12-wedding-then-now",
+      "pic": "c1",
+      "prompt": "an authentic 1980s film snapshot of wedding guests in formal clothes carrying big wrapped boxes, laughing"
+    },
+    {
+      "id": "12-wedding-then-now",
+      "pic": "c2",
+      "prompt": "a modern wedding guest in a light shirt at an outdoor evening wedding, sending something on his phone and smiling"
+    },
+    {
+      "id": "12-wedding-then-now",
+      "pic": "p1",
+      "prompt": "a porcelain coffee set for twelve with gold rims on a lace tablecloth"
+    }
+  ]
+}

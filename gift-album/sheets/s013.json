@@ -1,0 +1,25 @@
+{
+  "name": "s013",
+  "slots": [
+    {
+      "id": "12-wedding-then-now",
+      "pic": "p6",
+      "prompt": "a cat sitting on a moving robot vacuum in a living room"
+    },
+    {
+      "id": "12-wedding-then-now",
+      "pic": "p7",
+      "prompt": "a huge heavy old wedding album with a cream leather cover on a table"
+    },
+    {
+      "id": "12-wedding-then-now",
+      "pic": "p8",
+      "prompt": "an open laptop on a bed showing a dense grid of tiny wedding photos"
+    },
+    {
+      "id": "12-wedding-then-now",
+      "pic": "o",
+      "prompt": "a couple in their sixties on a sofa laughing over their old wedding album"
+    }
+  ]
+}

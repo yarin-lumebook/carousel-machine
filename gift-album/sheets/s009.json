@@ -1,0 +1,25 @@
+{
+  "name": "s009",
+  "slots": [
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "p1",
+      "prompt": "a childish necklace made of painted macaroni on a wooden table, close up"
+    },
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "p2",
+      "prompt": "a thin gold necklace in an open jewellery box with a small blank slip of paper, close up"
+    },
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "p3",
+      "prompt": "a small child's hands holding a messy bunch of garden flowers with roots still on"
+    },
+    {
+      "id": "11-mom-gift-6-vs-36",
+      "pic": "p4",
+      "prompt": "a wrapped flower delivery standing alone on a doormat outside an apartment door"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "s019",
+  "slots": [
+    {
+      "id": "16-grandma-dictionary",
+      "pic": "c",
+      "prompt": "a loving Israeli grandmother in her seventies in a kitchen, raising one finger as she says something important, amused smile"
+    },
+    {
+      "id": "16-grandma-dictionary",
+      "pic": "p1",
+      "prompt": "a grandmother at the stove looking back over her shoulder at the camera, ladle in hand"
+    },
+    {
+      "id": "16-grandma-dictionary",
+      "pic": "p2",
+      "prompt": "a grandmother pinching the cheek of her tall adult grandson, both laughing"
+    },
+    {
+      "id": "16-grandma-dictionary",
+      "pic": "p3",
+      "prompt": "a grandmother at an apartment door pushing a heavy bag of food containers into her granddaughter's hands"
+    }
+  ]
+}

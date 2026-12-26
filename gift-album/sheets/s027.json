@@ -1,0 +1,25 @@
+{
+  "name": "s027",
+  "slots": [
+    {
+      "id": "37-where-photos-vanish",
+      "pic": "c",
+      "prompt": "a woman in her thirties sitting on the floor surrounded by old phones, cables, cameras and discs, searching"
+    },
+    {
+      "id": "38-grandma-opens-album",
+      "pic": "c",
+      "prompt": "a grandmother in her late seventies on a sofa opening a photo album with shining eyes, two grown grandchildren squeezed beside her"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "c1",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a woman on a carpet surrounded by printed photos, gluing them into a big album"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "c2",
+      "prompt": "a woman in her thirties lying on a sofa choosing photos on her phone, relaxed, feet up"
+    }
+  ]
+}

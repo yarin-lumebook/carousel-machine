@@ -1,0 +1,26 @@
+{
+  "name": "s061",
+  "slots": [
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p7",
+      "prompt": "a glue bottle tipped over on a patterned carpet among printed photos and scissors"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p8",
+      "prompt": "a woman's socks on a coffee table, phone and coffee in hand, smiling"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "o",
+      "prompt": "a family of three generations crowding around one open photo album on a sofa"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p7",
+      "prompt": "a glue bottle tipped over on a patterned carpet among printed photos and scissors",
+      "spare": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "s014",
+  "slots": [
+    {
+      "id": "13-soldier-home",
+      "pic": "c",
+      "prompt": "a mother hugging her tall son of twenty, in a plain olive uniform without any badges, at the apartment door, a big duffel bag on the floor"
+    },
+    {
+      "id": "13-soldier-home",
+      "pic": "p1",
+      "prompt": "a huge olive duffel bag spilling clothes beside a washing machine in a small laundry corner"
+    },
+    {
+      "id": "13-soldier-home",
+      "pic": "p2",
+      "prompt": "a young Israeli man of twenty with short hair, in a plain olive t shirt eating straight from a pot in front of an open fridge"
+    },
+    {
+      "id": "13-soldier-home",
+      "pic": "p3",
+      "prompt": "a young Israeli man of twenty with short hair, asleep on a living room sofa with his boots still on, a dog asleep on his legs"
+    }
+  ]
+}

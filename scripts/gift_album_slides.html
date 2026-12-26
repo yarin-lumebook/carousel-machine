@@ -1,0 +1,134 @@
+<!doctype html><!-- The gift book and album slides (gift_album.py, 25 Dec 2026): photo prints, big photos, sample covers, story pages, then and now. No stickers (Yarin, 25 Dec 2026). --><html lang="he"><head><meta charset="utf-8"><title>loading</title><style>
+@font-face{font-family:Heebo;src:url('__FONTS__Heebo-Variable.ttf');font-weight:100 900}
+@font-face{font-family:Ruhl;src:url('__FONTS__FrankRuhl-he.woff2');font-weight:400 900}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;background:#000;font-family:Heebo,sans-serif;-webkit-font-smoothing:antialiased}
+.s{direction:rtl;position:relative;width:1080px;height:1350px;overflow:hidden;color:#fff}
+.abs{position:absolute}
+.h{font-weight:900;line-height:1.08;letter-spacing:-.01em;text-align:center;text-wrap:balance}
+.ln{display:block;white-space:nowrap;width:max-content;margin-inline:auto}
+mark{background:#FFEA00;color:#1A1424;border-radius:.16em;padding:0 .2em .02em;display:inline-block}
+.sub{font-weight:600;line-height:1.25;text-align:center}
+.at{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:25px;font-weight:600;opacity:.72;direction:ltr}
+.chip{position:absolute;background:#fff;color:#1A1424;font-weight:800;font-size:32px;border-radius:14px;padding:8px 22px 10px;box-shadow:0 6px 18px #0005;white-space:nowrap;z-index:9}
+.num{position:absolute;display:grid;place-items:center;background:#FFEA00;color:#1A1424;font-weight:900;box-shadow:0 8px 20px #0006;z-index:8;white-space:nowrap}
+.num.c{width:150px;height:150px;border-radius:50%;font-size:96px;line-height:1}
+.num.p{border-radius:24px;font-size:66px;padding:10px 30px 14px;line-height:1}
+.pol{position:absolute;background:#FDFBF6;padding:26px 26px 0;box-shadow:0 22px 50px #0007,0 3px 8px #0005;border-radius:4px}
+.pol .im{width:100%;background-size:cover;background-position:50% 30%}
+.pol .cap{color:#231C33;font-weight:700;text-align:center;display:grid;place-items:center}
+.tape{position:absolute;width:250px;z-index:5;filter:drop-shadow(0 3px 4px #0003)}
+.bk{position:absolute;background-size:cover;background-position:center;border-radius:5px 9px 9px 5px;
+ box-shadow:inset -14px 0 14px -8px #0007,inset -26px 0 4px -22px #fff6,-3px 3px 0 #f4efe2,-6px 6px 0 #d9d2c0,-9px 9px 0 #f7f3e8,-12px 12px 0 #cfc7b3,-15px 15px 0 #f3eee0,-20px 40px 60px #0008}
+.ph{background-size:cover;background-position:50% 30%}
+/* backgrounds */
+.mat{background:#1E5148;background-image:linear-gradient(#ffffff14 2px,transparent 2px),linear-gradient(90deg,#ffffff14 2px,transparent 2px),linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:180px 180px,180px 180px,36px 36px,36px 36px}
+.ging{background:#A93440;background-image:linear-gradient(#ffffff17 50%,transparent 50%),linear-gradient(90deg,#ffffff17 50%,transparent 50%);background-size:90px 90px}
+.wood{background:#4A3325;background-image:repeating-linear-gradient(90deg,#0000 0 210px,#0004 210px 214px),repeating-linear-gradient(90deg,#ffffff08 0 3px,#0000 3px 17px,#00000012 17px 20px,#0000 20px 41px)}
+.kraft{background:#A9713F;background-image:repeating-linear-gradient(0deg,#ffffff0d 0 2px,#0000 2px 7px),repeating-linear-gradient(90deg,#0000000a 0 1px,#0000 1px 9px)}
+.street{background:#1E5FA8;background-image:radial-gradient(#ffffff1c 5px,transparent 6px);background-size:54px 54px}
+.blue{background:#122B6B;background-image:repeating-linear-gradient(135deg,#ffffff0c 0 26px,#0000 26px 52px)}
+.floral{background:#2F5B45;background-image:radial-gradient(circle at 50% 50%,#F2C6A03a 0 6px,#0000 7px),radial-gradient(circle at 50% 28%,#ffffff0d 0 15px,#0000 16px),radial-gradient(circle at 50% 72%,#ffffff0d 0 15px,#0000 16px),radial-gradient(circle at 28% 50%,#ffffff0d 0 15px,#0000 16px),radial-gradient(circle at 72% 50%,#ffffff0d 0 15px,#0000 16px);background-size:120px 120px}
+.confetti{background:#5B2A86;background-image:radial-gradient(circle,#FFD84A4d 7px,#0000 8px),radial-gradient(circle,#FF7AA84d 6px,#0000 7px),radial-gradient(circle,#6FE3E14d 6px,#0000 7px);background-size:230px 210px,190px 260px,270px 240px;background-position:20px 40px,120px 10px,70px 150px}
+.rain{background:#33526B;background-image:repeating-linear-gradient(105deg,#0000 0 46px,#ffffff16 46px 49px)}
+.wine{background:#5A1630;background-image:radial-gradient(#FFD9A02e 26px,#0000 60px),radial-gradient(#FFD9A01f 16px,#0000 40px);background-size:330px 300px,250px 270px;background-position:0 0,140px 90px}
+/* book page */
+.page{background:#F7F1E3;color:#2A231B;font-family:Ruhl,serif}
+.page:before{content:"";position:absolute;inset:0;background:linear-gradient(270deg,#0003,#0000 9%,#0000 96%,#0001)}
+.page mark{background:#FFEA00;border-radius:8px;color:#1A1424}
+.page .run{position:absolute;top:62px;left:0;right:0;text-align:center;font-size:32px;opacity:.6}
+.page .pn{position:absolute;bottom:62px;left:0;right:0;text-align:center;font-size:32px;opacity:.6;font-family:Ruhl}
+/* phones */
+.iph{position:absolute;background:#111;border-radius:86px;padding:20px;box-shadow:0 30px 60px #0009,inset 0 0 0 3px #555,0 0 0 3px #222}
+.iph .scr{width:100%;height:100%;border-radius:68px;background-size:cover;background-position:50% 30%;position:relative;overflow:hidden}
+.iph .isl{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:29%;height:4%;background:#000;border-radius:40px}
+/* album */
+.alb{position:absolute;display:flex;direction:rtl;box-shadow:0 34px 60px #0008,0 0 0 9px #f1ede4,0 0 0 12px #cfc8ba}
+.alb .pg{width:50%;height:100%;background:#fff;position:relative}
+.alb:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000 41%,#0001 47%,#0005 50%,#0001 53%,#0000 59%)}
+.bub{position:absolute;background:#fff;color:#1A1424;border-radius:44px;z-index:6;box-shadow:0 14px 26px #0005}
+.bub:after{content:"";position:absolute;width:48px;height:48px;background:#fff;transform:rotate(45deg);top:-20px;right:120px}
+</style></head><body><script>
+const KIT="__KIT__",AT='<div class="at">@lumebook.il</div>';
+const T=(x)=>x.split("\n").map(l=>`<span class="ln">${l?l.replace(/==(.+?)==/g,"<mark>$1</mark>"):"&nbsp;"}</span>`).join("");
+const H=(x,y,w,h,max,o={})=>`<div class="abs h fit" data-w="${w}" data-h="${h}" data-max="${max}" style="left:${(1080-w)/2}px;top:${y}px;width:${w}px;height:${h}px;display:flex;flex-direction:column;justify-content:${o.j||"center"};${o.s||""}">${T(x)}</div>`;
+const L=(x,y,h,max,o={})=>H(x,y,o.w||960,h,max,{j:o.j,s:"font-weight:600;letter-spacing:0;line-height:1.22;"+(o.s||"")});
+const U=(p)=>`background-image:url('${p}')`;
+const KNOWN=new Set(["mat","ging","wood","kraft","street","blue","floral","confetti","rain","wine"]);
+const BG=(d)=>KNOWN.has(d.bg)?[d.bg,""]:["",`background:${d.bg};`];
+const NUM=(n,x,y,rot=-7)=>n==null?"":`<div class="num ${String(n).length<3?"c":"p"}" style="left:${x}px;top:${y}px;transform:rotate(${rot}deg)">${n}</div>`;
+const TAPE=(k,x,y,r)=>`<img class="tape" src="${KIT}parts/paper-0${k}.png" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)">`;
+const POL=(img,x,y,w,ih,cap,rot,pos,zoom)=>`<div class="pol" style="left:${x}px;top:${y}px;width:${w}px;transform:rotate(${rot}deg)"><div class="im" style="${U(img)};height:${ih}px;${pos?`background-position:${pos};`:""}${zoom?`background-size:${zoom}`:""}"></div><div class="cap" style="height:${cap?126:44}px">${cap?`<div class="fit" data-w="${w-70}" data-h="70" data-max="48">${T(cap)}</div>`:""}</div></div>`;
+const MOCK=(x,y)=>`<div class="chip" style="left:${x}px;top:${y}px">ספר לדוגמה</div>`;
+const PLANE=(x,y,w)=>`<img class="abs" src="${KIT}parts/save-03.png" style="left:${x}px;top:${y}px;width:${w}px;filter:drop-shadow(0 10px 16px #0006)">`;
+const STK=(im,x,y,w,h,r)=>`<img class="stk" src="${im}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;transform:rotate(${r}deg)">`;
+const NW=n=>String(n).length>2?700:790,BADGE=n=>String(n).length>2?`<div class="badge" style="right:36px;top:70px;width:290px;height:136px;border-radius:44px;font-size:92px;transform:rotate(4deg)">${n}</div>`:`<div class="badge" style="right:44px;top:56px;transform:rotate(6deg)">${n}</div>`;
+const SEND=(x,y)=>`<svg class="abs" style="left:${x}px;top:${y}px;z-index:9;filter:drop-shadow(0 10px 12px #0006)" width="210" height="190" viewBox="0 0 105 95"><path d="M8 48L97 8L70 88L46 62Z" fill="#fff" stroke="#fff" stroke-width="13" stroke-linejoin="round"/><path d="M8 48L97 8L46 62Z" fill="#2FB6E8" stroke="#1A1424" stroke-width="4" stroke-linejoin="round"/><path d="M97 8L70 88L46 62Z" fill="#1487BD" stroke="#1A1424" stroke-width="4" stroke-linejoin="round"/><path d="M46 62L44 84L57 73Z" fill="#0D5F88" stroke="#1A1424" stroke-width="4" stroke-linejoin="round"/></svg>`;
+const LABEL=(x,y)=>`<div class="abs" style="left:0;right:0;top:${y}px;display:grid;place-items:center;z-index:8"><div style="background:#FFEA00;color:#1A1424;border-radius:18px;padding:8px 32px 14px;font-weight:900;font-size:54px;line-height:1.1;white-space:nowrap;transform:rotate(-1deg);box-shadow:0 8px 20px #0005">${x}</div></div>`;
+const TIME=(n,r,y)=>String(n).length<3?`<div class="num c" style="right:${r}px;top:${y}px;transform:rotate(6deg)">${n}</div>`:`<div class="num p" style="right:${r}px;top:${y}px;transform:rotate(4deg);font-size:88px;direction:ltr">${n}</div>`;
+const VS=(x,y,w,f)=>`<div class="abs" style="left:${x}px;top:${y}px;width:${w}px;height:${w}px;border-radius:50%;background:#FFEA00;color:#1A1424;display:grid;place-items:center;font-weight:900;font-size:${f}px;z-index:7;box-shadow:0 0 0 10px #fff,0 12px 24px #0006">מול</div>`;
+const R={ print(d,i){const tilt=d.straight?0:[-1.6,1.4,-1.1,1.8][i%4],top=d.num&&String(d.num).length<3?0:0;
+  return H(d.head,54,960,236,112)+TAPE(5+i%4,415,298,-3+tilt)+POL(d.img,116,336,848,752,d.line,tilt,d.pos,d.zoom)+NUM(d.num,String(d.num??"").length<3?900:(d.numx||760),String(d.num??"").length<3?300:310)+AT},
+ coverPrints(d){const P=d.big?[[40,560,500,560,-6],[540,540,500,560,5],[265,430,550,600,-1]]:[[30,850,440,390,-9],[610,860,440,390,8],[40,440,440,390,6],[600,450,440,390,-7],[270,600,540,500,-1]];
+  return P.map((p,k)=>d.imgs[k]?POL(d.imgs[k],p[0],p[1],p[2],p[3],"",p[4]):"").join("")+H(d.head,46,990,370,140,{s:"filter:drop-shadow(0 6px 14px #0008);z-index:6"})+AT},
+ photo(d,i){const two=(d.line||"").includes("\n"),hh=d.line?(two?330:268):300;
+  return `<div class="abs ph" style="${U(d.img)};left:0;right:0;top:${hh+60}px;bottom:0;background-position:${d.pos||"50% 30%"}"></div>`+
+   (d.line?H(d.head,36,980,two?160:150,128)+L(d.line,two?196:190,two?150:92,62):H(d.head,34,980,300,150))+
+   (d.chiptext?`<div class="chip" style="left:50%;transform:translateX(-50%) rotate(-2deg);top:${hh+36}px;font-size:40px">${d.chiptext}</div>`:"")+AT.replace('class="at"','class="at" style="color:#fff;opacity:1;text-shadow:0 1px 8px #000"')},
+ book(d){return H(d.head,46,980,132,112,{s:`color:${d.fg}`})+L(d.line,184,140,54,{s:`color:${d.fg}`})+
+   `<div class="bk" style="${U(d.cover)};left:237px;top:362px;width:616px;height:862px"></div>`+NUM(d.num,790,1010)+MOCK(140,1150)+AT.replace('class="at"',`class="at" style="color:${d.fg}"`)},
+ coverBooks(d){const X=[[-40,760,-13],[700,760,13],[110,690,-7],[560,690,7],[330,650,0]];
+  return H(d.head,50,1000,400,190,{s:`color:${d.fg}`})+`<div class="chip" style="left:50%;transform:translateX(-50%);top:474px;font-size:46px;background:#1A1424;color:#fff;padding:12px 34px 16px">${d.pill}</div>`+
+   X.map((p,k)=>`<div class="bk" style="${U(d.covers[k])};left:${p[0]}px;top:${p[1]}px;width:420px;height:588px;transform:rotate(${p[2]}deg)"></div>`).join("")},
+ shareBooks(d){const n=d.covers.length,cols=n>6?4:3,w=n>6?218:252,h=w*1.4,gx=n>6?30:52,gy=58,W=cols*w+(cols-1)*gx,x0=(1080-W)/2;let o="";
+  d.covers.forEach((c,k)=>{const r=Math.floor(k/cols),inrow=r==0?cols:n-cols,ww=inrow*w+(inrow-1)*gx,xs=(1080-ww)/2,ci=k%cols;const x=1080-xs-w-ci*(w+gx),y=440+r*(h+gy);
+   o+=`<div class="bk" style="${U(c)};left:${x}px;top:${y}px;width:${w}px;height:${h}px"></div><div class="num c" style="left:${x+w-46}px;top:${y+h-70}px;width:92px;height:92px;font-size:58px;background:${d.fg=="#fff"?"#FFEA00":"#1A1424"};color:${d.fg=="#fff"?"#1A1424":"#fff"}">${k+1}</div>`});
+  return H(d.head,60,900,300,140,{s:`color:${d.fg}`})+o+AT.replace('class="at"',`class="at" style="color:${d.fg};opacity:.8"`)},
+ product(d){return `<div class="abs ph" style="${U(d.img)};left:0;right:0;top:0;height:890px;background-position:${d.pos}"></div>`+(d.badge?`<div class="badge" style="right:44px;top:780px;transform:rotate(6deg)">${d.badge}</div>`:"")+(d.chip?MOCK(40,826):"")+
+   (d.num?`<div class="abs" style="left:850px;top:770px;width:190px;height:230px;z-index:5;background:url('${d.num}') center/contain no-repeat"></div><div class="abs h" style="left:850px;width:190px;top:862px;font-size:104px;line-height:1;color:#1A1424;-webkit-text-stroke:12px #fff;paint-order:stroke fill;transform:rotate(-7deg);z-index:6">${d.numText}</div>`:"")+
+   H(d.head,924,d.num?760:980,d.head.includes("\n")?220:150,108,{s:d.num?"left:60px":""})+L(d.line,d.head.includes("\n")?1144:1082,d.head.includes("\n")?122:176,56)+AT},
+ art(d){return `<div class="abs" style="inset:0;background:radial-gradient(circle at 50% 65%,#4b4bb0,#1B1B46 62%)"></div>`+H(d.head,44,990,330,150)+`<div class="bk" style="${U(d.img)};left:238px;top:400px;width:606px;height:848px;transform:rotate(-2deg)"></div>`+MOCK(150,1170)+AT},
+ page(d){const run=d.running||"אל תגידו לאמא, ספר לדוגמה";let b="";
+  if(d.talk)b=`<div class="abs" style="left:110px;right:110px;top:210px;bottom:190px;display:flex;flex-direction:column;justify-content:center;gap:44px">${d.talk.map(([w,t])=>`<div style="align-self:${w=="me"?"flex-start":"flex-end"};max-width:780px;font-size:92px;line-height:1.12;font-weight:${w=="me"?500:800}">״${t.replace(/\n/g,"<br>")}״</div>`).join("")}</div>`;
+  else if(d.illo)b=`<div class="abs ph" style="${U(d.illo)};left:190px;top:140px;width:700px;height:700px;border-radius:6px;background-position:center"></div><div class="abs" style="left:100px;right:100px;top:880px;height:340px;display:grid;place-items:center;text-align:center;font-size:62px;line-height:1.26;font-weight:600"><div>${d.text.replace(/==(.+?)==/g,"<mark>$1</mark>").replace(/\n/g,"<br>")}</div></div>`;
+  else b=H(d.text,150,900,1040,100,{s:"font-family:Ruhl;font-weight:600;line-height:1.3;letter-spacing:0"});
+  return `<div class="run">${run}</div>`+b+`<div class="pn">${d.p*2+1}</div><div class="at" style="font-family:Heebo">@lumebook.il</div>`},
+ spread(d){const box=q=>{const right=q[1]>=50,x=right?(q[1]-50)*2:q[1]*2;return [right,`<div class="abs ph" style="${U(q[0])};left:${x}%;top:${q[2]}%;width:${q[3]*2}%;height:${q[4]}%;${q[5]?`background-position:${q[5]}`:""}"></div>`]};const rr=d.ph.map(box);
+   return H(d.head,54,980,270,120)+`<div class="alb" style="left:36px;top:430px;width:1008px;height:540px;transform:rotate(-1.5deg)"><div class="pg">${rr.filter(x=>x[0]).map(x=>x[1]).join("")}</div><div class="pg">${rr.filter(x=>!x[0]).map(x=>x[1]).join("")}</div></div><div class="chip" style="left:50%;transform:translateX(-50%);top:1006px">אלבום לדוגמה</div>`+L(d.line,1100,120,64,{s:"font-weight:700"})+AT},
+ /* a printed photo with a short label on it, and two lines under it */
+ note(d,i){const tilt=[-1.6,1.4,-1.1,1.8][i%4];
+  return H(d.head,48,960,212,104)+TAPE(5+i%4,415,264,-3+tilt)+POL(d.img,160,300,760,590,d.label||"",tilt,d.pos)+NUM(d.num,String(d.num??"").length<3?890:740,270)+L(d.line,1086,170,60,{w:980,s:"font-weight:700"})+AT},
+ /* the photo fills the top, the words sit on a colour band */
+ full(d){return `<div class="abs ph" style="${U(d.img)};left:0;right:0;top:0;height:820px;background-position:${d.pos||"50% 35%"}"></div>`+(d.num?TIME(d.num,44,48):"")+
+   (d.label?LABEL(d.label,778):"")+H(d.head,d.label?882:856,980,206,108)+L(d.line,d.label?1104:1090,166,62,{s:"font-weight:700"})+AT},
+ /* a thing, and what gets said about it */
+ say(d){return H(d.head,46,820,200,108)+NUM(d.num,896,60)+`<div class="abs ph" style="${U(d.img)};left:70px;top:270px;width:940px;height:650px;border:16px solid #fff;border-radius:34px;box-shadow:0 22px 46px #0006;background-position:${d.pos||"50% 45%"}"></div>`+
+   LABEL(d.label,884)+`<div class="bub" style="left:70px;right:70px;top:1000px;height:220px"></div><div class="abs" style="left:0;right:0;top:0;color:#1A1424;z-index:7">${H(d.line,1014,880,192,92)}</div>`+AT},
+ /* a photo inside a phone, the words on a band in front of it */
+ phone(d){return H(d.head,44,960,212,108)+`<div class="iph" style="left:215px;top:280px;width:650px;height:1200px"><div class="scr"><div class="abs" style="left:0;right:0;top:${-(d.up||0)}px;height:724px;${U(d.img)};background-size:cover;background-position:center"></div><div class="isl"></div></div></div><div class="abs" style="left:0;right:0;top:980px;bottom:0;background:${d.bg};box-shadow:0 -18px 40px #0007"></div>`+NUM(d.num,880,270)+
+   LABEL(d.label,944)+L(d.line,1062,180,66,{s:"font-weight:700"})+AT},
+ /* a dictionary entry: the photo, the phrase and what it means */
+ dict(d){return `<div class="run">מילון סבתא</div><div class="abs ph" style="${U(d.img)};left:150px;top:132px;width:780px;height:560px;border-radius:6px;background-position:${d.pos||"50% 30%"}"></div>`+
+   H(d.head,716,940,214,128,{s:"font-family:Ruhl;letter-spacing:0"})+`<div class="abs" style="left:0;right:0;top:948px;text-align:center;font-size:40px;font-weight:600;opacity:.65">${d.label}</div>`+
+   H(d.line.split("\n").map(x=>`==${x}==`).join("\n"),1008,940,200,86,{s:"font-family:Ruhl;letter-spacing:0;line-height:1.2"})+`<div class="pn">${+d.num*2+1}</div><div class="at" style="font-family:Heebo">@lumebook.il</div>`},
+ /* two photos side by side, for then and now */
+ coverSplit(d){const half=(q,x)=>`<div class="abs ph" style="${U(q.img)};left:${x}px;top:400px;width:540px;bottom:0;background-position:50% 35%"></div><div class="abs" style="left:${x}px;width:540px;bottom:86px;display:grid;place-items:center;z-index:4"><div style="background:#fff;color:#1A1424;font-weight:900;font-size:62px;border-radius:18px;padding:6px 36px 12px;box-shadow:0 10px 24px #0007">${q.who}</div></div>`;
+   return half(d.a,540)+half(d.b,0)+`<div class="abs" style="left:532px;top:400px;width:16px;bottom:0;background:#fff"></div>`+VS(470,690,140,48)+H(d.head,40,1000,320,150)+AT.replace('class="at"','class="at" style="opacity:1;z-index:6;text-shadow:0 1px 8px #000"')},
+ split(d){const half=(q,y,right)=>`<div class="abs" style="top:${y}px;left:0;right:0;height:675px;background:${q.bg};color:${q.fg}"><div class="abs ph" style="${U(q.img)};top:0;bottom:0;${right?"right":"left"}:0;width:560px;background-position:50% 50%"></div><div class="abs" style="${right?"left":"right"}:0;width:520px;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px"><div style="background:#fff;color:#1A1424;font-weight:900;font-size:54px;border-radius:16px;padding:4px 32px 9px">${q.who}</div><div class="fit h" data-w="470" data-h="360" data-max="96">${T(q.text)}</div></div></div>`;
+   return half(d.a,0,true)+half(d.b,675,false)+`<div class="abs" style="left:0;right:0;top:668px;height:14px;background:#fff"></div>`+VS(474,609,132,46)+AT.replace('class="at"',`class="at" style="left:auto;width:520px;color:${d.b.fg}"`)},
+ share(d){const n=(d.prints||[]).length,A=n>2?[[60,560,440,430,-8],[580,560,440,430,8],[300,500,480,480,-1]]:n==2?[[70,520,500,480,-6],[520,560,500,480,5]]:[[200,440,680,560,-2]],I=n>2?[0,2,1]:[0,1];let o=d.cover?"":A.map((p,k)=>POL(d.prints[I[k]],p[0],p[1],p[2],p[3],"",p[4])).join("");
+   if(d.cover)o=`<div class="bk" style="${U(d.cover)};left:330px;top:440px;width:430px;height:602px;transform:rotate(-4deg)"></div>`+MOCK(230,960);
+   return H(d.head,60,980,320,150)+o+PLANE(d.cover?730:800,d.cover?880:960,220)+`<div class="abs" style="left:0;right:0;top:1166px;display:grid;place-items:center;z-index:8"><div style="background:#FFEA00;color:#1A1424;border-radius:20px;padding:12px 34px 16px"><div class="fit h" data-w="900" data-h="80" data-max="60" style="font-weight:800">${T(d.line)}</div></div></div>`+AT},
+};
+function fit(el,deck,n){const W=+el.dataset.w,HH=+el.dataset.h;let f=+el.dataset.max;const ls=[...el.querySelectorAll(".ln")];
+ const ok=()=>{el.style.fontSize=f+"px";return ls.every(l=>l.offsetWidth<=W)&&ls.reduce((a,l)=>a+l.offsetHeight,0)<=HH};
+ while(!ok()&&f>24)f*=.975;return f}
+window.build=async(deck)=>{document.title="loading";document.body.querySelectorAll(".s").forEach(x=>x.remove());const P=[];
+ deck.slides.forEach((d,i)=>{const pg=d.t=="page"||d.t=="dict",[c,st]=BG(d),e=document.createElement("div");e.className=`s ${pg?"page":d.t} ${pg?"":c}`;e.style.cssText=pg?"":st;e.innerHTML=R[d.t](d,i);document.body.appendChild(e)});
+ await document.fonts.ready;await Promise.all(["900 40px Heebo","600 40px Heebo","600 40px Ruhl"].map(f=>document.fonts.load(f,"אבג")));
+ const urls=new Set();document.querySelectorAll(".s *").forEach(e=>{const m=/url\("(.+?)"\)/.exec(getComputedStyle(e).backgroundImage||"");if(m)urls.add(m[1]);if(e.tagName=="IMG")urls.add(e.src)});
+ await Promise.all([...urls].map(u=>new Promise(r=>{const i=new Image();i.onload=r;i.onerror=()=>{P.push("missing picture "+u);r()};i.src=u})));
+ document.querySelectorAll(".s").forEach((s,i)=>{s.querySelectorAll(".fit").forEach(e=>{const f=fit(e);if(f<44&&!e.closest(".pol"))P.push(`${deck.id} slide ${i+1}: small text ${Math.round(f)}px`);if(e.closest(".pol")&&f<36)P.push(`${deck.id} slide ${i+1}: small caption ${Math.round(f)}px`)});});
+ return {n:deck.slides.length,problems:P}};
+document.title="ready";
+</script></body></html>

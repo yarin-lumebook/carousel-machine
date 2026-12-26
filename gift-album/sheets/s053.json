@@ -1,0 +1,25 @@
+{
+  "name": "s053",
+  "slots": [
+    {
+      "id": "33-army-photos",
+      "pic": "p5",
+      "prompt": "a bad phone photo, a big blurry finger over half the frame and half a smiling young man"
+    },
+    {
+      "id": "33-army-photos",
+      "pic": "p6",
+      "prompt": "many hands grabbing schnitzels from one plastic food box outdoors"
+    },
+    {
+      "id": "33-army-photos",
+      "pic": "p7",
+      "prompt": "a group of eight young friends in plain olive t shirts posing arm in arm, one wiping a tear, no weapons, no badges"
+    },
+    {
+      "id": "34-first-year-together",
+      "pic": "p1",
+      "prompt": "a slightly awkward first selfie of a young couple in a park, one with closed eyes"
+    }
+  ]
+}

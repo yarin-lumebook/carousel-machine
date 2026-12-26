@@ -1,0 +1,25 @@
+{
+  "name": "s046",
+  "slots": [
+    {
+      "id": "28-release-gift",
+      "pic": "p1",
+      "prompt": "a new grey suitcase with a gift bow in a hallway"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "p2",
+      "prompt": "a worn sun hat covered in colourful marker scribbles and doodles, no readable letters"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "p3",
+      "prompt": "a neatly folded microfibre towel with a ribbon on a bed"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "p4",
+      "prompt": "a very long crumpled paper list with unreadable scribbles hanging from a hand"
+    }
+  ]
+}

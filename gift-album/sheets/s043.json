@@ -1,0 +1,25 @@
+{
+  "name": "s043",
+  "slots": [
+    {
+      "id": "26-last-minute",
+      "pic": "p1",
+      "prompt": "a relaxed man in the morning with coffee beside an empty notebook page"
+    },
+    {
+      "id": "26-last-minute",
+      "pic": "p2",
+      "prompt": "a thick cookbook with a photo of pasta and no letters, tied with a ribbon, on an office desk"
+    },
+    {
+      "id": "26-last-minute",
+      "pic": "p3",
+      "prompt": "three identical scented candles in a row on a shelf, two of them never lit and dusty"
+    },
+    {
+      "id": "26-last-minute",
+      "pic": "p4",
+      "prompt": "a cheap wine bottle in a very fancy glittery gift bag on a car seat"
+    }
+  ]
+}

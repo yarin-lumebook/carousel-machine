@@ -1,0 +1,99 @@
+{
+ "id": "50-five-people",
+ "product": "gift",
+ "title": "5 אנשים שמגיע להם ספר",
+ "topic_id": "five-people",
+ "look_he": "כריכות לדוגמה",
+ "when_he": "כל השנה",
+ "tags": [
+  "חברים",
+  "משפחה"
+ ],
+ "slides": [
+  {
+   "t": "coverBooks",
+   "bg": "#FFD23F",
+   "fg": "#1A1424",
+   "head": "5 אנשים\nשמגיע להם ספר",
+   "pill": "מצאתם את שלכם?",
+   "covers": [
+    "lib:covers/S04.jpg",
+    "lib:covers/S41.jpg",
+    "lib:covers/S16.jpg",
+    "lib:covers/S12.jpg",
+    "lib:covers/S23.jpg"
+   ]
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S04.jpg",
+   "num": 1,
+   "head": "זה שתמיד מאחר",
+   "line": "מגיע לקינוח\nומזמין גם ראשונה",
+   "bg": "#1B2A6B",
+   "fg": "#fff"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S12.jpg",
+   "num": 2,
+   "head": "החבר מהמילואים",
+   "line": "זוכר מי נחר באוהל\nולא נותן לשכוח",
+   "bg": "#0E5A5A",
+   "fg": "#fff"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S16.jpg",
+   "num": 3,
+   "head": "מי שעובר לחו״ל",
+   "line": "ארז את כל המטבח\nוהשאיר לכם את העציץ",
+   "bg": "#7A2418",
+   "fg": "#fff"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S23.jpg",
+   "num": 4,
+   "head": "החתן",
+   "line": "רצה ערב רגוע\nקיבל את החברים שלו",
+   "bg": "#2B1B5E",
+   "fg": "#fff"
+  },
+  {
+   "t": "book",
+   "cover": "lib:covers/S41.jpg",
+   "num": 5,
+   "head": "אבא של כולם",
+   "line": "מכיר כל אחד ברחוב\nויש לו מפתח של כולם",
+   "bg": "#8A1F2B",
+   "fg": "#fff"
+  },
+  {
+   "t": "product",
+   "bg": "#3A1885",
+   "head": "ועל מי\nהספר שלכם?",
+   "line": "מספרים עליו בכמה מילים\nורואים כריכה לפני שמזמינים",
+   "img": "lib:store/gift-three-books.png",
+   "pos": "50% 50%",
+   "chip": 1
+  },
+  {
+   "t": "shareBooks",
+   "bg": "#FFD23F",
+   "fg": "#1A1424",
+   "head": "שלחו למי\nשזה בדיוק הוא",
+   "covers": [
+    "lib:covers/S04.jpg",
+    "lib:covers/S12.jpg",
+    "lib:covers/S16.jpg",
+    "lib:covers/S23.jpg",
+    "lib:covers/S41.jpg"
+   ]
+  }
+ ],
+ "pictures": {},
+ "caption": "5 אנשים שמגיע להם ספר 📚\n\n1 זה שתמיד מאחר\n2 החבר מהמילואים\n3 מי שעובר לחו״ל\n4 החתן\n5 אבא של כולם\n\nשלחו למי שזה בדיוק הוא 💌\n\n#מתנהמקורית #רעיוןלמתנה #ספרמתנה",
+ "fb_text": "",
+ "written": "2026-12-26"
+}

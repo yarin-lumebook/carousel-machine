@@ -8,3 +8,4 @@ One carousel a day, Sunday to Thursday: Sunday kids, Monday gift book, Tuesday a
 - Nothing here is stored twice: the moves are worked out each time from the grades and the productions (`scripts/week_mix.py`)
 - `python3 scripts/week_mix.py status` shows the days; `new YYYY-MM` makes the next month's days, empty, ready for options
 - A kid option keeps its own files under the date of its pack; the day in this plan is its production's `plan_date`
+- Aim for 6 options on every gift book and album day, all of them text only until one is picked (`gift-album/README.md`)

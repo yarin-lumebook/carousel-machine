@@ -12,7 +12,7 @@ The LumeBook carousel engine (Hebrew, RTL): child-voice carousels and the Sticke
 ## Rules
 
 - Pictures, video and ZIPs are never in git (`.gitignore`; they stay on disk, finals go to Drive with the Sunday upload). Exceptions: `assets/` and `tests/fixtures/`.
-- Pictures come only from the OpenAI Images API, under Yarin's budget and yes (estimate first, nothing generated without his yes for that stage). Sticker pictures and the gift book and album photos come from ChatGPT in Chrome. Never print the API key.
+- Pictures come only from the OpenAI Images API, under Yarin's budget and yes (estimate first, nothing generated without his yes for that stage). Sticker pictures and the gift book and album photos come from ChatGPT in Chrome. Every new option of any product is text first: no picture before Yarin picks it (26 Dec 2026). Never print the API key.
 - Audience copy: no em dashes, brand LumeBook / לומיבוק, never mention AI, delivery "כ7 ימי עסקים", the Hebrew voice rules in the LumeBook skill `lumebook-hebrew-voice`. `carousel_lib.audience_text_issues` enforces them.
 - Ask Yarin before posting anything to Postiz and never send twice; register every send in the LumeBook content calendar. Links come from LumeBook's `links.make`, never hand-built.
 - Never delete files: move them with LumeBook's tool pointed at this repo, from this folder: `LUMEBOOK_SAFE_DELETE_ROOT="$PWD" python3 ../Lumebook/tools/safe_delete.py move PATH --why "..."` (they go to `_to-delete/`, not in git, listed in its README; only when GitHub has the file).

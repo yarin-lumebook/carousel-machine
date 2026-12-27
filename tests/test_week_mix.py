@@ -101,6 +101,27 @@ class GiftAlbum(unittest.TestCase):
             with self.assertRaises(ga.NeedsPictures):
                 ga.produce(key, lambda **kw: None)
 
+    def test_words_first_and_no_picture_before_the_pick(self):
+        """Yarin, 26 Dec 2026: the gift books and albums first give the text, like the kids' books."""
+        key = next(k for k in ga.keys() if ga.load(k).get("pictures"))
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(ga, "PICS", Path(t)), mock.patch.object(ga, "SHEETS", Path(t) / "sheets"):
+            it = ga.item(key)
+            self.assertTrue(it["text_only"])
+            self.assertEqual((it["images"], it["thumb"], it["render_problems"]), ([], "", []))
+            self.assertEqual(len(it["cards"]), len(it["rows"]))
+            with mock.patch.object(ga, "picked", return_value=[]):
+                with self.assertRaises(SystemExit):
+                    ga.plan_sheets([key])
+                self.assertEqual(ga.plan_sheets(), [])
+            with mock.patch.object(ga, "picked", return_value=[key]):
+                self.assertTrue(ga.plan_sheets())
+                self.assertEqual(ga.plan_sheets(), [])   # not planned twice
+
+    def test_every_open_gift_and_album_day_has_options(self):
+        plan = wm.load("mix-2027-01")
+        short = [d["date"] for d in plan["days"] if d["product"] != "kid" and d["date"] >= "2027-01-01" and len(d["options"]) < 5]
+        self.assertEqual(short, [])
+
     def test_an_edit_keeps_the_yellow_highlight(self):
         key = next(k for k in ga.keys() if "==" in ga.load(k)["slides"][0].get("head", ""))
         shown = next(v for r in ga.item(key)["rows"] for p, _, v in r["fields"] if p == "slides.0.head")

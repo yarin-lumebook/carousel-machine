@@ -494,6 +494,28 @@ pre.lb-callout{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
 /* the booklet itself: compose_slides.BOOKLET_CSS and booklet_html (the 3D booklet, 31 Oct 2026) */
 .ss-book{background:var(--surface-2);border-radius:var(--r-sm);padding:var(--sp-2);font-size:var(--fs-callout);line-height:1.6;color:var(--text)}
 .ss-key{font-family:var(--font-2);font-size:var(--fs-caption);color:var(--text-3);margin:0 0 var(--sp-3)}
+/* gift books and albums as words only (gaCard, 26 Dec 2026): the slide's own colour and text, no picture */
+.ga-card{direction:rtl;aspect-ratio:4/5;container-type:inline-size;position:relative;overflow:hidden;border-radius:var(--r-lg);border:1px solid var(--line);box-shadow:var(--shadow-1);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;padding:.75rem;text-align:center;font-family:"Heebo Slide",Heebo,var(--font)}
+.ga-card.cover{justify-content:flex-start;padding-top:1.25rem}
+.ga-card .h{font-weight:900;font-size:clamp(.8rem,10.5cqi,2rem);line-height:1.18}
+.ga-card.cover .h{font-size:clamp(.6875rem,9cqi,2rem)}
+.ga-card.cover .tag{font-size:clamp(.5625rem,5cqi,.9375rem)}
+.ga-card .l{font-weight:600;font-size:clamp(.6875rem,6.4cqi,1.125rem);line-height:1.35}
+.ga-card mark{background:#FFEA00;color:#1A1424;border-radius:.2em;padding:0 .22em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.ga-card .tag{background:#fff;color:#1A1424;font-weight:800;font-size:clamp(.625rem,5.4cqi,.9375rem);border-radius:.4em;padding:.1em .6em}
+.ga-card>.num{position:absolute;top:.5rem;right:.5rem;background:#FFEA00;color:#1A1424;font-weight:900;font-size:clamp(.75rem,8cqi,1.25rem);line-height:1;border-radius:1em;padding:.3em .55em;direction:ltr}
+.ga-card.paper{background:#F7F1E3;color:#2A231B;font-family:"Frank Ruhl Libre","Times New Roman",serif}
+.ga-card .run{position:absolute;top:.5rem;font-size:clamp(.5625rem,4.4cqi,.8125rem);opacity:.6}
+.ga-card .say{align-self:flex-start;font-size:clamp(.75rem,8cqi,1.375rem);line-height:1.2}
+.ga-card .say.other{align-self:flex-end;font-weight:800}
+.ga-card.two{padding:0;gap:0}
+.ga-card .half{flex:1;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;padding:.5rem}
+.ga-card .who{background:#fff;color:#1A1424;font-weight:900;font-size:clamp(.625rem,5.6cqi,.9375rem);border-radius:.4em;padding:.05em .6em}
+.pk-mini .ga-card{border-radius:0;padding:.25rem;gap:.125rem}
+.pk-mini .ga-card .h{font-size:.4375rem}
+.pk-mini .ga-card .tag,.pk-mini .ga-card .l{display:none}
+.ga-f{display:grid;gap:1px}
+.ga-f>span{font-size:var(--fs-caption);color:var(--text-3)}
 .ss-key code{font-family:inherit;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border-radius:4px;padding:0 .3rem;margin-inline-end:.2rem}
 @media (max-width:1280px){.op-body{grid-template-columns:minmax(0,1fr) 18rem}.hs-stage{padding-inline:var(--sp-5)}.st-save{margin-inline:calc(-1 * var(--sp-5))}}
 /* a narrower window (HQ is desktop only, 29 Nov 2026): the picks become a sheet from the toolbar's להפקה, the open carousel one column */
@@ -519,6 +541,7 @@ const S = JSON.parse(document.getElementById('hs-state').textContent);
 const KIND = {kid: 'הילד מספר', expert: 'גישה מקצועית', reco: 'משחקים וספרים', test: 'סבב ניסוי', sticker: 'קרוסלת מדבקות', gift: 'ספר מתנה', album: 'אלבום תמונות'};
 const isTest = it => it.kind === 'test';   // the test batch (test_batch.py, 10 Nov 2026)
 const isSticker = it => it.kind === 'sticker';   // the Sticker List carousels, Mon Wed Fri (sticker_list.py, 11 Dec 2026)
+const nPics = n => n === 1 ? 'תמונה אחת' : `${n} תמונות`;
 const isGA = it => it.kind === 'gift' || it.kind === 'album';   // gift books and photo albums (gift_album.py, 25 Dec 2026)
 const PROD_CHIP = {kid: 'warning', gift: 'info', album: 'success'};
 const ownSave = it => isTest(it) || isSticker(it) || isGA(it) || it.kind === 'reco';   // saved with their own checks and redrawn slides
@@ -578,7 +601,7 @@ function card(it) {
   const a = el('article', 'gc lb-media' + (s.produce && !r ? ' picked' : '')); a.dataset.key = it.key;
   const b = el('button', 'gc-thumb p-' + it.kind); b.type = 'button'; b.setAttribute('aria-label', 'פתיחה: ' + it.cover);
   const src = firstImage(it);
-  const coverCard = () => { if (isStory(it)) return storyCover(it); const c = el('div', 'st-card'), f = it.slides[0] || {}; c.append(el('div', 'h', f.headline || it.cover)); if (f.body) c.append(el('div', 'b', f.body)); return c; };
+  const coverCard = () => { if (isStory(it)) return storyCover(it); if (it.text_only) return gaCard(it.cards[0], 0); const c = el('div', 'st-card'), f = it.slides[0] || {}; c.append(el('div', 'h', f.headline || it.cover)); if (f.body) c.append(el('div', 'b', f.body)); return c; };
   if (src) { const img = el('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.onerror = () => img.replaceWith(coverCard()); b.append(img); }
   else b.append(coverCard());
   b.onclick = () => openCar(it.key); const fr = el('div', 'gc-frame'); fr.append(b); a.append(fr);
@@ -587,7 +610,7 @@ function card(it) {
   const m = el('div', 'gc-meta'); m.append(el('span', 'hs-kind ' + it.kind + (isTest(it) ? ' lb-cat-' + it.cat : '')), el('span', 'who', who(it)));
   if (isTest(it) && it.budget && it.budget.images) m.append(el('span', 'lb-chip', 'עד ' + usd(it.budget.budget_usd)));
   if (it.structure_he && !S.mix) m.append(el('span', 'lb-chip', it.structure_he));
-  if (isGA(it) && it.pictures_missing && !r) m.append(el('span', 'lb-chip warning', `חסרות ${it.pictures_missing} תמונות`));
+  if (it.text_only && !r) m.append(el('span', 'lb-chip', 'טקסט'));
   if (r) m.append(statusPill(r));
   if (s.score) { const sc = el('span', 'hs-badge on', String(s.score)); sc.title = 'ציון: ' + SCORE[s.score]; m.append(sc); }
   a.append(m);
@@ -661,6 +684,7 @@ function pickRow(it, removable) {
   const mini = el('span', 'pk-mini ' + it.kind), src = firstImage(it);
   if (src) { const img = el('img'); img.src = src; img.alt = ''; img.loading = 'lazy'; img.onerror = () => img.remove(); mini.append(img); }
   else if (isStory(it)) mini.append(storyCover(it));
+  else if (it.text_only) mini.append(gaCard(it.cards[0], 0));
   const tx = el('span'); tx.append(el('span', 't lb-clamp-2', it.cover), el('span', 'm', isGA(it) ? `${day(it.date)} · ${KIND[it.kind]}` : isSticker(it) ? `${day(it.date)} · מדבקות · ${it.option_he}` : isTest(it) ? `${day(it.date)} · ${it.topic_he} · ${it.option_he}` : `${it.slot} · ${it.topic_he} · ${it.id}`));
   o.append(mini, tx); row.append(o);
   if (removable) { const x = el('button', 'pk-x', '×'); x.type = 'button'; x.title = 'להוריד מההפקה'; x.setAttribute('aria-label', 'להוריד מההפקה'); x.onclick = () => grade({produce: false}, it.key); row.append(x); }
@@ -897,13 +921,55 @@ function testStage(it, st) {
 /* A Sticker List carousel (sticker_list.py, docs/carousel-format-sticker-list.md): the drawn slides (dashed circles until
    its ChatGPT stickers are in), every text of every slide, the caption and the Facebook text, editable (saved through
    /api/save-sticker, which draws the slides again); the stickers each slide gets. */
+/* A gift book or album slide as words only: its colours and its text, with no picture (gift_album.py, text_only). */
+const GA_BG = {mat: '#1E5148', ging: '#A93440', wood: '#4A3325', kraft: '#8A5A30', street: '#1E5FA8', blue: '#122B6B', floral: '#2F5B45', confetti: '#5B2A86', rain: '#33526B', wine: '#5A1630'};   // the plain colour of the paper backgrounds in gift_album_slides.html
+function gaText(cls, value) {   // ==words== are the yellow highlight
+  const e = el('div', cls); String(value || '').split('\n').forEach(l => { const ln = el('div', 'ln');
+    l.split(/==(.+?)==/).forEach((x, i) => { if (x) ln.append(i % 2 ? el('mark', null, x) : document.createTextNode(x)); }); if (!l) ln.innerHTML = '&nbsp;'; e.append(ln); }); return e;
+}
+function gaCard(s, i) {
+  const c = el('div', 'ga-card' + (i ? '' : ' cover'));
+  if (s.t === 'page' || s.t === 'dict') c.classList.add('paper'); else { c.style.background = GA_BG[s.bg] || s.bg || '#1B1B46'; c.style.color = s.fg || '#fff'; }
+  if (s.t === 'split') { c.classList.add('two'); [s.a, s.b].forEach(q => { const h = el('div', 'half'); h.style.background = q.bg; h.style.color = q.fg; h.append(el('span', 'who', q.who), gaText('h', q.text)); c.append(h); }); return c; }
+  if (s.num) c.append(el('span', 'num', String(s.num)));
+  if (s.running) c.append(el('div', 'run', s.running));
+  if (s.head) c.append(gaText('h', s.head));
+  if (s.t === 'coverSplit') c.append(el('div', 'l', `${s.a.who} מול ${s.b.who}`));
+  if (s.chiptext || s.pill) c.append(el('span', 'tag', s.chiptext || s.pill));
+  if (s.label) c.append(el('span', 'tag', s.label));
+  if (s.text) c.append(gaText('h', s.text));
+  if (s.talk) s.talk.forEach(([who, x]) => c.append(gaText('say' + (who === 'me' ? '' : ' other'), '״' + x + '״')));
+  if (s.line) c.append(gaText('l', s.line));
+  return c;
+}
+/* The words of a carousel that has no pictures yet: a text card for each slide, its fields beside it (the card follows the
+   typing) and what the picture will show. */
+function gaDeck(it) {
+  const wrap = el('section', 'st-sec'); wrap.style.marginTop = '0';
+  wrap.append(el('p', 'ss-key', 'לוחצים על טקסט ומקלידים, בלי נקודות. התמונות ייווצרו רק אחרי שתבחרו בקרוסלה להפקה'));
+  const deck = el('div', 'ss-deck');
+  it.rows.forEach((s, i) => {
+    const row = el('div', 'ss-row' + (i ? '' : ' first')), pv = el('div', 'ss-prev'), fs = el('div', 'ss-fields');
+    const now = JSON.parse(JSON.stringify(it.cards[i])); let card = gaCard(now, i); pv.append(card);
+    const n = el('div', 'ss-n'); n.append(el('b', null, String(s.n)), el('span', null, s.role)); fs.append(n);
+    s.fields.forEach(([path, name, value]) => {
+      const parts = path.split('.').slice(2), last = parts.pop(), box = parts.reduce((o, k) => o[k], now), was = String(box[last] || '').split('\n').map(l => l.includes('=='));
+      const f = el('div', 'ga-f'), e = editable('div', last === 'head' || last === 'text' ? 'ss-h' : 'ss-b', value || '', path, null, name);
+      e.addEventListener('input', () => { box[last] = txt(e).split('\n').map((l, k) => was[k] && l ? `==${l}==` : l).join('\n'); const next = gaCard(now, i); card.replaceWith(next); card = next; });
+      f.append(el('span', null, name), e); fs.append(f);
+    });
+    if (s.picture) fs.append(el('p', 'ss-note', 'בתמונה: ' + s.picture));
+    row.append(pv, fs); deck.append(row);
+  });
+  wrap.append(deck); return wrap;
+}
 function stickerStage(it, st) {
   st.append(el('div', 'st-eyebrow', `${day(it.date)} · ${isGA(it) ? KIND[it.kind] + ' · ' + it.post_time : it.when_he + ' · ' + it.option_he}`), el('h1', 'st-h1', it.title));
   const chips = el('div', 'st-chips');
   if (isGA(it)) {
     chips.append(el('span', 'lb-chip ' + PROD_CHIP[it.kind], KIND[it.kind]), el('span', 'lb-chip', it.look_he), el('span', 'lb-chip', `${it.rows.length} שקופיות`));
     (it.tags || []).forEach(t => chips.append(el('span', 'lb-chip', t)));
-    chips.append(el('span', 'lb-chip ' + (it.pictures_missing ? 'warning' : 'success'), it.pictures_missing ? `חסרות ${it.pictures_missing} תמונות` : 'כל התמונות מוכנות'));
+    chips.append(el('span', 'lb-chip ' + (it.text_only ? '' : 'success'), !it.text_only ? 'כל התמונות מוכנות' : it.pictures_missing ? `טקסט, ${nPics(it.pictures_missing)} אחרי הבחירה` : 'טקסט, בלי תמונות חדשות'));
   } else {
     chips.append(el('span', 'lb-chip tint', 'קרוסלת מדבקות'), el('span', 'lb-chip', it.option_he), el('span', 'lb-chip', `${it.rows.length} שקופיות`));
     if (it.angle_he) chips.append(el('span', 'lb-chip', it.angle_he));
@@ -914,6 +980,7 @@ function stickerStage(it, st) {
   st.append(editable('p', 'st-title', it.title, 'title', null, 'כותרת פנימית'));
   const probs = (it.lint || []).filter(x => x.level === 'ERROR').map(x => `${x.path}: ${x.message}`).concat(it.render_problems || []);
   if (probs.length) { const ul = el('ul', 'st-errs'); probs.slice(0, 8).forEach(t => ul.append(el('li', 'lb-callout warning', t))); st.append(ul); }
+  if (it.text_only) { st.append(gaDeck(it)); gaTail(it, st); return; }   // words first, like the kids' packs (Yarin, 26 Dec 2026)
   const grid = el('div', 'st-imgs');
   (it.images || []).forEach((src, n) => { const b = el('button', 'st-img'); b.type = 'button'; const img = el('img'); img.src = src; img.alt = 'שקופית ' + (n + 1); img.loading = n < 6 ? 'eager' : 'lazy'; b.append(img); b.onclick = () => zoom(n); grid.append(b); });
   if (!(it.images || []).length) grid.append(el('p', 'in-keys', 'השקופיות עוד לא צוירו'));
@@ -928,6 +995,10 @@ function stickerStage(it, st) {
     r.append(fs); rows.append(r);
   });
   sec.append(rows); st.append(sec);
+  gaTail(it, st);
+}
+/* The end of a sticker, gift book or album carousel: the caption, the Facebook text, the previews of a finished one, the save bar. */
+function gaTail(it, st) {
   const cap = el('section', 'st-sec'); const ch = el('h2', null, 'כיתוב'); ch.append(el('span', 'hint', isGA(it) ? 'הכותרת ואימוג׳י, הרשימה, שורת שליחה עם 💌, האשטגים בסוף' : 'הבטחה ואימוג׳י, טיפ, כל הרשימה ״1 ...״, שורת שליחה עם 💌, האשטגים בסוף')); cap.append(ch);
   cap.append(editable('div', 'lb-textblock is-boxed', it.caption, 'caption', null, 'כיתוב')); st.append(cap);
   const fb = el('section', 'st-sec'); const fh = el('h2', null, 'הטקסט לפייסבוק'); fh.append(el('span', 'hint', 'ריק: הכיתוב בלי ההאשטגים. הקישור לאתר נוסף לבד בסוף')); fb.append(fh, editable('div', 'lb-textblock is-boxed', it.fb_text, 'fb_text', null, 'טקסט לפייסבוק')); st.append(fb);
@@ -966,15 +1037,15 @@ function stickerProd(it, r, box, btns) {
 function gaProd(it, r, box, btns) {
   const errs = (it.lint || []).filter(x => x.level === 'ERROR');
   if (r) box.append(statusPill(r));
-  box.append(el('p', 'in-keys', !it.pictures_missing ? 'כל התמונות מוכנות. הלחיצה בונה את השקופיות, הכיתוב, הטקסט לפייסבוק וה-ZIP, בלי עלות. שום דבר לא נשלח ל-Postiz.'
-    : `חסרות ${it.pictures_missing} תמונות מתוך ${it.pictures_total}. הן נוצרות ב-ChatGPT בכרום, בלי עלות. לכתוב ל-Claude: ״תכין תמונות ל ${it.id}״.`));
+  box.append(el('p', 'in-keys', it.pictures_missing && !r ? `עכשיו זה טקסט בלבד. ״להפיק עכשיו״ שומר את הבחירה, ואז Claude מכין ${nPics(it.pictures_missing)} ב-ChatGPT בכרום, בלי עלות.` : !it.pictures_missing ? 'כל התמונות מוכנות. הלחיצה בונה את השקופיות, הכיתוב, הטקסט לפייסבוק וה-ZIP, בלי עלות. שום דבר לא נשלח ל-Postiz.'
+    : `נבחרה, ומחכה ל${it.pictures_missing === 1 ? 'תמונה אחת' : '-' + it.pictures_missing + ' תמונות'}. לכתוב ל-Claude: ״תכין תמונות ל ${it.id}״.`));
   if (errs.length) { const ul = el('ul', 'st-errs'); errs.slice(0, 4).forEach(x => ul.append(el('li', 'lb-callout danger', `${x.path}: ${x.message}`))); box.append(ul); }
   const go = el('button', 'lb-btn', r ? 'להמשיך' : 'להפיק עכשיו'); go.type = 'button'; go.disabled = errs.length > 0; go.onclick = () => act('start'); btns.append(go); box.append(btns);
 }
 async function saveEdits() {
   const it = item(cur), ch = edits();
   if (!ch.length || saving) return true;
-  saving = true; $('#st-save-msg').textContent = ownSave(it) ? 'שומר ובונה את השקופיות מחדש...' : 'שומר...'; $('#st-save-btn').disabled = true;
+  saving = true; $('#st-save-msg').textContent = it.text_only ? 'שומר ובודק שהטקסט נכנס...' : ownSave(it) ? 'שומר ובונה את השקופיות מחדש...' : 'שומר...'; $('#st-save-btn').disabled = true;
   try {
     const j = isGA(it) ? await post('/api/save-gift-album', {key: it.key, edits: ch})
             : isSticker(it) ? await post('/api/save-sticker', {key: it.key, edits: ch})

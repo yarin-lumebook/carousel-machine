@@ -1,7 +1,7 @@
 {
  "id": "mix-2027-01",
  "title_he": "ינואר 2027 · שלושת המוצרים",
- "_about": "Written 25 Dec 2026. Sunday and Thursday kids (December's unpicked options, one topic a day, plus unpicked sticker lists), Monday and Wednesday gift books, Tuesday albums. The first album goes out on 29 / 12 / 2026, before the new year.",
+ "_about": "Written 25 Dec 2026. Sunday and Thursday kids (December's unpicked options, one topic a day, plus unpicked sticker lists), Monday and Wednesday gift books, Tuesday albums. The first album goes out on 29 / 12 / 2026, before the new year. 26 Dec 2026: 36 more gift book and album options, words only (their pictures are made after the pick), so every gift book and album day in January starts with 6.",
  "days": [
   {
    "date": "2026-12-29",
@@ -31,7 +31,8 @@
     "gift-album/10-gifts-at-40",
     "gift-album/24-becoming-mom",
     "gift-album/20-dad-love",
-    "gift-album/22-office-types"
+    "gift-album/22-office-types",
+    "gift-album/46-couple-dictionary"
    ]
   },
   {
@@ -43,7 +44,8 @@
     "gift-album/13-soldier-home",
     "gift-album/31-hour-before-shabbat",
     "gift-album/37-where-photos-vanish",
-    "gift-album/39-album-1986-vs-today"
+    "gift-album/39-album-1986-vs-today",
+    "gift-album/63-every-trip"
    ]
   },
   {
@@ -55,7 +57,8 @@
     "gift-album/14-team-roles",
     "gift-album/17-mother-in-law-gifts",
     "gift-album/18-friend-17-vs-47",
-    "gift-album/30-aunt-at-weddings"
+    "gift-album/30-aunt-at-weddings",
+    "gift-album/40-dad-vs-waze"
    ]
   },
   {
@@ -96,7 +99,8 @@
     "gift-album/16-grandma-dictionary",
     "gift-album/25-sister-knows",
     "gift-album/26-last-minute",
-    "gift-album/19-soldier-friday-lines"
+    "gift-album/19-soldier-friday-lines",
+    "gift-album/43-late-friend"
    ]
   },
   {
@@ -106,7 +110,10 @@
    "options": [
     "gift-album/33-army-photos",
     "gift-album/38-grandma-opens-album",
-    "gift-album/12-wedding-then-now"
+    "gift-album/12-wedding-then-now",
+    "gift-album/65-mom-hiding",
+    "gift-album/71-not-in-album",
+    "gift-album/73-rainy-day"
    ]
   },
   {
@@ -118,7 +125,8 @@
     "gift-album/27-which-grandpa",
     "gift-album/28-release-gift",
     "gift-album/29-voice-notes",
-    "gift-album/21-mom-packs"
+    "gift-album/21-mom-packs",
+    "gift-album/47-parents-40-years"
    ]
   },
   {
@@ -155,7 +163,12 @@
    "product": "gift",
    "time": "18:30",
    "options": [
-    "gift-album/3-questions-mom"
+    "gift-album/3-questions-mom",
+    "gift-album/45-retirement-day",
+    "gift-album/60-gift-group",
+    "gift-album/50-five-people",
+    "gift-album/57-new-mom-coffee",
+    "gift-album/62-wedding-speech"
    ]
   },
   {
@@ -164,7 +177,11 @@
    "time": "18:30",
    "options": [
     "gift-album/7-grandma-photos",
-    "gift-album/36-parents-before-kids"
+    "gift-album/36-parents-before-kids",
+    "gift-album/64-baby-first-year",
+    "gift-album/67-dads-70-album",
+    "gift-album/68-wedding-guests",
+    "gift-album/75-leaving-home"
    ]
   },
   {
@@ -172,7 +189,12 @@
    "product": "gift",
    "time": "18:30",
    "options": [
-    "gift-album/11-mom-gift-6-vs-36"
+    "gift-album/11-mom-gift-6-vs-36",
+    "gift-album/42-no-gift-needed",
+    "gift-album/44-relocation",
+    "gift-album/48-grandpa-80",
+    "gift-album/58-after-30",
+    "gift-album/61-dad-jokes"
    ]
   },
   {
@@ -209,7 +231,11 @@
    "time": "18:30",
    "options": [
     "gift-album/2-husbands",
-    "gift-album/23-anniversary-1-vs-25"
+    "gift-album/23-anniversary-1-vs-25",
+    "gift-album/41-mom-60",
+    "gift-album/49-bachelor-plan",
+    "gift-album/52-family-group",
+    "gift-album/56-good-friend"
    ]
   },
   {
@@ -217,7 +243,12 @@
    "product": "album",
    "time": "18:30",
    "options": [
-    "gift-album/34-first-year-together"
+    "gift-album/34-first-year-together",
+    "gift-album/66-take-it-again",
+    "gift-album/69-grandpa-sends",
+    "gift-album/70-mitzvah-ages",
+    "gift-album/72-dog-photos",
+    "gift-album/74-group-ten-years"
    ]
   },
   {
@@ -225,7 +256,12 @@
    "product": "gift",
    "time": "18:30",
    "options": [
-    "gift-album/9-bad-gifts-her"
+    "gift-album/9-bad-gifts-her",
+    "gift-album/51-farewell-card",
+    "gift-album/53-siblings",
+    "gift-album/54-grandma-fridge",
+    "gift-album/55-first-dinner",
+    "gift-album/59-call-with-mom"
    ]
   },
   {

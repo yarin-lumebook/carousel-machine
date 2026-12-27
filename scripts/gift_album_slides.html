@@ -108,7 +108,7 @@ const R={ print(d,i){const tilt=d.straight?0:[-1.6,1.4,-1.1,1.8][i%4],top=d.num&
  phone(d){return H(d.head,44,960,212,108)+`<div class="iph" style="left:215px;top:280px;width:650px;height:1200px"><div class="scr"><div class="abs" style="left:0;right:0;top:${-(d.up||0)}px;height:724px;${U(d.img)};background-size:cover;background-position:center"></div><div class="isl"></div></div></div><div class="abs" style="left:0;right:0;top:980px;bottom:0;background:${d.bg};box-shadow:0 -18px 40px #0007"></div>`+NUM(d.num,880,270)+
    LABEL(d.label,944)+L(d.line,1062,180,66,{s:"font-weight:700"})+AT},
  /* a dictionary entry: the photo, the phrase and what it means */
- dict(d){return `<div class="run">מילון סבתא</div><div class="abs ph" style="${U(d.img)};left:150px;top:132px;width:780px;height:560px;border-radius:6px;background-position:${d.pos||"50% 30%"}"></div>`+
+ dict(d){return `<div class="run">${d.running||"מילון סבתא"}</div><div class="abs ph" style="${U(d.img)};left:150px;top:132px;width:780px;height:560px;border-radius:6px;background-position:${d.pos||"50% 30%"}"></div>`+
    H(d.head,716,940,214,128,{s:"font-family:Ruhl;letter-spacing:0"})+`<div class="abs" style="left:0;right:0;top:948px;text-align:center;font-size:40px;font-weight:600;opacity:.65">${d.label}</div>`+
    H(d.line.split("\n").map(x=>`==${x}==`).join("\n"),1008,940,200,86,{s:"font-family:Ruhl;letter-spacing:0;line-height:1.2"})+`<div class="pn">${+d.num*2+1}</div><div class="at" style="font-family:Heebo">@lumebook.il</div>`},
  /* two photos side by side, for then and now */

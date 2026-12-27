@@ -14,13 +14,17 @@ gift-album/
   runs/ID/             a production: final/ (NN.png, caption, ZIP), facebook/facebook.txt, postiz.json
   versions/ID/         the carousel before every saved edit
 
-Pictures come from ChatGPT in Chrome, 4 to a sheet, words only, no cost. The cover picture is made first, so every option can be
-judged; the other pictures are made when Yarin picks it (producing waits in "מחכה לתמונות מ-ChatGPT").
+Text first, like the kids' books (Yarin, 26 Dec 2026: "you made high fidelity examples unlike the kids books which first give me
+the text and then spends the time and chatgpt tokens for production, fix that"). A new option is words only: the page shows it as
+text cards, each with a line on what its picture will show. No picture is made before Yarin picks it: `sheets` plans pictures only
+for the carousels he picked ("להפקה" or a production in "מחכה לתמונות מ-ChatGPT"). Pictures come from ChatGPT in Chrome, 4 to a
+sheet, no cost, and their English prompts are written after the pick too.
 
   python3 scripts/gift_album.py status
   python3 scripts/gift_album.py lint [ID ...]
   python3 scripts/gift_album.py render [ID ...]
-  python3 scripts/gift_album.py sheets [ID ...] [--covers]    plan the sheets of the missing pictures, print each prompt
+  python3 scripts/gift_album.py check [ID ...]                do the words fit the slides (drawn in a scratch folder, nothing kept)
+  python3 scripts/gift_album.py sheets [ID ...]               plan the sheets of the picked carousels' missing pictures, print each prompt
   python3 scripts/gift_album.py import SHEET FILE.png         cut a downloaded sheet into its pictures
   python3 scripts/gift_album.py ideas                         one line per idea made so far, to read before writing new ones
 """
@@ -131,16 +135,34 @@ def sheet_prompt(slots):
             f"and no other border. The four photographs are unrelated. {STYLE} {body}")
 
 
-def plan_sheets(todo=None, covers=False):
-    """Group the missing pictures into sheets of 4 (sheets/NAME.json) and return [(name, prompt)]. A picture already waiting
-    in a planned sheet is not planned twice."""
+def picked():
+    """The carousels Yarin picked and that are not finished: "להפקה" is on, or a production waits for its pictures."""
+    import grades
+    import producer
+    runs, marks = producer.load()["runs"], grades.load()["grades"]
+    on = {k for k, r in runs.items() if r.get("status") != "done"} | {k for k, g in marks.items() if g.get("produce") and (runs.get(k) or {}).get("status") != "done"}
+    return [k for k in keys() if f"{ID}/{k}" in on]
+
+
+def plan_sheets(todo=None):
+    """Group the missing pictures of the picked carousels into sheets of 4 (sheets/NAME.json) and return [(name, prompt)].
+    A picture already waiting in a planned sheet is not planned twice. A carousel Yarin did not pick is refused."""
+    chosen = picked()
+    not_picked = [k for k in todo or [] if k not in chosen]
+    if not_picked:
+        raise SystemExit("not picked yet, so no pictures (text first, Yarin, 26 Dec 2026): " + ", ".join(not_picked))
+    todo = todo or chosen
+    bare = [f"{k}/{n}" for k in todo for n in missing_pictures(k) if not load(k)["pictures"][n].get("prompt")]
+    if bare:
+        raise SystemExit('write "prompt" (English, what the photo shows) for: ' + ", ".join(bare))
     SHEETS.mkdir(parents=True, exist_ok=True)
-    planned = {(s["id"], s["pic"]) for p in SHEETS.glob("*.json") for s in read(p)["slots"]}
+    plans = [read(p) for p in SHEETS.glob("*.json")]   # a sheet planned before the pick (25 Dec 2026) and never made does not count
+    planned = {(s["id"], s["pic"]) for m in plans if (SHEETS / f"{m['name']}.png").exists() or all(s["id"] in chosen for s in m["slots"]) for s in m["slots"]}
     slots = []
-    for key in todo or keys():
+    for key in todo:
         car = load(key)
         for n in missing_pictures(key, car):
-            if (key, n) in planned or (covers and not n.startswith("c")):
+            if (key, n) in planned:
                 continue
             slots.append({"id": key, "pic": n, "prompt": car["pictures"][n]["prompt"]})
     out, k = [], len(list(SHEETS.glob("*.json")))
@@ -251,6 +273,9 @@ def lint(car, key=None):
         issues.append(_issue("ERROR", "caption", "the hashtag line is the caption's last line"))
     elif len(lib.EMOJI_RE.findall(car["caption"])) < 2 or not lib.EMOJI_RE.search(lines[0]) or not lib.EMOJI_RE.search(lines[-2]):
         issues.append(_issue("WARN", "caption", "one emoji on the first line and one on the share line"))
+    used = {n for s in car["slides"] for n in _pic_names(s)}
+    for n in sorted(used - set(car.get("pictures") or {})) + [n for n, p in (car.get("pictures") or {}).items() if not p.get("what_he")]:
+        issues.append(_issue("ERROR", f"pictures.{n}", "say what this picture shows (what_he)"))
     if re.search("לומבוק", json.dumps(car, ensure_ascii=False)):
         issues.append(_issue("ERROR", "car", "the brand is לומיבוק"))
     return issues
@@ -304,6 +329,15 @@ def render_many(jobs):
     return found
 
 
+def check(todo=None):
+    """Do the words fit: every slide drawn in a scratch folder with a grey card for a picture not made yet. {key: [problems]}"""
+    tmp = Path(tempfile.mkdtemp(prefix="gift-album-check-"))
+    try:
+        return render_many([(k, tmp / k) for k in todo or keys()])
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def contact_sheet(out):
     from PIL import Image
     pngs = sorted(out.glob("[0-9][0-9].png"))
@@ -350,15 +384,20 @@ def item(key):
     images = [f"{_url(p)}?v={int(p.stat().st_mtime)}" for p in (sdir / f"{i:02d}.png" for i in range(1, len(car["slides"]) + 1)) if p.exists()]
     rep = sdir / "render-report.json"
     miss = missing_pictures(k, car)
+    text_only = bool(miss) or not images   # words until every picture is there and drawn; a cover that was already made keeps showing on the grid
     small = sdir / "thumb.jpg"
+    if text_only:
+        images = []
+        if not small.exists() or [n for n in _pic_names(car["slides"][0]) if n in miss]:
+            small = sdir / "none"
     cover = lib.collapse(car["slides"][0].get("head", "").replace("==", ""))
     return {"batch": ID, "key": f"{ID}/{k}", "kind": car["product"], "product": car["product"], "format": FORMAT, "id": k, "title": car["title"],
             "topic_he": car["title"], "topic_id": car["topic_id"], "look_he": car.get("look_he", ""), "season_he": car.get("when_he", ""), "tags": car.get("tags", []),
             "cover": cover, "headlines": [lib.collapse(s.get("head", "").replace("==", "")) for s in car["slides"] if s.get("head")],
             "slides": [{"n": i + 1, "headline": lib.collapse((s.get("head") or s.get("text") or "").replace("==", ""))} for i, s in enumerate(car["slides"])],
-            "rows": slide_rows(car), "images": images, "thumb": f"{_url(small)}?v={int(small.stat().st_mtime)}" if small.exists() else "", "caption": car.get("caption", ""), "fb_text": car.get("fb_text", ""),
+            "rows": slide_rows(car), "text_only": text_only, "cards": car["slides"] if text_only else [], "images": images, "thumb": f"{_url(small)}?v={int(small.stat().st_mtime)}" if small.exists() else "", "caption": car.get("caption", ""), "fb_text": car.get("fb_text", ""),
             "pictures_total": len(car.get("pictures") or {}), "pictures_missing": len(miss), "lint": issue_dicts(lint(car, k)),
-            "render_problems": read(rep).get("problems", []) if rep.exists() else ["עוד לא צוירו שקופיות"], "errors": []}
+            "render_problems": [] if text_only else read(rep).get("problems", []) if rep.exists() else ["עוד לא צוירו שקופיות"], "errors": []}
 
 
 def issue_dicts(issues):
@@ -413,7 +452,8 @@ def save(key, edits, render_png=True):
     except Exception:  # noqa: BLE001 - the edit is saved; the voice log is a bonus
         pass
     issues = lint(car, key)
-    problems = render_many([(key, SLIDES / key)])[key] if render_png else []
+    waiting = missing_pictures(key, car)
+    problems = [] if not render_png else check([key])[key] if waiting and not (SLIDES / key / "thumb.jpg").exists() else render_many([(key, SLIDES / key)])[key]   # words only: checked, nothing kept
     return {"changed": len(changes), "valid": not any(i.level == "ERROR" for i in issues),
             "errors": [{"path": str(i.path), "message": i.message} for i in issues if i.level == "ERROR"],
             "warnings": [{"path": str(i.path), "message": i.message} for i in issues if i.level == "WARN"],
@@ -491,11 +531,9 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("status")
     sub.add_parser("ideas")
-    for name in ("lint", "render", "sheets"):
+    for name in ("lint", "check", "render", "sheets"):
         p = sub.add_parser(name)
         p.add_argument("keys", nargs="*")
-        if name == "sheets":
-            p.add_argument("--covers", action="store_true")
     p = sub.add_parser("import")
     p.add_argument("sheet")
     p.add_argument("file")
@@ -516,11 +554,19 @@ def main():
                 bad += i.level == "ERROR"
         print(f"{bad} errors")
         sys.exit(1 if bad else 0)
+    elif a.cmd == "check":
+        found = check(a.keys)
+        for k, probs in found.items():
+            print(k, "; ".join(probs) or "ok")
+        sys.exit(1 if any(found.values()) else 0)
     elif a.cmd == "render":
-        for k, probs in render_many([(k, SLIDES / k) for k in a.keys or keys()]).items():
+        for k in a.keys or [k for k in keys() if not missing_pictures(k)]:
+            if missing_pictures(k):
+                sys.exit(f"{k} has no pictures yet; its words show on the page. To see if they fit: gift_album.py check {k}")
+        for k, probs in render_many([(k, SLIDES / k) for k in a.keys or keys() if not missing_pictures(k)]).items():
             print(k, "; ".join(probs) or "ok")
     elif a.cmd == "sheets":
-        for name, prompt in plan_sheets(a.keys, a.covers):
+        for name, prompt in plan_sheets(a.keys):
             print(f"=== {name}\n{prompt}\n")
     elif a.cmd == "import":
         print("\n".join(import_sheet(a.sheet, a.file)))

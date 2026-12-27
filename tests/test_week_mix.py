@@ -11,6 +11,7 @@ from unittest import mock
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "scripts"))
+import caption_sync  # noqa: E402
 import gift_album as ga  # noqa: E402
 import week_mix as wm  # noqa: E402
 
@@ -127,7 +128,7 @@ class GiftAlbum(unittest.TestCase):
         shown = next(v for r in ga.item(key)["rows"] for p, _, v in r["fields"] if p == "slides.0.head")
         self.assertNotIn("==", shown)
         with tempfile.TemporaryDirectory() as t, mock.patch.object(ga, "CARS", Path(t)), mock.patch.object(ga, "VERSIONS", Path(t) / "v"), \
-                mock.patch.object(ga.lib, "log_voice_edits") as log:
+                mock.patch.object(ga.lib, "log_voice_edits") as log, mock.patch.object(caption_sync, "EDITS", Path(t) / "edits.json"):
             car = json.loads((HERE.parent / "gift-album" / "carousels" / f"{key}.json").read_text(encoding="utf-8"))
             (Path(t) / f"{key}.json").write_text(json.dumps(car, ensure_ascii=False), encoding="utf-8")
             r = ga.save(key, [{"field": "slides.0.head", "value": shown + " כן"}], render_png=False)

@@ -509,6 +509,7 @@ def slide_rows(car):
 
 def items():
     """Every sticker list carousel as a Carousel Machine item (kind "sticker"), in day order, a before b before c."""
+    import caption_sync
     days = {d["date"]: d for d in plan().get("days", [])}
     out = []
     for key in keys():
@@ -519,7 +520,7 @@ def items():
         images = [f"{_url(p)}?v={int(p.stat().st_mtime)}" for p in (sdir / f"{i:02d}.png" for i in range(1, n + 1)) if p.exists()]
         rep = sdir / "render-report.json"
         render_problems = read(rep).get("problems", []) if rep.exists() else ["עוד לא צוירו שקופיות"]
-        issues = lint(car, key)
+        issues = lint(caption_sync.with_repeats(f"{ID}/{key}", car, texts_of(car)), key)   # an edited item is no error: Produce puts it in the caption's list
         cover = lib.collapse(f'{car["cover"]["number"]} {car["cover"]["line1"]} {car["cover"]["line2"]}')
         out.append({
             "batch": ID, "key": f"{ID}/{key}", "kind": "sticker", "format": FORMAT, "id": key, "date": date, "option": car["option"],
@@ -584,6 +585,17 @@ def apply_edits(car, edits):
     return changes
 
 
+def backup(key):
+    """versions/KEY/vN.json: the carousel before a change."""
+    vdir = VERSIONS / key
+    vdir.mkdir(parents=True, exist_ok=True)
+    k = 1
+    while (vdir / f"v{k}.json").exists():
+        k += 1
+    shutil.copy2(car_path(key), vdir / f"v{k}.json")
+    return f"versions/{key}/v{k}.json"
+
+
 def save(key, edits, render_png=True):
     """Edits from Carousel Machine: back up, apply, log the voice edits, lint, draw the draft slides again."""
     path = car_path(key)
@@ -594,13 +606,10 @@ def save(key, edits, render_png=True):
         return {"error": str(exc)}
     if not changes:
         return {"changed": 0, "errors": [], "warnings": []}
-    vdir = VERSIONS / key
-    vdir.mkdir(parents=True, exist_ok=True)
-    k = 1
-    while (vdir / f"v{k}.json").exists():
-        k += 1
-    shutil.copy2(path, vdir / f"v{k}.json")
+    kept = backup(key)
     lib.write_json(path, car)
+    import caption_sync   # Produce brings the caption in line with the edited slides (27 Dec 2026)
+    caption_sync.note(f"{ID}/{key}", [(c["field"], c["before"]) for c in changes if c["field"] not in ("title", "caption", "fb_text")])
     records = [{"at": lib.now_local().isoformat(timespec="seconds"), "pack_date": car["date"], "direction": "sticker-list",
                 "option": key, "field": c["field"], "slide": None, "role": "", "child_gender": None, "addressee": "parents",
                 "kind": lib.edit_kind(c["before"], c["after"]), "before": c["before"], "after": c["after"]}
@@ -609,12 +618,12 @@ def save(key, edits, render_png=True):
         lib.log_voice_edits(records)
     except Exception:  # noqa: BLE001 - the edit is saved; the voice log is a bonus
         pass
-    issues = lint(car, key)
+    issues = lint(caption_sync.with_repeats(f"{ID}/{key}", car, texts_of(car)), key)
     problems = render(key) if render_png else []
     return {"changed": len(changes), "valid": not any(i.level == "ERROR" for i in issues),
             "errors": [{"path": str(i.path), "message": i.message} for i in issues if i.level == "ERROR"],
             "warnings": [{"path": str(i.path), "message": i.message} for i in issues if i.level == "WARN"],
-            "render_problems": problems, "backup": f"versions/{key}/v{k}.json"}
+            "render_problems": problems, "backup": kept}
 
 
 # ---------------------------------------------------------------- production

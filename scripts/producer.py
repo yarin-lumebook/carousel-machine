@@ -427,8 +427,21 @@ def _compose(key, run_dir):
     _update(key, status="done", done_at=now_iso(), spent_usd=spent(run_dir), warning=warn, rtl_problems=len(problems), **files)
 
 
+def _follow_slides(key):
+    """The caption follows the slides Yarin edited (caption_sync.py, 27 Dec 2026), before anything is frozen or exported. It never
+    stops a production: what could not be checked is shown on the page."""
+    import caption_sync
+    if not caption_sync.waiting(key):
+        return
+    _update(key, status="fixing", error=None)
+    _update(key, status_he="מעדכן את הכיתוב לפי העריכות")
+    _update(key, caption_sync=caption_sync.run(key))
+
+
 def _work(key, item, action, note=None):
     try:
+        if action == "start" and item["kind"] in ("sticker", "gift", "album"):
+            _follow_slides(key)
         if item["kind"] == "sticker":   # a Sticker List carousel (sticker_list.py, 11 Dec 2026): stickers from ChatGPT, no cost
             import sticker_list
             _update(key, status="preparing", status_he="בודק מדבקות", error=None, warning=None)
@@ -476,6 +489,7 @@ def _work(key, item, action, note=None):
             _update(key, status="fixing", error=None)
             fixed = autofix.run(item)
             _update(key, fixed=[{k: c.get(k) for k in ("field", "slide", "before", "after")} for c in fixed])
+        _follow_slides(key)
         _update(key, status="preparing", error=None)
         run_dir = _prepare(item)
         _update(key, run_dir=rel(run_dir), spent_usd=spent(run_dir), backend=lib.picture_backend())
@@ -550,7 +564,7 @@ def start(item):
         rec = get(key)
         if rec and rec.get("status") in BUSY + ("review", APPROVAL):
             return rec
-        rec = _update(key, status="queued", requested_at=now_iso(), error=None, warning=None, declined=None, fixed=None,
+        rec = _update(key, status="queued", requested_at=now_iso(), error=None, warning=None, declined=None, fixed=None, caption_sync=None,
                       approval=None, pending=None, grant=None, **_item_fields(item))
     _pool.submit(_work, key, item, "start")
     return rec

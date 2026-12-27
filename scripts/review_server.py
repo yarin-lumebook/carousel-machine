@@ -52,8 +52,10 @@ import grades  # noqa: E402
 import producer  # noqa: E402
 import studio  # noqa: E402
 import test_batch  # noqa: E402
+import caption_sync  # noqa: E402
 import gift_album  # noqa: E402
 import sticker_list  # noqa: E402
+import story_lib  # noqa: E402
 import week_mix  # noqa: E402
 import validate_pack  # noqa: E402
 
@@ -214,6 +216,21 @@ def sync_examples(pack, changes, folder):
     return out
 
 
+def refresh_post_text(pack, changes):
+    """The written post texts follow the edited caption and slides, punctuation kept."""
+    for d in pack["directions"]:
+        for v in d["versions"]:
+            if isinstance(v.get("post_text"), dict) and any(c["option"] == v["id"] for c in changes):
+                v["post_text"] = lib.post_texts(v)
+
+
+def note_edits(date, changes):
+    """Slide texts that changed: Produce brings the caption in line with them (caption_sync.py)."""
+    for oid in dict.fromkeys(c["option"] for c in changes):
+        caption_sync.note(f"{date}/{oid}", [(f'slide-{c["slide"]}.{c["field"]}', story_lib.strip_markup(c["before"])) for c in changes
+                                            if c["option"] == oid and c.get("slide") and c["field"] in ("headline", "body", "label")])
+
+
 def voice_records(pack, changes, date):
     """Edits to audience copy, with context, for the voice skill to learn from (examples/edits.jsonl)."""
     by_id = {v["id"]: (d["id"], v) for d in pack["directions"] for v in d["versions"]}
@@ -262,12 +279,11 @@ def save(date, edits, drafts=lib.DRAFTS, history_path=lib.HISTORY, edits_log=lib
     if not changes:
         return {"changed": 0, "errors": [], "warnings": [], "note": "nothing changed"}
     synced = sync_examples(pack, changes, folder)
-    for d in pack["directions"]:   # the written post texts follow the edited caption and slides, punctuation kept
-        for v in d["versions"]:
-            if isinstance(v.get("post_text"), dict) and any(c["option"] == v["id"] for c in changes):
-                v["post_text"] = lib.post_texts(v)
+    refresh_post_text(pack, changes)
     backup = snapshot(folder)
     lib.write_json(pack_path, pack)
+    if folder.parent == Path(lib.DRAFTS):
+        note_edits(date, changes)
     logged = lib.log_voice_edits(voice_records(pack, changes, date), edits_log)
     voice = lib.voice_status(edits_path=edits_log)
     issues = validate_pack.pack_issues(pack, history=lib.load_history(history_path), voice=voice)

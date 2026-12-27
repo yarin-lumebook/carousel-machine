@@ -6,7 +6,7 @@ Carousels for LumeBook's two other products (25 / 12 / 2026). Yarin picked the l
 
 - Realistic photos of made up people, never stickers, never a cartoon. Looks (one per carousel, `look_he`): printed photos, "which type are you" with sample covers, storybook pages, one big photo, then vs now, inside a phone, a WhatsApp chat, a dictionary, notes.
 - 10 slides at most (Postiz). No periods, no price, no code, no word about AI, no "order by" date. Only the last slide asks, and it asks to send it to a person.
-- The caption: the title and an emoji, the list, the 💌 line, hashtags last. Facebook gets slide 1 with the same text and a link to the product's page (tagged when it is sent).
+- The caption: the title and an emoji, the list, the 💌 line, hashtags last. It follows slide edits when Yarin presses Produce (`scripts/caption_sync.py`). Facebook gets slide 1 with the same text and a link to the product's page (tagged when it is sent).
 - `python3 scripts/gift_album.py lint` checks all of it.
 
 ## Files

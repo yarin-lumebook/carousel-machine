@@ -416,6 +416,15 @@ def _at(car, path):
     return cur, int(parts[-1]) if parts[-1].isdigit() else parts[-1]
 
 
+def backup(key):
+    """versions/ID/vN.json: the carousel before a change."""
+    vdir = VERSIONS / key
+    vdir.mkdir(parents=True, exist_ok=True)
+    k = 1 + max([int(p.stem[1:]) for p in vdir.glob("v*.json")] or [0])
+    shutil.copy2(car_path(key), vdir / f"v{k}.json")
+    return f"versions/{key}/v{k}.json"
+
+
 def save(key, edits, render_png=True):
     """Edits from Carousel Machine: back up, apply, log the voice edits, lint, draw the draft slides again."""
     path = car_path(key)
@@ -440,11 +449,10 @@ def save(key, edits, render_png=True):
         return {"error": str(exc)}
     if not changes:
         return {"changed": 0, "errors": [], "warnings": []}
-    vdir = VERSIONS / key
-    vdir.mkdir(parents=True, exist_ok=True)
-    k = 1 + max([int(p.stem[1:]) for p in vdir.glob("v*.json")] or [0])
-    shutil.copy2(path, vdir / f"v{k}.json")
+    kept = backup(key)
     lib.write_json(path, car)
+    import caption_sync   # Produce brings the caption in line with the edited slides (27 Dec 2026)
+    caption_sync.note(f"{ID}/{key}", [(c["field"], c["before"]) for c in changes if c["field"].startswith("slides.")])
     try:
         lib.log_voice_edits([{"at": lib.now_local().isoformat(timespec="seconds"), "pack_date": lib.now_local().date().isoformat(), "direction": FORMAT, "option": key,
                               "field": c["field"], "slide": None, "role": "", "child_gender": None, "addressee": "adults", "kind": lib.edit_kind(c["before"], c["after"]),
@@ -457,7 +465,7 @@ def save(key, edits, render_png=True):
     return {"changed": len(changes), "valid": not any(i.level == "ERROR" for i in issues),
             "errors": [{"path": str(i.path), "message": i.message} for i in issues if i.level == "ERROR"],
             "warnings": [{"path": str(i.path), "message": i.message} for i in issues if i.level == "WARN"],
-            "render_problems": problems, "backup": f"versions/{key}/v{k}.json"}
+            "render_problems": problems, "backup": kept}
 
 
 # ---------------------------------------------------------------- production

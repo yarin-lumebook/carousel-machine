@@ -1560,6 +1560,13 @@ def post_text_issues(path, version):
 # *לא מהווה ייעוץ רפואי... from all future posts"); it stays only so strip_disclaimer can take it off older texts.
 # ---------------------------------------------------------------------------
 
+# Every prompt that writes Hebrew for a post carries these (autofix.py, caption_sync.py).
+HEBREW_GENDER_RULES = """Masculine and feminine forms (Yarin, 27 Dec 2026: "mind feminine and masculine forms in Hebrew and respect them when writing"):
+- Every verb, participle, adjective, number and pronoun agrees in gender and number with the person or thing it speaks about: מי שתמיד מצלמת, סוף סוף היא בתמונה / מי שתמיד מצלם, סוף סוף הוא בתמונה; תמונה מטושטשת, אלבום מודפס; שלוש תמונות, שלושה אלבומים
+- The slides decide who is a man, a woman, a boy, a girl or a group. When a slide changed someone's gender or number, every word about that same person changes with it (verb, adjective, pronoun, שלו / שלה / שלהם), in every line, also in lines that do not repeat the slide
+- Do not change the gender of anyone else, and never guess one: where the slides leave it open, use words that fit both, or the plural
+- Address the reader the way the text already does (plural שלחו, תפתחו; a mother in the feminine singular תגידי, תשמרי) and never mix the two"""
+
 SLIDE_DISCLAIMER = ("אין במוצג או באמור כדי להוות תחליף לייעוץ רפואי או המלצה לפעולה. בכל ספק יש לפנות לגורם רפואי "
                     "מוסמך כדי לשלול בעיה רפואית. ניתן למטרת ידע כללי ועל דעתי האישית בלבד.")
 CAPTION_DISCLAIMER = "*לא מהווה ייעוץ רפואי/תחליף לייעוץ רפואי ולא מהווה המלצה לפעולה כלשהי. בכל ספק יש לפנות לגורם רפואי מוסמך"

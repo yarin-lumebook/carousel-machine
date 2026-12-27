@@ -85,6 +85,8 @@ def _prompt(pack, v, errors):
 Yarin wrote or edited this copy. Make the SMALLEST change that clears every error below, keep his wording and meaning
 everywhere else, and keep each line inside the character limit the error names. Natural everyday Israeli Hebrew, correct grammar.
 
+{lib.HEBREW_GENDER_RULES}
+
 Hard rules: never address the dad or use masculine-singular "you" (אתה, בוא נ...) anywhere, even inside a quote the parent says
 to the child: rephrase the verb instead (e.g. «אם אתה ממשיך» -> «אם תמשיך»). Address mom (feminine singular) or both parents (plural)
 as the option's addressee says. No em dashes. Brand is לומיבוק. Never mention AI. Line breaks are "\\n"; a headline has at most 3 lines.
@@ -107,12 +109,12 @@ def _claude_bin():
     return shutil.which("claude") or str(Path.home() / ".local/bin/claude")
 
 
-def ask_claude(pack, v, errors):
-    """Field edits from `claude -p`, run from an empty temp folder so no project hooks or instructions load."""
+def claude_json(prompt, timeout=CLAUDE_TIMEOUT):
+    """The JSON object `claude -p` answers with, run from an empty temp folder so no project hooks or instructions load."""
     with tempfile.TemporaryDirectory(prefix="lb-autofix-") as tmp:
         p = subprocess.run([_claude_bin(), "-p", "--model", MODEL, "--tools", "", "--output-format", "text",
                             "--no-session-persistence", "--setting-sources", ""],
-                           input=_prompt(pack, v, errors), capture_output=True, text=True, timeout=CLAUDE_TIMEOUT, cwd=tmp,
+                           input=prompt, capture_output=True, text=True, timeout=timeout, cwd=tmp,
                            env={**os.environ, "PATH": os.environ.get("PATH", "") + ":" + str(Path.home() / ".local/bin")})
     out = p.stdout or ""
     m = re.search(r"\{.*\}", out, re.S)
@@ -121,7 +123,12 @@ def ask_claude(pack, v, errors):
                            "מריצים claude בטרמינל, מתחברים, ולוחצים להמשיך מאותה נקודה.")
     if p.returncode or not m:
         raise RuntimeError("Claude לא ענה לתיקון: " + (out or p.stderr or "")[-400:])
-    edits = json.loads(m.group(0)).get("edits") or []
+    return json.loads(m.group(0))
+
+
+def ask_claude(pack, v, errors):
+    """Field edits that clear the errors."""
+    edits = claude_json(_prompt(pack, v, errors)).get("edits") or []
     return [{"option": v["id"], "field": e["field"], "slide": e.get("slide"), "value": str(e.get("value", ""))}
             for e in edits if isinstance(e, dict) and e.get("field")]
 
@@ -139,6 +146,8 @@ def save(date, edits, how):
     if not changes:
         return []
     review_server.sync_examples(pack, changes, folder)
+    review_server.refresh_post_text(pack, changes)
+    review_server.note_edits(date, changes)
     review_server.snapshot(folder)
     lib.write_json(pack_path, pack)
     create_review.write_review(pack_path)

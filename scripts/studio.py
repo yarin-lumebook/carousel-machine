@@ -1022,6 +1022,7 @@ function gaTail(it, st) {
 function stickerProd(it, r, box, btns) {
   const errs = (it.lint || []).filter(x => x.level === 'ERROR');
   if (r) box.append(statusPill(r));
+  captionNews(r, box);
   if (r && r.error) box.append(el('pre', 'lb-callout danger', r.error));
   if (!it.stickers_ready) {
     box.append(el('p', 'in-keys', r ? 'מחכה למדבקות מ-ChatGPT. לכתוב ל-Claude: ״תכין מדבקות ל-' + it.id + '״. Claude מכין את הגיליון ב-ChatGPT בכרום, גוזר אותו, ואז מקליט את השקופיות.'
@@ -1037,6 +1038,7 @@ function stickerProd(it, r, box, btns) {
 function gaProd(it, r, box, btns) {
   const errs = (it.lint || []).filter(x => x.level === 'ERROR');
   if (r) box.append(statusPill(r));
+  captionNews(r, box);
   box.append(el('p', 'in-keys', it.pictures_missing && !r ? `עכשיו זה טקסט בלבד. ״להפיק עכשיו״ שומר את הבחירה, ואז Claude מכין ${nPics(it.pictures_missing)} ב-ChatGPT בכרום, בלי עלות.` : !it.pictures_missing ? 'כל התמונות מוכנות. הלחיצה בונה את השקופיות, הכיתוב, הטקסט לפייסבוק וה-ZIP, בלי עלות. שום דבר לא נשלח ל-Postiz.'
     : `נבחרה, ומחכה ל${it.pictures_missing === 1 ? 'תמונה אחת' : '-' + it.pictures_missing + ' תמונות'}. לכתוב ל-Claude: ״תכין תמונות ל ${it.id}״.`));
   if (errs.length) { const ul = el('ul', 'st-errs'); errs.slice(0, 4).forEach(x => ul.append(el('li', 'lb-callout danger', `${x.path}: ${x.message}`))); box.append(ul); }
@@ -1129,6 +1131,7 @@ function renderProd() {
   if (r.error) box.append(el(r.declined ? 'p' : 'pre', 'lb-callout danger', r.error));
   if (r.warning) box.append(el('p', 'lb-callout warning', r.warning));
   if (r.fixed && r.fixed.length) { const ul = el('ul', 'in-checks'); r.fixed.forEach(f => ul.append(el('li', null, (f.slide ? `שקופית ${f.slide}: ` : '') + (f.after || '').replace(/\n/g, ' / ')))); box.append(el('p', 'in-keys', 'תוקן לבד לפני ההפקה:'), ul); }
+  captionNews(r, box);
   if (r.status === 'review') {
     const ul = el('ul', 'in-checks'); (S.qa || []).forEach(q => ul.append(el('li', null, q))); box.append(ul);
     const ok = el('button', 'lb-btn', isStory(it) ? 'מאשר את השער, להמשיך לשאר התמונות' : 'מאשר, להרכיב את השקופיות'); ok.type = 'button'; ok.onclick = () => act('approve');
@@ -1157,6 +1160,20 @@ function renderProd() {
   }
   box.append(btns);
   if (r.status === 'done' && r.kind !== 'reco') postizBox(it, r, box);
+}
+/* The caption follows the edited slides on Produce (caption_sync.py, 27 Dec 2026): the lines that changed, and what was not checked. */
+function captionNews(r, box) {
+  const c = r && r.caption_sync; if (!c) return;
+  if (c.problem) box.append(el('p', 'lb-callout warning', 'הכיתוב לא נבדק עד הסוף מול העריכות שלך, כדאי לקרוא אותו. בהפקה הבאה הוא ייבדק שוב. (' + c.problem + ')'));
+  if (!c.changes.length) { if (!c.problem) box.append(el('p', 'in-keys', 'הכיתוב נבדק מול העריכות שלך, ולא היה מה לשנות בו.')); return; }
+  const ul = el('ul', 'in-checks'); c.changes.forEach(x => { const li = el('li', null, (x.where === 'כיתוב' ? '' : x.where + ': ') + x.after); li.title = 'לפני: ' + x.before; ul.append(li); });
+  box.append(el('p', 'in-keys', 'הכיתוב עודכן לפי העריכות שלך:'), ul);
+}
+/* The caption on the open page after Produce changed it. A field Yarin is typing in right now is left alone. */
+function freshCaption() {
+  const it = item(cur); if (!it) return;
+  const now = {caption: it.caption_body != null ? it.caption_body : it.caption, fb_text: it.fb_text};
+  orig.forEach((o, e) => { const v = now[e.dataset.f]; if (v == null || !document.contains(e) || txt(e) !== o) return; e.textContent = v; orig.set(e, txt(e) || ''); });
 }
 /* ---------- the budget and the yes, before any picture is made (Yarin's rules for the OpenAI key, 03 Nov 2026) ---------- */
 function approvalBox(it, r, box) {
@@ -1247,7 +1264,7 @@ async function act(action, extra) {
 function poll() {
   clearTimeout(poller);
   if (!Object.values(S.runs).some(r => BUSY.includes(r.status))) return;
-  poller = setTimeout(async () => { try { const before = JSON.stringify(S.runs); await refresh(); if (JSON.stringify(S.runs) !== before) { renderGrid(); renderPicks(); if (isOpen()) renderProd(); } } catch (e) {} poll(); }, 3000);
+  poller = setTimeout(async () => { try { const before = JSON.stringify(S.runs); await refresh(); if (JSON.stringify(S.runs) !== before) { renderGrid(); renderPicks(); if (isOpen()) { freshCaption(); renderProd(); } } } catch (e) {} poll(); }, 3000);
 }
 
 /* ---------- moving around ---------- */

@@ -2137,6 +2137,46 @@
         "/sticker-list/2026-12/runs/2026-12-30-c/final/06.png",
         "/sticker-list/2026-12/runs/2026-12-30-c/final/07.png"
       ]
+    },
+    "gift-album/1-photos-2026": {
+      "key": "gift-album/1-photos-2026",
+      "status": "done",
+      "requested_at": "2026-12-27T17:54:32+02:00",
+      "error": null,
+      "warning": null,
+      "declined": null,
+      "fixed": null,
+      "approval": null,
+      "pending": null,
+      "grant": null,
+      "date": "2026-12-29",
+      "kind": "album",
+      "id": "1-photos-2026",
+      "format": "gift_album",
+      "topic_he": "7 תמונות של 2026",
+      "cover": "7 תמונות מ2026 ששווה להוציא מהטלפון",
+      "batch": "gift-album",
+      "updated_at": "2026-12-27T17:54:36+02:00",
+      "status_he": "מוכן לפרסום",
+      "plan_date": "2026-12-29",
+      "done_at": "2026-12-27T17:54:36+02:00",
+      "run_dir": "/gift-album/runs/1-photos-2026",
+      "spent_usd": 0,
+      "zip": "/gift-album/runs/1-photos-2026/final/1-photos-2026.zip",
+      "contact_sheet": "/gift-album/runs/1-photos-2026/final/contact-sheet.png",
+      "caption_file": "/gift-album/runs/1-photos-2026/final/caption.txt",
+      "slides": [
+        "/gift-album/runs/1-photos-2026/final/01.png",
+        "/gift-album/runs/1-photos-2026/final/02.png",
+        "/gift-album/runs/1-photos-2026/final/03.png",
+        "/gift-album/runs/1-photos-2026/final/04.png",
+        "/gift-album/runs/1-photos-2026/final/05.png",
+        "/gift-album/runs/1-photos-2026/final/06.png",
+        "/gift-album/runs/1-photos-2026/final/07.png",
+        "/gift-album/runs/1-photos-2026/final/08.png",
+        "/gift-album/runs/1-photos-2026/final/09.png",
+        "/gift-album/runs/1-photos-2026/final/10.png"
+      ]
     }
   }
 }

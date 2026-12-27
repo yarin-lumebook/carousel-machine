@@ -1,0 +1,16 @@
+{
+  "_about": "Slide texts Yarin edited since the caption was last written or updated (caption_sync.py): per carousel, the field and what it said before. Produce updates the caption from it and removes the entry.",
+  "edits": {
+    "gift-album/1-photos-2026": {
+      "slides.0.head": "7 תמונות של 2026\nששווה להוציא\nמהטלפון",
+      "slides.1.line": "שנייה לפני שכולם סידרו את הפנים",
+      "slides.2.head": "מי שתמיד מצלם\nסוף סוף בתמונה",
+      "slides.3.head": "משהו\nשכבר לא קיים",
+      "slides.4.head": "הכי מטושטשת\nשעוד לא מחקתם",
+      "slides.4.line": "לא רואים כלום, וזוכרים הכול",
+      "slides.5.head": "השולחן\nאחרי שכולם הלכו",
+      "slides.5.line": "הבלגן הזה היה ערב טוב",
+      "slides.6.line": "בלי אירוע, בלי סיבה, עם כביסה"
+    }
+  }
+}

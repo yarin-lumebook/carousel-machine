@@ -1,125 +1,126 @@
 {
- "id": "13-soldier-home",
- "product": "album",
- "title": "מה קורה בבית כשחייל חוזר לשבת?",
- "topic_id": "soldier-home",
- "look_he": "תמונה גדולה",
- "when_he": "ימי חמישי, לפני שהם חוזרים הביתה",
- "tags": [
-  "חיילים",
-  "מסורתיים"
- ],
- "slides": [
-  {
-   "t": "photo",
-   "bg": "#3F4A1F",
-   "head": "מה קורה בבית\n==כשחייל חוזר לשבת?==",
-   "chiptext": "",
-   "img": "pic:c",
-   "pos": "50% 35%"
+  "id": "13-soldier-home",
+  "product": "album",
+  "reader": "all",
+  "title": "מה קורה בבית כשחייל חוזר לשבת?",
+  "topic_id": "soldier-home",
+  "look_he": "תמונה גדולה",
+  "when_he": "ימי חמישי, לפני שהם חוזרים הביתה",
+  "tags": [
+    "חיילים",
+    "מסורתיים"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#3F4A1F",
+      "head": "מה קורה בבית\n==כשחייל חוזר לשבת?==",
+      "chiptext": "",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "full",
+      "bg": "#3F4A1F",
+      "num": "13:40",
+      "head": "התיק נכנס\nלפניו",
+      "label": "ישר למכונה",
+      "line": "שלוש מכונות כביסה\nועוד לא פתחנו את הגרביים",
+      "img": "pic:p1"
+    },
+    {
+      "t": "full",
+      "bg": "#3F4A1F",
+      "num": "13:50",
+      "head": "הארוחה\nשלפני הארוחה",
+      "label": "מול המקרר",
+      "line": "ישר מהסיר, בעמידה\nצלחת זה למי שיש לו זמן",
+      "img": "pic:p2"
+    },
+    {
+      "t": "full",
+      "bg": "#3F4A1F",
+      "num": "14:30",
+      "head": "״רק שם את\nהראש רגע״",
+      "label": "עם הנעליים",
+      "line": "שעתיים אחר כך\nהנעליים עדיין עליו",
+      "img": "pic:p3"
+    },
+    {
+      "t": "full",
+      "bg": "#3F4A1F",
+      "num": "17:00",
+      "head": "כל הבית\nלוחש",
+      "label": "ששש",
+      "line": "מי שמדליק שואב\nעף מהבית",
+      "img": "pic:p4"
+    },
+    {
+      "t": "full",
+      "bg": "#3F4A1F",
+      "num": "20:00",
+      "head": "הסיפור\nבגרסה לאמא",
+      "label": "שולחן שישי",
+      "line": "לאמא ״שקט לגמרי״\nלחבר יש גרסה אחרת",
+      "img": "pic:p5"
+    },
+    {
+      "t": "full",
+      "bg": "#3F4A1F",
+      "num": "06:00",
+      "head": "מגדל\nהקופסאות",
+      "label": "יום ראשון, חוזרים",
+      "line": "אוכל לשבועיים\nהצוות מחסל עד עשר בבוקר",
+      "img": "pic:p6"
+    },
+    {
+      "t": "product",
+      "bg": "#3F4A1F",
+      "head": "כל שבת כזאת\nשווה עמוד באלבום",
+      "line": "מתנה לשחרור, מהתמונות שבטלפון",
+      "img": "lib:store/album-hero-in-hands.png",
+      "pos": "50% 40%"
+    },
+    {
+      "t": "share",
+      "bg": "#3F4A1F",
+      "head": "שלחו לאמא\nשל חייל",
+      "line": "היא כבר מבשלת מיום שלישי",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "אמא מחבקת חייל בדלת",
+      "prompt": "a mother hugging her tall son of twenty, in a plain olive uniform without any badges, at the apartment door, a big duffel bag on the floor"
+    },
+    "p1": {
+      "what_he": "תיק ענק ליד המכונה",
+      "prompt": "a huge olive duffel bag spilling clothes beside a washing machine in a small laundry corner"
+    },
+    "p2": {
+      "what_he": "אוכל מהסיר מול המקרר",
+      "prompt": "a young Israeli man of twenty with short hair, in a plain olive t shirt eating straight from a pot in front of an open fridge"
+    },
+    "p3": {
+      "what_he": "ישן עם הנעליים",
+      "prompt": "a young Israeli man of twenty with short hair, asleep on a living room sofa with his boots still on, a dog asleep on his legs"
+    },
+    "p4": {
+      "what_he": "כל הבית על קצות האצבעות",
+      "prompt": "a mother and a small girl tiptoeing past a living room door, the mother with a finger on her lips"
+    },
+    "p5": {
+      "what_he": "מספר בשולחן שישי",
+      "prompt": "a young Israeli man of twenty with short hair, in a white shirt telling a story at a crowded family dinner table, his father laughing"
+    },
+    "p6": {
+      "what_he": "מגדל קופסאות ליד התיק",
+      "prompt": "a tall tower of plastic food containers beside a packed olive bag at an apartment door at dawn"
+    }
   },
-  {
-   "t": "full",
-   "bg": "#3F4A1F",
-   "num": "13:40",
-   "head": "התיק נכנס\nלפניו",
-   "label": "ישר למכונה",
-   "line": "שלוש מכונות כביסה\nועוד לא הגענו לגרביים",
-   "img": "pic:p1"
-  },
-  {
-   "t": "full",
-   "bg": "#3F4A1F",
-   "num": "13:50",
-   "head": "הארוחה\nשלפני הארוחה",
-   "label": "מול המקרר",
-   "line": "ישר מהסיר, בלי צלחת\nצלחת זה בזבוז זמן",
-   "img": "pic:p2"
-  },
-  {
-   "t": "full",
-   "bg": "#3F4A1F",
-   "num": "14:30",
-   "head": "״רק שם את\nהראש רגע״",
-   "label": "עם הנעליים",
-   "line": "שינה כזאת לא ראיתם\nגם הכלב לא זז",
-   "img": "pic:p3"
-  },
-  {
-   "t": "full",
-   "bg": "#3F4A1F",
-   "num": "17:00",
-   "head": "כל הבית\nלוחש",
-   "label": "ששש",
-   "line": "השכנים כבר יודעים\nהשואב יחכה למוצאי שבת",
-   "img": "pic:p4"
-  },
-  {
-   "t": "full",
-   "bg": "#3F4A1F",
-   "num": "20:00",
-   "head": "הסיפור\nבגרסה לאמא",
-   "label": "שולחן שישי",
-   "line": "החבר שלו מכיר\nאת הגרסה השנייה",
-   "img": "pic:p5"
-  },
-  {
-   "t": "full",
-   "bg": "#3F4A1F",
-   "num": "06:00",
-   "head": "מגדל\nהקופסאות",
-   "label": "יום ראשון, חוזרים",
-   "line": "אוכל לשבועיים\nהצוות מחסל עד הצהריים",
-   "img": "pic:p6"
-  },
-  {
-   "t": "product",
-   "bg": "#3F4A1F",
-   "head": "כל שבת כזאת\nשווה עמוד באלבום",
-   "line": "מתנה לשחרור, מהתמונות שבטלפון",
-   "img": "lib:store/album-hero-in-hands.png",
-   "pos": "50% 40%"
-  },
-  {
-   "t": "share",
-   "bg": "#3F4A1F",
-   "head": "שלחו לאמא\nשל חייל",
-   "line": "היא כבר מבשלת לשישי",
-   "prints": [
-    "pic:c"
-   ]
-  }
- ],
- "pictures": {
-  "c": {
-   "what_he": "אמא מחבקת חייל בדלת",
-   "prompt": "a mother hugging her tall son of twenty, in a plain olive uniform without any badges, at the apartment door, a big duffel bag on the floor"
-  },
-  "p1": {
-   "what_he": "תיק ענק ליד המכונה",
-   "prompt": "a huge olive duffel bag spilling clothes beside a washing machine in a small laundry corner"
-  },
-  "p2": {
-   "what_he": "אוכל מהסיר מול המקרר",
-   "prompt": "a young Israeli man of twenty with short hair, in a plain olive t shirt eating straight from a pot in front of an open fridge"
-  },
-  "p3": {
-   "what_he": "ישן עם הנעליים",
-   "prompt": "a young Israeli man of twenty with short hair, asleep on a living room sofa with his boots still on, a dog asleep on his legs"
-  },
-  "p4": {
-   "what_he": "כל הבית על קצות האצבעות",
-   "prompt": "a mother and a small girl tiptoeing past a living room door, the mother with a finger on her lips"
-  },
-  "p5": {
-   "what_he": "מספר בשולחן שישי",
-   "prompt": "a young Israeli man of twenty with short hair, in a white shirt telling a story at a crowded family dinner table, his father laughing"
-  },
-  "p6": {
-   "what_he": "מגדל קופסאות ליד התיק",
-   "prompt": "a tall tower of plastic food containers beside a packed olive bag at an apartment door at dawn"
-  }
- },
- "caption": "מה קורה בבית כשחייל חוזר לשבת? 🧺\n\n13:40 התיק נכנס לפניו\n13:50 הארוחה שלפני הארוחה\n14:30 ״רק שם את הראש רגע״\n17:00 כל הבית לוחש\n20:00 הסיפור בגרסה לאמא\n06:00 מגדל הקופסאות\n\nשלחו לאמא של חייל 💌\n\n#חיילים #שבתבבית #אלבוםתמונות",
- "fb_text": ""
+  "caption": "מה קורה בבית כשחייל חוזר לשבת? 🧺\n\n13:40 התיק נכנס לפניו\n13:50 הארוחה שלפני הארוחה\n14:30 ״רק שם את הראש רגע״\n17:00 כל הבית לוחש\n20:00 הסיפור בגרסה לאמא\n06:00 מגדל הקופסאות\n\nשלחו לאמא של חייל 💌\n\n#חיילים #שבתבבית #אלבוםתמונות",
+  "fb_text": ""
 }

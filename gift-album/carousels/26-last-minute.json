@@ -1,126 +1,127 @@
 {
- "id": "26-last-minute",
- "product": "gift",
- "title": "המתנה לפי השעה שקניתם אותה",
- "topic_id": "last-minute",
- "look_he": "תמונה גדולה",
- "when_he": "כל השנה",
- "tags": [
-  "מתנות גרועות",
-  "ימי הולדת"
- ],
- "slides": [
-  {
-   "t": "photo",
-   "bg": "#1D2B53",
-   "head": "המתנה שלכם\n==לפי השעה שקניתם אותה==",
-   "chiptext": "האירוע בשמונה",
-   "img": "pic:c",
-   "pos": "50% 35%"
+  "id": "26-last-minute",
+  "product": "gift",
+  "reader": "all",
+  "title": "המתנה לפי השעה שקניתם אותה",
+  "topic_id": "last-minute",
+  "look_he": "תמונה גדולה",
+  "when_he": "כל השנה",
+  "tags": [
+    "מתנות גרועות",
+    "ימי הולדת"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#1D2B53",
+      "head": "המתנה שלכם\n==לפי השעה שקניתם אותה==",
+      "chiptext": "האירוע בשמונה",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "full",
+      "bg": "#1D2B53",
+      "num": "09:00",
+      "head": "יש עוד\nכל היום",
+      "line": "פתחתם רשימה\nזהו, זאת הרשימה",
+      "img": "pic:p1",
+      "label": "אופטימיים"
+    },
+    {
+      "t": "full",
+      "bg": "#1D2B53",
+      "num": "13:00",
+      "head": "ספר בישול",
+      "line": "למי שלא בישל\nאפילו ביצה",
+      "img": "pic:p2",
+      "label": "הפסקת צהריים"
+    },
+    {
+      "t": "full",
+      "bg": "#1D2B53",
+      "num": "17:30",
+      "head": "נר ריחני",
+      "line": "וניל, כמו בשנה שעברה\nהוא עוד לא פתח את ההוא",
+      "img": "pic:p3",
+      "label": "הקניון"
+    },
+    {
+      "t": "full",
+      "bg": "#1D2B53",
+      "num": "19:15",
+      "head": "יין בשקית\nיפה",
+      "line": "השקית ממש יפה\nעל היין לא מדברים",
+      "img": "pic:p4",
+      "label": "המכולת"
+    },
+    {
+      "t": "full",
+      "bg": "#1D2B53",
+      "num": "19:50",
+      "head": "פרחים\nמתחנת הדלק",
+      "line": "חצי מהם עוד חיים\nתחזיקו מהצד הטוב",
+      "img": "pic:p5",
+      "label": "בדרך"
+    },
+    {
+      "t": "full",
+      "bg": "#1D2B53",
+      "num": "20:05",
+      "head": "״המתנה\nבדרך״",
+      "line": "אומרים בביטחון\nורצים לאוכל",
+      "img": "pic:p6",
+      "label": "כבר בדלת"
+    },
+    {
+      "t": "product",
+      "bg": "#1D2B53",
+      "head": "ויש מתנה\nשלא קונים בדרך",
+      "line": "ספר שלם עליו\nמגיע כ7 ימי עסקים אחרי שמאשרים",
+      "img": "lib:store/U04.jpg",
+      "pos": "50% 21%",
+      "chip": 1
+    },
+    {
+      "t": "share",
+      "bg": "#1D2B53",
+      "head": "שלחו למי\nשתמיד קונה בדרך",
+      "line": "הוא עכשיו בתחנת הדלק",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "רץ בקניון עם שקיות",
+      "prompt": "a man in his thirties in a nice shirt running through a mall with several gift bags, checking his watch in panic"
+    },
+    "p1": {
+      "what_he": "קפה ורשימה ריקה",
+      "prompt": "a relaxed man in the morning with coffee beside an empty notebook page"
+    },
+    "p2": {
+      "what_he": "ספר בישול עם סרט",
+      "prompt": "a thick cookbook with a photo of pasta and no letters, tied with a ribbon, on an office desk"
+    },
+    "p3": {
+      "what_he": "שלושה נרות זהים",
+      "prompt": "three identical scented candles in a row on a shelf, two of them never lit and dusty"
+    },
+    "p4": {
+      "what_he": "בקבוק בשקית נוצצת",
+      "prompt": "a cheap wine bottle in a very fancy glittery gift bag on a car seat"
+    },
+    "p5": {
+      "what_he": "זר עייף בתחנת דלק",
+      "prompt": "a man in a nice shirt holding a half wilted bouquet at a petrol station at night, looking doubtful"
+    },
+    "p6": {
+      "what_he": "ידיים ריקות בדלת",
+      "prompt": "a man and a woman at a friend's apartment door with empty hands and very innocent smiles"
+    }
   },
-  {
-   "t": "full",
-   "bg": "#1D2B53",
-   "num": "09:00",
-   "head": "יש עוד\nכל היום",
-   "line": "פתחתם רשימה\nוסגרתם אותה",
-   "img": "pic:p1",
-   "label": "אופטימיים"
-  },
-  {
-   "t": "full",
-   "bg": "#1D2B53",
-   "num": "13:00",
-   "head": "ספר בישול",
-   "line": "למי שלא מבשל\nכבר עשרים שנה",
-   "img": "pic:p2",
-   "label": "הפסקת צהריים"
-  },
-  {
-   "t": "full",
-   "bg": "#1D2B53",
-   "num": "17:30",
-   "head": "נר ריחני",
-   "line": "וניל, כמו בשנה שעברה\nוכמו לפני שנתיים",
-   "img": "pic:p3",
-   "label": "הקניון"
-  },
-  {
-   "t": "full",
-   "bg": "#1D2B53",
-   "num": "19:15",
-   "head": "יין בשקית\nיפה",
-   "line": "השקית באמת יפה\nעל היין לא מדברים",
-   "img": "pic:p4",
-   "label": "המכולת"
-  },
-  {
-   "t": "full",
-   "bg": "#1D2B53",
-   "num": "19:50",
-   "head": "פרחים\nמתחנת הדלק",
-   "line": "חצי מהם עוד חיים\nתחזיקו מהצד הטוב",
-   "img": "pic:p5",
-   "label": "בדרך"
-  },
-  {
-   "t": "full",
-   "bg": "#1D2B53",
-   "num": "20:05",
-   "head": "״המתנה\nבדרך״",
-   "line": "אומרים בביטחון\nונכנסים לאכול",
-   "img": "pic:p6",
-   "label": "כבר בדלת"
-  },
-  {
-   "t": "product",
-   "bg": "#1D2B53",
-   "head": "ויש מתנה\nשלא קונים בדרך",
-   "line": "ספר שלם עליו\nמגיע כ7 ימי עסקים אחרי שמאשרים",
-   "img": "lib:store/U04.jpg",
-   "pos": "50% 21%",
-   "chip": 1
-  },
-  {
-   "t": "share",
-   "bg": "#1D2B53",
-   "head": "שלחו למי\nשתמיד קונה בדרך",
-   "line": "הוא עכשיו בתחנת הדלק",
-   "prints": [
-    "pic:c"
-   ]
-  }
- ],
- "pictures": {
-  "c": {
-   "what_he": "רץ בקניון עם שקיות",
-   "prompt": "a man in his thirties in a nice shirt running through a mall with several gift bags, checking his watch in panic"
-  },
-  "p1": {
-   "what_he": "קפה ורשימה ריקה",
-   "prompt": "a relaxed man in the morning with coffee beside an empty notebook page"
-  },
-  "p2": {
-   "what_he": "ספר בישול עם סרט",
-   "prompt": "a thick cookbook with a photo of pasta and no letters, tied with a ribbon, on an office desk"
-  },
-  "p3": {
-   "what_he": "שלושה נרות זהים",
-   "prompt": "three identical scented candles in a row on a shelf, two of them never lit and dusty"
-  },
-  "p4": {
-   "what_he": "בקבוק בשקית נוצצת",
-   "prompt": "a cheap wine bottle in a very fancy glittery gift bag on a car seat"
-  },
-  "p5": {
-   "what_he": "זר עייף בתחנת דלק",
-   "prompt": "a man in a nice shirt holding a half wilted bouquet at a petrol station at night, looking doubtful"
-  },
-  "p6": {
-   "what_he": "ידיים ריקות בדלת",
-   "prompt": "a man and a woman at a friend's apartment door with empty hands and very innocent smiles"
-  }
- },
- "caption": "המתנה שלכם לפי השעה שקניתם אותה 🏃\n\n09:00 יש עוד כל היום\n13:00 ספר בישול\n17:30 נר ריחני\n19:15 יין בשקית יפה\n19:50 פרחים מתחנת הדלק\n20:05 ״המתנה בדרך״\n\nשלחו למי שתמיד קונה בדרך 💌\n\n#מתנה #יוםהולדת #ספרמתנה",
- "fb_text": ""
+  "caption": "המתנה שלכם לפי השעה שקניתם אותה 🏃\n\n09:00 יש עוד כל היום\n13:00 ספר בישול\n17:30 נר ריחני\n19:15 יין בשקית יפה\n19:50 פרחים מתחנת הדלק\n20:05 ״המתנה בדרך״\n\nשלחו למי שתמיד קונה בדרך 💌\n\n#מתנה #יוםהולדת #ספרמתנה",
+  "fb_text": ""
 }

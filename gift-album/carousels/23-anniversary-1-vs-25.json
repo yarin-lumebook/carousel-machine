@@ -1,173 +1,174 @@
 {
- "id": "23-anniversary-1-vs-25",
- "product": "gift",
- "title": "מתנה ליום הנישואים, שנה 1 מול שנה 25",
- "topic_id": "anniversary-1-vs-25",
- "look_he": "פעם מול היום",
- "when_he": "כל השנה, חזק לפני ולנטיין",
- "tags": [
-  "פעם מול היום",
-  "זוגות"
- ],
- "slides": [
-  {
-   "t": "coverSplit",
-   "bg": "#7A1F3D",
-   "head": "מתנה ליום הנישואים\n==שנה 1 מול שנה 25==",
-   "a": {
-    "who": "שנה 1",
-    "img": "pic:c1"
-   },
-   "b": {
-    "who": "שנה 25",
-    "img": "pic:c2"
-   }
+  "id": "23-anniversary-1-vs-25",
+  "product": "gift",
+  "reader": "all",
+  "title": "מתנה ליום הנישואים, שנה 1 מול שנה 25",
+  "topic_id": "anniversary-1-vs-25",
+  "look_he": "פעם מול היום",
+  "when_he": "כל השנה, חזק לפני ולנטיין",
+  "tags": [
+    "פעם מול היום",
+    "זוגות"
+  ],
+  "slides": [
+    {
+      "t": "coverSplit",
+      "bg": "#7A1F3D",
+      "head": "מתנה ליום הנישואים\n==שנה 1 מול שנה 25==",
+      "a": {
+        "who": "שנה 1",
+        "img": "pic:c1"
+      },
+      "b": {
+        "who": "שנה 25",
+        "img": "pic:c2"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#F2B632",
+        "fg": "#1A1424",
+        "who": "שנה 1",
+        "text": "ארוחה\nעם נרות",
+        "img": "pic:p1"
+      },
+      "b": {
+        "bg": "#7A1F3D",
+        "fg": "#fff",
+        "who": "שנה 25",
+        "text": "שווארמה באוטו\nבשקט מופתי",
+        "img": "pic:p2"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#F2B632",
+        "fg": "#1A1424",
+        "who": "שנה 1",
+        "text": "מכתב\nמתחת לכרית",
+        "img": "pic:p3"
+      },
+      "b": {
+        "bg": "#7A1F3D",
+        "fg": "#fff",
+        "who": "שנה 25",
+        "text": "פתק על המקרר\n״מי סיים חלב?״",
+        "img": "pic:p4"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#F2B632",
+        "fg": "#1A1424",
+        "who": "שנה 1",
+        "text": "סוף שבוע\nבצימר",
+        "img": "pic:p5"
+      },
+      "b": {
+        "bg": "#7A1F3D",
+        "fg": "#fff",
+        "who": "שנה 25",
+        "text": "שעתיים בלי ילדים\nוהלכנו לישון",
+        "img": "pic:p6"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#F2B632",
+        "fg": "#1A1424",
+        "who": "שנה 1",
+        "text": "תכשיט\nבהפתעה",
+        "img": "pic:p7"
+      },
+      "b": {
+        "bg": "#7A1F3D",
+        "fg": "#fff",
+        "who": "שנה 25",
+        "text": "״תזמיני מה שבא לך\nותגידי שזה ממני״",
+        "img": "pic:p8"
+      }
+    },
+    {
+      "t": "full",
+      "bg": "#7A1F3D",
+      "head": "ומה עדיין מצחיק\n==רק את שניכם?==",
+      "line": "זה כבר פרק שלם",
+      "img": "pic:o"
+    },
+    {
+      "t": "product",
+      "bg": "#7A1F3D",
+      "head": "ספר שלם על שניכם",
+      "line": "מהדייט הראשון\nועד הוויכוח על השלט",
+      "img": "lib:store/U12.jpg",
+      "pos": "42% 20%",
+      "chip": 1
+    },
+    {
+      "t": "share",
+      "bg": "#7A1F3D",
+      "head": "שלחו לבן\nאו לבת הזוג",
+      "line": "ותקוו שהתשובה זהה",
+      "prints": [
+        "pic:c1",
+        "pic:c2"
+      ]
+    }
+  ],
+  "pictures": {
+    "c1": {
+      "what_he": "זוג צעיר בארוחה",
+      "prompt": "a young newlywed couple at a candle lit restaurant table holding hands"
+    },
+    "c2": {
+      "what_he": "זוג אחרי 25 שנה",
+      "prompt": "a couple in their fifties eating shawarma in a parked car at night, laughing"
+    },
+    "p1": {
+      "what_he": "נרות ושתי כוסות",
+      "prompt": "a restaurant table with candles and two wine glasses"
+    },
+    "p2": {
+      "what_he": "שווארמה באוטו",
+      "prompt": "two shawarma wraps on a car dashboard at night"
+    },
+    "p3": {
+      "what_he": "מעטפה על כרית",
+      "prompt": "a sealed blank love letter with a flower on a white pillow"
+    },
+    "p4": {
+      "what_he": "פתק על מקרר",
+      "prompt": "a fridge door with a blank yellow sticky note and magnets"
+    },
+    "p5": {
+      "what_he": "צימר עם נוף",
+      "prompt": "a wooden cabin porch with two chairs and a green view"
+    },
+    "p6": {
+      "what_he": "זוג ישן על הספה",
+      "prompt": "a couple in their fifties fast asleep on a sofa in an empty quiet living room in daylight"
+    },
+    "p7": {
+      "what_he": "קופסת תכשיט",
+      "prompt": "a small open jewellery box with earrings held behind a man's back"
+    },
+    "p8": {
+      "what_he": "קניות בטלפון במיטה",
+      "prompt": "a woman in her fifties in bed choosing something on her phone while her husband snores"
+    },
+    "o": {
+      "what_he": "זוג צוחק במטבח",
+      "prompt": "a couple in their fifties laughing hard together while washing dishes"
+    }
   },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#F2B632",
-    "fg": "#1A1424",
-    "who": "שנה 1",
-    "text": "ארוחה\nעם נרות",
-    "img": "pic:p1"
-   },
-   "b": {
-    "bg": "#7A1F3D",
-    "fg": "#fff",
-    "who": "שנה 25",
-    "text": "שווארמה באוטו\nבשקט",
-    "img": "pic:p2"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#F2B632",
-    "fg": "#1A1424",
-    "who": "שנה 1",
-    "text": "מכתב\nמתחת לכרית",
-    "img": "pic:p3"
-   },
-   "b": {
-    "bg": "#7A1F3D",
-    "fg": "#fff",
-    "who": "שנה 25",
-    "text": "פתק על המקרר\n״נגמר חלב״",
-    "img": "pic:p4"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#F2B632",
-    "fg": "#1A1424",
-    "who": "שנה 1",
-    "text": "סוף שבוע\nבצימר",
-    "img": "pic:p5"
-   },
-   "b": {
-    "bg": "#7A1F3D",
-    "fg": "#fff",
-    "who": "שנה 25",
-    "text": "שעתיים\nשהילדים לא בבית",
-    "img": "pic:p6"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#F2B632",
-    "fg": "#1A1424",
-    "who": "שנה 1",
-    "text": "תכשיט\nבהפתעה",
-    "img": "pic:p7"
-   },
-   "b": {
-    "bg": "#7A1F3D",
-    "fg": "#fff",
-    "who": "שנה 25",
-    "text": "״תבחרי משהו\nשאת אוהבת״",
-    "img": "pic:p8"
-   }
-  },
-  {
-   "t": "full",
-   "bg": "#7A1F3D",
-   "head": "ומה עדיין מצחיק\n==רק את שניכם?==",
-   "line": "זה כבר פרק שלם",
-   "img": "pic:o"
-  },
-  {
-   "t": "product",
-   "bg": "#7A1F3D",
-   "head": "ספר שלם על שניכם",
-   "line": "מהדייט הראשון\nועד הוויכוח על השלט",
-   "img": "lib:store/U12.jpg",
-   "pos": "42% 20%",
-   "chip": 1
-  },
-  {
-   "t": "share",
-   "bg": "#7A1F3D",
-   "head": "שלחו לבן\nאו לבת הזוג",
-   "line": "ותשאלו באיזו שנה אתם",
-   "prints": [
-    "pic:c1",
-    "pic:c2"
-   ]
-  }
- ],
- "pictures": {
-  "c1": {
-   "what_he": "זוג צעיר בארוחה",
-   "prompt": "a young newlywed couple at a candle lit restaurant table holding hands"
-  },
-  "c2": {
-   "what_he": "זוג אחרי 25 שנה",
-   "prompt": "a couple in their fifties eating shawarma in a parked car at night, laughing"
-  },
-  "p1": {
-   "what_he": "נרות ושתי כוסות",
-   "prompt": "a restaurant table with candles and two wine glasses"
-  },
-  "p2": {
-   "what_he": "שווארמה באוטו",
-   "prompt": "two shawarma wraps on a car dashboard at night"
-  },
-  "p3": {
-   "what_he": "מעטפה על כרית",
-   "prompt": "a sealed blank love letter with a flower on a white pillow"
-  },
-  "p4": {
-   "what_he": "פתק על מקרר",
-   "prompt": "a fridge door with a blank yellow sticky note and magnets"
-  },
-  "p5": {
-   "what_he": "צימר עם נוף",
-   "prompt": "a wooden cabin porch with two chairs and a green view"
-  },
-  "p6": {
-   "what_he": "זוג ישן על הספה",
-   "prompt": "a couple in their fifties fast asleep on a sofa in an empty quiet living room in daylight"
-  },
-  "p7": {
-   "what_he": "קופסת תכשיט",
-   "prompt": "a small open jewellery box with earrings held behind a man's back"
-  },
-  "p8": {
-   "what_he": "קניות בטלפון במיטה",
-   "prompt": "a woman in her fifties in bed choosing something on her phone while her husband snores"
-  },
-  "o": {
-   "what_he": "זוג צוחק במטבח",
-   "prompt": "a couple in their fifties laughing hard together while washing dishes"
-  }
- },
- "caption": "מתנה ליום הנישואים שנה 1 מול שנה 25 💍\n\nארוחה עם נרות מול שווארמה באוטו בשקט\nמכתב מתחת לכרית מול פתק על המקרר ״נגמר חלב״\nסוף שבוע בצימר מול שעתיים שהילדים לא בבית\nתכשיט בהפתעה מול ״תבחרי משהו שאת אוהבת״\n\nשלחו לבן או לבת הזוג 💌\n\n#יוםנישואים #זוגיות #ספרמתנה",
- "fb_text": ""
+  "caption": "מתנה ליום הנישואים שנה 1 מול שנה 25 💍\n\nארוחה עם נרות מול שווארמה באוטו בשקט מופתי\nמכתב מתחת לכרית מול פתק על המקרר ״מי סיים חלב?״\nסוף שבוע בצימר מול שעתיים בלי ילדים והלכנו לישון\nתכשיט בהפתעה מול ״תזמיני מה שבא לך ותגידי שזה ממני״\n\nשלחו לבן או לבת הזוג 💌\n\n#יוםנישואים #זוגיות #ספרמתנה",
+  "fb_text": ""
 }

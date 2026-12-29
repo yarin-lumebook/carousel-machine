@@ -1565,6 +1565,7 @@ HEBREW_GENDER_RULES = """Masculine and feminine forms (Yarin, 27 Dec 2026: "mind
 - Every verb, participle, adjective, number and pronoun agrees in gender and number with the person or thing it speaks about: מי שתמיד מצלמת, סוף סוף היא בתמונה / מי שתמיד מצלם, סוף סוף הוא בתמונה; תמונה מטושטשת, אלבום מודפס; שלוש תמונות, שלושה אלבומים
 - The slides decide who is a man, a woman, a boy, a girl or a group. When a slide changed someone's gender or number, every word about that same person changes with it (verb, adjective, pronoun, שלו / שלה / שלהם), in every line, also in lines that do not repeat the slide
 - Do not change the gender of anyone else, and never guess one: where the slides leave it open, use words that fit both, or the plural
+- Who the piece is about and who its pictures show decide the form: a piece about a woman or a daughter, or whose pictures show women as the reader, talks to her in the feminine singular (שהפכת לאמא שלך, שלחי לאחות שלך), never the mixed plural; a person in a picture gets their own gender (a woman taking the photo is מי שתמיד מצלמת)
 - Address the reader the way the text already does (plural שלחו, תפתחו; a mother in the feminine singular תגידי, תשמרי) and never mix the two"""
 
 SLIDE_DISCLAIMER = ("אין במוצג או באמור כדי להוות תחליף לייעוץ רפואי או המלצה לפעולה. בכל ספק יש לפנות לגורם רפואי "

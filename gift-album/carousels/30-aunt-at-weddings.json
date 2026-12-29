@@ -1,113 +1,114 @@
 {
- "id": "30-aunt-at-weddings",
- "product": "gift",
- "title": "5 שאלות שהדודה שואלת בכל חתונה",
- "topic_id": "aunt-at-weddings",
- "look_he": "מה היא שואלת ומה עונים",
- "when_he": "כל השנה",
- "tags": [
-  "מסורתיים",
-  "חתונה"
- ],
- "slides": [
-  {
-   "t": "photo",
-   "bg": "#6B1E3F",
-   "head": "5 שאלות\n==שהדודה שואלת בכל חתונה==",
-   "chiptext": "עוד לפני המנה הראשונה",
-   "img": "pic:c",
-   "pos": "50% 35%"
+  "id": "30-aunt-at-weddings",
+  "product": "gift",
+  "reader": "all",
+  "title": "5 שאלות שהדודה שואלת בכל חתונה",
+  "topic_id": "aunt-at-weddings",
+  "look_he": "מה היא שואלת ומה עונים",
+  "when_he": "כל השנה",
+  "tags": [
+    "מסורתיים",
+    "חתונה"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#6B1E3F",
+      "head": "5 שאלות\n==שהדודה שואלת בכל חתונה==",
+      "chiptext": "עוד לפני המנה הראשונה",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "say",
+      "bg": "#6B1E3F",
+      "num": "1",
+      "head": "״בקרוב אצלך?״",
+      "line": "״בקרוב אצלך, במצגת״",
+      "img": "pic:p1",
+      "label": "מה עונים"
+    },
+    {
+      "t": "say",
+      "bg": "#6B1E3F",
+      "num": "2",
+      "head": "״את זוכרת\nאותי?״",
+      "line": "״ברור!״\n(אין לי מושג)",
+      "img": "pic:p2",
+      "label": "מה עונים"
+    },
+    {
+      "t": "say",
+      "bg": "#6B1E3F",
+      "num": "3",
+      "head": "״ומה אתם\nעושים היום?״",
+      "line": "״בדיוק מה ששאלת בפסח״",
+      "img": "pic:p3",
+      "label": "מה עונים"
+    },
+    {
+      "t": "say",
+      "bg": "#6B1E3F",
+      "num": "4",
+      "head": "״כמה עלתה\nהחתונה?״",
+      "line": "״פחות מהמתנה שלך״",
+      "img": "pic:p4",
+      "label": "מה עונים"
+    },
+    {
+      "t": "say",
+      "bg": "#6B1E3F",
+      "num": "5",
+      "head": "״לא אכלתם\nכלום״",
+      "line": "״זאת הצלחת השלישית, נשבעים״",
+      "img": "pic:p5",
+      "label": "מה עונים"
+    },
+    {
+      "t": "product",
+      "bg": "#6B1E3F",
+      "head": "ספר שלם על הדודה",
+      "line": "כל המשפטים שלה\nוכל מה שהיא באמת יודעת",
+      "img": "lib:store/P01.jpg",
+      "pos": "50% 45%",
+      "chip": 1
+    },
+    {
+      "t": "share",
+      "bg": "#6B1E3F",
+      "head": "שלחו לבני\nהדודים",
+      "line": "תגיעו מוכנים",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "הדודה בחתונה",
+      "prompt": "a glamorous aunt in her sixties with big earrings pointing playfully at the camera at an evening wedding, dance floor behind"
+    },
+    "p1": {
+      "what_he": "הדודה תופסת אותך",
+      "prompt": "an aunt in her sixties in an evening dress grabbing the arm of a young single man at a wedding"
+    },
+    "p2": {
+      "what_he": "חיוך מבולבל",
+      "prompt": "a young couple at a wedding smiling politely and very confused at an enthusiastic older woman"
+    },
+    "p3": {
+      "what_he": "שיחה ליד הבר",
+      "prompt": "an aunt in her sixties interviewing two adult cousins beside a wedding bar"
+    },
+    "p4": {
+      "what_he": "לוחשת ליד השולחן",
+      "prompt": "an aunt in her sixties whispering behind her hand at a wedding table, looking around"
+    },
+    "p5": {
+      "what_he": "מוסיפה אוכל לצלחת",
+      "prompt": "an aunt in her sixties putting more food on an already full plate at a wedding table"
+    }
   },
-  {
-   "t": "say",
-   "bg": "#6B1E3F",
-   "num": "1",
-   "head": "״בקרוב אצלך?״",
-   "line": "״קודם המנה העיקרית״",
-   "img": "pic:p1",
-   "label": "מה עונים"
-  },
-  {
-   "t": "say",
-   "bg": "#6B1E3F",
-   "num": "2",
-   "head": "״זוכרים אותי?״",
-   "line": "״ברור, מה שלומך״",
-   "img": "pic:p2",
-   "label": "מה עונים"
-  },
-  {
-   "t": "say",
-   "bg": "#6B1E3F",
-   "num": "3",
-   "head": "״ומה אתם\nעושים היום?״",
-   "line": "״אותו דבר כמו אז״",
-   "img": "pic:p3",
-   "label": "מה עונים"
-  },
-  {
-   "t": "say",
-   "bg": "#6B1E3F",
-   "num": "4",
-   "head": "״כמה עלתה\nהחתונה?״",
-   "line": "״תשאלי את אבא״",
-   "img": "pic:p4",
-   "label": "מה עונים"
-  },
-  {
-   "t": "say",
-   "bg": "#6B1E3F",
-   "num": "5",
-   "head": "״לא אכלתם\nכלום״",
-   "line": "״זאת הצלחת השלישית״",
-   "img": "pic:p5",
-   "label": "מה עונים"
-  },
-  {
-   "t": "product",
-   "bg": "#6B1E3F",
-   "head": "ספר שלם על הדודה",
-   "line": "כל המשפטים שלה\nוכל מה שהיא באמת יודעת",
-   "img": "lib:store/P01.jpg",
-   "pos": "50% 45%",
-   "chip": 1
-  },
-  {
-   "t": "share",
-   "bg": "#6B1E3F",
-   "head": "שלחו לבני\nהדודים",
-   "line": "לפני החתונה הבאה",
-   "prints": [
-    "pic:c"
-   ]
-  }
- ],
- "pictures": {
-  "c": {
-   "what_he": "הדודה בחתונה",
-   "prompt": "a glamorous aunt in her sixties with big earrings pointing playfully at the camera at an evening wedding, dance floor behind"
-  },
-  "p1": {
-   "what_he": "הדודה תופסת אותך",
-   "prompt": "an aunt in her sixties in an evening dress grabbing the arm of a young single man at a wedding"
-  },
-  "p2": {
-   "what_he": "חיוך מבולבל",
-   "prompt": "a young couple at a wedding smiling politely and very confused at an enthusiastic older woman"
-  },
-  "p3": {
-   "what_he": "שיחה ליד הבר",
-   "prompt": "an aunt in her sixties interviewing two adult cousins beside a wedding bar"
-  },
-  "p4": {
-   "what_he": "לוחשת ליד השולחן",
-   "prompt": "an aunt in her sixties whispering behind her hand at a wedding table, looking around"
-  },
-  "p5": {
-   "what_he": "מוסיפה אוכל לצלחת",
-   "prompt": "an aunt in her sixties putting more food on an already full plate at a wedding table"
-  }
- },
- "caption": "5 שאלות שהדודה שואלת בכל חתונה 💃\n\n1 ״בקרוב אצלך?״\n2 ״זוכרים אותי?״\n3 ״ומה אתם עושים היום?״\n4 ״כמה עלתה החתונה?״\n5 ״לא אכלתם כלום״\n\nשלחו לבני הדודים 💌\n\n#חתונה #משפחה #ספרמתנה",
- "fb_text": ""
+  "caption": "5 שאלות שהדודה שואלת בכל חתונה 💃\n\n1 ״בקרוב אצלך?״\n2 ״את זוכרת אותי?״\n3 ״ומה אתם עושים היום?״\n4 ״כמה עלתה החתונה?״\n5 ״לא אכלתם כלום״\n\nשלחו לבני הדודים 💌\n\n#חתונה #משפחה #ספרמתנה",
+  "fb_text": ""
 }

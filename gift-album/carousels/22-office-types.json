@@ -1,125 +1,126 @@
 {
- "id": "22-office-types",
- "product": "gift",
- "title": "מי זה מי במשרד שלכם?",
- "topic_id": "office-types",
- "look_he": "תמונות מודפסות",
- "when_he": "כל השנה",
- "tags": [
-  "עבודה"
- ],
- "slides": [
-  {
-   "t": "photo",
-   "bg": "#1E5FA8",
-   "head": "מי זה מי\n==במשרד שלכם?==",
-   "chiptext": "6 אנשים שיש בכל קומה",
-   "img": "pic:c",
-   "pos": "50% 35%"
+  "id": "22-office-types",
+  "product": "gift",
+  "reader": "all",
+  "title": "מי זה מי במשרד שלכם?",
+  "topic_id": "office-types",
+  "look_he": "תמונות מודפסות",
+  "when_he": "כל השנה",
+  "tags": [
+    "עבודה"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#1E5FA8",
+      "head": "מי זה מי\n==במשרד שלכם?==",
+      "chiptext": "6 אנשים שיש בכל קומה",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "note",
+      "bg": "street",
+      "num": "1",
+      "head": "זה ש״רגע,\nאני בפגישה״",
+      "line": "הפגישה עם הבורקס\nנמשכת כבר חצי שעה",
+      "img": "pic:p1",
+      "label": "הפגישה נגמרה בעשר"
+    },
+    {
+      "t": "note",
+      "bg": "street",
+      "num": "2",
+      "head": "שומרת\nהשוקולד",
+      "line": "כולם יודעים איפה זה\nהיא יודעת מי לקח",
+      "img": "pic:p2",
+      "label": "המגירה השלישית"
+    },
+    {
+      "t": "note",
+      "bg": "street",
+      "num": "3",
+      "head": "שרי המזגן",
+      "line": "הוא על 16, היא על 28\nהשלט כבר נעלם פעמיים",
+      "img": "pic:p3",
+      "label": "המלחמה הקרה"
+    },
+    {
+      "t": "note",
+      "bg": "street",
+      "num": "4",
+      "head": "זו שזוכרת\nימי הולדת",
+      "line": "עוגה, נרות, כרטיס\nו20 שקל ממך, בבקשה",
+      "img": "pic:p4",
+      "label": "בלי תזכורת"
+    },
+    {
+      "t": "note",
+      "bg": "street",
+      "num": "5",
+      "head": "זה שעונה\nלכולם",
+      "line": "״השב לכולם״ ב23:00\nוגם מי שבחופשת לידה קיבל",
+      "img": "pic:p5",
+      "label": "״תודה״ לכל החברה"
+    },
+    {
+      "t": "note",
+      "bg": "street",
+      "num": "6",
+      "head": "הוותיק",
+      "line": "על כל תקלה יש לו סיפור\nשל 40 דקות, ואז פתרון",
+      "img": "pic:p6",
+      "label": "היה פה לפני הקירות"
+    },
+    {
+      "t": "product",
+      "bg": "#1E5FA8",
+      "head": "מישהו מהם עוזב?",
+      "line": "ספר שלם עליו\nעם מה שקרה באמת במטבחון",
+      "img": "lib:store/U07.jpg",
+      "pos": "50% 26%",
+      "chip": 1
+    },
+    {
+      "t": "share",
+      "bg": "street",
+      "head": "שלחו לקבוצה\nשל העבודה",
+      "line": "ושכל אחד ינסה להכחיש",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "צוות במטבחון",
+      "prompt": "six very different colleagues of mixed ages crammed in a small office kitchenette, laughing, coffee mugs in hand"
+    },
+    "p1": {
+      "what_he": "מדבר במטבחון",
+      "prompt": "a man in his forties leaning in an office kitchenette with a coffee, telling a long story to a colleague"
+    },
+    "p2": {
+      "what_he": "מגירה מלאה שוקולד",
+      "prompt": "an open office drawer full of chocolate, a woman's hand guarding it"
+    },
+    "p3": {
+      "what_he": "אחת בצעיף, אחד בחולצה קצרה",
+      "prompt": "two office workers side by side, a woman wrapped in a scarf and blanket and a man in a t shirt fanning himself"
+    },
+    "p4": {
+      "what_he": "עוגה במשרד",
+      "prompt": "a smiling woman in her fifties carrying a small cake with candles through an office"
+    },
+    "p5": {
+      "what_he": "עונה למיילים בלילה",
+      "prompt": "a man in pajamas typing on a laptop in bed at night, his partner covering her eyes from the light"
+    },
+    "p6": {
+      "what_he": "ותיק עם כבלים",
+      "prompt": "a man in his sixties with glasses on his forehead calmly fixing an old printer while young colleagues watch"
+    }
   },
-  {
-   "t": "note",
-   "bg": "street",
-   "num": "1",
-   "head": "זה ש״רגע,\nאני בפגישה״",
-   "line": "הוא במטבחון כבר חצי שעה\nוזאת הפגישה החשובה של היום",
-   "img": "pic:p1",
-   "label": "הפגישה נגמרה בעשר"
-  },
-  {
-   "t": "note",
-   "bg": "street",
-   "num": "2",
-   "head": "שומרת\nהשוקולד",
-   "line": "כולם יודעים איפה זה\nאף אחד לא יודע שהיא יודעת",
-   "img": "pic:p2",
-   "label": "המגירה השלישית"
-  },
-  {
-   "t": "note",
-   "bg": "street",
-   "num": "3",
-   "head": "שרי המזגן",
-   "line": "הוא מוריד, היא מעלה\nוהשלט כבר נעלם פעמיים",
-   "img": "pic:p3",
-   "label": "המלחמה הקרה"
-  },
-  {
-   "t": "note",
-   "bg": "street",
-   "num": "4",
-   "head": "זו שזוכרת\nימי הולדת",
-   "line": "יש לה עוגה, נרות וכרטיס\nוהיא יודעת מי אלרגי",
-   "img": "pic:p4",
-   "label": "בלי תזכורת"
-  },
-  {
-   "t": "note",
-   "bg": "street",
-   "num": "5",
-   "head": "זה שעונה\nלכולם",
-   "line": "באחת עשרה בלילה\nוגם מי שבחופש קיבל",
-   "img": "pic:p5",
-   "label": "״תודה״ לכל החברה"
-  },
-  {
-   "t": "note",
-   "bg": "street",
-   "num": "6",
-   "head": "הוותיק",
-   "line": "לכל תקלה יש לו סיפור\nולפעמים גם פתרון",
-   "img": "pic:p6",
-   "label": "היה פה לפני הקירות"
-  },
-  {
-   "t": "product",
-   "bg": "#1E5FA8",
-   "head": "מישהו מהם עוזב?",
-   "line": "ספר שלם עליו\nעם מה שקרה באמת במטבחון",
-   "img": "lib:store/U07.jpg",
-   "pos": "50% 26%",
-   "chip": 1
-  },
-  {
-   "t": "share",
-   "bg": "street",
-   "head": "שלחו לקבוצה\nשל העבודה",
-   "line": "ושכל אחד יגיד מי הוא",
-   "prints": [
-    "pic:c"
-   ]
-  }
- ],
- "pictures": {
-  "c": {
-   "what_he": "צוות במטבחון",
-   "prompt": "six very different colleagues of mixed ages crammed in a small office kitchenette, laughing, coffee mugs in hand"
-  },
-  "p1": {
-   "what_he": "מדבר במטבחון",
-   "prompt": "a man in his forties leaning in an office kitchenette with a coffee, telling a long story to a colleague"
-  },
-  "p2": {
-   "what_he": "מגירה מלאה שוקולד",
-   "prompt": "an open office drawer full of chocolate, a woman's hand guarding it"
-  },
-  "p3": {
-   "what_he": "אחת בצעיף, אחד בחולצה קצרה",
-   "prompt": "two office workers side by side, a woman wrapped in a scarf and blanket and a man in a t shirt fanning himself"
-  },
-  "p4": {
-   "what_he": "עוגה במשרד",
-   "prompt": "a smiling woman in her fifties carrying a small cake with candles through an office"
-  },
-  "p5": {
-   "what_he": "עונה למיילים בלילה",
-   "prompt": "a man in pajamas typing on a laptop in bed at night, his partner covering her eyes from the light"
-  },
-  "p6": {
-   "what_he": "ותיק עם כבלים",
-   "prompt": "a man in his sixties with glasses on his forehead calmly fixing an old printer while young colleagues watch"
-  }
- },
- "caption": "מי זה מי במשרד שלכם? ☕\n\n1 זה ש״רגע, אני בפגישה״\n2 שומרת השוקולד\n3 שרי המזגן\n4 זו שזוכרת ימי הולדת\n5 זה שעונה לכולם\n6 הוותיק\n\nשלחו לקבוצה של העבודה 💌\n\n#עבודה #מתנתפרידה #ספרמתנה",
- "fb_text": ""
+  "caption": "מי זה מי במשרד שלכם? ☕\n\n1 זה ש״רגע, אני בפגישה״\n2 שומרת השוקולד\n3 שרי המזגן\n4 זו שזוכרת ימי הולדת\n5 זה שעונה לכולם\n6 הוותיק\n\nשלחו לקבוצה של העבודה 💌\n\n#עבודה #מתנתפרידה #ספרמתנה",
+  "fb_text": ""
 }

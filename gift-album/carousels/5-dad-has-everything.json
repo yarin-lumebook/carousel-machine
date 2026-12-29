@@ -1,113 +1,114 @@
 {
- "id": "5-dad-has-everything",
- "product": "gift",
- "title": "מה קונים לאבא שיש לו הכול?",
- "topic_id": "dad-has-everything",
- "look_he": "תמונה גדולה",
- "when_he": "כל השנה, ימי הולדת",
- "tags": [
-  "אבא"
- ],
- "slides": [
-  {
-   "t": "photo",
-   "bg": "#0F3D5E",
-   "head": "6 מתנות לאבא\n==שיש לו הכול==",
-   "chiptext": "בלי גאדג׳טים ובלי גרביים",
-   "img": "pic:c",
-   "pos": "50% 35%"
+  "id": "5-dad-has-everything",
+  "product": "gift",
+  "reader": "all",
+  "title": "מה קונים לאבא שיש לו הכול?",
+  "topic_id": "dad-has-everything",
+  "look_he": "תמונה גדולה",
+  "when_he": "כל השנה, ימי הולדת",
+  "tags": [
+    "אבא"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#0F3D5E",
+      "head": "6 מתנות לאבא\n==שיש לו הכול==",
+      "chiptext": "בלי גאדג׳טים ובלי גרביים",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "full",
+      "bg": "#0F3D5E",
+      "num": "1",
+      "head": "ברכות מחברים\nשהוא לא ראה שנים",
+      "label": "הודעה אחת בוואטסאפ",
+      "line": "מהצבא, מהשכונה, מהעבודה\nוההוא שעדיין חייב לו מקדחה",
+      "img": "pic:p1"
+    },
+    {
+      "t": "full",
+      "bg": "#0F3D5E",
+      "num": "2",
+      "head": "יום שלם\nשהוא מחליט עליו",
+      "label": "בלי ויכוחים",
+      "line": "הוא בוחר לאן ומה אוכלים\nוהשלט אצלו, בלי ערעורים",
+      "img": "pic:p2"
+    },
+    {
+      "t": "full",
+      "bg": "#0F3D5E",
+      "num": "3",
+      "head": "המתכונים\nשל אמא שלו",
+      "label": "הטעם מהבית",
+      "line": "אוספים מהדודות\nכל אחת בטוחה שרק שלה נכון",
+      "img": "pic:p3"
+    },
+    {
+      "t": "full",
+      "bg": "#0F3D5E",
+      "num": "4",
+      "head": "התמונות הישנות\nמסודרות",
+      "label": "הארגז מהבוידעם",
+      "line": "פותחים ביחד ושואלים מי זה\nתפנו ערב שלם",
+      "img": "pic:p4"
+    },
+    {
+      "t": "full",
+      "bg": "#0F3D5E",
+      "num": "5",
+      "head": "לתקן את מה\nשהוא לא זורק",
+      "label": "לא קונים חדש",
+      "line": "הגיטרה, השעון, האופניים\nהוא אמר שיתקן ב2009",
+      "img": "pic:p5"
+    },
+    {
+      "t": "product",
+      "badge": "6",
+      "head": "ספר שלם עליו",
+      "line": "הסיפורים, המשפטים הקבועים\nוהבדיחה שהוא מספר מ1994",
+      "img": "lib:store/U04.jpg",
+      "pos": "50% 21%",
+      "chip": 1,
+      "bg": "#0F3D5E"
+    },
+    {
+      "t": "share",
+      "bg": "#0F3D5E",
+      "head": "שלחו למי\nשמתלבט",
+      "line": "יום ההולדת של אבא בדרך",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "אבא מקבל עוד זוג גרביים",
+      "prompt": "a man in his sixties at a small birthday table, politely smiling at yet another pair of new socks he has just unwrapped, family around him"
+    },
+    "p1": {
+      "what_he": "חברים מהצבא אחרי שנים",
+      "prompt": "four men in their sixties hugging and laughing at a reunion in a garden"
+    },
+    "p2": {
+      "what_he": "אבא נוהג עם חלון פתוח",
+      "prompt": "a man in his sixties driving with the window open, smiling, sunny road, seen from the passenger seat"
+    },
+    "p3": {
+      "what_he": "ידיים מגלגלות עלי גפן",
+      "prompt": "two pairs of hands, one old and one young, rolling stuffed vine leaves at a kitchen table with a few blank recipe cards"
+    },
+    "p4": {
+      "what_he": "ארגז תמונות ישנות",
+      "prompt": "a father in his sixties and his adult daughter opening a dusty carton full of old photographs on a living room floor"
+    },
+    "p5": {
+      "what_he": "גיטרה ישנה בתיקון",
+      "prompt": "an old acoustic guitar on a workbench with new strings, an older man's hands tuning it"
+    }
   },
-  {
-   "t": "full",
-   "bg": "#0F3D5E",
-   "num": "1",
-   "head": "ברכות מחברים\nשהוא לא ראה שנים",
-   "label": "הודעה אחת בוואטסאפ",
-   "line": "הצבא, השכונה, העבודה הראשונה\nכל אחד שולח כמה שורות",
-   "img": "pic:p1"
-  },
-  {
-   "t": "full",
-   "bg": "#0F3D5E",
-   "num": "2",
-   "head": "יום שלם\nשהוא מחליט עליו",
-   "label": "בלי ויכוחים",
-   "line": "הוא בוחר לאן ומה אוכלים\nואף אחד לא מחליף לו תחנה",
-   "img": "pic:p2"
-  },
-  {
-   "t": "full",
-   "bg": "#0F3D5E",
-   "num": "3",
-   "head": "המתכונים\nשל אמא שלו",
-   "label": "הטעם מהבית",
-   "line": "אוספים מהדודות ומדפיסים\nומבשלים אחד מהם באותו ערב",
-   "img": "pic:p3"
-  },
-  {
-   "t": "full",
-   "bg": "#0F3D5E",
-   "num": "4",
-   "head": "התמונות הישנות\nמסודרות",
-   "label": "הארגז מהבוידעם",
-   "line": "פותחים אותו ביחד\nושואלים אותו מי זה מי",
-   "img": "pic:p4"
-  },
-  {
-   "t": "full",
-   "bg": "#0F3D5E",
-   "num": "5",
-   "head": "לתקן את מה\nשהוא לא זורק",
-   "label": "לא קונים חדש",
-   "line": "הגיטרה, השעון, האופניים\nיש סיבה שהוא שומר אותם",
-   "img": "pic:p5"
-  },
-  {
-   "t": "product",
-   "badge": "6",
-   "head": "ספר שלם עליו",
-   "line": "הסיפורים, המשפטים הקבועים\nוהשטויות שרק המשפחה מכירה",
-   "img": "lib:store/U04.jpg",
-   "pos": "50% 21%",
-   "chip": 1,
-   "bg": "#0F3D5E"
-  },
-  {
-   "t": "share",
-   "bg": "#0F3D5E",
-   "head": "שלחו למי\nשמתלבט",
-   "line": "יום ההולדת של אבא כבר בדרך",
-   "prints": [
-    "pic:c"
-   ]
-  }
- ],
- "pictures": {
-  "c": {
-   "what_he": "אבא מקבל עוד זוג גרביים",
-   "prompt": "a man in his sixties at a small birthday table, politely smiling at yet another pair of new socks he has just unwrapped, family around him"
-  },
-  "p1": {
-   "what_he": "חברים מהצבא אחרי שנים",
-   "prompt": "four men in their sixties hugging and laughing at a reunion in a garden"
-  },
-  "p2": {
-   "what_he": "אבא נוהג עם חלון פתוח",
-   "prompt": "a man in his sixties driving with the window open, smiling, sunny road, seen from the passenger seat"
-  },
-  "p3": {
-   "what_he": "ידיים מגלגלות עלי גפן",
-   "prompt": "two pairs of hands, one old and one young, rolling stuffed vine leaves at a kitchen table with a few blank recipe cards"
-  },
-  "p4": {
-   "what_he": "ארגז תמונות ישנות",
-   "prompt": "a father in his sixties and his adult daughter opening a dusty carton full of old photographs on a living room floor"
-  },
-  "p5": {
-   "what_he": "גיטרה ישנה בתיקון",
-   "prompt": "an old acoustic guitar on a workbench with new strings, an older man's hands tuning it"
-  }
- },
- "caption": "מה קונים לאבא שיש לו הכול? 🎁\n\n1 ברכות מחברים שהוא לא ראה שנים\n2 יום שלם שהוא מחליט עליו\n3 המתכונים של אמא שלו\n4 התמונות הישנות, מסודרות\n5 לתקן את מה שהוא לא זורק\n6 ספר שלם עליו\n\nשלחו למי שמתלבט 💌\n\n#מתנהלאבא #יוםהולדתלאבא #ספרמתנה",
- "fb_text": ""
+  "caption": "מה קונים לאבא שיש לו הכול? 🎁\n\n1 ברכות מחברים שהוא לא ראה שנים\n2 יום שלם שהוא מחליט עליו\n3 המתכונים של אמא שלו\n4 התמונות הישנות, מסודרות\n5 לתקן את מה שהוא לא זורק\n6 ספר שלם עליו\n\nשלחו למי שמתלבט 💌\n\n#מתנהלאבא #יוםהולדתלאבא #ספרמתנה",
+  "fb_text": ""
 }

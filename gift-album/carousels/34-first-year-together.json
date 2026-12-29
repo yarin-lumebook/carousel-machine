@@ -1,118 +1,119 @@
 {
- "id": "34-first-year-together",
- "product": "album",
- "title": "6 תמונות מהשנה הראשונה ביחד",
- "topic_id": "first-year-together",
- "look_he": "תמונות מודפסות",
- "when_he": "כל השנה, חזק לפני ולנטיין",
- "tags": [
-  "זוגות"
- ],
- "slides": [
-  {
-   "t": "photo",
-   "bg": "#5A1630",
-   "head": "6 תמונות\n==מהשנה הראשונה ביחד==",
-   "chiptext": "כמה מהן יש לכם?",
-   "img": "pic:c",
-   "pos": "50% 35%"
+  "id": "34-first-year-together",
+  "product": "album",
+  "reader": "all",
+  "title": "6 תמונות מהשנה הראשונה ביחד",
+  "topic_id": "first-year-together",
+  "look_he": "תמונות מודפסות",
+  "when_he": "כל השנה, חזק לפני ולנטיין",
+  "tags": [
+    "זוגות"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#5A1630",
+      "head": "6 תמונות\n==מהשנה הראשונה ביחד==",
+      "chiptext": "כמה מהן יש לכם?",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "print",
+      "bg": "wine",
+      "num": "1",
+      "head": "הראשונה\nשל שניכם",
+      "line": "עיניים עצומות, כמובן",
+      "img": "pic:p1"
+    },
+    {
+      "t": "print",
+      "bg": "wine",
+      "num": "2",
+      "head": "הארוחה\nשנשרפה",
+      "line": "והפיצה הצילה את המצב",
+      "img": "pic:p2"
+    },
+    {
+      "t": "print",
+      "bg": "wine",
+      "num": "3",
+      "head": "המדף\nהראשון",
+      "line": "עקום, ואף אחד לא מודה",
+      "img": "pic:p3"
+    },
+    {
+      "t": "print",
+      "bg": "wine",
+      "num": "4",
+      "head": "הטיול\nשירד בו גשם",
+      "line": "ועל זה מספרים בכל ארוחה",
+      "img": "pic:p4"
+    },
+    {
+      "t": "print",
+      "bg": "wine",
+      "num": "5",
+      "head": "הארוחה\nעם ההורים",
+      "line": "רואים מצוין מי הזיע",
+      "img": "pic:p5"
+    },
+    {
+      "t": "print",
+      "bg": "wine",
+      "num": "6",
+      "head": "סתם יום שלישי\nעל הספה",
+      "line": "ולזה הכי תתגעגעו",
+      "img": "pic:p6"
+    },
+    {
+      "t": "product",
+      "bg": "#5A1630",
+      "head": "שנה שלמה\nבאלבום אחד",
+      "line": "מעלים מהטלפון, מאשרים, וזהו",
+      "img": "lib:store/album-hero-in-hands.png",
+      "pos": "50% 40%"
+    },
+    {
+      "t": "share",
+      "bg": "wine",
+      "head": "שלחו לבן\nאו לבת הזוג",
+      "line": "ותשאלו איזו לדעתם הראשונה",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "זוג בדירה ראשונה",
+      "prompt": "a young couple on the floor of an almost empty first apartment eating pizza from the box, boxes around, laughing"
+    },
+    "p1": {
+      "what_he": "סלפי מביך ראשון",
+      "prompt": "a slightly awkward first selfie of a young couple in a park, one with closed eyes"
+    },
+    "p2": {
+      "what_he": "סיר שרוף ופיצה",
+      "prompt": "a burnt pan in a sink and an open pizza box, a young couple laughing behind"
+    },
+    "p3": {
+      "what_he": "מדף עקום",
+      "prompt": "a visibly crooked wall shelf with one plant, a young man proudly pointing at it"
+    },
+    "p4": {
+      "what_he": "זוג רטוב לגמרי",
+      "prompt": "a young couple completely soaked in rain on a hike, laughing"
+    },
+    "p5": {
+      "what_he": "ארוחה ראשונה עם ההורים",
+      "prompt": "a nervous young man sitting very straight at a dinner table between his girlfriend's parents"
+    },
+    "p6": {
+      "what_he": "זוג על הספה",
+      "prompt": "a young couple half asleep under one blanket on a sofa, bowl of popcorn, TV light"
+    }
   },
-  {
-   "t": "print",
-   "bg": "wine",
-   "num": "1",
-   "head": "הראשונה\nשל שניכם",
-   "line": "ולאחד מכם עיניים עצומות",
-   "img": "pic:p1"
-  },
-  {
-   "t": "print",
-   "bg": "wine",
-   "num": "2",
-   "head": "הארוחה\nשנשרפה",
-   "line": "הזמנתם פיצה וצחקתם",
-   "img": "pic:p2"
-  },
-  {
-   "t": "print",
-   "bg": "wine",
-   "num": "3",
-   "head": "המדף\nהראשון",
-   "line": "הוא עקום, והוא נשאר",
-   "img": "pic:p3"
-  },
-  {
-   "t": "print",
-   "bg": "wine",
-   "num": "4",
-   "head": "הטיול\nשירד בו גשם",
-   "line": "דווקא עליו אתם מספרים",
-   "img": "pic:p4"
-  },
-  {
-   "t": "print",
-   "bg": "wine",
-   "num": "5",
-   "head": "הארוחה\nעם ההורים",
-   "line": "רואים מי היה בלחץ",
-   "img": "pic:p5"
-  },
-  {
-   "t": "print",
-   "bg": "wine",
-   "num": "6",
-   "head": "סתם יום שלישי\nעל הספה",
-   "line": "ולזה הכי תתגעגעו",
-   "img": "pic:p6"
-  },
-  {
-   "t": "product",
-   "bg": "#5A1630",
-   "head": "שנה שלמה\nבאלבום אחד",
-   "line": "מעלים מהטלפון, מאשרים, וזהו",
-   "img": "lib:store/album-hero-in-hands.png",
-   "pos": "50% 40%"
-  },
-  {
-   "t": "share",
-   "bg": "wine",
-   "head": "שלחו לבן\nאו לבת הזוג",
-   "line": "ותשאלו מה הראשונה אצלם",
-   "prints": [
-    "pic:c"
-   ]
-  }
- ],
- "pictures": {
-  "c": {
-   "what_he": "זוג בדירה ראשונה",
-   "prompt": "a young couple on the floor of an almost empty first apartment eating pizza from the box, boxes around, laughing"
-  },
-  "p1": {
-   "what_he": "סלפי מביך ראשון",
-   "prompt": "a slightly awkward first selfie of a young couple in a park, one with closed eyes"
-  },
-  "p2": {
-   "what_he": "סיר שרוף ופיצה",
-   "prompt": "a burnt pan in a sink and an open pizza box, a young couple laughing behind"
-  },
-  "p3": {
-   "what_he": "מדף עקום",
-   "prompt": "a visibly crooked wall shelf with one plant, a young man proudly pointing at it"
-  },
-  "p4": {
-   "what_he": "זוג רטוב לגמרי",
-   "prompt": "a young couple completely soaked in rain on a hike, laughing"
-  },
-  "p5": {
-   "what_he": "ארוחה ראשונה עם ההורים",
-   "prompt": "a nervous young man sitting very straight at a dinner table between his girlfriend's parents"
-  },
-  "p6": {
-   "what_he": "זוג על הספה",
-   "prompt": "a young couple half asleep under one blanket on a sofa, bowl of popcorn, TV light"
-  }
- },
- "caption": "6 תמונות מהשנה הראשונה ביחד 💛\n\n1 הראשונה של שניכם\n2 הארוחה שנשרפה\n3 המדף הראשון\n4 הטיול שירד בו גשם\n5 הארוחה עם ההורים\n6 סתם יום שלישי על הספה\n\nשלחו לבן או לבת הזוג 💌\n\n#זוגיות #יוםנישואים #אלבוםתמונות",
- "fb_text": ""
+  "caption": "6 תמונות מהשנה הראשונה ביחד 💛\n\n1 הראשונה של שניכם\n2 הארוחה שנשרפה\n3 המדף הראשון\n4 הטיול שירד בו גשם\n5 הארוחה עם ההורים\n6 סתם יום שלישי על הספה\n\nשלחו לבן או לבת הזוג 💌\n\n#זוגיות #יוםנישואים #אלבוםתמונות",
+  "fb_text": ""
 }

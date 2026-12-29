@@ -234,8 +234,36 @@ def texts_of(car):
     return [(f"slides.{i}.{p}", t) for i, s in enumerate(car["slides"]) for p, _, t in slide_fields(s) if not p.endswith("num")]
 
 
-ASK = re.compile(r"(?<![א-ת])(שמרו|תשמרו|שתפו|תשתפו|שלחו|תשלחו|עקבו|תעקבו|הגיבו|תכתבו|לינק|קישור|בביו|בפרופיל)(?![א-ת])")
+ASK = re.compile(r"(?<![א-ת])(שמרו|תשמרו|שתפו|תשתפו|שלחו|תשלחו|שלחי|תשלחי|עקבו|תעקבו|הגיבו|תכתבו|לינק|קישור|בביו|בפרופיל)(?![א-ת])")
 QUOTED = re.compile(r"״[^״]*״")
+
+# Who the carousel talks to, taken from what it is about and who the pictures show (Yarin, 28 Dec 2026: "if the post is about a
+# women its supposed to write in feminine form"). "she": one woman, "he": one man, "all": anyone (the mixed plural).
+READERS = ("she", "he", "all")
+
+
+def _words(list_):
+    return re.compile(rf"(?<![א-ת])[וש]?({list_})(?![א-ת])")
+
+
+PLURAL = "אתם|לכם|שלכם|אתכם|איתכם|עליכם|אצלכם|בשבילכם|מכם|שלחו|תשלחו|ותשאלו|תשאלו|תבקשו|תחליטו|תראו|נחשו|תגללו"
+FEMALE = "שלחי|תשלחי|תשאלי|תבקשי|תחליטי|תראי|נחשי|תגללי"
+WRONG_FOR = {"she": _words(PLURAL), "he": _words(PLURAL + "|" + FEMALE), "all": _words(FEMALE)}
+
+
+def gender_issues(car):
+    """Words that talk to the reader in another gender than the carousel's `reader`. Quoted speech is left alone."""
+    reader = car.get("reader")
+    if reader not in READERS:
+        return [_issue("ERROR", "reader", 'say who it talks to, by what the pictures show: "she", "he" or "all"')]
+    out = []
+    for path, text in [("title", car.get("title", ""))] + texts_of(car) + [("caption", car.get("caption", "")), ("fb_text", car.get("fb_text") or "")]:
+        found = WRONG_FOR[reader].search(QUOTED.sub("", text.replace("==", "")))
+        if found:
+            out.append(_issue("ERROR", path, {"she": "this carousel talks to a woman: write it in the feminine singular (את, לך, שלחי)",
+                                              "he": "this carousel talks to a man: write it in the masculine singular (אתה, לך, שלח)",
+                                              "all": "this carousel talks to everyone: the plural (אתם, שלחו), not the feminine"}[reader], found.group(1)))
+    return out
 
 
 def _issue(level, path, message, excerpt=""):
@@ -258,6 +286,8 @@ def lint(car, key=None):
                 issues.append(i)
         if re.search(r"\.(?!\d)", plain):
             issues.append(_issue("ERROR", path, "no periods (Yarin, 11 Dec 2026)", plain[:40]))
+        if re.search(r"(?<![א-ת])[והשלכמב]{0,2}(בנאדם|בן אדם)(?![א-ת])", plain):
+            issues.append(_issue("ERROR", path, "say מישהו / מישהי, never בנאדם (Yarin, 28 Dec 2026)", plain[:40]))
         if re.search(r"₪|שקלים חדשים|ש״ח", plain):
             issues.append(_issue("ERROR", path, "no price in a carousel", plain[:40]))
         if re.search(r"(?<![א-ת])ה?קוד\s+(ה?הנחה|ה?אישי|קופון)", plain):
@@ -266,7 +296,8 @@ def lint(car, key=None):
             issues.append(_issue("ERROR", path, "no emoji on the slides"))
         if path.startswith("slides.") and int(path.split(".")[1]) < n - 1 and ASK.search(QUOTED.sub("", plain)) and "קישור\n" not in plain:
             issues.append(_issue("ERROR", path, "only the last slide asks", plain[:40]))
-    if not re.search(r"(שלחו|תשלחו)", car["slides"][-1].get("head", "")):
+    issues.extend(gender_issues(car))
+    if not re.search(r"(שלחו|תשלחו|שלחי|תשלחי|שלח(?![א-ת]))", car["slides"][-1].get("head", "")):
         issues.append(_issue("ERROR", f"slides.{n - 1}.head", "the last slide asks to send it to a person (שלחו ...)"))
     lines = [x for x in car.get("caption", "").split("\n") if x.strip()]
     if not lines or not lines[-1].startswith("#"):

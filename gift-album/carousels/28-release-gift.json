@@ -1,161 +1,162 @@
 {
- "id": "28-release-gift",
- "product": "gift",
- "title": "מתנת שחרור מההורים מול מתנת שחרור מהצוות",
- "topic_id": "release-gift",
- "look_he": "שתי תמונות זו מול זו",
- "when_he": "כל השנה",
- "tags": [
-  "חיילים"
- ],
- "slides": [
-  {
-   "t": "coverSplit",
-   "bg": "#2F4A3A",
-   "head": "מתנת שחרור\n==מההורים מול הצוות==",
-   "a": {
-    "who": "ההורים",
-    "img": "pic:c1"
-   },
-   "b": {
-    "who": "הצוות",
-    "img": "pic:c2"
-   }
+  "id": "28-release-gift",
+  "product": "gift",
+  "reader": "all",
+  "title": "מתנת שחרור מההורים מול מתנת שחרור מהצוות",
+  "topic_id": "release-gift",
+  "look_he": "שתי תמונות זו מול זו",
+  "when_he": "כל השנה",
+  "tags": [
+    "חיילים"
+  ],
+  "slides": [
+    {
+      "t": "coverSplit",
+      "bg": "#2F4A3A",
+      "head": "מתנת שחרור\n==מההורים מול הצוות==",
+      "a": {
+        "who": "ההורים",
+        "img": "pic:c1"
+      },
+      "b": {
+        "who": "הצוות",
+        "img": "pic:c2"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#E3B778",
+        "fg": "#1A1424",
+        "who": "ההורים",
+        "text": "מזוודה\nעם אחריות",
+        "img": "pic:p1"
+      },
+      "b": {
+        "bg": "#2F4A3A",
+        "fg": "#fff",
+        "who": "הצוות",
+        "text": "כובע ששמונה\nקשקשו עליו",
+        "img": "pic:p2"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#E3B778",
+        "fg": "#1A1424",
+        "who": "ההורים",
+        "text": "מגבת\nשמתייבשת מהר",
+        "img": "pic:p3"
+      },
+      "b": {
+        "bg": "#2F4A3A",
+        "fg": "#fff",
+        "who": "הצוות",
+        "text": "רשימה של כל\nהחובות שלו",
+        "img": "pic:p4"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#E3B778",
+        "fg": "#1A1424",
+        "who": "ההורים",
+        "text": "כרית\nלטיסה",
+        "img": "pic:p5"
+      },
+      "b": {
+        "bg": "#2F4A3A",
+        "fg": "#fff",
+        "who": "הצוות",
+        "text": "תמונה שלו\nישן בעמידה",
+        "img": "pic:p6"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#E3B778",
+        "fg": "#1A1424",
+        "who": "ההורים",
+        "text": "״תתקשר\nכשתנחת״",
+        "img": "pic:p7"
+      },
+      "b": {
+        "bg": "#2F4A3A",
+        "fg": "#fff",
+        "who": "הצוות",
+        "text": "״אחי, תמות\nתשלח תמונות״",
+        "img": "pic:p8"
+      }
+    },
+    {
+      "t": "product",
+      "bg": "#2F4A3A",
+      "head": "ויש מתנה\nמכולם ביחד",
+      "line": "ספר שלם עליו\nעם סיפורים מהבית ומהצוות",
+      "img": "lib:store/U02.jpg",
+      "pos": "38% 40%",
+      "chip": 1
+    },
+    {
+      "t": "share",
+      "bg": "#2F4A3A",
+      "head": "שלחו לקבוצה\nשל הצוות",
+      "line": "ומישהו ירגיע את ההורים",
+      "prints": [
+        "pic:c1",
+        "pic:c2"
+      ]
+    }
+  ],
+  "pictures": {
+    "c1": {
+      "what_he": "הורים עם מזוודה",
+      "prompt": "proud parents in their fifties presenting a new suitcase with a bow to the camera in a living room"
+    },
+    "c2": {
+      "what_he": "הצוות מתנפל עליו",
+      "prompt": "a group of young friends in plain t shirts piling on top of one laughing young man on the grass"
+    },
+    "p1": {
+      "what_he": "מזוודה חדשה",
+      "prompt": "a new grey suitcase with a gift bow in a hallway"
+    },
+    "p2": {
+      "what_he": "כובע מלא קשקושים",
+      "prompt": "a worn sun hat covered in colourful marker scribbles and doodles, no readable letters"
+    },
+    "p3": {
+      "what_he": "מגבת מקופלת",
+      "prompt": "a neatly folded microfibre towel with a ribbon on a bed"
+    },
+    "p4": {
+      "what_he": "פתק ארוך",
+      "prompt": "a very long crumpled paper list with unreadable scribbles hanging from a hand"
+    },
+    "p5": {
+      "what_he": "כרית צוואר",
+      "prompt": "a neck pillow with a ribbon on a chair"
+    },
+    "p6": {
+      "what_he": "ישן בעמידה",
+      "prompt": "a young man asleep standing up against a wall outdoors, mouth open, plain t shirt"
+    },
+    "p7": {
+      "what_he": "אמא מתקנת לו צווארון",
+      "prompt": "a mother fixing the collar of her son of twenty one with a big backpack"
+    },
+    "p8": {
+      "what_he": "חיבוק קבוצתי",
+      "prompt": "a tight group hug of young friends in plain clothes at a bus stop"
+    }
   },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#E3B778",
-    "fg": "#1A1424",
-    "who": "ההורים",
-    "text": "מזוודה\nעם אחריות",
-    "img": "pic:p1"
-   },
-   "b": {
-    "bg": "#2F4A3A",
-    "fg": "#fff",
-    "who": "הצוות",
-    "text": "כובע ששמונה\nחתמו עליו",
-    "img": "pic:p2"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#E3B778",
-    "fg": "#1A1424",
-    "who": "ההורים",
-    "text": "מגבת\nשמתייבשת מהר",
-    "img": "pic:p3"
-   },
-   "b": {
-    "bg": "#2F4A3A",
-    "fg": "#fff",
-    "who": "הצוות",
-    "text": "פתק עם כל\nהחובות שלו",
-    "img": "pic:p4"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#E3B778",
-    "fg": "#1A1424",
-    "who": "ההורים",
-    "text": "כרית\nלטיסה",
-    "img": "pic:p5"
-   },
-   "b": {
-    "bg": "#2F4A3A",
-    "fg": "#fff",
-    "who": "הצוות",
-    "text": "תמונה שלו\nישן בעמידה",
-    "img": "pic:p6"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#E3B778",
-    "fg": "#1A1424",
-    "who": "ההורים",
-    "text": "״תיזהר שם,\nותתקשר״",
-    "img": "pic:p7"
-   },
-   "b": {
-    "bg": "#2F4A3A",
-    "fg": "#fff",
-    "who": "הצוות",
-    "text": "״אחי,\nאל תחזור״",
-    "img": "pic:p8"
-   }
-  },
-  {
-   "t": "product",
-   "bg": "#2F4A3A",
-   "head": "ויש מתנה\nמכולם ביחד",
-   "line": "ספר שלם עליו\nעם סיפורים מהבית ומהצוות",
-   "img": "lib:store/U02.jpg",
-   "pos": "38% 40%",
-   "chip": 1
-  },
-  {
-   "t": "share",
-   "bg": "#2F4A3A",
-   "head": "שלחו לקבוצה\nשל הצוות",
-   "line": "ומישהו ידבר עם ההורים",
-   "prints": [
-    "pic:c1",
-    "pic:c2"
-   ]
-  }
- ],
- "pictures": {
-  "c1": {
-   "what_he": "הורים עם מזוודה",
-   "prompt": "proud parents in their fifties presenting a new suitcase with a bow to the camera in a living room"
-  },
-  "c2": {
-   "what_he": "הצוות מתנפל עליו",
-   "prompt": "a group of young friends in plain t shirts piling on top of one laughing young man on the grass"
-  },
-  "p1": {
-   "what_he": "מזוודה חדשה",
-   "prompt": "a new grey suitcase with a gift bow in a hallway"
-  },
-  "p2": {
-   "what_he": "כובע מלא קשקושים",
-   "prompt": "a worn sun hat covered in colourful marker scribbles and doodles, no readable letters"
-  },
-  "p3": {
-   "what_he": "מגבת מקופלת",
-   "prompt": "a neatly folded microfibre towel with a ribbon on a bed"
-  },
-  "p4": {
-   "what_he": "פתק ארוך",
-   "prompt": "a very long crumpled paper list with unreadable scribbles hanging from a hand"
-  },
-  "p5": {
-   "what_he": "כרית צוואר",
-   "prompt": "a neck pillow with a ribbon on a chair"
-  },
-  "p6": {
-   "what_he": "ישן בעמידה",
-   "prompt": "a young man asleep standing up against a wall outdoors, mouth open, plain t shirt"
-  },
-  "p7": {
-   "what_he": "אמא מתקנת לו צווארון",
-   "prompt": "a mother fixing the collar of her son of twenty one with a big backpack"
-  },
-  "p8": {
-   "what_he": "חיבוק קבוצתי",
-   "prompt": "a tight group hug of young friends in plain clothes at a bus stop"
-  }
- },
- "caption": "מתנת שחרור מההורים מול הצוות 🎒\n\nמזוודה עם אחריות מול כובע ששמונה חתמו עליו\nמגבת שמתייבשת מהר מול פתק עם כל החובות שלו\nכרית לטיסה מול תמונה שלו ישן בעמידה\n״תיזהר שם, ותתקשר״ מול ״אחי, אל תחזור״\n\nשלחו לקבוצה של הצוות 💌\n\n#מתנתשחרור #חיילים #ספרמתנה",
- "fb_text": ""
+  "caption": "מתנת שחרור מההורים מול הצוות 🎒\n\nמזוודה עם אחריות מול כובע ששמונה קשקשו עליו\nמגבת שמתייבשת מהר מול רשימה של כל החובות שלו\nכרית לטיסה מול תמונה שלו ישן בעמידה\n״תתקשר כשתנחת״ מול ״אחי, תמות תשלח תמונות״\n\nשלחו לקבוצה של הצוות 💌\n\n#מתנתשחרור #חיילים #ספרמתנה",
+  "fb_text": ""
 }

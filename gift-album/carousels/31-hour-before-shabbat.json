@@ -1,125 +1,126 @@
 {
- "id": "31-hour-before-shabbat",
- "product": "album",
- "title": "6 דברים שקורים בכל בית שעה לפני שבת",
- "topic_id": "hour-before-shabbat",
- "look_he": "תמונה גדולה",
- "when_he": "ימי רביעי וחמישי, לא בשבת",
- "tags": [
-  "מסורתיים",
-  "משפחה"
- ],
- "slides": [
-  {
-   "t": "photo",
-   "bg": "#1F5C4D",
-   "head": "מה קורה בכל בית\n==שעה לפני שבת==",
-   "chiptext": "ומספר הדקות שנשארו",
-   "img": "pic:c",
-   "pos": "50% 35%"
+  "id": "31-hour-before-shabbat",
+  "product": "album",
+  "reader": "all",
+  "title": "6 דברים שקורים בכל בית שעה לפני שבת",
+  "topic_id": "hour-before-shabbat",
+  "look_he": "תמונה גדולה",
+  "when_he": "ימי רביעי וחמישי, לא בשבת",
+  "tags": [
+    "מסורתיים",
+    "משפחה"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#1F5C4D",
+      "head": "מה קורה בכל בית\n==שעה לפני שבת==",
+      "chiptext": "ומספר הדקות שנשארו",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "full",
+      "bg": "#1F5C4D",
+      "num": "60",
+      "head": "כולם צריכים\nאת המקלחת",
+      "line": "היה להם יום שלם\nהם נזכרו כולם ביחד",
+      "img": "pic:p1",
+      "label": "עכשיו"
+    },
+    {
+      "t": "full",
+      "bg": "#1F5C4D",
+      "num": "48",
+      "head": "נגמר המלח",
+      "line": "מישהו רץ למכולת\nבכפכפים ובמגבת",
+      "img": "pic:p2",
+      "label": "או הביצים"
+    },
+    {
+      "t": "full",
+      "bg": "#1F5C4D",
+      "num": "35",
+      "head": "טועמים\nמהסיר",
+      "line": "ארבעה אנשים ״רק בדקו״\nנשאר חצי סיר",
+      "img": "pic:p3",
+      "label": "״רק לבדוק״"
+    },
+    {
+      "t": "full",
+      "bg": "#1F5C4D",
+      "num": "20",
+      "head": "איפה החולצה\nהלבנה?",
+      "line": "בדיוק איפה שהשארת אותה\nמתחת לשלוש אחרות",
+      "img": "pic:p4",
+      "label": "על הכיסא"
+    },
+    {
+      "t": "full",
+      "bg": "#1F5C4D",
+      "num": "10",
+      "head": "סבתא\nמתקשרת",
+      "line": "רק להגיד שבת שלום\n40 דקות",
+      "img": "pic:p5",
+      "label": "רגע לפני שמכבים"
+    },
+    {
+      "t": "full",
+      "bg": "#1F5C4D",
+      "num": "0",
+      "head": "ופתאום שקט",
+      "line": "שולחן ערוך, בית נקי\n(לא לפתוח את חדר השינה)",
+      "img": "pic:p6",
+      "label": "הרגע הזה"
+    },
+    {
+      "t": "product",
+      "bg": "#1F5C4D",
+      "head": "בשישי הבא\nתצלמו את השעה הזאת",
+      "line": "כמה תמונות מכל שבוע\nואלבום אחד בסוף השנה",
+      "img": "lib:store/album-hero-in-hands.png",
+      "pos": "50% 40%"
+    },
+    {
+      "t": "share",
+      "bg": "#1F5C4D",
+      "head": "שלחו לבית\nשתמיד מאחר",
+      "line": "בשישי בצהריים, שיהיה להם זמן להתעלם",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "בית הפוך בשישי אחר הצהריים",
+      "prompt": "a hectic family apartment on a Friday afternoon, mother cooking, father ironing a white shirt, kids running with wet hair, warm light"
+    },
+    "p1": {
+      "what_he": "תור למקלחת",
+      "prompt": "four family members with towels queueing outside one bathroom door, impatient"
+    },
+    "p2": {
+      "what_he": "רץ בכפכפים",
+      "prompt": "a teenage boy running down apartment stairs in flip flops with a shopping bag"
+    },
+    "p3": {
+      "what_he": "כפיות בתוך סיר",
+      "prompt": "three hands with spoons reaching into one pot on a stove, the cook protesting"
+    },
+    "p4": {
+      "what_he": "כיסא עם הר בגדים",
+      "prompt": "a bedroom chair buried under a mountain of clothes, a man searching in it"
+    },
+    "p5": {
+      "what_he": "סבתא בטלפון",
+      "prompt": "a grandmother in a festive blouse on the phone beside a set dinner table"
+    },
+    "p6": {
+      "what_he": "שולחן ערוך באור אחרון",
+      "prompt": "a beautifully set family dinner table with a white tablecloth in golden late light, nobody there yet, no candles"
+    }
   },
-  {
-   "t": "full",
-   "bg": "#1F5C4D",
-   "num": "60",
-   "head": "כולם צריכים\nאת המקלחת",
-   "line": "היה להם כל היום\nהם נזכרו ביחד",
-   "img": "pic:p1",
-   "label": "עכשיו"
-  },
-  {
-   "t": "full",
-   "bg": "#1F5C4D",
-   "num": "48",
-   "head": "נגמר המלח",
-   "line": "מישהו רץ למכולת\nבכפכפים",
-   "img": "pic:p2",
-   "label": "או הביצים"
-  },
-  {
-   "t": "full",
-   "bg": "#1F5C4D",
-   "num": "35",
-   "head": "טועמים\nמהסיר",
-   "line": "בדקו כבר ארבעה\nונשאר חצי",
-   "img": "pic:p3",
-   "label": "״רק לבדוק״"
-  },
-  {
-   "t": "full",
-   "bg": "#1F5C4D",
-   "num": "20",
-   "head": "איפה החולצה\nהלבנה?",
-   "line": "היא הייתה שם כל הזמן\nמתחת לשלוש אחרות",
-   "img": "pic:p4",
-   "label": "על הכיסא"
-  },
-  {
-   "t": "full",
-   "bg": "#1F5C4D",
-   "num": "10",
-   "head": "סבתא\nמתקשרת",
-   "line": "לומר שבת שלום\nולשאול מה בישלתם",
-   "img": "pic:p5",
-   "label": "רגע לפני שמכבים"
-  },
-  {
-   "t": "full",
-   "bg": "#1F5C4D",
-   "num": "0",
-   "head": "ופתאום שקט",
-   "line": "שולחן ערוך, בית נקי\nבערך",
-   "img": "pic:p6",
-   "label": "הרגע הזה"
-  },
-  {
-   "t": "product",
-   "bg": "#1F5C4D",
-   "head": "בשישי הבא\nתצלמו את השעה הזאת",
-   "line": "כמה תמונות מכל שבוע\nואלבום אחד בסוף השנה",
-   "img": "lib:store/album-hero-in-hands.png",
-   "pos": "50% 40%"
-  },
-  {
-   "t": "share",
-   "bg": "#1F5C4D",
-   "head": "שלחו לבית\nשתמיד מאחר",
-   "line": "בשישי בצהריים, שיספיקו",
-   "prints": [
-    "pic:c"
-   ]
-  }
- ],
- "pictures": {
-  "c": {
-   "what_he": "בית הפוך בשישי אחר הצהריים",
-   "prompt": "a hectic family apartment on a Friday afternoon, mother cooking, father ironing a white shirt, kids running with wet hair, warm light"
-  },
-  "p1": {
-   "what_he": "תור למקלחת",
-   "prompt": "four family members with towels queueing outside one bathroom door, impatient"
-  },
-  "p2": {
-   "what_he": "רץ בכפכפים",
-   "prompt": "a teenage boy running down apartment stairs in flip flops with a shopping bag"
-  },
-  "p3": {
-   "what_he": "כפיות בתוך סיר",
-   "prompt": "three hands with spoons reaching into one pot on a stove, the cook protesting"
-  },
-  "p4": {
-   "what_he": "כיסא עם הר בגדים",
-   "prompt": "a bedroom chair buried under a mountain of clothes, a man searching in it"
-  },
-  "p5": {
-   "what_he": "סבתא בטלפון",
-   "prompt": "a grandmother in a festive blouse on the phone beside a set dinner table"
-  },
-  "p6": {
-   "what_he": "שולחן ערוך באור אחרון",
-   "prompt": "a beautifully set family dinner table with a white tablecloth in golden late light, nobody there yet, no candles"
-  }
- },
- "caption": "מה קורה בכל בית שעה לפני שבת 🕯️\n\n60 כולם צריכים את המקלחת\n48 נגמר המלח\n35 טועמים מהסיר\n20 איפה החולצה הלבנה?\n10 סבתא מתקשרת\n0 ופתאום שקט\n\nשלחו לבית שתמיד מאחר 💌\n\n#שבתשלום #שישי #אלבוםתמונות",
- "fb_text": ""
+  "caption": "מה קורה בכל בית שעה לפני שבת 🕯️\n\n60 כולם צריכים את המקלחת\n48 נגמר המלח\n35 טועמים מהסיר\n20 איפה החולצה הלבנה?\n10 סבתא מתקשרת\n0 ופתאום שקט\n\nשלחו לבית שתמיד מאחר 💌\n\n#שבתשלום #שישי #אלבוםתמונות",
+  "fb_text": ""
 }

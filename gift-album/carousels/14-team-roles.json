@@ -1,126 +1,127 @@
 {
- "id": "14-team-roles",
- "product": "gift",
- "title": "6 תפקידים שיש בכל צוות ולא כתובים באף מקום",
- "topic_id": "team-roles",
- "look_he": "תמונות מודפסות",
- "when_he": "כל השנה, מתנות שחרור ומילואים",
- "tags": [
-  "חיילים",
-  "מילואים"
- ],
- "slides": [
-  {
-   "t": "photo",
-   "bg": "#2F4A3A",
-   "head": "6 תפקידים שיש בכל צוות\n==ולא כתובים באף מקום==",
-   "chiptext": "מי אתם?",
-   "img": "pic:c",
-   "pos": "50% 35%"
+  "id": "14-team-roles",
+  "product": "gift",
+  "reader": "all",
+  "title": "6 תפקידים שיש בכל צוות ולא כתובים באף מקום",
+  "topic_id": "team-roles",
+  "look_he": "תמונות מודפסות",
+  "when_he": "כל השנה, מתנות שחרור ומילואים",
+  "tags": [
+    "חיילים",
+    "מילואים"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#2F4A3A",
+      "head": "6 תפקידים שיש בכל צוות\n==ולא כתובים באף מקום==",
+      "chiptext": "מי אתם?",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "note",
+      "bg": "mat",
+      "num": "1",
+      "head": "שר הקפה",
+      "label": "הפק״ל שלו קדוש",
+      "line": "לדבר איתו לפני שזה רותח?\nעל אחריותכם",
+      "img": "pic:p1"
+    },
+    {
+      "t": "note",
+      "bg": "mat",
+      "num": "2",
+      "head": "״מי לקח לי״",
+      "label": "מחפש ציוד",
+      "line": "הפך את כל התיק\nזה היה אצלו בכיס",
+      "img": "pic:p2"
+    },
+    {
+      "t": "note",
+      "bg": "mat",
+      "num": "3",
+      "head": "ישן בכל מצב",
+      "label": "בכל תנוחה",
+      "line": "עצרנו לחמש דקות\nהוא כבר בחלום השלישי",
+      "img": "pic:p3"
+    },
+    {
+      "t": "note",
+      "bg": "mat",
+      "num": "4",
+      "head": "הבן של אמא",
+      "label": "קופסאות מהבית",
+      "line": "קופסה אחת מהבית\nופתאום כולם חברים שלו",
+      "img": "pic:p4"
+    },
+    {
+      "t": "note",
+      "bg": "mat",
+      "num": "5",
+      "head": "״חמש דקות\nויוצאים״",
+      "label": "כבר שעה",
+      "line": "כבר בנעליים, יושב\nבטלפון, לא זז",
+      "img": "pic:p5"
+    },
+    {
+      "t": "note",
+      "bg": "mat",
+      "num": "6",
+      "head": "הרמקול",
+      "label": "פלייליסט אחד",
+      "line": "אותו שיר כבר שבועיים\nשונאים אותו ושרים",
+      "img": "pic:p6"
+    },
+    {
+      "t": "product",
+      "head": "ספר שלם על הצוות",
+      "line": "עם הסיפורים\nשרק אתם מבינים",
+      "img": "lib:store/U02.jpg",
+      "pos": "38% 40%",
+      "chip": 1,
+      "bg": "#1E5148"
+    },
+    {
+      "t": "share",
+      "bg": "mat",
+      "head": "שלחו לקבוצה\nשל הצוות",
+      "line": "שר הקפה יענה אחרי הקפה",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "צוות מילואים סביב קפה",
+      "prompt": "six men and women reservists in their thirties in plain t shirts sitting on the ground in a field around a small coffee burner, laughing, no weapons"
+    },
+    "p1": {
+      "what_he": "שר הקפה",
+      "prompt": "a focused man in his thirties brewing coffee on a tiny camping burner outdoors as if it is a ceremony"
+    },
+    "p2": {
+      "what_he": "מחפש בתיק",
+      "prompt": "a man in his thirties kneeling over a backpack with all his things scattered around him outdoors"
+    },
+    "p3": {
+      "what_he": "ישן בישיבה",
+      "prompt": "a man in his thirties sleeping upright on a plastic chair outdoors, mouth open"
+    },
+    "p4": {
+      "what_he": "קופסאות מהבית",
+      "prompt": "a man holding an open box of homemade food outdoors while five friends reach in"
+    },
+    "p5": {
+      "what_he": "כולם מחכים",
+      "prompt": "a group sitting bored on their bags in a parking lot while one man points at his watch"
+    },
+    "p6": {
+      "what_he": "רוקד עם רמקול",
+      "prompt": "a man dancing outdoors with a small portable speaker on his shoulder, friends laughing"
+    }
   },
-  {
-   "t": "note",
-   "bg": "mat",
-   "num": "1",
-   "head": "שר הקפה",
-   "label": "הפק״ל שלו קדוש",
-   "line": "לא מדברים איתו\nעד שזה רותח",
-   "img": "pic:p1"
-  },
-  {
-   "t": "note",
-   "bg": "mat",
-   "num": "2",
-   "head": "״מי לקח לי״",
-   "label": "מחפש ציוד",
-   "line": "הפך את כל התיק\nזה היה אצלו בכיס",
-   "img": "pic:p2"
-  },
-  {
-   "t": "note",
-   "bg": "mat",
-   "num": "3",
-   "head": "ישן בכל מצב",
-   "label": "בכל תנוחה",
-   "line": "חמש דקות הפסקה\nוהוא כבר חולם",
-   "img": "pic:p3"
-  },
-  {
-   "t": "note",
-   "bg": "mat",
-   "num": "4",
-   "head": "הבן של אמא",
-   "label": "קופסאות מהבית",
-   "line": "פתאום כולם\nהחברים הכי טובים שלו",
-   "img": "pic:p4"
-  },
-  {
-   "t": "note",
-   "bg": "mat",
-   "num": "5",
-   "head": "״חמש דקות\nויוצאים״",
-   "label": "כבר שעה",
-   "line": "אף אחד לא זז\nגם הוא לא",
-   "img": "pic:p5"
-  },
-  {
-   "t": "note",
-   "bg": "mat",
-   "num": "6",
-   "head": "הרמקול",
-   "label": "פלייליסט אחד",
-   "line": "אותו שיר כבר שבועיים\nועכשיו כולם שרים",
-   "img": "pic:p6"
-  },
-  {
-   "t": "product",
-   "head": "ספר שלם על הצוות",
-   "line": "עם הסיפורים\nשרק אתם מבינים",
-   "img": "lib:store/U02.jpg",
-   "pos": "38% 40%",
-   "chip": 1,
-   "bg": "#1E5148"
-  },
-  {
-   "t": "share",
-   "bg": "mat",
-   "head": "שלחו לקבוצה\nשל הצוות",
-   "line": "ושר הקפה עונה ראשון",
-   "prints": [
-    "pic:c"
-   ]
-  }
- ],
- "pictures": {
-  "c": {
-   "what_he": "צוות מילואים סביב קפה",
-   "prompt": "six men and women reservists in their thirties in plain t shirts sitting on the ground in a field around a small coffee burner, laughing, no weapons"
-  },
-  "p1": {
-   "what_he": "שר הקפה",
-   "prompt": "a focused man in his thirties brewing coffee on a tiny camping burner outdoors as if it is a ceremony"
-  },
-  "p2": {
-   "what_he": "מחפש בתיק",
-   "prompt": "a man in his thirties kneeling over a backpack with all his things scattered around him outdoors"
-  },
-  "p3": {
-   "what_he": "ישן בישיבה",
-   "prompt": "a man in his thirties sleeping upright on a plastic chair outdoors, mouth open"
-  },
-  "p4": {
-   "what_he": "קופסאות מהבית",
-   "prompt": "a man holding an open box of homemade food outdoors while five friends reach in"
-  },
-  "p5": {
-   "what_he": "כולם מחכים",
-   "prompt": "a group sitting bored on their bags in a parking lot while one man points at his watch"
-  },
-  "p6": {
-   "what_he": "רוקד עם רמקול",
-   "prompt": "a man dancing outdoors with a small portable speaker on his shoulder, friends laughing"
-  }
- },
- "caption": "6 תפקידים שיש בכל צוות ולא כתובים באף מקום ☕\n\n1 שר הקפה\n2 ״מי לקח לי״\n3 ישן בכל מצב\n4 הבן של אמא\n5 ״חמש דקות ויוצאים״\n6 הרמקול\n\nשלחו לקבוצה של הצוות 💌\n\n#מילואים #צוות #ספרמתנה",
- "fb_text": ""
+  "caption": "6 תפקידים שיש בכל צוות ולא כתובים באף מקום ☕\n\n1 שר הקפה\n2 ״מי לקח לי״\n3 ישן בכל מצב\n4 הבן של אמא\n5 ״חמש דקות ויוצאים״\n6 הרמקול\n\nשלחו לקבוצה של הצוות 💌\n\n#מילואים #צוות #ספרמתנה",
+  "fb_text": ""
 }

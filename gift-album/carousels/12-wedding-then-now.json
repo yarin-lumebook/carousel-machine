@@ -1,194 +1,195 @@
 {
- "id": "12-wedding-then-now",
- "product": "album",
- "title": "מה הביאו לחתונה פעם ומה מביאים היום?",
- "topic_id": "wedding-then-now",
- "look_he": "פעם מול היום",
- "when_he": "עונת החתונות",
- "tags": [
-  "פעם מול היום",
-  "חתונה"
- ],
- "slides": [
-  {
-   "t": "coverSplit",
-   "bg": "#5A1630",
-   "head": "מה הביאו לחתונה פעם\n==ומה מביאים היום?==",
-   "a": {
-    "who": "פעם",
-    "img": "pic:c1"
-   },
-   "b": {
-    "who": "היום",
-    "img": "pic:c2"
-   }
+  "id": "12-wedding-then-now",
+  "product": "album",
+  "reader": "all",
+  "title": "מה הביאו לחתונה פעם ומה מביאים היום?",
+  "topic_id": "wedding-then-now",
+  "look_he": "פעם מול היום",
+  "when_he": "עונת החתונות",
+  "tags": [
+    "פעם מול היום",
+    "חתונה"
+  ],
+  "slides": [
+    {
+      "t": "coverSplit",
+      "bg": "#5A1630",
+      "head": "מה הביאו לחתונה פעם\n==ומה מביאים היום?==",
+      "a": {
+        "who": "פעם",
+        "img": "pic:c1"
+      },
+      "b": {
+        "who": "היום",
+        "img": "pic:c2"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#E3B778",
+        "fg": "#1A1424",
+        "who": "פעם",
+        "text": "סרוויס קפה\nל12 איש",
+        "img": "pic:p1"
+      },
+      "b": {
+        "bg": "#5A1630",
+        "fg": "#fff",
+        "who": "היום",
+        "text": "מכונת קפה\nלשניים",
+        "img": "pic:p2"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#E3B778",
+        "fg": "#1A1424",
+        "who": "פעם",
+        "text": "ברכה\nבכתב יד",
+        "img": "pic:p3"
+      },
+      "b": {
+        "bg": "#5A1630",
+        "fg": "#fff",
+        "who": "היום",
+        "text": "העברה בטלפון\nעם לב",
+        "img": "pic:p4"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#E3B778",
+        "fg": "#1A1424",
+        "who": "פעם",
+        "text": "קערת קריסטל\nלא לנשום",
+        "img": "pic:p5"
+      },
+      "b": {
+        "bg": "#5A1630",
+        "fg": "#fff",
+        "who": "היום",
+        "text": "שואב רובוטי\nוהחתול מרוצה",
+        "img": "pic:p6"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#E3B778",
+        "fg": "#1A1424",
+        "who": "פעם",
+        "text": "אלבום\nשצריך שניים להרים",
+        "img": "pic:p7"
+      },
+      "b": {
+        "bg": "#5A1630",
+        "fg": "#fff",
+        "who": "היום",
+        "text": "קישור\nל 2,000 תמונות",
+        "img": "pic:p8"
+      }
+    },
+    {
+      "t": "full",
+      "bg": "#5A1630",
+      "head": "ומה פותחים גם\n==אחרי 30 שנה?==",
+      "line": "הקישור? איפשהו במייל\nשל 2014",
+      "img": "pic:o"
+    },
+    {
+      "t": "spread",
+      "bg": "wine",
+      "head": "תמונות החתונה שלכם\nיכולות לצאת מהקישור",
+      "line": "מעלים מהטלפון, מאשרים, וזהו",
+      "ph": [
+        [
+          "lib:photos/wed1.jpg",
+          52,
+          4,
+          44,
+          92
+        ],
+        [
+          "lib:photos/wed3.jpg",
+          4,
+          4,
+          20,
+          92
+        ],
+        [
+          "lib:photos/wed2.jpg",
+          26,
+          4,
+          21,
+          92
+        ]
+      ]
+    },
+    {
+      "t": "share",
+      "bg": "#5A1630",
+      "head": "שלחו לזוג\nשהתחתן השנה",
+      "line": "ותקשיבו לשתיקה",
+      "prints": [
+        "pic:p1",
+        "pic:p8",
+        "pic:p5"
+      ]
+    }
+  ],
+  "pictures": {
+    "c1": {
+      "what_he": "אורחים בחתונה של פעם",
+      "prompt": "an authentic 1980s film snapshot of wedding guests in formal clothes carrying big wrapped boxes, laughing"
+    },
+    "c2": {
+      "what_he": "אורח היום עם טלפון",
+      "prompt": "a modern wedding guest in a light shirt at an outdoor evening wedding, sending something on his phone and smiling"
+    },
+    "p1": {
+      "what_he": "סרוויס קפה של פעם",
+      "prompt": "a porcelain coffee set for twelve with gold rims on a lace tablecloth"
+    },
+    "p2": {
+      "what_he": "מכונת קפה לשניים",
+      "prompt": "a small modern espresso machine with two cups in a tiny kitchen"
+    },
+    "p3": {
+      "what_he": "ברכה ועט",
+      "prompt": "an old folded greeting card with pressed flowers and a fountain pen, no readable writing"
+    },
+    "p4": {
+      "what_he": "העברה בטלפון",
+      "prompt": "a hand holding a phone at a wedding table, the screen shows only a red heart"
+    },
+    "p5": {
+      "what_he": "קערת קריסטל בוויטרינה",
+      "prompt": "a heavy crystal bowl on a doily inside a glass display cabinet"
+    },
+    "p6": {
+      "what_he": "חתול על שואב רובוטי",
+      "prompt": "a cat sitting on a moving robot vacuum in a living room"
+    },
+    "p7": {
+      "what_he": "אלבום חתונה כבד",
+      "prompt": "a huge heavy old wedding album with a cream leather cover on a table"
+    },
+    "p8": {
+      "what_he": "מחשב מלא תמונות",
+      "prompt": "an open laptop on a bed showing a dense grid of tiny wedding photos"
+    },
+    "o": {
+      "what_he": "זוג פותח אלבום אחרי שנים",
+      "prompt": "a couple in their sixties on a sofa laughing over their old wedding album"
+    }
   },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#E3B778",
-    "fg": "#1A1424",
-    "who": "פעם",
-    "text": "סרוויס קפה\nל 12 איש",
-    "img": "pic:p1"
-   },
-   "b": {
-    "bg": "#5A1630",
-    "fg": "#fff",
-    "who": "היום",
-    "text": "מכונת קפה\nלשניים",
-    "img": "pic:p2"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#E3B778",
-    "fg": "#1A1424",
-    "who": "פעם",
-    "text": "ברכה\nבכתב יד",
-    "img": "pic:p3"
-   },
-   "b": {
-    "bg": "#5A1630",
-    "fg": "#fff",
-    "who": "היום",
-    "text": "העברה בטלפון\nעם לב",
-    "img": "pic:p4"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#E3B778",
-    "fg": "#1A1424",
-    "who": "פעם",
-    "text": "קערת קריסטל\nשאסור לגעת בה",
-    "img": "pic:p5"
-   },
-   "b": {
-    "bg": "#5A1630",
-    "fg": "#fff",
-    "who": "היום",
-    "text": "שואב רובוטי\nוהחתול מרוצה",
-    "img": "pic:p6"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#E3B778",
-    "fg": "#1A1424",
-    "who": "פעם",
-    "text": "אלבום\nשל 5 קילו",
-    "img": "pic:p7"
-   },
-   "b": {
-    "bg": "#5A1630",
-    "fg": "#fff",
-    "who": "היום",
-    "text": "קישור\nל 2,000 תמונות",
-    "img": "pic:p8"
-   }
-  },
-  {
-   "t": "full",
-   "bg": "#5A1630",
-   "head": "ומה פותחים גם\n==אחרי 30 שנה?==",
-   "line": "אף אחד לא מוצא את הקישור",
-   "img": "pic:o"
-  },
-  {
-   "t": "spread",
-   "bg": "wine",
-   "head": "תמונות החתונה שלכם\nיכולות לצאת מהקישור",
-   "line": "מעלים מהטלפון, מאשרים, וזהו",
-   "ph": [
-    [
-     "lib:photos/wed1.jpg",
-     52,
-     4,
-     44,
-     92
-    ],
-    [
-     "lib:photos/wed3.jpg",
-     4,
-     4,
-     20,
-     92
-    ],
-    [
-     "lib:photos/wed2.jpg",
-     26,
-     4,
-     21,
-     92
-    ]
-   ]
-  },
-  {
-   "t": "share",
-   "bg": "#5A1630",
-   "head": "שלחו לזוג\nשהתחתן השנה",
-   "line": "ותשאלו איפה התמונות",
-   "prints": [
-    "pic:p1",
-    "pic:p8",
-    "pic:p5"
-   ]
-  }
- ],
- "pictures": {
-  "c1": {
-   "what_he": "אורחים בחתונה של פעם",
-   "prompt": "an authentic 1980s film snapshot of wedding guests in formal clothes carrying big wrapped boxes, laughing"
-  },
-  "c2": {
-   "what_he": "אורח היום עם טלפון",
-   "prompt": "a modern wedding guest in a light shirt at an outdoor evening wedding, sending something on his phone and smiling"
-  },
-  "p1": {
-   "what_he": "סרוויס קפה של פעם",
-   "prompt": "a porcelain coffee set for twelve with gold rims on a lace tablecloth"
-  },
-  "p2": {
-   "what_he": "מכונת קפה לשניים",
-   "prompt": "a small modern espresso machine with two cups in a tiny kitchen"
-  },
-  "p3": {
-   "what_he": "ברכה ועט",
-   "prompt": "an old folded greeting card with pressed flowers and a fountain pen, no readable writing"
-  },
-  "p4": {
-   "what_he": "העברה בטלפון",
-   "prompt": "a hand holding a phone at a wedding table, the screen shows only a red heart"
-  },
-  "p5": {
-   "what_he": "קערת קריסטל בוויטרינה",
-   "prompt": "a heavy crystal bowl on a doily inside a glass display cabinet"
-  },
-  "p6": {
-   "what_he": "חתול על שואב רובוטי",
-   "prompt": "a cat sitting on a moving robot vacuum in a living room"
-  },
-  "p7": {
-   "what_he": "אלבום חתונה כבד",
-   "prompt": "a huge heavy old wedding album with a cream leather cover on a table"
-  },
-  "p8": {
-   "what_he": "מחשב מלא תמונות",
-   "prompt": "an open laptop on a bed showing a dense grid of tiny wedding photos"
-  },
-  "o": {
-   "what_he": "זוג פותח אלבום אחרי שנים",
-   "prompt": "a couple in their sixties on a sofa laughing over their old wedding album"
-  }
- },
- "caption": "מה הביאו לחתונה פעם ומה מביאים היום? 💍\n\nפעם סרוויס ל 12 איש, היום מכונת קפה לשניים\nפעם ברכה בכתב יד, היום העברה עם לב\nפעם אלבום של 5 קילו, היום קישור ל 2,000 תמונות\n\nאחרי 30 שנה פותחים רק אחד מהם\n\nשלחו לזוג שהתחתן השנה 💌\n\n#חתונה #אלבוםחתונה #מתנהלחתונה",
- "fb_text": ""
+  "caption": "מה הביאו לחתונה פעם ומה מביאים היום? 💍\n\nפעם סרוויס ל 12 איש, היום מכונת קפה לשניים\nפעם ברכה בכתב יד, היום העברה עם לב\nפעם אלבום שצריך שניים להרים, היום קישור ל 2,000 תמונות\n\nאחרי 30 שנה פותחים רק אחד מהם\n\nשלחו לזוג שהתחתן השנה 💌\n\n#חתונה #אלבוםחתונה #מתנהלחתונה",
+  "fb_text": ""
 }

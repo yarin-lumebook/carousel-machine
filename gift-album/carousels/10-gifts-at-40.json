@@ -1,115 +1,116 @@
 {
- "id": "10-gifts-at-40",
- "product": "gift",
- "title": "5 מתנות לגיל 40 שנגמרות בבוידעם",
- "topic_id": "gifts-at-40",
- "look_he": "תמונות מודפסות",
- "when_he": "כל השנה, ימי הולדת 40",
- "tags": [
-  "מתנות גרועות",
-  "ימי הולדת"
- ],
- "slides": [
-  {
-   "t": "coverPrints",
-   "bg": "wood",
-   "head": "5 מתנות לגיל 40\n==שנגמרות בבוידעם==",
-   "imgs": [
-    "pic:p1",
-    "pic:p5",
-    "pic:p3",
-    "pic:p2",
-    "pic:p4"
-   ]
+  "id": "10-gifts-at-40",
+  "product": "gift",
+  "reader": "all",
+  "title": "5 מתנות לגיל 40 שנגמרות בבוידעם",
+  "topic_id": "gifts-at-40",
+  "look_he": "תמונות מודפסות",
+  "when_he": "כל השנה, ימי הולדת 40",
+  "tags": [
+    "מתנות גרועות",
+    "ימי הולדת"
+  ],
+  "slides": [
+    {
+      "t": "coverPrints",
+      "bg": "wood",
+      "head": "5 מתנות לגיל 40\n==שנגמרות בבוידעם==",
+      "imgs": [
+        "pic:p1",
+        "pic:p5",
+        "pic:p3",
+        "pic:p2",
+        "pic:p4"
+      ]
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "1",
+      "head": "החולצה\nהמצחיקה",
+      "label": "איפה זה היום",
+      "line": "נלבשה לתמונה\nומאז היא פיג׳מה",
+      "img": "pic:p1"
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "2",
+      "head": "הספל\nשל הבוס",
+      "label": "איפה זה היום",
+      "line": "מחזיק עטים\nשלא כותבים",
+      "img": "pic:p2"
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "3",
+      "head": "המקל\nעם הצפצפה",
+      "label": "איפה זה היום",
+      "line": "אצל הילדים\nואף אחד לא ישן",
+      "img": "pic:p3"
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "4",
+      "head": "גביע החבר\nהכי טוב",
+      "label": "איפה זה היום",
+      "line": "ליד שני הגביעים הקודמים\nשל אותה בדיחה",
+      "img": "pic:p4"
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "5",
+      "head": "עציץ שאי\nאפשר להרוג",
+      "label": "מה קרה איתו",
+      "line": "גם הוא לא עמד בלחץ",
+      "img": "pic:p5"
+    },
+    {
+      "t": "product",
+      "head": "ומה נשאר על המדף?",
+      "line": "ספר שלם עליו\nעם הסיפורים שרק החבורה יודעת",
+      "img": "lib:store/U07.jpg",
+      "pos": "50% 26%",
+      "chip": 1,
+      "bg": "#5B3A22"
+    },
+    {
+      "t": "share",
+      "bg": "wood",
+      "head": "שלחו לקבוצה\nשל המתנה",
+      "line": "לפני שמישהו מדפיס עוד חולצה",
+      "prints": [
+        "pic:p1",
+        "pic:p5",
+        "pic:p3"
+      ]
+    }
+  ],
+  "pictures": {
+    "p1": {
+      "what_he": "חולצה בתחתית הארון",
+      "prompt": "a crumpled brightly coloured novelty t shirt with no print at the bottom of a messy closet"
+    },
+    "p2": {
+      "what_he": "ספל מלא עטים",
+      "prompt": "a big shiny gold coffee mug full of pens on a cluttered office desk"
+    },
+    "p3": {
+      "what_he": "ילד עם מקל וצופר",
+      "prompt": "a small boy running in a yard with a joke walking stick that has a bicycle horn on it"
+    },
+    "p4": {
+      "what_he": "שלושה גביעים מאובקים",
+      "prompt": "three cheap plastic trophies covered in dust on a shelf"
+    },
+    "p5": {
+      "what_he": "עציץ מת על החלון",
+      "prompt": "a completely dried dead plant in a cute pot on a sunny windowsill"
+    }
   },
-  {
-   "t": "note",
-   "bg": "wood",
-   "num": "1",
-   "head": "החולצה\nהמצחיקה",
-   "label": "איפה זה היום",
-   "line": "נלבשה פעם אחת, לתמונה",
-   "img": "pic:p1"
-  },
-  {
-   "t": "note",
-   "bg": "wood",
-   "num": "2",
-   "head": "הספל\nשל הבוס",
-   "label": "איפה זה היום",
-   "line": "מחזיק עטים",
-   "img": "pic:p2"
-  },
-  {
-   "t": "note",
-   "bg": "wood",
-   "num": "3",
-   "head": "המקל\nעם הצפצפה",
-   "label": "איפה זה היום",
-   "line": "אצל הילדים, לצערנו",
-   "img": "pic:p3"
-  },
-  {
-   "t": "note",
-   "bg": "wood",
-   "num": "4",
-   "head": "גביע החבר\nהכי טוב",
-   "label": "איפה זה היום",
-   "line": "ליד שני הקודמים",
-   "img": "pic:p4"
-  },
-  {
-   "t": "note",
-   "bg": "wood",
-   "num": "5",
-   "head": "עציץ שאי\nאפשר להרוג",
-   "label": "מה קרה איתו",
-   "line": "הוא הצליח",
-   "img": "pic:p5"
-  },
-  {
-   "t": "product",
-   "head": "ומה נשאר על המדף?",
-   "line": "ספר שלם עליו\nעם הסיפורים שרק החבורה יודעת",
-   "img": "lib:store/U07.jpg",
-   "pos": "50% 26%",
-   "chip": 1,
-   "bg": "#5B3A22"
-  },
-  {
-   "t": "share",
-   "bg": "wood",
-   "head": "שלחו לקבוצה\nשל המתנה",
-   "line": "לפני שמישהו מזמין חולצה",
-   "prints": [
-    "pic:p1",
-    "pic:p5",
-    "pic:p3"
-   ]
-  }
- ],
- "pictures": {
-  "p1": {
-   "what_he": "חולצה בתחתית הארון",
-   "prompt": "a crumpled brightly coloured novelty t shirt with no print at the bottom of a messy closet"
-  },
-  "p2": {
-   "what_he": "ספל מלא עטים",
-   "prompt": "a big shiny gold coffee mug full of pens on a cluttered office desk"
-  },
-  "p3": {
-   "what_he": "ילד עם מקל וצופר",
-   "prompt": "a small boy running in a yard with a joke walking stick that has a bicycle horn on it"
-  },
-  "p4": {
-   "what_he": "שלושה גביעים מאובקים",
-   "prompt": "three cheap plastic trophies covered in dust on a shelf"
-  },
-  "p5": {
-   "what_he": "עציץ מת על החלון",
-   "prompt": "a completely dried dead plant in a cute pot on a sunny windowsill"
-  }
- },
- "caption": "5 מתנות לגיל 40 שנגמרות בבוידעם 🎈\n\nואיפה הן היום\n1 החולצה המצחיקה, נלבשה פעם אחת\n2 הספל של הבוס, מחזיק עטים\n3 המקל עם הצפצפה, אצל הילדים\n4 גביע החבר הכי טוב, ליד שני הקודמים\n5 עציץ שאי אפשר להרוג, הוא הצליח\n\nשלחו לקבוצה של המתנה 💌\n\n#יוםהולדת40 #מתנהלחבר #ספרמתנה",
- "fb_text": ""
+  "caption": "5 מתנות לגיל 40 שנגמרות בבוידעם 🎈\n\nואיפה הן היום\n1 החולצה המצחיקה, נלבשה פעם אחת\n2 הספל של הבוס, מחזיק עטים שלא כותבים\n3 המקל עם הצפצפה, אצל הילדים\n4 גביע החבר הכי טוב, ליד שני הגביעים הקודמים של אותה בדיחה\n5 עציץ שאי אפשר להרוג, גם הוא לא עמד בלחץ\n\nשלחו לקבוצה של המתנה 💌\n\n#יוםהולדת40 #מתנהלחבר #ספרמתנה",
+  "fb_text": ""
 }

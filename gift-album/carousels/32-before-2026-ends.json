@@ -1,126 +1,127 @@
 {
- "id": "32-before-2026-ends",
- "product": "album",
- "title": "6 תמונות לצלם בבית לפני ש 2026 נגמרת",
- "topic_id": "before-2026-ends",
- "look_he": "בתוך הטלפון",
- "when_he": "עד 31 / 12 / 2026",
- "tags": [
-  "סוף שנה"
- ],
- "slides": [
-  {
-   "t": "photo",
-   "bg": "#12204A",
-   "head": "6 תמונות לצלם בבית\n==לפני ש 2026 נגמרת==",
-   "chiptext": "לוקח עשר דקות",
-   "img": "pic:c",
-   "pos": "50% 35%"
+  "id": "32-before-2026-ends",
+  "product": "album",
+  "reader": "all",
+  "title": "6 תמונות לצלם בבית לפני ש 2026 נגמרת",
+  "topic_id": "before-2026-ends",
+  "look_he": "בתוך הטלפון",
+  "when_he": "עד 31 / 12 / 2026",
+  "tags": [
+    "סוף שנה"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#12204A",
+      "head": "6 תמונות לצלם בבית\n==לפני ש 2026 נגמרת==",
+      "chiptext": "לוקח עשר דקות",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "phone",
+      "bg": "#12204A",
+      "num": "1",
+      "head": "מי שנמצא\nאיתכם בחדר",
+      "line": "פיג׳מה, פה מלא\nהכול כשר",
+      "img": "pic:p1",
+      "label": "בלי לסדר שיער"
+    },
+    {
+      "t": "phone",
+      "bg": "#12204A",
+      "num": "2",
+      "head": "הדלת של\nהמקרר",
+      "line": "מגנטים, ציורים, מנוף של אינסטלטור\nזה היומן של השנה",
+      "img": "pic:p2",
+      "label": "כמו שהיא"
+    },
+    {
+      "t": "phone",
+      "bg": "#12204A",
+      "num": "3",
+      "head": "הנעליים\nליד הדלת",
+      "line": "בשנה הבאה מישהו\nכבר לא ייכנס בהן",
+      "img": "pic:p3",
+      "label": "לפי הסדר"
+    },
+    {
+      "t": "phone",
+      "bg": "#12204A",
+      "num": "4",
+      "head": "שיחת הווידאו\nעם ההורים",
+      "line": "חצי מצח והמון תקרה\nהסגנון האישי שלהם",
+      "img": "pic:p4",
+      "label": "צילום מסך",
+      "up": 96
+    },
+    {
+      "t": "phone",
+      "bg": "#12204A",
+      "num": "5",
+      "head": "המקום שלכם\nבספה",
+      "line": "יש שם שקע\nבצורה של התחת שלכם",
+      "img": "pic:p5",
+      "label": "ליד השקע"
+    },
+    {
+      "t": "phone",
+      "bg": "#12204A",
+      "num": "6",
+      "head": "אתם",
+      "line": "מי שתמיד מצלמת\nסוף סוף מוזמנת",
+      "img": "pic:p6",
+      "label": "במראה"
+    },
+    {
+      "t": "product",
+      "bg": "#12204A",
+      "head": "ובשבוע הבא",
+      "line": "מצרפים עוד כמה מהשנה\nומכינים אלבום של 2026",
+      "img": "lib:store/album-unboxing.png",
+      "pos": "50% 30%"
+    },
+    {
+      "t": "share",
+      "bg": "#12204A",
+      "head": "שלחו למי\nשגר איתכם",
+      "line": "ותתחילו מהמקרר, הוא לא זז",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "אמא מצלמת את הבית בערב",
+      "prompt": "a family at home in the evening, a mother photographing her husband and two kids in pajamas in a messy cosy living room with her phone"
+    },
+    "p1": {
+      "what_he": "באמצע ביס",
+      "prompt": "a man in pajamas caught mid bite of a sandwich on a sofa, laughing"
+    },
+    "p2": {
+      "what_he": "מקרר עם ציורים",
+      "prompt": "a fridge door crowded with children's drawings and colourful magnets, no readable text"
+    },
+    "p3": {
+      "what_he": "שורת נעליים",
+      "prompt": "a messy row of family shoes from big to tiny beside an apartment door"
+    },
+    "p4": {
+      "what_he": "חצי מצח של סבא",
+      "prompt": "a phone screen filled with the forehead of a grandfather and a ceiling lamp, video call, no text"
+    },
+    "p5": {
+      "what_he": "שקע בספה",
+      "prompt": "a worn sofa corner with a dent, a blanket and a phone charger"
+    },
+    "p6": {
+      "what_he": "צילום במראה",
+      "prompt": "a woman in her thirties photographing herself in a hallway mirror with a baby on her hip"
+    }
   },
-  {
-   "t": "phone",
-   "bg": "#12204A",
-   "num": "1",
-   "head": "מי שנמצא\nאיתכם בחדר",
-   "line": "גם בפיג׳מה\nגם באמצע ביס",
-   "img": "pic:p1",
-   "label": "בלי לסדר שיער"
-  },
-  {
-   "t": "phone",
-   "bg": "#12204A",
-   "num": "2",
-   "head": "הדלת של\nהמקרר",
-   "line": "מגנטים, ציורים, תור לרופא\nזה היומן של השנה",
-   "img": "pic:p2",
-   "label": "כמו שהיא"
-  },
-  {
-   "t": "phone",
-   "bg": "#12204A",
-   "num": "3",
-   "head": "הנעליים\nליד הדלת",
-   "line": "בשנה הבאה מישהו\nכבר יהיה מידה אחת יותר",
-   "img": "pic:p3",
-   "label": "לפי הסדר"
-  },
-  {
-   "t": "phone",
-   "bg": "#12204A",
-   "num": "4",
-   "head": "שיחת הווידאו\nעם ההורים",
-   "line": "רואים חצי מצח ותקרה\nככה הם מצטלמים",
-   "img": "pic:p4",
-   "label": "צילום מסך",
-   "up": 96
-  },
-  {
-   "t": "phone",
-   "bg": "#12204A",
-   "num": "5",
-   "head": "המקום שלכם\nבספה",
-   "line": "כבר יש שם\nצורה של שנה שלמה",
-   "img": "pic:p5",
-   "label": "ליד השקע"
-  },
-  {
-   "t": "phone",
-   "bg": "#12204A",
-   "num": "6",
-   "head": "אתם",
-   "line": "מי שתמיד מצלם\nנשאר מחוץ לתמונה",
-   "img": "pic:p6",
-   "label": "במראה"
-  },
-  {
-   "t": "product",
-   "bg": "#12204A",
-   "head": "ובשבוע הבא",
-   "line": "מצרפים עוד כמה מהשנה\nומכינים אלבום של 2026",
-   "img": "lib:store/album-unboxing.png",
-   "pos": "50% 30%"
-  },
-  {
-   "t": "share",
-   "bg": "#12204A",
-   "head": "שלחו למי\nשגר איתכם",
-   "line": "ותתחילו מהמקרר",
-   "prints": [
-    "pic:c"
-   ]
-  }
- ],
- "pictures": {
-  "c": {
-   "what_he": "אמא מצלמת את הבית בערב",
-   "prompt": "a family at home in the evening, a mother photographing her husband and two kids in pajamas in a messy cosy living room with her phone"
-  },
-  "p1": {
-   "what_he": "באמצע ביס",
-   "prompt": "a man in pajamas caught mid bite of a sandwich on a sofa, laughing"
-  },
-  "p2": {
-   "what_he": "מקרר עם ציורים",
-   "prompt": "a fridge door crowded with children's drawings and colourful magnets, no readable text"
-  },
-  "p3": {
-   "what_he": "שורת נעליים",
-   "prompt": "a messy row of family shoes from big to tiny beside an apartment door"
-  },
-  "p4": {
-   "what_he": "חצי מצח של סבא",
-   "prompt": "a phone screen filled with the forehead of a grandfather and a ceiling lamp, video call, no text"
-  },
-  "p5": {
-   "what_he": "שקע בספה",
-   "prompt": "a worn sofa corner with a dent, a blanket and a phone charger"
-  },
-  "p6": {
-   "what_he": "צילום במראה",
-   "prompt": "a woman in her thirties photographing herself in a hallway mirror with a baby on her hip"
-  }
- },
- "caption": "6 תמונות לצלם בבית לפני ש 2026 נגמרת 📱\n\n1 מי שנמצא איתכם בחדר\n2 הדלת של המקרר\n3 הנעליים ליד הדלת\n4 שיחת הווידאו עם ההורים\n5 המקום שלכם בספה\n6 אתם\n\nשלחו למי שגר איתכם 💌\n\n#סיכוםשנה #אלבוםתמונות #משפחה",
- "fb_text": "",
- "until": "2026-12-31"
+  "caption": "6 תמונות לצלם בבית לפני ש 2026 נגמרת 📱\n\n1 מי שנמצא איתכם בחדר\n2 הדלת של המקרר\n3 הנעליים ליד הדלת\n4 שיחת הווידאו עם ההורים\n5 המקום שלכם בספה\n6 אתם\n\nשלחו למי שגר איתכם 💌\n\n#סיכוםשנה #אלבוםתמונות #משפחה",
+  "fb_text": "",
+  "until": "2026-12-31"
 }

@@ -1,105 +1,106 @@
 {
- "id": "2-husbands",
- "product": "gift",
- "title": "איזה בעל יש לכם בבית?",
- "topic_id": "husbands",
- "look_he": "כריכות לדוגמה",
- "when_he": "סוף ינואר, לפני ולנטיין",
- "tags": [],
- "slides": [
-  {
-   "t": "coverBooks",
-   "bg": "#FFEA00",
-   "fg": "#1A1424",
-   "head": "איזה בעל\nיש לכם בבית?",
-   "pill": "6 טיפוסים, מצאו את שלכם",
-   "covers": [
-    "lib:covers/S27.jpg",
-    "lib:covers/S33.jpg",
-    "lib:covers/S28.jpg",
-    "lib:covers/S39.jpg",
-    "lib:covers/S26.jpg"
-   ]
-  },
-  {
-   "t": "book",
-   "cover": "lib:covers/S26.jpg",
-   "num": 1,
-   "head": "ההייטקיסט",
-   "line": "מתקן עולם\nולא את המדפסת",
-   "bg": "#2B1B5E",
-   "fg": "#fff"
-  },
-  {
-   "t": "book",
-   "cover": "lib:covers/S28.jpg",
-   "num": 2,
-   "head": "ההנדימן",
-   "line": "תולה הכול לפי העין\nכולל את הפלס",
-   "bg": "#E7D9BA",
-   "fg": "#1D3A2C"
-  },
-  {
-   "t": "book",
-   "cover": "lib:covers/S33.jpg",
-   "num": 3,
-   "head": "בן הזוג של הספה",
-   "line": "איש של תוכניות גדולות\nומכנסי בית",
-   "bg": "#13204A",
-   "fg": "#fff"
-  },
-  {
-   "t": "book",
-   "cover": "lib:covers/S39.jpg",
-   "num": 4,
-   "head": "דוקטור גוגל",
-   "line": "מרגיש הכול\nבמיוחד אחרי חיפוש",
-   "bg": "#2F5D4A",
-   "fg": "#fff"
-  },
-  {
-   "t": "book",
-   "cover": "lib:covers/S29.jpg",
-   "num": 5,
-   "head": "שחקן הפוקר",
-   "line": "קורא אנשים\nמפספס רמזים בבית",
-   "bg": "#4A1620",
-   "fg": "#fff"
-  },
-  {
-   "t": "book",
-   "cover": "lib:covers/S27.jpg",
-   "num": 6,
-   "head": "האינסטלטור הפרטי",
-   "line": "עם ביטחון\nשאין לו נזילות",
-   "bg": "#17475A",
-   "fg": "#fff"
-  },
-  {
-   "t": "product",
-   "bg": "#2A1160",
-   "head": "ואיפה הספר על שלכם?",
-   "line": "מספרים עליו בכמה מילים\nורואים כריכה ופרק ראשון לפני שמזמינים",
-   "img": "lib:store/S28p.jpg",
-   "pos": "50% 30%",
-   "chip": 1
-  },
-  {
-   "t": "shareBooks",
-   "bg": "#FFEA00",
-   "fg": "#1A1424",
-   "head": "שלחו לו\nאת המספר שלו",
-   "covers": [
-    "lib:covers/S26.jpg",
-    "lib:covers/S28.jpg",
-    "lib:covers/S33.jpg",
-    "lib:covers/S39.jpg",
-    "lib:covers/S29.jpg",
-    "lib:covers/S27.jpg"
-   ]
-  }
- ],
- "pictures": {},
- "caption": "איזה בעל יש לכם בבית? 😅\n\n1 ההייטקיסט\n2 ההנדימן\n3 בן הזוג של הספה\n4 דוקטור גוגל\n5 שחקן הפוקר\n6 האינסטלטור הפרטי\n\nכל אחד מהם קיבל ספר לדוגמה משלו\nיש גם מי שהוא שלושה מהרשימה\n\nשלחו לו את המספר שלו 💌\n\n#מתנהלבעל #מתנהלבןזוג #ספרמתנה",
- "fb_text": ""
+  "id": "2-husbands",
+  "product": "gift",
+  "reader": "all",
+  "title": "איזה בעל יש לכם בבית?",
+  "topic_id": "husbands",
+  "look_he": "כריכות לדוגמה",
+  "when_he": "סוף ינואר, לפני ולנטיין",
+  "tags": [],
+  "slides": [
+    {
+      "t": "coverBooks",
+      "bg": "#FFEA00",
+      "fg": "#1A1424",
+      "head": "איזה בעל\nיש לכם בבית?",
+      "pill": "6 טיפוסים, מצאו את שלכם",
+      "covers": [
+        "lib:covers/S27.jpg",
+        "lib:covers/S33.jpg",
+        "lib:covers/S28.jpg",
+        "lib:covers/S39.jpg",
+        "lib:covers/S26.jpg"
+      ]
+    },
+    {
+      "t": "book",
+      "cover": "lib:covers/S26.jpg",
+      "num": 1,
+      "head": "ההייטקיסט",
+      "line": "מתקן את כל העולם\nחוץ מהמדפסת בבית",
+      "bg": "#2B1B5E",
+      "fg": "#fff"
+    },
+    {
+      "t": "book",
+      "cover": "lib:covers/S28.jpg",
+      "num": 2,
+      "head": "ההנדימן",
+      "line": "תולה הכול לפי העין\nוהפלס עדיין בניילון",
+      "bg": "#E7D9BA",
+      "fg": "#1D3A2C"
+    },
+    {
+      "t": "book",
+      "cover": "lib:covers/S33.jpg",
+      "num": 3,
+      "head": "בן הזוג של הספה",
+      "line": "תוכניות של מנכ״ל\nמכנסיים של שבת בבוקר",
+      "bg": "#13204A",
+      "fg": "#fff"
+    },
+    {
+      "t": "book",
+      "cover": "lib:covers/S39.jpg",
+      "num": 4,
+      "head": "דוקטור גוגל",
+      "line": "כאב ראש, חיפוש בגוגל\nופרידה מהמשפחה",
+      "bg": "#2F5D4A",
+      "fg": "#fff"
+    },
+    {
+      "t": "book",
+      "cover": "lib:covers/S29.jpg",
+      "num": 5,
+      "head": "שחקן הפוקר",
+      "line": "קורא כל יריב על הפנים\nולא קולט שאת כועסת",
+      "bg": "#4A1620",
+      "fg": "#fff"
+    },
+    {
+      "t": "book",
+      "cover": "lib:covers/S27.jpg",
+      "num": 6,
+      "head": "האינסטלטור\nשל הבית",
+      "line": "״אין צורך בבעל מקצוע״\nהמגבות כבר על הרצפה",
+      "bg": "#17475A",
+      "fg": "#fff"
+    },
+    {
+      "t": "product",
+      "bg": "#2A1160",
+      "head": "ואיפה הספר על שלכם?",
+      "line": "מספרים עליו בכמה מילים\nורואים כריכה ופרק ראשון לפני שמזמינים",
+      "img": "lib:store/S28p.jpg",
+      "pos": "50% 30%",
+      "chip": 1
+    },
+    {
+      "t": "shareBooks",
+      "bg": "#FFEA00",
+      "fg": "#1A1424",
+      "head": "שלחו לו\nאת המספר שלו",
+      "covers": [
+        "lib:covers/S26.jpg",
+        "lib:covers/S28.jpg",
+        "lib:covers/S33.jpg",
+        "lib:covers/S39.jpg",
+        "lib:covers/S29.jpg",
+        "lib:covers/S27.jpg"
+      ]
+    }
+  ],
+  "pictures": {},
+  "caption": "איזה בעל יש לכם בבית? 😅\n\n1 ההייטקיסט\n2 ההנדימן\n3 בן הזוג של הספה\n4 דוקטור גוגל\n5 שחקן הפוקר\n6 האינסטלטור של הבית\n\nכל אחד מהם קיבל ספר לדוגמה משלו\nיש גם מי שהוא שלושה מהרשימה\n\nשלחו לו את המספר שלו 💌\n\n#מתנהלבעל #מתנהלבןזוג #ספרמתנה",
+  "fb_text": ""
 }

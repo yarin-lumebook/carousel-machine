@@ -1,141 +1,142 @@
 {
- "id": "3-questions-mom",
- "product": "gift",
- "title": "7 שאלות שעוד לא שאלתם את אמא",
- "topic_id": "questions-mom",
- "look_he": "תמונות ישנות",
- "when_he": "לפני יום המשפחה, 07 / 02 / 2027",
- "tags": [
-  "אמא",
-  "יום המשפחה"
- ],
- "slides": [
-  {
-   "t": "coverPrints",
-   "bg": "floral",
-   "head": "7 שאלות\n==שעוד לא שאלתם את אמא==",
-   "imgs": [
-    "pic:p1",
-    "pic:p4",
-    "pic:p3",
-    "pic:p2",
-    "pic:p6"
-   ]
+  "id": "3-questions-mom",
+  "product": "gift",
+  "reader": "all",
+  "title": "7 שאלות שעוד לא שאלתם את אמא",
+  "topic_id": "questions-mom",
+  "look_he": "תמונות ישנות",
+  "when_he": "לפני יום המשפחה, 07 / 02 / 2027",
+  "tags": [
+    "אמא",
+    "יום המשפחה"
+  ],
+  "slides": [
+    {
+      "t": "coverPrints",
+      "bg": "floral",
+      "head": "7 שאלות\n==שעוד לא שאלתם את אמא==",
+      "imgs": [
+        "pic:p1",
+        "pic:p4",
+        "pic:p3",
+        "pic:p2",
+        "pic:p6"
+      ]
+    },
+    {
+      "t": "note",
+      "bg": "floral",
+      "num": "1",
+      "head": "״מה סבתא אמרה\nכשחזרת מאוחר?״",
+      "label": "אמא בת 17",
+      "line": "פתאום מתברר שאמא\nגם כן לא ענתה לטלפון",
+      "img": "pic:p1"
+    },
+    {
+      "t": "note",
+      "bg": "floral",
+      "num": "2",
+      "head": "״מה חשבת על אבא\nבפגישה הראשונה?״",
+      "label": "האמת על אבא",
+      "line": "תשאלו כשהוא בחדר\nותביאו פופקורן",
+      "img": "pic:p2"
+    },
+    {
+      "t": "note",
+      "bg": "floral",
+      "num": "3",
+      "head": "״על מה הלכה\nהמשכורת הראשונה?״",
+      "label": "הכסף הראשון",
+      "line": "על שטויות, ברור\nועל זה היא עדיין גאה",
+      "img": "pic:p3"
+    },
+    {
+      "t": "note",
+      "bg": "floral",
+      "num": "4",
+      "head": "״מתי צחקת עד\nשכאבה לך הבטן?״",
+      "label": "הצחוק הגדול",
+      "line": "תנו לה רגע\nהיא תתחיל לצחוק לפני שתבינו ממה",
+      "img": "pic:p4"
+    },
+    {
+      "t": "note",
+      "bg": "floral",
+      "num": "5",
+      "head": "״איזה מתכון\nלא כתבת לאף אחד?״",
+      "label": "הסוד מהמטבח",
+      "line": "ותבקשו כמויות אמיתיות\n״לפי העין״ זה לא מספר",
+      "img": "pic:p5"
+    },
+    {
+      "t": "note",
+      "bg": "floral",
+      "num": "6",
+      "head": "״איזה סיפור עליי\nהכי מצחיק אותך?״",
+      "label": "הסיפור עליכם",
+      "line": "שמעתם אותו מאה פעם\nוהיא עדיין מגיעה לסוף בוכה מצחוק",
+      "img": "pic:p6"
+    },
+    {
+      "t": "note",
+      "bg": "floral",
+      "num": "7",
+      "head": "״מה היית רוצה\nשנזכור מהבית?״",
+      "label": "לסוף הערב",
+      "line": "אם התשובה היא ״שתורידו זבל״\nגם זה נחשב",
+      "img": "pic:p7"
+    },
+    {
+      "t": "product",
+      "head": "מהתשובות שלה\nיוצא ספר שלם עליה",
+      "line": "ולא צריך לדעת לכתוב",
+      "img": "lib:store/U01.jpg",
+      "pos": "50% 0%",
+      "chip": 1,
+      "bg": "#2F5B45"
+    },
+    {
+      "t": "share",
+      "bg": "floral",
+      "head": "שלחו לאחים\nשלכם",
+      "line": "ותריבו מי שואל על אבא",
+      "prints": [
+        "pic:p1",
+        "pic:p7",
+        "pic:p4"
+      ]
+    }
+  ],
+  "pictures": {
+    "p1": {
+      "what_he": "נערה חוזרת מאוחר, אמא מחכה ערה",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a teenage girl tiptoeing into a kitchen at night, her mother in a robe waiting at the table"
+    },
+    "p2": {
+      "what_he": "זוג צעיר בפגישה ראשונה",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a shy young couple on a first date at a small outdoor cafe table"
+    },
+    "p3": {
+      "what_he": "צעירה עם שקיות ותקליט",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a happy young woman on a city street holding shopping bags and a vinyl record"
+    },
+    "p4": {
+      "what_he": "שתי חברות צוחקות בלי הפסקה",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of two young women friends on a beach bench laughing so hard they hold their stomachs"
+    },
+    "p5": {
+      "what_he": "ידיים, סיר ומחברת מתכונים",
+      "prompt": "a close up of an older woman's hands stirring a pot beside an open old notebook with blank stained pages"
+    },
+    "p6": {
+      "what_he": "אמא וילד מכוסים בקמח",
+      "prompt": "an authentic faded 1990s film snapshot of a mother and her small child covered in flour, both laughing in a kitchen"
+    },
+    "p7": {
+      "what_he": "סלון משפחתי של פעם",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a cosy family living room at dusk with a patterned sofa, a balcony door open, a family of four squeezed together"
+    }
   },
-  {
-   "t": "note",
-   "bg": "floral",
-   "num": "1",
-   "head": "״מה סבתא אמרה\nכשחזרת מאוחר?״",
-   "label": "אמא בת 17",
-   "line": "פתאום אמא היא הילדה בסיפור\nוסבתא היא זו שמחכה ערה",
-   "img": "pic:p1"
-  },
-  {
-   "t": "note",
-   "bg": "floral",
-   "num": "2",
-   "head": "״מה חשבת על אבא\nבפגישה הראשונה?״",
-   "label": "האמת על אבא",
-   "line": "כדאי לשאול כשהוא בחדר\nואז לשמוע גם את הגרסה שלו",
-   "img": "pic:p2"
-  },
-  {
-   "t": "note",
-   "bg": "floral",
-   "num": "3",
-   "head": "״על מה הלכה\nהמשכורת הראשונה?״",
-   "label": "הכסף הראשון",
-   "line": "בגדים, תקליטים, טיול עם חברות\nככה מכירים את אמא שלפניכם",
-   "img": "pic:p3"
-  },
-  {
-   "t": "note",
-   "bg": "floral",
-   "num": "4",
-   "head": "״מתי צחקת עד\nשכאבה לך הבטן?״",
-   "label": "הצחוק הגדול",
-   "line": "תנו לה רגע לחשוב\nלפעמים הצחוק מגיע לפני הסיפור",
-   "img": "pic:p4"
-  },
-  {
-   "t": "note",
-   "bg": "floral",
-   "num": "5",
-   "head": "״איזה מתכון\nלא כתבת לאף אחד?״",
-   "label": "הסוד מהמטבח",
-   "line": "תבקשו גם כמויות אמיתיות\nולא רק ״לפי העין״",
-   "img": "pic:p5"
-  },
-  {
-   "t": "note",
-   "bg": "floral",
-   "num": "6",
-   "head": "״איזה סיפור עליי\nהכי מצחיק אותך?״",
-   "label": "הסיפור עליכם",
-   "line": "שמעתם אותו כבר מאה פעם\nהפעם תקליטו",
-   "img": "pic:p6"
-  },
-  {
-   "t": "note",
-   "bg": "floral",
-   "num": "7",
-   "head": "״מה היית רוצה\nשנזכור מהבית?״",
-   "label": "לסוף הערב",
-   "line": "לא חייבים לענות מיד\nאפשר לחזור אליה בשישי הבא",
-   "img": "pic:p7"
-  },
-  {
-   "t": "product",
-   "head": "מהתשובות שלה\nיוצא ספר שלם עליה",
-   "line": "ולא צריך לדעת לכתוב",
-   "img": "lib:store/U01.jpg",
-   "pos": "50% 0%",
-   "chip": 1,
-   "bg": "#2F5B45"
-  },
-  {
-   "t": "share",
-   "bg": "floral",
-   "head": "שלחו לאחים\nשלכם",
-   "line": "ותחלקו ביניכם את השאלות",
-   "prints": [
-    "pic:p1",
-    "pic:p7",
-    "pic:p4"
-   ]
-  }
- ],
- "pictures": {
-  "p1": {
-   "what_he": "נערה חוזרת מאוחר, אמא מחכה ערה",
-   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a teenage girl tiptoeing into a kitchen at night, her mother in a robe waiting at the table"
-  },
-  "p2": {
-   "what_he": "זוג צעיר בפגישה ראשונה",
-   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a shy young couple on a first date at a small outdoor cafe table"
-  },
-  "p3": {
-   "what_he": "צעירה עם שקיות ותקליט",
-   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a happy young woman on a city street holding shopping bags and a vinyl record"
-  },
-  "p4": {
-   "what_he": "שתי חברות צוחקות בלי הפסקה",
-   "prompt": "an authentic faded 1980s film snapshot with soft grain, of two young women friends on a beach bench laughing so hard they hold their stomachs"
-  },
-  "p5": {
-   "what_he": "ידיים, סיר ומחברת מתכונים",
-   "prompt": "a close up of an older woman's hands stirring a pot beside an open old notebook with blank stained pages"
-  },
-  "p6": {
-   "what_he": "אמא וילד מכוסים בקמח",
-   "prompt": "an authentic faded 1990s film snapshot of a mother and her small child covered in flour, both laughing in a kitchen"
-  },
-  "p7": {
-   "what_he": "סלון משפחתי של פעם",
-   "prompt": "an authentic faded 1980s film snapshot with soft grain, of a cosy family living room at dusk with a patterned sofa, a balcony door open, a family of four squeezed together"
-  }
- },
- "caption": "7 שאלות שעוד לא שאלתם את אמא ☎️\n\nבשישי הקרוב, במקום ״מה נשמע״\nתשאלו אותה אחת מאלה\n1 מה סבתא אמרה כשחזרת מאוחר?\n2 מה חשבת על אבא בפגישה הראשונה?\n3 על מה הלכה המשכורת הראשונה?\n4 מתי צחקת עד שכאבה לך הבטן?\n5 איזה מתכון לא כתבת לאף אחד?\n6 איזה סיפור עליי הכי מצחיק אותך?\n7 מה היית רוצה שנזכור מהבית?\n\nשלחו לאחים שלכם ותחלקו את השאלות 💌\n\n#מתנהלאמא #יוםהמשפחה #ספרמתנה",
- "fb_text": ""
+  "caption": "7 שאלות שעוד לא שאלתם את אמא ☎️\n\nבשישי הקרוב, במקום ״מה נשמע״\nתשאלו אותה אחת מאלה\n1 מה סבתא אמרה כשחזרת מאוחר?\n2 מה חשבת על אבא בפגישה הראשונה?\n3 על מה הלכה המשכורת הראשונה?\n4 מתי צחקת עד שכאבה לך הבטן?\n5 איזה מתכון לא כתבת לאף אחד?\n6 איזה סיפור עליי הכי מצחיק אותך?\n7 מה היית רוצה שנזכור מהבית?\n\nשלחו לאחים שלכם ותחלקו את השאלות 💌\n\n#מתנהלאמא #יוםהמשפחה #ספרמתנה",
+  "fb_text": ""
 }

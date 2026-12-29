@@ -1,160 +1,161 @@
 {
- "id": "35-trip-posted-vs-real",
- "product": "album",
- "title": "מה העלינו מהטיול ומה באמת היה",
- "topic_id": "trip-posted-vs-real",
- "look_he": "שתי תמונות זו מול זו",
- "when_he": "כל השנה",
- "tags": [
-  "משפחה"
- ],
- "slides": [
-  {
-   "t": "coverSplit",
-   "bg": "#134B70",
-   "head": "מה העלינו מהטיול\n==ומה באמת היה==",
-   "a": {
-    "who": "העלינו",
-    "img": "pic:c1"
-   },
-   "b": {
-    "who": "היה",
-    "img": "pic:c2"
-   }
+  "id": "35-trip-posted-vs-real",
+  "product": "album",
+  "reader": "all",
+  "title": "מה העלינו מהטיול ומה באמת היה",
+  "topic_id": "trip-posted-vs-real",
+  "look_he": "שתי תמונות זו מול זו",
+  "when_he": "כל השנה",
+  "tags": [
+    "משפחה"
+  ],
+  "slides": [
+    {
+      "t": "coverSplit",
+      "bg": "#134B70",
+      "head": "מה העלינו מהטיול\n==ומה באמת היה==",
+      "a": {
+        "who": "העלינו",
+        "img": "pic:c1"
+      },
+      "b": {
+        "who": "היה",
+        "img": "pic:c2"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#F2D06B",
+        "fg": "#1A1424",
+        "who": "העלינו",
+        "text": "כולם מחייכים\nמול הנוף",
+        "img": "pic:p1"
+      },
+      "b": {
+        "bg": "#134B70",
+        "fg": "#fff",
+        "who": "היה",
+        "text": "שנייה לפני\nמישהו בכה (אבא)",
+        "img": "pic:p2"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#F2D06B",
+        "fg": "#1A1424",
+        "who": "העלינו",
+        "text": "ארוחת בוקר\nמושלמת",
+        "img": "pic:p3"
+      },
+      "b": {
+        "bg": "#134B70",
+        "fg": "#fff",
+        "who": "היה",
+        "text": "טונה וקרקרים\nעל מכסה המנוע",
+        "img": "pic:p4"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#F2D06B",
+        "fg": "#1A1424",
+        "who": "העלינו",
+        "text": "זוג\nמול השקיעה",
+        "img": "pic:p5"
+      },
+      "b": {
+        "bg": "#134B70",
+        "fg": "#fff",
+        "who": "היה",
+        "text": "״מי לקח\nאת המפתחות?״",
+        "img": "pic:p6"
+      }
+    },
+    {
+      "t": "split",
+      "vs": 1,
+      "a": {
+        "bg": "#F2D06B",
+        "fg": "#1A1424",
+        "who": "העלינו",
+        "text": "ילדים\nרצים בחוף",
+        "img": "pic:p7"
+      },
+      "b": {
+        "bg": "#134B70",
+        "fg": "#fff",
+        "who": "היה",
+        "text": "חול באוטו\nעד הטסט הבא",
+        "img": "pic:p8"
+      }
+    },
+    {
+      "t": "product",
+      "bg": "#134B70",
+      "head": "שתיהן נכנסות\nלאלבום",
+      "line": "זו היפה, וזו שתצחיק אתכם\nבעוד עשר שנים, ניחשתם איזו",
+      "img": "lib:store/album-hero-in-hands.png",
+      "pos": "50% 40%"
+    },
+    {
+      "t": "share",
+      "bg": "#134B70",
+      "head": "שלחו למי\nשהיה בטיול",
+      "line": "ושיוציא את התמונות שהחביא",
+      "prints": [
+        "pic:c1",
+        "pic:c2"
+      ]
+    }
+  ],
+  "pictures": {
+    "c1": {
+      "what_he": "משפחה מושלמת מול נוף",
+      "prompt": "a perfect smiling family of four posing in front of a mountain view, sunny"
+    },
+    "c2": {
+      "what_he": "אותה משפחה שנייה אחרי",
+      "prompt": "the same kind of family of four a second later, one child crying, one running away, parents arguing over a map, mountain view"
+    },
+    "p1": {
+      "what_he": "חיוכים מול נוף",
+      "prompt": "a smiling family selfie in front of a green valley"
+    },
+    "p2": {
+      "what_he": "ילד בוכה",
+      "prompt": "a small boy crying on a hiking trail, his father holding a melted ice cream"
+    },
+    "p3": {
+      "what_he": "ארוחת בוקר בצימר",
+      "prompt": "a beautiful country breakfast table seen from above"
+    },
+    "p4": {
+      "what_he": "ארוחה על הרכב",
+      "prompt": "a family eating tuna sandwiches off the hood of a dusty car at the side of a road"
+    },
+    "p5": {
+      "what_he": "זוג בשקיעה",
+      "prompt": "a couple in silhouette at a sea sunset"
+    },
+    "p6": {
+      "what_he": "מחפשים מפתחות",
+      "prompt": "a couple emptying a beach bag on the sand in the dark, searching with phone lights"
+    },
+    "p7": {
+      "what_he": "ילדים רצים",
+      "prompt": "two children running happily along a beach"
+    },
+    "p8": {
+      "what_he": "חול ברכב",
+      "prompt": "a car back seat covered in sand, one small shoe and shells"
+    }
   },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#F2D06B",
-    "fg": "#1A1424",
-    "who": "העלינו",
-    "text": "כולם מחייכים\nמול הנוף",
-    "img": "pic:p1"
-   },
-   "b": {
-    "bg": "#134B70",
-    "fg": "#fff",
-    "who": "היה",
-    "text": "שנייה לפני\nמישהו בכה",
-    "img": "pic:p2"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#F2D06B",
-    "fg": "#1A1424",
-    "who": "העלינו",
-    "text": "ארוחת בוקר\nמושלמת",
-    "img": "pic:p3"
-   },
-   "b": {
-    "bg": "#134B70",
-    "fg": "#fff",
-    "who": "היה",
-    "text": "טונה על\nמכסה המנוע",
-    "img": "pic:p4"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#F2D06B",
-    "fg": "#1A1424",
-    "who": "העלינו",
-    "text": "זוג\nמול השקיעה",
-    "img": "pic:p5"
-   },
-   "b": {
-    "bg": "#134B70",
-    "fg": "#fff",
-    "who": "היה",
-    "text": "״מי לקח\nאת המפתחות?״",
-    "img": "pic:p6"
-   }
-  },
-  {
-   "t": "split",
-   "vs": 1,
-   "a": {
-    "bg": "#F2D06B",
-    "fg": "#1A1424",
-    "who": "העלינו",
-    "text": "ילדים\nרצים בחוף",
-    "img": "pic:p7"
-   },
-   "b": {
-    "bg": "#134B70",
-    "fg": "#fff",
-    "who": "היה",
-    "text": "חול באוטו\nעד היום",
-    "img": "pic:p8"
-   }
-  },
-  {
-   "t": "product",
-   "bg": "#134B70",
-   "head": "שתיהן נכנסות\nלאלבום",
-   "line": "זו היפה, וזו שתצחיק אתכם\nבעוד עשר שנים",
-   "img": "lib:store/album-hero-in-hands.png",
-   "pos": "50% 40%"
-  },
-  {
-   "t": "share",
-   "bg": "#134B70",
-   "head": "שלחו למי\nשהיה בטיול",
-   "line": "ושיוציא את התמונות שגנז",
-   "prints": [
-    "pic:c1",
-    "pic:c2"
-   ]
-  }
- ],
- "pictures": {
-  "c1": {
-   "what_he": "משפחה מושלמת מול נוף",
-   "prompt": "a perfect smiling family of four posing in front of a mountain view, sunny"
-  },
-  "c2": {
-   "what_he": "אותה משפחה שנייה אחרי",
-   "prompt": "the same kind of family of four a second later, one child crying, one running away, parents arguing over a map, mountain view"
-  },
-  "p1": {
-   "what_he": "חיוכים מול נוף",
-   "prompt": "a smiling family selfie in front of a green valley"
-  },
-  "p2": {
-   "what_he": "ילד בוכה",
-   "prompt": "a small boy crying on a hiking trail, his father holding a melted ice cream"
-  },
-  "p3": {
-   "what_he": "ארוחת בוקר בצימר",
-   "prompt": "a beautiful country breakfast table seen from above"
-  },
-  "p4": {
-   "what_he": "ארוחה על הרכב",
-   "prompt": "a family eating tuna sandwiches off the hood of a dusty car at the side of a road"
-  },
-  "p5": {
-   "what_he": "זוג בשקיעה",
-   "prompt": "a couple in silhouette at a sea sunset"
-  },
-  "p6": {
-   "what_he": "מחפשים מפתחות",
-   "prompt": "a couple emptying a beach bag on the sand in the dark, searching with phone lights"
-  },
-  "p7": {
-   "what_he": "ילדים רצים",
-   "prompt": "two children running happily along a beach"
-  },
-  "p8": {
-   "what_he": "חול ברכב",
-   "prompt": "a car back seat covered in sand, one small shoe and shells"
-  }
- },
- "caption": "מה העלינו מהטיול ומה באמת היה 🚗\n\nכולם מחייכים מול הנוף מול שנייה לפני מישהו בכה\nארוחת בוקר מושלמת מול טונה על מכסה המנוע\nזוג מול השקיעה מול ״מי לקח את המפתחות?״\nילדים רצים בחוף מול חול באוטו עד היום\n\nשלחו למי שהיה בטיול 💌\n\n#טיולמשפחתי #אלבוםתמונות #משפחה",
- "fb_text": ""
+  "caption": "מה העלינו מהטיול ומה באמת היה 🚗\n\nכולם מחייכים מול הנוף מול שנייה לפני מישהו בכה (אבא)\nארוחת בוקר מושלמת מול טונה וקרקרים על מכסה המנוע\nזוג מול השקיעה מול ״מי לקח את המפתחות?״\nילדים רצים בחוף מול חול באוטו עד הטסט הבא\n\nשלחו למי שהיה בטיול 💌\n\n#טיולמשפחתי #אלבוםתמונות #משפחה",
+  "fb_text": ""
 }

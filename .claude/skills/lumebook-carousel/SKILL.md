@@ -21,6 +21,12 @@ One pipeline, two modes. Everything lives in the Carousel Machine repo (`~/Claud
 
 All Hebrew a parent will read follows the **lumebook-hebrew-voice** skill. Read its `SKILL.md` before writing any copy, in both modes.
 
+## Three rules for every carousel (Yarin, 29 Dec 2026)
+
+- **Kids carousels say kids on the first slide** ("6 משפטים שמרגיעים ילדים שמפחדים בלילה", not "כשהם מפחדים"). Once is enough. The checks stop a cover without it, and nothing new of any date is produced without it.
+- **No idea twice.** Before writing, read what went up and what is on the month (`python3 scripts/week_mix.py status`, `repeats`). A topic that went up comes back only with another angle, information, inspiration or source, noted in `new_take`.
+- **The product shown belongs to the carousel** (`gift-album/README.md`): an album shows this carousel's own photos (automatic, `scripts/album_mock.py`), a gift book cover is about the person in the carousel.
+
 ## Story format (since 29 Oct 2026, overrides everything below where they differ)
 
 Yarin, 29 Oct 2026, after five carousels built on @lotem_lerner's structure (`media/projects/2026-10-29-lotem-format-carousels/`, `final-v4/`): "i like the new content, change the entire carousel machine and November batch to match it". Earlier the same evening: "too little text so the slides are not coherent enough and the format is too repetitive" and "why is it always 8 things? why always lists?".

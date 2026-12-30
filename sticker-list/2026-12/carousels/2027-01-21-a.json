@@ -1,0 +1,130 @@
+{
+  "id": "2027-01-21-a",
+  "date": "2027-01-21",
+  "option": "a",
+  "title": "6 משימות לילדים לטיול של ט״ו בשבט",
+  "angle_he": "חיפוש אוצר קטן בשכונה לכבוד ראש השנה לאילנות",
+  "topic_id": "tu-bishvat-hunt",
+  "cover": {
+    "number": "6",
+    "line1": "משימות לילדים",
+    "line2": "לטיול של ט״ו בשבט",
+    "sticker": {
+      "what_he": "עץ שקד פורח",
+      "prompt": "a small round almond tree covered in soft pink and white blossoms",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "פרוסת עץ",
+    "prompt": "a round slice of tree trunk with a plain smooth pale centre, seen from the front"
+  },
+  "intro": {
+    "title": "מה צריך בשביל זה?",
+    "rows": [
+      "נעליים שמותר ללכלך",
+      "שקית קטנה לאוצרות",
+      "וחצי שעה באור"
+    ],
+    "body": "גם שדרה ליד הבית\nנחשבת ליער",
+    "sticker": {
+      "what_he": "מגפיים",
+      "prompt": "a pair of small green rubber boots with a bit of mud",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "למצוא עלה גדול מכף היד שלכם",
+      "label": "משווים יד לעלה",
+      "body": "מי שמצא ראשון\nבוחר את המשימה הבאה",
+      "sticker": {
+        "what_he": "עלה גדול",
+        "prompt": "a big glossy green leaf with thick soft veins",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "לחבק עץ ולבדוק אם הידיים נפגשות",
+      "label": "חיבוק ענק",
+      "body": "לא נפגשות?\nמזמינים עוד מישהו לחיבוק",
+      "sticker": {
+        "what_he": "גזע עם ידיים",
+        "prompt": "a chubby tree trunk with two small branch arms open for a hug",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "להקשיב דקה ולספור קולות",
+      "label": "אוזניים בלבד",
+      "body": "ציפור, רוח, אופנוע\nהכול נחשב",
+      "sticker": {
+        "what_he": "ציפור כחולה",
+        "prompt": "a small round blue bird singing on a twig",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "למצוא משהו שחיה אכלה ממנו",
+      "label": "בלשי טבע",
+      "body": "עלה עם חור, פרי נגוס\nוממציאים מי זה היה",
+      "sticker": {
+        "what_he": "עלה נגוס",
+        "prompt": "a green leaf with round bite holes and a smiling caterpillar",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "לחפש שקדייה עם פרחים",
+      "label": "ורוד ולבן",
+      "body": "לא מצאתם?\nגם עץ לימון זה ניצחון",
+      "sticker": {
+        "what_he": "ענף פורח",
+        "prompt": "a short almond branch with five pink white flowers",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "לתת שם לעץ שהכי אהבתם",
+      "label": "חבר חדש בשכונה",
+      "body": "מעכשיו אומרים לו שלום\nבכל פעם שעוברים",
+      "sticker": {
+        "what_he": "שלט עץ ריק",
+        "prompt": "a tiny wooden sign on a stick, completely blank",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "תאנה מיובשת",
+      "prompt": "a plump dried fig with a soft purple skin"
+    },
+    {
+      "what_he": "תמר",
+      "prompt": "a shiny brown date fruit with a small stem"
+    },
+    {
+      "what_he": "משפך",
+      "prompt": "a small yellow metal watering can"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשמחפש תוכנית לשבת",
+    "sub": "שיביא שקית לאוצרות"
+  },
+  "caption": "6 משימות לילדים לטיול של ט״ו בשבט 🌳\n\nט״ו בשבט יוצא השנה בשבת, והנה תוכנית לחצי שעה בחוץ\n\n1 למצוא עלה גדול מכף היד שלכם\n2 לחבק עץ ולבדוק אם הידיים נפגשות\n3 להקשיב דקה ולספור קולות\n4 למצוא משהו שחיה אכלה ממנו\n5 לחפש שקדייה עם פרחים\n6 לתת שם לעץ שהכי אהבתם\n\nשלחו את הפוסט להורה שמחפש תוכנית לשבת 💌\n\n#טובשבט #טיולעםילדים #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "משימות בחוץ לחג של אותו שבוע",
+  "sources": [
+    {
+      "title": "Tu BiShvat",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tu_BiShvat",
+      "accessed": "2026-12-29",
+      "supports": "15 Shevat, the new year of the trees; 2027: from sunset 22 January to nightfall 23 January; almond trees in blossom"
+    }
+  ],
+  "until": "2027-01-22"
+}

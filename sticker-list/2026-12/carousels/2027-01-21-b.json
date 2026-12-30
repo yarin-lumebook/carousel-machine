@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-21-b",
+  "date": "2027-01-21",
+  "option": "b",
+  "title": "6 משפטים לילדים כשאחים רבים",
+  "angle_he": "להיות שופט פחות ולעזור להם למצוא פתרון",
+  "topic_id": "sibling-conflict",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים לילדים",
+    "line2": "כשאחים רבים",
+    "sticker": {
+      "what_he": "שתי כפפות אגרוף",
+      "prompt": "two small puffy boxing gloves, one red and one blue, leaning on each other",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "כדור צבעוני",
+    "prompt": "a big round beach ball with a plain smooth white centre, seen from the front"
+  },
+  "intro": {
+    "title": "על מה רבים היום?",
+    "rows": [
+      "מי לחץ על המעלית",
+      "הכוס הכחולה",
+      "״הוא מסתכל עליי״"
+    ],
+    "body": "לא חייבים לגלות מי התחיל\nאפשר להתחיל מפה",
+    "sticker": {
+      "what_he": "כוס כחולה",
+      "prompt": "a single shiny blue plastic cup standing proudly alone",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "עצירה, אני רואה שניים כועסים",
+      "label": "קודם עוצרים",
+      "body": "אומרים מה רואים\nבלי לחפש אשמים",
+      "sticker": {
+        "what_he": "תמרור עצירה",
+        "prompt": "a chubby red octagon toy sign on a short pole, completely blank",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "אחד מספר, אחד מחכה, ואז מתחלפים",
+      "label": "תור לדבר",
+      "body": "מי שמדבר מחזיק כף עץ\nוכן, גם על זה יריבו",
+      "sticker": {
+        "what_he": "כף עץ",
+        "prompt": "a big wooden cooking spoon with a carved smiling handle",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "מה רצית שיקרה?",
+      "label": "לא ״מי התחיל״",
+      "body": "על השאלה הזאת\nיש להם תשובה",
+      "sticker": {
+        "what_he": "בועת דיבור",
+        "prompt": "a puffy turquoise speech bubble, empty inside",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "הצעצוע נח על המדף עד שיש רעיון",
+      "label": "הפסקה לצעצוע",
+      "body": "הוא לא נענש\nהוא פשוט עייף מהם",
+      "sticker": {
+        "what_he": "רכבת על מדף",
+        "prompt": "a wooden toy train resting on a small shelf",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "יש רעיון ששניכם מסכימים לו?",
+      "label": "הם פותרים",
+      "body": "הפתרון יוצא מוזר\nואם הוא טוב להם, מצוין",
+      "sticker": {
+        "what_he": "נורה",
+        "prompt": "a glowing yellow light bulb with a smiling base",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מה נבנה עכשיו ביחד?",
+      "label": "ממשיכים הלאה",
+      "body": "בלי ״תגידו סליחה״ בכוח\nחוזרים לשחק",
+      "sticker": {
+        "what_he": "מגדל קוביות",
+        "prompt": "a wobbly tower of colourful wooden blocks",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "שלט טלוויזיה",
+      "prompt": "a chubby toy remote control in purple with blank round buttons"
+    },
+    {
+      "what_he": "חצי עוגייה",
+      "prompt": "a round cookie broken into two equal halves"
+    },
+    {
+      "what_he": "גרב בודדת",
+      "prompt": "a single small striped sock lying down"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשהוא גם שופט",
+    "sub": "הדיון הבא בעוד רבע שעה"
+  },
+  "caption": "6 משפטים לילדים כשאחים רבים 🥊\n\nפחות לשפוט, יותר לעזור להם לפתור\n\n1 עצירה, אני רואה שניים כועסים\n2 אחד מספר, אחד מחכה, ואז מתחלפים\n3 מה רצית שיקרה?\n4 הצעצוע נח על המדף עד שיש רעיון\n5 יש רעיון ששניכם מסכימים לו?\n6 מה נבנה עכשיו ביחד?\n\nשלחו את הפוסט להורה שהוא גם שופט 💌\n\n#אחים #הורות #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "ריב בין אחים, נושא שעוד לא עלה"
+}

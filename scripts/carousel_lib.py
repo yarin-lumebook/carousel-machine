@@ -2410,3 +2410,19 @@ def write_placeholder_png(path, width, height, label_rgb=(91, 43, 214), seed=0):
 
 def esc(value):
     return (str(value).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;"))
+
+
+# ---------------------------------------------------------------- the first slide says it is about kids (Yarin, 29 Dec 2026)
+
+# "from now on in any kids carousels i need it to be crystal clear that the content is talking about kids, not too repetitive even
+# just the first slide". Checked on carousels dated from KIDS_COVER_SINCE; the ones before that keep their covers.
+KIDS_COVER_SINCE = "2027-01-01"
+KIDS_WORD_RE = re.compile(r"(?<![א-ת])[ולבכהמש]{0,3}(ילד|ילדה|ילדים|ילדות|ילדי|ילדיכם|תינוק|תינוקת|תינוקות|פעוט|פעוטה|פעוטות|גננת|נכד|נכדה|נכדים)(?![א-ת])"
+                          r"|(?<![א-ת])[ולבכש]{0,2}(בן|בת|בני) \d|(?<![א-ת])גיל \d|(?<![א-ת])[בלמ]גן(?![א-ת])")
+CHILD_SPEAKS_RE = re.compile(r"(?<![א-ת])(אמא|אבא)(?![א-ת])")
+KIDS_COVER_MESSAGE = "the first slide says it is about kids (ילדים, ילד, ילדה, בגן, בת 4...), so nobody has to guess who \"they\" are"
+
+
+def names_kids(text, child_speaks=False):
+    """Does this cover say it is about kids? In a child-voice carousel the child calling אמא or אבא says it too."""
+    return bool(KIDS_WORD_RE.search(text or "") or (child_speaks and CHILD_SPEAKS_RE.search(text or "")))

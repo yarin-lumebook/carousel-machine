@@ -11,6 +11,7 @@ Yarin graded them 1 or 2, when their season is over ("until" in the carousel's f
 day was filled (two carousels about the same tooth in a week is one too many).
 
   python3 scripts/week_mix.py status [mix-YYYY-MM]    the days, their options, and what is left on the shelf
+  python3 scripts/week_mix.py repeats [mix-YYYY-MM]   options whose topic already went up, or is on the month twice, with no new_take
   python3 scripts/week_mix.py new YYYY-MM             an empty month with the right days, for new options
 """
 from __future__ import annotations
@@ -67,6 +68,9 @@ def _until(key):
     if str(key).startswith(gift_album.ID + "/"):
         k = key.split("/", 1)[1]
         return gift_album.load(k).get("until") if gift_album.car_path(k).exists() else None
+    if str(key).startswith(sticker_list.ID + "/"):
+        k = key.split("/", 1)[1]
+        return sticker_list.load(k).get("until") if sticker_list.car_path(k).exists() else None
     return None
 
 
@@ -171,6 +175,48 @@ def items(plan, prepare=None):
     return out
 
 
+# ---------------------------------------------------------------- no idea twice (Yarin, 29 Dec 2026)
+
+def idea_of(key):
+    """(topic_id, new_take) of a carousel. new_take: one line in its file on what is different this time (another angle,
+    information, inspiration or source), written when the topic already went up."""
+    if str(key).startswith((gift_album.ID + "/", sticker_list.ID + "/")):
+        m = gift_album if str(key).startswith(gift_album.ID + "/") else sticker_list
+        k = key.split("/", 1)[1]
+        car = m.load(k) if m.car_path(k).exists() else {}
+        return car.get("topic_id"), car.get("new_take")
+    day, _, opt = str(key).partition("/")
+    pack = lib.PIPELINE / "drafts" / day / "pack.json"
+    if not _kid_topic(key) or not pack.exists():
+        return None, None
+    pack = lib.read_json(pack)
+    v = next((v for d in pack.get("directions", []) for v in d.get("versions", []) if v.get("id") == opt), {})
+    return v.get("topic_id") or (pack.get("topic") or {}).get("id"), v.get("new_take")
+
+
+def repeats(plan, runs=None, today=None):
+    """[(key, day, topic, the other key)]: options on days still open whose topic was already produced, or sits on the plan
+    twice, and that do not say what is new this time. The child-voice options of one pack share their topic on purpose."""
+    if runs is None:
+        import producer
+        runs = producer.load()["runs"]
+    done = [k for k, r in runs.items() if r.get("status") == "done"]
+    seen, out = {}, []
+    for k in done:
+        seen.setdefault(idea_of(k)[0], k)
+    for d in layout(plan, runs=runs, today=today)[0]:
+        if d["decided"] or d["past"]:
+            continue
+        for k in d["options"]:
+            topic, take = idea_of(k)
+            other = seen.get(topic)
+            if topic and other and not take and not (_kid_topic(k) and _kid_topic(k) == _kid_topic(other)):
+                out.append((k, d["date"], topic, other))
+            if topic:
+                seen.setdefault(topic, k)
+    return out
+
+
 def share(plan):
     """{product: percent of the month's days}."""
     n = len(plan["days"]) or 1
@@ -202,6 +248,12 @@ def main(argv):
     plan = load(argv[1] if len(argv) > 1 else current())
     if not plan:
         sys.exit("no month yet: week_mix.py new YYYY-MM")
+    if argv[:1] == ["repeats"]:
+        found = repeats(plan)
+        for k, day, topic, other in found:
+            print(f"{day}  {k}  topic {topic}, like {other}")
+        print(f"{len(found)} repeated ideas (a same topic by name only: also read the covers of what went up)")
+        return
     days, shelf = layout(plan)
     print(plan["id"], json.dumps(share(plan)))
     for d in days:

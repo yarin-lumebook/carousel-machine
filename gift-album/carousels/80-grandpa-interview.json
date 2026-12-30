@@ -1,0 +1,126 @@
+{
+  "id": "80-grandpa-interview",
+  "product": "gift",
+  "reader": "all",
+  "title": "איך מוציאים סיפור מסבא ב 5 צעדים",
+  "topic_id": "grandpa-interview",
+  "look_he": "תמונות מודפסות",
+  "when_he": "כל השנה, ארוחות שישי",
+  "tags": [
+    "סבא",
+    "טיפים"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#1E3A5F",
+      "head": "איך מוציאים סיפור\n==מסבא ב 5 צעדים==",
+      "chiptext": "עובד גם על ״אין מה לספר״",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "1",
+      "head": "באים עם תמונה",
+      "line": "תמונה ישנה אחת על השולחן\nוהוא כבר מתחיל לבד",
+      "img": "pic:p1",
+      "label": "לא עם שאלה"
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "2",
+      "head": "מתחילים בקל",
+      "line": "הרחוב, השכן, הכלב\nהדרמה תגיע אחר כך",
+      "img": "pic:p2",
+      "label": "״איפה גרת?״"
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "3",
+      "head": "שואלים ״איך\nזה היה״",
+      "line": "על ״היה טוב?״ הוא יענה כן\nוזהו, נגמר הסיפור",
+      "img": "pic:p3",
+      "label": "לא ״היה טוב?״"
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "4",
+      "head": "שותקים",
+      "line": "הוא לא סיים, הוא חושב\nתנו לו עוד עשר שניות",
+      "img": "pic:p4",
+      "label": "זה הכי קשה"
+    },
+    {
+      "t": "note",
+      "bg": "wood",
+      "num": "5",
+      "head": "לוחצים על\nהקלטה",
+      "line": "באמצע הוא גם ישיר\nאת זה לא תרצו לפספס",
+      "img": "pic:p5",
+      "label": "ברשותו"
+    },
+    {
+      "t": "product",
+      "bg": "#1E3A5F",
+      "head": "ומה עושים עם\nכל הסיפורים?",
+      "line": "ספר שלם על סבא\nבמילים שלו",
+      "img": "lib:store/U05.jpg",
+      "pos": "50% 40%",
+      "chip": 1
+    },
+    {
+      "t": "share",
+      "bg": "wood",
+      "head": "שלחו לבני הדודים",
+      "line": "ותחליטו מי מביא את התמונה",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "נכדה יושבת מול סבא עם תמונה ישנה ביניהם"
+    },
+    "p1": {
+      "what_he": "יד מבוגרת מחזיקה תמונה ישנה"
+    },
+    "p2": {
+      "what_he": "סבא מצייר מפה של רחוב על מפית"
+    },
+    "p3": {
+      "what_he": "סבא מדבר עם הידיים"
+    },
+    "p4": {
+      "what_he": "סבא מסתכל מהחלון, הנכדה מחכה"
+    },
+    "p5": {
+      "what_he": "טלפון על שולחן ליד כוס תה וסבא שר"
+    }
+  },
+  "caption": "איך מוציאים סיפור מסבא ב 5 צעדים 🎙️\n\nעובד גם על ״אין מה לספר״\n1 באים עם תמונה\n2 מתחילים בקל\n3 שואלים ״איך זה היה״\n4 שותקים\n5 לוחצים על הקלטה\n\nשלחו לבני הדודים 💌\n\n#סבא #סיפורימשפחה #ספרמתנה",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "מדריך עם מקור, לא רשימת סוגים",
+  "sources": [
+    {
+      "title": "Oral History Resources: Interviewing",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/articles/000/oral-history-resources-interviewing.htm",
+      "accessed": "2026-12-29",
+      "supports": "start with easy biographical questions, open-ended questions that begin with who, what, when, how; get comfortable with silences, people need time to think"
+    },
+    {
+      "title": "Interviewing guide",
+      "publisher": "Smithsonian Folklife (search summary only, page not opened)",
+      "url": "https://folklife.si.edu/the-smithsonian-folklife-and-oral-history-interviewing-guide/smithsonian",
+      "accessed": "2026-12-29",
+      "supports": "old photographs help memories come up"
+    }
+  ]
+}

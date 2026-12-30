@@ -48,6 +48,8 @@ test-batch/**/slides.html
 gift-album/slides/
 gift-album/versions/
 gift-album/runs/**/versions/
+# what an album product picture was built from (scripts/album_mock.py)
+gift-album/pictures/**/*.stamp
 
 # keep these even inside the exceptions above
 .DS_Store

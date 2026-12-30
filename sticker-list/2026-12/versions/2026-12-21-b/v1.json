@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-21-b",
+  "date": "2026-12-21",
+  "option": "b",
+  "title": "6 משפטים כשהם מפסידים במשחק",
+  "angle_he": "לא נותנים להם לנצח בכוונה, עוזרים להם לעבור את ההפסד",
+  "topic_id": "losing-a-game-sentences",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים להפסד",
+    "line2": "במשחק, כשזה כואב",
+    "sticker": {
+      "what_he": "זוג קוביות משחק",
+      "prompt": "a pair of big puffy red game dice with white dots",
+      "motion": "bounce"
+    }
+  },
+  "number_object": {
+    "what_he": "אסימון משחק עגול",
+    "prompt": "a big round red board game counter piece with a plain flat empty top, seen from the front"
+  },
+  "intro": {
+    "title": "למה להפסיד כל כך קשה?",
+    "rows": [
+      "הם רצו מאוד לנצח",
+      "ההפסד מרגיש אישי",
+      "קשה להם להירגע מהר"
+    ],
+    "body": "משפט נכון ברגע הזה\nמחזיר אותם לשחק",
+    "sticker": {
+      "what_he": "לוח משחק",
+      "prompt": "a small colourful board game with a winding path of coloured squares",
+      "motion": "tilt"
+    }
+  },
+  "items": [
+    {
+      "line": "רצית מאוד לנצח, נכון?",
+      "label": "קודם מבינים",
+      "body": "מתחילים מהרגש שלהם\nולא מהחוקים של המשחק",
+      "sticker": {
+        "what_he": "דובי עם לב",
+        "prompt": "a soft brown plush teddy bear hugging a small red heart",
+        "motion": "beat"
+      }
+    },
+    {
+      "line": "מותר להתאכזב, זה קורה לכולם",
+      "label": "מותר להתאכזב",
+      "body": "אכזבה היא לא דרמה\nזה חלק מכל משחק",
+      "sticker": {
+        "what_he": "מטרייה צהובה",
+        "prompt": "a small open yellow umbrella with a curved handle",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מה היה הכי כיף במשחק?",
+      "label": "מה היה טוב",
+      "body": "מזכירים להם שהמשחק עצמו\nהיה כיף, לא רק הסוף",
+      "sticker": {
+        "what_he": "סביבון חצים",
+        "prompt": "a colourful board game spinner with an arrow in the middle",
+        "motion": "spin"
+      }
+    },
+    {
+      "line": "גם אני הפסדתי היום פעמיים",
+      "label": "גם להורים קורה",
+      "body": "כשהם שומעים שגם לנו קורה\nזה מרגיש פחות נורא",
+      "sticker": {
+        "what_he": "קלפי משחק",
+        "prompt": "a small fan of colourful playing cards",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "עוד סיבוב, או הפסקה קטנה?",
+      "label": "בוחרים להמשיך",
+      "body": "הם מחליטים אם לחזור\nוזה מחזיר להם שליטה",
+      "sticker": {
+        "what_he": "שעון חול",
+        "prompt": "a small wooden hourglass with pink sand",
+        "motion": "spin"
+      }
+    },
+    {
+      "line": "איך מברכים את מי שניצח?",
+      "label": "לומדים לברך",
+      "body": "ברכה קטנה למנצח\nהופכת הפסד לרגע גדול",
+      "sticker": {
+        "what_he": "גביע זהב",
+        "prompt": "a small shiny golden trophy cup with two handles",
+        "motion": "pop"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "כלי משחק",
+      "prompt": "a small red toy game pawn piece, glossy plastic"
+    },
+    {
+      "what_he": "פרש שחמט",
+      "prompt": "a small wooden chess knight piece"
+    },
+    {
+      "what_he": "אבן דומינו",
+      "prompt": "a single white domino tile with black dots"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשמשחק איתם",
+    "sub": "שגם אצלם הסיבוב הבא יהיה רגוע"
+  },
+  "caption": "6 משפטים כשהם מפסידים במשחק 🎲\n\nלא נותנים להם לנצח בכוונה, עוזרים להם לעבור את ההפסד\n\n1 רצית מאוד לנצח, נכון?\n2 מותר להתאכזב, זה קורה לכולם\n3 מה היה הכי כיף במשחק?\n4 גם אני הפסדתי היום פעמיים\n5 עוד סיבוב, או הפסקה קטנה?\n6 איך מברכים את מי שניצח?\n\nשלחו את הפוסט להורה שמשחק איתם הרבה 💌\n\n#משחקיקופסה #הורות #שיחהעםילדים #זמןמשפחה #לומיבוק",
+  "fb_text": ""
+}

@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-28-c",
+  "date": "2026-12-28",
+  "option": "c",
+  "title": "6 משפטים כשמישהו הציק להם בגן",
+  "angle_he": "מה להגיד כשהם מספרים שמישהו הציק להם",
+  "topic_id": "bothered-at-gan",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים כשהם מספרים",
+    "line2": "שמישהו הציק להם",
+    "sticker": {
+      "what_he": "מגן רך עם לב",
+      "prompt": "a soft plush blue shield with a red felt heart in the middle",
+      "motion": "breathe"
+    }
+  },
+  "number_object": {
+    "what_he": "כרית עגולה ירוקה מלבד",
+    "prompt": "a big round puffy mint green felt pillow, flat on the front with a plain empty centre"
+  },
+  "intro": {
+    "title": "למה התגובה הראשונה חשובה?",
+    "rows": [
+      "היא קובעת אם יספרו שוב",
+      "הם קוראים את הפנים שלנו",
+      "בלחץ קל להגיב חזק מדי"
+    ],
+    "body": "נשימה אחת לפני שמגיבים\nמשאירה את הדלת פתוחה",
+    "sticker": {
+      "what_he": "כורסה רכה",
+      "prompt": "a small cosy velvet armchair in mustard yellow with a round cushion",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "תודה שסיפרת לי",
+      "label": "קודם תודה",
+      "body": "ככה הם לומדים שאפשר לספר\nגם בפעם הבאה",
+      "sticker": {
+        "what_he": "מעטפה עם לב",
+        "prompt": "a small paper envelope sealed with a red heart sticker",
+        "motion": "fly"
+      }
+    },
+    {
+      "line": "מה קרה? אני רוצה לשמוע הכל",
+      "label": "שומעים עד הסוף",
+      "body": "בלי לקפוץ למסקנות\nקודם מבינים את התמונה",
+      "sticker": {
+        "what_he": "צדף ורוד גדול",
+        "prompt": "a big pink seashell with a pearly shine",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "איך הרגשת כשזה קרה?",
+      "label": "שואלים על ההרגשה",
+      "body": "לפעמים זה עלבון ולפעמים פחד\nכדאי לשמוע מה זה היה אצלם",
+      "sticker": {
+        "what_he": "מטרייה קטנה",
+        "prompt": "a small bright red umbrella opened wide",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מה עשית אחרי זה?",
+      "label": "מה כבר עשו",
+      "body": "לפעמים הם כבר עשו משהו נכון\nשווה להגיד להם את זה",
+      "sticker": {
+        "what_he": "מגלשה צבעונית",
+        "prompt": "a small colourful toy playground slide",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "מה אפשר להגיד בפעם הבאה?",
+      "label": "מתאמנים ביחד",
+      "body": "משפט אחד מוכן מראש\nנותן להם ביטחון בחצר",
+      "sticker": {
+        "what_he": "ווקי טוקי צעצוע",
+        "prompt": "a toy walkie talkie in bright orange with a short antenna",
+        "motion": "wobble"
+      }
+    },
+    {
+      "line": "אני אדבר גם עם הגננת",
+      "label": "לא לבד בזה",
+      "body": "כשזה חוזר על עצמו\nהגננת צריכה לדעת",
+      "sticker": {
+        "what_he": "טלפון צעצוע אדום",
+        "prompt": "a red toy rotary telephone with a curly cord",
+        "motion": "beat"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "חישוק ירוק",
+      "prompt": "a small bright green hula hoop"
+    },
+    {
+      "what_he": "כדור כחול",
+      "prompt": "a small bright blue rubber toy ball"
+    },
+    {
+      "what_he": "משרוקית צעצוע",
+      "prompt": "a small yellow plastic toy whistle on a cord"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nעם ילדים בגן",
+    "sub": "שיהיו להם מילים כשזה קורה"
+  },
+  "caption": "6 משפטים כשהם מספרים שמישהו הציק להם בגן 🛡️\n\nהתגובה הראשונה שלנו קובעת אם יספרו גם בפעם הבאה\n\n1 תודה שסיפרת לי\n2 מה קרה? אני רוצה לשמוע הכל\n3 איך הרגשת כשזה קרה?\n4 מה עשית אחרי זה?\n5 מה אפשר להגיד בפעם הבאה?\n6 אני אדבר גם עם הגננת\n\nשלחו את הפוסט להורה עם ילדים בגן 💌\n\n#הורות #ילדים #גן #חבריםבגן #לומיבוק",
+  "fb_text": ""
+}

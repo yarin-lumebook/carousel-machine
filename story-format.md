@@ -4,6 +4,11 @@ Yarin, 29 Oct 2026, after the five Lotem-format carousels (`media/projects/2026-
 
 A pack is in the story format when it has `"copy_style": "story"` at the top level. Packs without it keep every older rule (10 slides, numbered examples, one picture). Everything below applies only to story packs.
 
+## The cover names kids, and no idea twice (Yarin, 29 Dec 2026)
+
+- Slide 1 says it is about a child: a kid word (ילד, ילדה, בגן, בת 5) or the child calling אמא or אבא. "תפסיקי להעיר אותה לפיפי" alone does not say who "she" is. `validate_pack.py` stops packs from 01 / 01 / 2027 without it.
+- A topic that already went up needs another angle, information, inspiration or source, in one line as `new_take` on the option.
+
 ## What stays the same
 
 - `format: "two_topics"`, two topics, kid-1 to kid-3 on topics[0] and kid-4 to kid-6 on topics[1], `topic_id` on each option, books, sources, product_facts, hook_slate, `voice_style: "to_parents"`, `cta_style: "save_for_later"`.

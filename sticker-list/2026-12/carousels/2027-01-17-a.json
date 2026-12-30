@@ -1,0 +1,123 @@
+{
+  "id": "2027-01-17-a",
+  "date": "2027-01-17",
+  "option": "a",
+  "title": "5 משפטים לילדים לפני ביקור אצל רופאה",
+  "angle_he": "להגיד את האמת מראש, בקצר, לפי בית החולים לילדים בפילדלפיה",
+  "topic_id": "doctor-visit",
+  "cover": {
+    "number": "5",
+    "line1": "משפטים לילדים",
+    "line2": "לפני ביקור אצל רופאה",
+    "sticker": {
+      "what_he": "סטטוסקופ עם לב",
+      "prompt": "a shiny teal stethoscope curled around a small red heart",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "פלסטר עגול",
+    "prompt": "a big round sticking plaster in soft coral with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "ממה הם חוששים שם?",
+    "rows": [
+      "שיישארו שם לבד",
+      "שזה יכאב",
+      "שלא סיפרו להם הכול"
+    ],
+    "body": "אומרים את האמת מראש\nבמילים קצרות ורגועות",
+    "sticker": {
+      "what_he": "תיק רופא",
+      "prompt": "a chunky red toy doctor bag with a white buckle",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "מחר הולכים לרופאה, ואני איתך",
+      "label": "מספרים מראש",
+      "body": "אומרים להם שאתם שם\nמההתחלה ועד הסוף",
+      "sticker": {
+        "what_he": "יומן קטן",
+        "prompt": "a small spiral calendar page with a big blank square and a red ribbon",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "היא תקשיב ללב ותסתכל בגרון",
+      "label": "מה יקרה שם",
+      "body": "כשיודעים מה הסדר\nיש פחות הפתעות",
+      "sticker": {
+        "what_he": "מקלון גרון",
+        "prompt": "a wooden tongue stick beside a tiny toy torch",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "זה אולי יצבוט רגע, ואני פה",
+      "label": "אומרים את האמת",
+      "body": "לא מבטיחים שלא יכאב\nמבטיחים להיות שם",
+      "sticker": {
+        "what_he": "פלסטר צבעוני",
+        "prompt": "a small curved plaster with colourful polka dots",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "מה הכי מטריד אותך שם?",
+      "label": "קודם מקשיבים",
+      "body": "לפעמים זה בכלל המשקל\nאו הדלת שנסגרת",
+      "sticker": {
+        "what_he": "בועת מחשבה",
+        "prompt": "a fluffy white thought bubble shaped like a cloud, empty inside",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "איזו בובה באה איתנו?",
+      "label": "לא הולכים לבד",
+      "body": "היא נבדקת ראשונה\nוהיא ממש אמיצה",
+      "sticker": {
+        "what_he": "ארנבת עם תחבושת",
+        "prompt": "a soft white bunny toy with a small bandage on its ear",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "מדחום צעצוע",
+      "prompt": "a chubby toy thermometer in yellow plastic with no markings"
+    },
+    {
+      "what_he": "בקבוק תרופה",
+      "prompt": "a small round orange syrup bottle with a white cap, no label"
+    },
+    {
+      "what_he": "סוכרייה על מקל",
+      "prompt": "a round swirl lollipop in pink and white"
+    },
+    {
+      "what_he": "כובע של רופאה",
+      "prompt": "a soft round light blue doctor cap"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשיש לו תור מחר",
+    "sub": "שיהיה לו מה להגיד באוטו"
+  },
+  "caption": "5 משפטים לילדים לפני ביקור אצל רופאה 🩺\n\nאומרים את האמת, בקצר, ומביאים בובה\n\n1 מחר הולכים לרופאה, ואני איתך\n2 היא תקשיב ללב ותסתכל בגרון\n3 זה אולי יצבוט רגע, ואני פה\n4 מה הכי מטריד אותך שם?\n5 איזו בובה באה איתנו?\n\nשלחו את הפוסט להורה שיש לו תור מחר 💌\n\n#רופאילדים #הורות #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "נושא חדש עם מקור רפואי",
+  "sources": [
+    {
+      "title": "When your child is afraid of the doctor",
+      "publisher": "Children's Hospital of Philadelphia (CHOP)",
+      "url": "https://www.chop.edu/news/health-tip/when-your-child-afraid-doctor",
+      "accessed": "2026-12-29",
+      "supports": "be honest in describing the visit ahead of time, in language the child understands; listen to the worries and answer simply; say you will be with them the whole visit; plan distractions, bring a special toy, a song, a book"
+    }
+  ]
+}

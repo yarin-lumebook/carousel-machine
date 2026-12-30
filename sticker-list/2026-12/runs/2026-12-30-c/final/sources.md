@@ -1,4 +1,4 @@
-# Sticker List · 2026-12-30-c · 4 קיצורי דרך לערב עייף
+# Sticker List · 2026-12-30-c · 4 קיצורי דרך עם הילדים לערב עייף
 
 ## Pictures
 
@@ -14,4 +14,4 @@
 - accent-3: קערת פופקורן · from this carousel's ChatGPT sheet (runs/2026-12-30-c/chatgpt/)
 - accent-4: נעלי בית פרוותיות · from this carousel's ChatGPT sheet (runs/2026-12-30-c/chatgpt/)
 - accent-5: מנורת לילה פטרייה · from this carousel's ChatGPT sheet (runs/2026-12-30-c/chatgpt/)
-- paper, tape, share icons: the POC kit, media/projects/2026-12-11-yuvi-style-carousel-poc/src/chatgpt
+- paper, tape, share icons: the sticker kit, assets/sticker-kit

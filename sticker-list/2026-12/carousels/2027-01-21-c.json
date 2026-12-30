@@ -1,0 +1,114 @@
+{
+  "id": "2027-01-21-c",
+  "date": "2027-01-21",
+  "option": "c",
+  "title": "5 משפטים לילדים ששברו משהו בטעות",
+  "angle_he": "מה אומרים בשנייה אחרי הבום",
+  "topic_id": "broke-something",
+  "cover": {
+    "number": "5",
+    "line1": "משפטים לילדים",
+    "line2": "ששברו משהו בטעות",
+    "sticker": {
+      "what_he": "אגרטל סדוק",
+      "prompt": "a round turquoise vase with one big crack and a surprised flower inside",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "צלחת עגולה",
+    "prompt": "a big round ceramic plate in cream with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "מה קורה אחרי הבום?",
+    "rows": [
+      "שקט חשוד",
+      "״זה לא אני״",
+      "והכלב נראה אשם"
+    ],
+    "body": "התגובה הראשונה שלכם\nלפעמים היא מה שנשאר להם",
+    "sticker": {
+      "what_he": "כלב תמים",
+      "prompt": "a small brown puppy toy with a very innocent look",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "קודם כול, קיבלת מכה?",
+      "label": "הם לפני הכוס",
+      "body": "בודקים ידיים ורגליים\nאחר כך את הרצפה",
+      "sticker": {
+        "what_he": "ברך עם פלסטר",
+        "prompt": "a small round plaster with a cheerful pattern of dots",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "תודה שסיפרת לי",
+      "label": "על האמת",
+      "body": "גם אם סיפרו רק אחרי\nשמצאתם מתחת לשטיח",
+      "sticker": {
+        "what_he": "שטיח עם בליטה",
+        "prompt": "a small striped rug with a suspicious bump underneath",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "גם לי זה קרה פעם",
+      "label": "מספרים להם",
+      "body": "הסיפור על האגרטל של סבתא\nעדיין מצחיק את כולם",
+      "sticker": {
+        "what_he": "תמונה ישנה ריקה",
+        "prompt": "a small vintage photo frame with a plain empty inside",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "איך מתקנים את זה ביחד?",
+      "label": "מנקים ביחד",
+      "body": "הם מביאים דבק או מטאטא\nבזכוכיות נוגעים רק אתם",
+      "sticker": {
+        "what_he": "מטאטא וכף",
+        "prompt": "a small red dustpan with a matching little broom",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "איפה נשחק בכדור בפעם הבאה?",
+      "label": "מקום אחר",
+      "body": "בלי ״אמרתי לך״\nגם אם אמרתם",
+      "sticker": {
+        "what_he": "כדור רגל",
+        "prompt": "a soft classic football in white and purple patches",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "שפופרת דבק",
+      "prompt": "a chubby glue tube in yellow with a red cap, no label"
+    },
+    {
+      "what_he": "כוס עם ידית שבורה",
+      "prompt": "a cute mug with its handle lying beside it"
+    },
+    {
+      "what_he": "פרח שנפל",
+      "prompt": "a single pink tulip lying on its side"
+    },
+    {
+      "what_he": "טיפת מים",
+      "prompt": "a round shiny blue water drop with a soft highlight"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nששמע עכשיו בום",
+    "sub": "וקם לאט מהספה"
+  },
+  "caption": "5 משפטים לילדים ששברו משהו בטעות 🏺\n\nקודם הילדים, אחר כך הרצפה\n\n1 קודם כול, קיבלת מכה?\n2 תודה שסיפרת לי\n3 גם לי זה קרה פעם\n4 איך מתקנים את זה ביחד?\n5 איפה נשחק בכדור בפעם הבאה?\n\nשלחו את הפוסט להורה ששמע עכשיו בום 💌\n\n#הורות #משפחה #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "הרגע שאחרי הטעות, נושא שעוד לא עלה"
+}

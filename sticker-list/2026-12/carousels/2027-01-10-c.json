@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-10-c",
+  "date": "2027-01-10",
+  "option": "c",
+  "title": "6 משפטים לילדים שלא רוצים לצחצח שיניים",
+  "angle_he": "להפוך את הצחצוח למשחק קצר במקום ויכוח",
+  "topic_id": "toothbrushing",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים לילדים",
+    "line2": "שלא רוצים לצחצח",
+    "sticker": {
+      "what_he": "מברשת שיניים שמחה",
+      "prompt": "a happy chunky toothbrush with a swirl of mint toothpaste and little arms",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "בועת סבון",
+    "prompt": "a big round glossy soap bubble in pale aqua with a plain clear centre, seen from the front"
+  },
+  "intro": {
+    "title": "למה דווקא עכשיו?",
+    "rows": [
+      "הם כבר עייפים",
+      "באמצע משחק",
+      "ומי אוהב שנוגעים לו בפה"
+    ],
+    "body": "משחק של שתי דקות\nבמקום ויכוח של עשרים",
+    "sticker": {
+      "what_he": "כוס של מברשות",
+      "prompt": "a little ceramic bathroom cup holding two colourful toothbrushes",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "יש פה פירור שמתחבא, נתפוס?",
+      "label": "מרדף",
+      "body": "מחפשים בכל שן\nהוא תמיד בורח לאחורה",
+      "sticker": {
+        "what_he": "פירור עם רגליים",
+        "prompt": "a tiny round bread crumb creature with skinny legs running away",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "איך נשמע אריה עם פה פתוח?",
+      "label": "שואגים ומצחצחים",
+      "body": "ככל שהשאגה גדולה יותר\nמגיעים לשיניים רחוקות יותר",
+      "sticker": {
+        "what_he": "אריה מלבד",
+        "prompt": "a soft felt toy lion with a huge open mouth and fluffy orange mane",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "קודם אותך או קודם את הדובי?",
+      "label": "הדובי ראשון",
+      "body": "הוא תמיד מסכים\nואז תורם",
+      "sticker": {
+        "what_he": "דובי עם מברשת",
+        "prompt": "a brown teddy bear holding a small pink toothbrush",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "נצחצח עד סוף השיר?",
+      "label": "יש סוף ברור",
+      "body": "הם בוחרים שיר\nואתם רוקדים, אין ברירה",
+      "sticker": {
+        "what_he": "רמקול קטן",
+        "prompt": "a small round bright orange music speaker with a carrying strap",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "רוצה לצחצח לי?",
+      "label": "מתחלפים",
+      "body": "הם מצחצחים לכם את האף\nואז אתם להם את השיניים",
+      "sticker": {
+        "what_he": "מראה עגולה",
+        "prompt": "a round bathroom hand mirror with a pastel purple frame",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מברשת כחולה או ירוקה?",
+      "label": "הם מחליטים",
+      "body": "לא שואלים אם מצחצחים\nשואלים עם איזו",
+      "sticker": {
+        "what_he": "שתי מברשות",
+        "prompt": "one blue and one green chubby toothbrush crossed like swords",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "שפופרת משחה",
+      "prompt": "a squeezed tube of toothpaste in mint green, no label"
+    },
+    {
+      "what_he": "ברווז גומי",
+      "prompt": "a small classic yellow rubber duck with an orange beak"
+    },
+    {
+      "what_he": "מגבת מקופלת",
+      "prompt": "a small folded fluffy towel in soft pink"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשעומד בדלת המקלחת",
+    "sub": "עם מברשת ביד ומבט עייף"
+  },
+  "caption": "6 משפטים לילדים שלא רוצים לצחצח שיניים 🪥\n\nשתי דקות של משחק במקום עשרים של ויכוח\n\n1 יש פה פירור שמתחבא, נתפוס?\n2 איך נשמע אריה עם פה פתוח?\n3 קודם אותך או קודם את הדובי?\n4 נצחצח עד סוף השיר?\n5 רוצה לצחצח לי?\n6 מברשת כחולה או ירוקה?\n\nשלחו את הפוסט להורה שעומד בדלת המקלחת 💌\n\n#צחצוחשיניים #הורות #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "נושא שעוד לא עלה: צחצוח שיניים"
+}

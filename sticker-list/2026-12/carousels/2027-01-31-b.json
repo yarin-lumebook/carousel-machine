@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-31-b",
+  "date": "2027-01-31",
+  "option": "b",
+  "title": "6 שאלות לילדים על אמא ואבא",
+  "angle_he": "שואלים את הילדים, כותבים מה שענו מילה במילה",
+  "topic_id": "kids-interview",
+  "cover": {
+    "number": "6",
+    "line1": "שאלות לילדים",
+    "line2": "על אמא ואבא",
+    "sticker": {
+      "what_he": "מיקרופון של ראיון",
+      "prompt": "a shiny blue interview microphone with a fluffy yellow cover",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "מדליה",
+    "prompt": "a big round golden medal with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "איך עושים את זה?",
+    "rows": [
+      "שואלים בלי לעזור",
+      "כותבים מילה במילה",
+      "ולא נעלבים"
+    ],
+    "body": "בשנה הבאה שואלים שוב\nומשווים",
+    "sticker": {
+      "what_he": "פנקס ועיפרון",
+      "prompt": "a small spiral notebook with a chubby pencil",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "בני כמה אמא ואבא?",
+      "label": "נשימה עמוקה",
+      "body": "בין 6 ל 100\nהם לא מתכוונים לרע",
+      "sticker": {
+        "what_he": "עוגת יום הולדת",
+        "prompt": "a small birthday cake with far too many candles",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "מה אבא עושה בעבודה?",
+      "label": "תיאור תפקיד",
+      "body": "״שותה קפה\nומדבר עם המחשב״",
+      "sticker": {
+        "what_he": "מחשב נייד",
+        "prompt": "a small friendly laptop with a plain glowing screen",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "מה אמא אומרת הכי הרבה?",
+      "label": "רמז: ״נעליים״",
+      "body": "והם עושים את זה\nעם הקול שלכם",
+      "sticker": {
+        "what_he": "זוג נעליים",
+        "prompt": "a pair of small untied yellow shoes",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "מתי אמא ואבא היו קטנים?",
+      "label": "שיעור היסטוריה",
+      "body": "״כשהיו דינוזאורים\nולא היה טלפון״",
+      "sticker": {
+        "what_he": "ביצת דינוזאור",
+        "prompt": "a speckled dinosaur egg with a small crack",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "במה אבא הכי טוב?",
+      "label": "רגע מתוק",
+      "body": "״בלהוריד דברים\nמהמדף הגבוה״",
+      "sticker": {
+        "what_he": "סולם קטן",
+        "prompt": "a small wooden step ladder in bright green",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מי מחליט בבית?",
+      "label": "התשובה ברורה",
+      "body": "הם\nוהם יודעים את זה",
+      "sticker": {
+        "what_he": "כתר",
+        "prompt": "a soft golden felt crown with coloured buttons",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "מצלמה",
+      "prompt": "a small retro toy camera in mint green"
+    },
+    {
+      "what_he": "משקפי שמש",
+      "prompt": "big red toy sunglasses with round frames"
+    },
+    {
+      "what_he": "עניבה",
+      "prompt": "a silly purple necktie with yellow dots"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשמוכן לשמוע את האמת",
+    "sub": "ושישב לפני שאלה 1"
+  },
+  "caption": "6 שאלות לילדים על אמא ואבא 🎤\n\nשואלים בלי לעזור וכותבים מילה במילה\n\n1 בני כמה אמא ואבא?\n2 מה אבא עושה בעבודה?\n3 מה אמא אומרת הכי הרבה?\n4 מתי אמא ואבא היו קטנים?\n5 במה אבא הכי טוב?\n6 מי מחליט בבית?\n\nשלחו את הפוסט להורה שמוכן לשמוע את האמת 💌\n\n#ראיוןעםילדים #משפחה #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "הילדים עונים, ההורים כותבים"
+}

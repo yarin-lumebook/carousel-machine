@@ -1,0 +1,114 @@
+{
+  "id": "2027-01-10-a",
+  "date": "2027-01-10",
+  "option": "a",
+  "title": "5 משחקים לילדים כשמחכים בתור",
+  "angle_he": "משחקים בלי ציוד ובלי טלפון, לתור במרפאה או בדואר",
+  "topic_id": "waiting-games",
+  "cover": {
+    "number": "5",
+    "line1": "משחקים לילדים",
+    "line2": "כשמחכים בתור",
+    "sticker": {
+      "what_he": "שעון קיר מצחיק",
+      "prompt": "a chunky round wall clock with bendy hands and tiny red sneakers",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "כפתור עגול גדול",
+    "prompt": "a big round glossy button in sunny yellow with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "למה בתור זה קשה?",
+    "rows": [
+      "אין מה לעשות עם הידיים",
+      "אף אחד לא יודע כמה זמן",
+      "והטלפון על 3 אחוז"
+    ],
+    "body": "משחק קטן בלי ציוד\nוהתור מרגיש קצר יותר",
+    "sticker": {
+      "what_he": "כיסא של חדר המתנה",
+      "prompt": "a cute puffy blue waiting room chair with short metal legs",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "אני רואה משהו אדום, מה זה?",
+      "label": "בלש צבעים",
+      "body": "מתחילים ממשהו קל\nואז הם בוחרים צבע לכם",
+      "sticker": {
+        "what_he": "זכוכית מגדלת",
+        "prompt": "a chunky toy magnifying glass with a red plastic frame",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "מי מצליח לעמוד כמו פסל?",
+      "label": "תחרות פסלים",
+      "body": "מי שזז ראשון בוחר חיה\nוכולם עומדים כמוה",
+      "sticker": {
+        "what_he": "פסל אבן קטן",
+        "prompt": "a small round grey stone statue of a cat sitting very still",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "איזו חיה אני עכשיו?",
+      "label": "רק תנועות",
+      "body": "בלי קול ובלי רמזים\nמתאים גם לחדר המתנה שקט",
+      "sticker": {
+        "what_he": "ג׳ירפה מלבד",
+        "prompt": "a soft felt toy giraffe with a very long wobbly neck",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "מה נעלם לי מהיד?",
+      "label": "מפתח, עט, מטבע",
+      "body": "מראים שלושה דברים מהתיק\nמחביאים אחד והם מנחשים",
+      "sticker": {
+        "what_he": "מפתח עם מחזיק",
+        "prompt": "a chunky golden house key with a fluffy pompom keyring",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "לאן ממהר האיש עם הכובע?",
+      "label": "ממציאים סיפור",
+      "body": "כל אחד מוסיף משפט\nעד שמגיע התור",
+      "sticker": {
+        "what_he": "כובע חום",
+        "prompt": "a soft brown felt hat with a wide ribbon band",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "פתק תור",
+      "prompt": "a small curly paper queue ticket in pale pink, completely blank"
+    },
+    {
+      "what_he": "מטבע שוקולד",
+      "prompt": "a shiny round chocolate coin in gold foil with a plain face"
+    },
+    {
+      "what_he": "עט כחול",
+      "prompt": "a short chubby blue plastic pen with a round cap"
+    },
+    {
+      "what_he": "בקבוק מים",
+      "prompt": "a small green kids water bottle with a straw lid"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשתקוע בתור",
+    "sub": "התור שלו בעוד 14 מספרים"
+  },
+  "caption": "5 משחקים לילדים כשמחכים בתור 🎲\n\nבלי ציוד, בלי טלפון, ואפשר להתחיל עכשיו\n\n1 אני רואה משהו אדום, מה זה?\n2 מי מצליח לעמוד כמו פסל?\n3 איזו חיה אני עכשיו?\n4 מה נעלם לי מהיד?\n5 לאן ממהר האיש עם הכובע?\n\nשלחו את הפוסט להורה שתקוע בתור 💌\n\n#משחקים #הורות #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "משחקים במקום משפטים"
+}

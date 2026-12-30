@@ -137,5 +137,49 @@ class GiftAlbum(unittest.TestCase):
             self.assertIn("error", ga.save(key, [{"field": "slides.0.t", "value": "x"}], render_png=False))
 
 
+class Repeats(unittest.TestCase):
+    """No idea twice (Yarin, 29 Dec 2026), unless the file says what is new this time."""
+    def found(self, ideas, runs=None):
+        with mock.patch.object(wm, "idea_of", side_effect=lambda k: ideas.get(k, (k, None))), mock.patch.object(wm, "_until", return_value=None), \
+                mock.patch.object(wm.grades, "load", return_value={"grades": {}}):
+            return [(k, o) for k, _, _, o in wm.repeats(PLAN, runs=runs or {}, today="2027-01-01")]
+
+    def test_a_topic_that_went_up_is_reported(self):
+        self.assertEqual(self.found({G[0]: ("mom", None), "old/1": ("mom", None)}, {"old/1": {"status": "done"}}), [(G[0], "old/1")])
+
+    def test_a_new_take_is_allowed(self):
+        self.assertEqual(self.found({G[0]: ("mom", "facts, not types"), "old/1": ("mom", None)}, {"old/1": {"status": "done"}}), [])
+
+    def test_the_same_topic_twice_on_the_month(self):
+        self.assertEqual(self.found({G[0]: ("mom", None), G[4]: ("mom", None)}), [(G[4], G[0])])
+
+    def test_one_pack_shares_its_topic(self):
+        self.assertEqual(self.found({K[0]: ("tooth", None), K[1]: ("tooth", None)}), [])
+
+
+class KidsCover(unittest.TestCase):
+    """The first slide of a kids carousel says it is about kids (Yarin, 29 Dec 2026)."""
+    def test_words(self):
+        for yes in ("6 משפטים שמרגיעים ילדים שמפחדים בלילה", "שאלות לילדים במקום איך היה", "בת 5 ועדיין קמה רטובה", "מה קורה בגן"):
+            self.assertTrue(wm.lib.names_kids(yes), yes)
+        for no in ("6 משפטים כשהם מפחדים בלילה", "4 קיצורי דרך לערב עייף", "תפסיקי להעיר אותה לפיפי"):
+            self.assertFalse(wm.lib.names_kids(no), no)
+        self.assertFalse(wm.lib.names_kids("אמא, אני מפחד"))
+        self.assertTrue(wm.lib.names_kids("אמא, אני מפחד", child_speaks=True))
+        self.assertTrue(wm.lib.names_kids("אני תכף חוזרת ובן 3 מחכה בדלת"))
+
+    def test_the_sticker_check(self):
+        sl = wm.sticker_list
+        car = copy.deepcopy(sl.load("2027-01-10-a"))
+        bad = lambda c: [i for i in sl.lint(c) if i.message == wm.lib.KIDS_COVER_MESSAGE]
+        self.assertEqual(bad(car), [])
+        car["cover"].update(line1="משחקים קטנים", line2="כשמחכים בתור")
+        self.assertEqual(len(bad(car)), 1)
+        car["date"] = "2026-12-14"   # an older date is no excuse while it has not been made (Yarin, 29 Dec 2026)
+        self.assertEqual(len(bad(car)), 1)
+        with mock.patch.object(sl, "_produced", return_value=True):   # what already went out keeps its cover
+            self.assertEqual(bad(car), [])
+
+
 if __name__ == "__main__":
     unittest.main()

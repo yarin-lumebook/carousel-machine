@@ -79,6 +79,11 @@
       "head": "כל שבת כזאת\nשווה עמוד באלבום",
       "line": "מתנה לשחרור, מהתמונות שבטלפון",
       "img": "lib:store/album-hero-in-hands.png",
+      "album_pages": [
+        "c",
+        "p5",
+        "p3"
+      ],
       "pos": "50% 40%"
     },
     {

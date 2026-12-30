@@ -21,6 +21,8 @@ In the Carousel Machine since 11 / 12 / 2026: three options every Monday, Wednes
 
 ## Copy rules
 
+- **The cover says it is about kids** (Yarin, 29 / 12 / 2026: "crystal clear that the content is talking about kids, not too repetitive even just the first slide"). "6 משפטים שמרגיעים ילדים שמפחדים בלילה", never "כשהם מפחדים בלילה". Once, on slide 1; the other slides may say הם. `lint` stops a cover without a kid word from 01 / 01 / 2027.
+- **No idea twice** (same day: "even if it talks about something we already uploaded have a different take, info, inspiration, source etc"). Read what went up before writing. A topic that already went up needs something new (facts with a source, a game, the kids asking, humour), said in one line in the file's `new_take`; `week_mix.py repeats` lists the ones that have none. Vary the promise too: not every cover is "6 משפטים".
 - **No periods anywhere**, slides or caption. Question marks and commas are fine. Numbered lists in the caption are "1 ..." not "1. ..." (Yarin, 11 / 12 / 2026).
 - **Only the last slide asks.** No save, follow, comment or shop line on the cover or the middle slides. The last slide's headline asks to send it to a person ("שלחו להורה שיתחבר"); the four icons sit under it, share first among them.
 - **The caption** repeats the cover promise, the one-line tip, the full list, then a last line that matches the last slide's headline ("שלחו את הפוסט להורה שיתחבר 💌"), then the hashtag line. No book line in the caption. One emoji on the first line and one on the last line.

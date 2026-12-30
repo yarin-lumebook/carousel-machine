@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-10-b",
+  "date": "2027-01-10",
+  "option": "b",
+  "title": "6 תירוצים של ילדים רגע לפני השינה",
+  "angle_he": "הומור: מה הם אומרים מהמיטה ומה עונים",
+  "topic_id": "bedtime-stalling",
+  "cover": {
+    "number": "6",
+    "line1": "תירוצים של ילדים",
+    "line2": "רגע לפני השינה",
+    "sticker": {
+      "what_he": "ירח ער לגמרי",
+      "prompt": "a wide awake crescent moon with a cheeky smile wearing a striped nightcap",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "כרית עגולה",
+    "prompt": "a round fluffy cushion in pale blue velvet with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "מתי זה מתחיל?",
+    "rows": [
+      "האור כבר כבוי",
+      "התיישבתם על הספה",
+      "פתחתם משהו טעים"
+    ],
+    "body": "ואז נשמעים צעדים קטנים\nבמסדרון",
+    "sticker": {
+      "what_he": "ספה עם שמיכה",
+      "prompt": "a comfy little purple sofa with a crumpled knitted blanket",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "אני צמא",
+      "label": "הקלאסי",
+      "body": "שתו לפני שתי דקות\nכוס שלמה, עם קש",
+      "sticker": {
+        "what_he": "כוס עם קש",
+        "prompt": "a colourful plastic cup of water with a curly straw",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "שכחתי להגיד לך משהו",
+      "label": "חדשות דחופות",
+      "body": "לדינוזאור יש זנב\nתודה על העדכון",
+      "sticker": {
+        "what_he": "דינוזאור ירוק",
+        "prompt": "a chubby green toy dinosaur with a long curly tail",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "הרגל שלי לא עייפה",
+      "label": "סיבה רפואית",
+      "body": "רק הרגל\nכל השאר כבר ישן",
+      "sticker": {
+        "what_he": "גרב מפוספס",
+        "prompt": "a single striped wool sock standing up by itself",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "הדובי רוצה עוד נשיקה",
+      "label": "בשם הדובי",
+      "body": "אחריו הארנב והג׳ירפה\nיש פה תור ארוך",
+      "sticker": {
+        "what_he": "דובי מחכה",
+        "prompt": "a soft honey coloured teddy bear with puckered lips",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "מה זה הרעש הזה?",
+      "label": "חקירת לילה",
+      "body": "המקרר\nכמו אתמול, כמו שלשום",
+      "sticker": {
+        "what_he": "מקרר עגלגל",
+        "prompt": "a small rounded retro fridge in mint green with a sleepy look",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "אני אוהב אותך הכי בעולם",
+      "label": "ניצחון מוחץ",
+      "body": "על זה אין לכם תשובה\nעוד חיבוק אחד, וזהו",
+      "sticker": {
+        "what_he": "לב רך",
+        "prompt": "a big squishy red velvet heart cushion with stitched edges",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "נעלי בית",
+      "prompt": "a small pair of fuzzy yellow slippers shaped like ducks"
+    },
+    {
+      "what_he": "שעון מעורר",
+      "prompt": "a little round teal alarm clock with two bells on top"
+    },
+    {
+      "what_he": "עוגייה עם ביס",
+      "prompt": "a round chocolate chip cookie with one bite missing"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשעכשיו במסדרון",
+    "sub": "בדרך עם עוד כוס מים"
+  },
+  "caption": "6 תירוצים של ילדים רגע לפני השינה 🌜\n\nכמה מהם שמעתם הערב?\n\n1 אני צמא\n2 שכחתי להגיד לך משהו\n3 הרגל שלי לא עייפה\n4 הדובי רוצה עוד נשיקה\n5 מה זה הרעש הזה?\n6 אני אוהב אותך הכי בעולם\n\nשלחו את הפוסט להורה שעכשיו במסדרון 💌\n\n#שינה #הומורהורים #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "הומור על הילדים, לא משפטים להגיד"
+}

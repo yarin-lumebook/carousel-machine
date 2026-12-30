@@ -1,0 +1,129 @@
+{
+  "id": "85-birthday-world",
+  "product": "gift",
+  "reader": "all",
+  "title": "5 מנהגי יום הולדת מהעולם",
+  "topic_id": "birthday-world",
+  "look_he": "תמונה גדולה",
+  "when_he": "כל השנה, ימי הולדת",
+  "tags": [
+    "יום הולדת",
+    "מידע"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#1D4ED8",
+      "head": "5 מנהגי יום הולדת\n==מהעולם==",
+      "chiptext": "מספר 1 כולל חמאה",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "full",
+      "bg": "#1D4ED8",
+      "num": "1",
+      "head": "חמאה על האף",
+      "line": "אורבים למי שחוגג ומורחים\nזה נגד מזל רע",
+      "img": "pic:p1",
+      "label": "קנדה, החוף המזרחי"
+    },
+    {
+      "t": "full",
+      "bg": "#1D4ED8",
+      "num": "2",
+      "head": "אטריות\nארוכות ארוכות",
+      "line": "שואבים בלי לחתוך\nבשביל חיים ארוכים",
+      "img": "pic:p2",
+      "label": "סין"
+    },
+    {
+      "t": "full",
+      "bg": "#1D4ED8",
+      "num": "3",
+      "head": "מטאטאים\nמדרגות",
+      "line": "מול בניין העירייה\nוהחברים מלכלכים שוב",
+      "img": "pic:p3",
+      "label": "גרמניה, רווק בן 30"
+    },
+    {
+      "t": "full",
+      "bg": "#1D4ED8",
+      "num": "4",
+      "head": "קמח על הראש",
+      "line": "החברים מגיעים בהפתעה\nעם קילו קמח",
+      "img": "pic:p4",
+      "label": "ג׳מייקה"
+    },
+    {
+      "t": "full",
+      "bg": "#1D4ED8",
+      "num": "5",
+      "head": "מושכים באוזן",
+      "line": "בדיוק כמו הדודה שלכם\nרק שם זה מנהג",
+      "img": "pic:p5",
+      "label": "הונגריה, איטליה, ברזיל"
+    },
+    {
+      "t": "product",
+      "bg": "#1D4ED8",
+      "head": "ומה המנהג\nשלכם?",
+      "line": "ספר שלם על מי שחוגג\nבלי קמח ובלי חמאה",
+      "img": "pic:book",
+      "pos": "50% 40%",
+      "chip": 1
+    },
+    {
+      "t": "share",
+      "bg": "#1D4ED8",
+      "head": "שלחו למי\nשחוגג החודש",
+      "line": "ותחביאו את החמאה",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "חוגג עם חמאה על האף וחברים צוחקים"
+    },
+    "p1": {
+      "what_he": "אצבע עם חמאה ליד אף של חוגג"
+    },
+    "p2": {
+      "what_he": "מישהו שואב אטרייה ארוכה מקערה"
+    },
+    "p3": {
+      "what_he": "בחור בן 30 מטאטא מדרגות וחברים זורקים קונפטי"
+    },
+    "p4": {
+      "what_he": "חוגגת מכוסה קמח וצוחקת"
+    },
+    "p5": {
+      "what_he": "דודה מושכת לחוגג באוזן באהבה"
+    },
+    "book": {
+      "what_he": "ספר ביד, על הכריכה חוגג מצויר עם כתר וחברים סביבו"
+    }
+  },
+  "caption": "5 מנהגי יום הולדת מהעולם 🥳\n\nמספר 1 כולל חמאה\n1 חמאה על האף\n2 אטריות ארוכות ארוכות\n3 מטאטאים מדרגות\n4 קמח על הראש\n5 מושכים באוזן\n\nשלחו למי שחוגג החודש 💌\n\n#יוםהולדת #ידעתם #ספרמתנה",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "מידע מהעולם עם מקור",
+  "sources": [
+    {
+      "title": "7 birthday traditions around the world",
+      "publisher": "Mental Floss",
+      "url": "https://www.mentalfloss.com/article/52335/7-birthday-traditions-around-world",
+      "accessed": "2026-12-29",
+      "supports": "Atlantic Canada butter on the nose against bad luck; China long noodles for longevity; Germany single men at 30 sweep the city hall steps; Jamaica flour"
+    },
+    {
+      "title": "Birthday customs and celebrations",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Birthday_customs_and_celebrations",
+      "accessed": "2026-12-29",
+      "supports": "earlobes pulled in Brazil, Hungary, Spain, Argentina, Italy"
+    }
+  ]
+}

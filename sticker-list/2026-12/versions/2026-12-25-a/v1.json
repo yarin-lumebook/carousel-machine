@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-25-a",
+  "date": "2026-12-25",
+  "option": "a",
+  "title": "6 משפטים לגדולים כשנולד אח קטן",
+  "angle_he": "משפטים שמזכירים לגדולים שהמקום שלהם לא זז כשנולד תינוק",
+  "topic_id": "new-sibling-big-kid",
+  "cover": {
+    "line1": "משפטים לגדולים",
+    "line2": "כשנולד אח קטן",
+    "sticker": {
+      "what_he": "עגלה כחולה קטנה עם שמיכה",
+      "prompt": "a cute small blue toy pram with a soft knitted blanket folded over the side",
+      "motion": "rise"
+    },
+    "number": "6"
+  },
+  "number_object": {
+    "what_he": "כפתור עגול ורוד מלבד",
+    "prompt": "a big round puffy light pink felt button cushion with a stitched rim and a plain empty centre, seen from the front"
+  },
+  "intro": {
+    "title": "למה זה קשה להם?",
+    "rows": [
+      "פתאום יש פחות זמן איתם",
+      "כולם שואלים על התינוק",
+      "הבית השתנה בבת אחת"
+    ],
+    "body": "כמה מילים נכונות\nמזכירות להם שהמקום שלהם שמור",
+    "sticker": {
+      "what_he": "בקבוק האכלה עם פקק תכלת",
+      "prompt": "a small feeding bottle with a soft light blue cap and milk inside",
+      "motion": "wobble"
+    }
+  },
+  "items": [
+    {
+      "line": "תמיד יהיה לך מקום משלך אצלי",
+      "label": "מקום שלא זז",
+      "body": "תינוק חדש לא לוקח מהם כלום\nכדאי שישמעו את זה במילים",
+      "sticker": {
+        "what_he": "כורסה קטנה עם כרית",
+        "prompt": "a small cosy armchair in mustard velvet with a plump round cushion",
+        "motion": "breathe"
+      }
+    },
+    {
+      "line": "רוצה לעזור לי להחליף חיתול?",
+      "label": "גם להם תפקיד",
+      "body": "עזרה קטנה נותנת להם מקום\nהם מרגישים חלק מהעניין",
+      "sticker": {
+        "what_he": "חיתול בד מקופל עם ברווז",
+        "prompt": "a small folded white cloth nappy with a yellow duck print",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "מותר לך לכעוס על המצב החדש",
+      "label": "גם כעס מותר",
+      "body": "לחלוק את ההורים זה לא פשוט\nמותר שזה ירגיש להם ככה",
+      "sticker": {
+        "what_he": "תוף צעצוע אדום",
+        "prompt": "a small red toy drum with two wooden drumsticks",
+        "motion": "bounce"
+      }
+    },
+    {
+      "line": "עכשיו זה הזמן רק שלנו",
+      "label": "זמן רק להם",
+      "body": "עשר דקות ביום רק איתם\nשוות יותר מכל מתנה",
+      "sticker": {
+        "what_he": "שעון חול ורוד",
+        "prompt": "a small hourglass with pink sand and wooden ends",
+        "motion": "spin"
+      }
+    },
+    {
+      "line": "ראית איך התינוק מסתכל עליך?",
+      "label": "הוא כבר אוהב",
+      "body": "כשמראים להם את הקשר\nקל יותר לאהוב בחזרה",
+      "sticker": {
+        "what_he": "רעשן צעצוע צבעוני",
+        "prompt": "a colourful toy rattle with a round head and little bells",
+        "motion": "twinkle"
+      }
+    },
+    {
+      "line": "גם אותך החזקנו ככה פעם",
+      "label": "זיכרון משותף",
+      "body": "סיפור מהימים שהם היו קטנים\nמזכיר להם כמה הם אהובים",
+      "sticker": {
+        "what_he": "נעלי צמר קטנטנות",
+        "prompt": "a tiny pair of knitted wool booties in cream with pom poms",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "ברווז גומי",
+      "prompt": "a small yellow rubber duck with an orange beak"
+    },
+    {
+      "what_he": "מוצץ עם מגן מנטה",
+      "prompt": "a small pacifier with a mint green shield and a ring handle"
+    },
+    {
+      "what_he": "ארנב צמר קטן",
+      "prompt": "a small knitted plush bunny with long floppy ears"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשמחכה לתינוק",
+    "sub": "שגם להם יהיו מילים לגדולים"
+  },
+  "caption": "6 משפטים לגדולים כשנולד אח קטן 🍼\n\nהגדולים צריכים לשמוע במילים שהמקום שלהם לא זז\n\n1 תמיד יהיה לך מקום משלך אצלי\n2 רוצה לעזור לי להחליף חיתול?\n3 מותר לך לכעוס על המצב החדש\n4 עכשיו זה הזמן רק שלנו\n5 ראית איך התינוק מסתכל עליך?\n6 גם אותך החזקנו ככה פעם\n\nשלחו את הפוסט להורה שמחכה לתינוק 💌\n\n#הורות #אחגדול #אחותגדולה #תינוקחדש #לומיבוק",
+  "fb_text": ""
+}

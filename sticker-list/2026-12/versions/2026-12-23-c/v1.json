@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-23-c",
+  "date": "2026-12-23",
+  "option": "c",
+  "title": "6 משפטים להגיד להם רגע לפני השינה",
+  "angle_he": "משפטים חמים, לא שאלות, שסוגרים את היום בטוב",
+  "topic_id": "bedtime-warm-sentences",
+  "cover": {
+    "line1": "משפטים להגיד להם",
+    "line2": "רגע לפני השינה",
+    "sticker": {
+      "what_he": "מיטה קטנה עם שמיכת טלאים",
+      "prompt": "a cosy little wooden bed with a patchwork quilt and a fluffy pillow",
+      "motion": "breathe"
+    },
+    "number": "6"
+  },
+  "number_object": {
+    "what_he": "כרית עגולה כחולה",
+    "prompt": "a big round puffy dark blue felt cushion with a stitched edge and a plain empty centre, seen from the front"
+  },
+  "intro": {
+    "title": "למה דווקא לפני השינה?",
+    "rows": [
+      "הגוף רגוע והראש פתוח",
+      "זה הרגע הכי שקט ביום",
+      "מה שנאמר עכשיו נשאר"
+    ],
+    "body": "משפט חם אחד בסוף היום\nסוגר את היום בטוב",
+    "sticker": {
+      "what_he": "מנורת לילה ליד המיטה",
+      "prompt": "a little bedside lamp with a round shade glowing warm yellow light",
+      "motion": "glow"
+    }
+  },
+  "items": [
+    {
+      "line": "היה לי כיף איתך היום",
+      "label": "סוגרים את היום",
+      "body": "משפט אחד טוב על היום\nזה מה שהם לוקחים איתם לשינה",
+      "sticker": {
+        "what_he": "ירח רך מנמנם",
+        "prompt": "a soft plush crescent moon pillow with a sleepy smile and closed eyes",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "אוהבים אותך גם בימים קשים",
+      "label": "אהבה בלי תנאים",
+      "body": "גם אחרי יום עם ויכוחים\nהם נרדמים בידיעה שהכול בסדר",
+      "sticker": {
+        "what_he": "בקבוק מים חמים סרוג",
+        "prompt": "a cosy hot water bottle in a knitted red cover with a heart",
+        "motion": "beat"
+      }
+    },
+    {
+      "line": "תודה שעזרת לי היום",
+      "label": "שמים לב לעזרה",
+      "body": "עזרה קטנה שאמרו עליה תודה\nהופכת לגאווה גדולה",
+      "sticker": {
+        "what_he": "סל כביסה קטן",
+        "prompt": "a small woven laundry basket with neatly folded colourful towels",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "החיבוק הזה נשאר איתך כל הלילה",
+      "label": "חיבוק לדרך",
+      "body": "מילה אחת על הלילה עצמו\nומשהו להחזיק בו עד הבוקר",
+      "sticker": {
+        "what_he": "שמיכה מקופלת",
+        "prompt": "a soft folded fleece blanket in pastel blue with a satin edge",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "אני ממש פה, בחדר ליד",
+      "label": "קרוב גם בלילה",
+      "body": "לדעת שאנחנו קרובים מרגיע\nבמיוחד כשהאור כבה",
+      "sticker": {
+        "what_he": "מנורת לילה בצורת פטרייה",
+        "prompt": "a small glowing night light shaped like a red spotted mushroom",
+        "motion": "glow"
+      }
+    },
+    {
+      "line": "טוב לי שיש אותך",
+      "label": "המשפט האחרון",
+      "body": "המילים האחרונות של היום\nנשארות איתם עד הבוקר",
+      "sticker": {
+        "what_he": "כוס מים קטנה",
+        "prompt": "a small clear glass of water on a round wooden coaster",
+        "motion": "tilt"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "נעלי בית פרוותיות",
+      "prompt": "a small pair of fluffy pastel pink slippers"
+    },
+    {
+      "what_he": "מברשת שיניים עם משחה",
+      "prompt": "a tiny toothbrush with a blob of mint toothpaste"
+    },
+    {
+      "what_he": "גרב מפוספסת",
+      "prompt": "a small striped wool sock in blue and white"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nלפני השינה",
+    "sub": "שגם להם יהיו מילים טובות הערב"
+  },
+  "caption": "6 משפטים להגיד להם רגע לפני השינה 🌙\n\nלא צריך שאלות בסוף היום, משפט חם אחד מספיק\n\n1 היה לי כיף איתך היום\n2 אוהבים אותך גם בימים קשים\n3 תודה שעזרת לי היום\n4 החיבוק הזה נשאר איתך כל הלילה\n5 אני ממש פה, בחדר ליד\n6 טוב לי שיש אותך\n\nשלחו את הפוסט להורה לפני השינה 💌\n\n#הורות #שגרתשינה #לילהטוב #ילדים #לומיבוק",
+  "fb_text": ""
+}

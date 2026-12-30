@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-28-c",
+  "date": "2027-01-28",
+  "option": "c",
+  "title": "6 משפטים לילדים שלא רוצים לצאת מהגינה",
+  "angle_he": "סוף ברור למשחק, עם פעולה אחת אחרונה",
+  "topic_id": "leaving-playground",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים לילדים",
+    "line2": "שלא רוצים לצאת מהגינה",
+    "sticker": {
+      "what_he": "מגלשה עצובה",
+      "prompt": "a colourful playground slide with a sad little face waving goodbye",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "כדור גומי",
+    "prompt": "a big round rubber ball in lime green with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "למה זה תמיד קשה?",
+    "rows": [
+      "בדיוק הגיע חבר",
+      "הנדנדה התפנתה",
+      "ו״עוד רגע״ זה לא זמן"
+    ],
+    "body": "סוף שאפשר לספור\nקל יותר לקבל",
+    "sticker": {
+      "what_he": "נדנדה",
+      "prompt": "a single wooden swing with yellow ropes",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "עוד שלוש גלישות ויוצאים",
+      "label": "סופרים ביחד",
+      "body": "סופרים בקול\nוהשלישית היא חגיגית",
+      "sticker": {
+        "what_he": "מגלשה קטנה",
+        "prompt": "a small shiny blue spiral playground slide",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "מה הדבר האחרון שבא לך לעשות?",
+      "label": "הם בוחרים סוף",
+      "body": "אחד\nלא ״אחד ועוד אחד״",
+      "sticker": {
+        "what_he": "נדנדת קפיץ",
+        "prompt": "a springy toy horse rider in red and yellow",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "להתראות מגלשה, להתראות נדנדה",
+      "label": "טקס פרידה",
+      "body": "נשמע מוזר\nוהשכנים כבר רגילים",
+      "sticker": {
+        "what_he": "יד מנופפת",
+        "prompt": "a puffy yellow glove waving hello",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "קשה להפסיק באמצע כיף, נכון?",
+      "label": "קודם מבינים",
+      "body": "אומרים ונשארים רגע לידם\nואז קמים",
+      "sticker": {
+        "what_he": "שעון חול",
+        "prompt": "a chunky wooden hourglass with purple sand",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "עד השער קופצים או זוחלים?",
+      "label": "הדרך היא משחק",
+      "body": "לא שואלים אם הולכים\nשואלים איך",
+      "sticker": {
+        "what_he": "צפרדע",
+        "prompt": "a round green frog toy ready to jump",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מה נספר בבית שעשית פה?",
+      "label": "זוכרים בדרך",
+      "body": "עד שגומרים לספר\nכבר הגעתם",
+      "sticker": {
+        "what_he": "בית קטן",
+        "prompt": "a tiny cozy house with a red roof and glowing window",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "דלי חול",
+      "prompt": "a small red sand bucket with a yellow shovel"
+    },
+    {
+      "what_he": "קליפת תפוז",
+      "prompt": "a curly piece of bright orange fruit peel"
+    },
+    {
+      "what_he": "אופניים קטנים",
+      "prompt": "a tiny purple balance bike with round wheels"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשאמר ״חמש דקות״",
+    "sub": "לפני ארבעים דקות"
+  },
+  "caption": "6 משפטים לילדים שלא רוצים לצאת מהגינה 🛝\n\nסוף שאפשר לספור במקום ״עוד רגע״\n\n1 עוד שלוש גלישות ויוצאים\n2 מה הדבר האחרון שבא לך לעשות?\n3 להתראות מגלשה, להתראות נדנדה\n4 קשה להפסיק באמצע כיף, נכון?\n5 עד השער קופצים או זוחלים?\n6 מה נספר בבית שעשית פה?\n\nשלחו את הפוסט להורה שאמר ״חמש דקות״ 💌\n\n#גינה #הורות #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "לצאת מהגינה, נושא שעוד לא עלה"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-17-b",
+  "date": "2027-01-17",
+  "option": "b",
+  "title": "6 שאלות לילדים במקום ״איך היה בגן״",
+  "angle_he": "שאלות קטנות שמקבלות תשובה אמיתית בדרך הביתה",
+  "topic_id": "gan-questions",
+  "cover": {
+    "number": "6",
+    "line1": "שאלות לילדים",
+    "line2": "במקום ״איך היה בגן״",
+    "sticker": {
+      "what_he": "תיק גן",
+      "prompt": "a bright yellow kindergarten backpack with a smiling pocket and dangling keyring",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "שמש מלבד",
+    "prompt": "a round felt sun cushion in warm yellow with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "מה עונים על ״איך היה?״",
+    "rows": [
+      "כיף",
+      "לא זוכר",
+      "יש ביסלי?"
+    ],
+    "body": "שאלה קטנה ומוזרה\nמקבלת תשובה ארוכה",
+    "sticker": {
+      "what_he": "שלט רחוב של גן",
+      "prompt": "a small colourful wooden kindergarten gate with a rounded top",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "מי הצחיק אותך היום?",
+      "label": "מתחילים מצחוק",
+      "body": "ואז מגיע גם השם\nשל החבר החדש",
+      "sticker": {
+        "what_he": "משקפיים עם אף",
+        "prompt": "funny toy glasses with a big round nose and a moustache",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "מה היה בקופסה של מישהו אחר?",
+      "label": "בלשי אוכל",
+      "body": "את זה הם זוכרים\nעד הזית האחרון",
+      "sticker": {
+        "what_he": "קופסת אוכל",
+        "prompt": "an open lunch box with a sandwich, cucumber and olives",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "איפה שיחקת בחצר?",
+      "label": "מקום, לא רגש",
+      "body": "על מקום קל לענות\nומשם יוצא כל הסיפור",
+      "sticker": {
+        "what_he": "מגלשה אדומה",
+        "prompt": "a small shiny red playground slide with a yellow ladder",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "איזה שיר שרתם היום?",
+      "label": "מבקשים הופעה",
+      "body": "מקבלים שורה אחת\nעשרים פעם",
+      "sticker": {
+        "what_he": "תוף מרים",
+        "prompt": "a round wooden tambourine with little silver bells",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "ליד מי ישבת בארוחה?",
+      "label": "שאלה שקטה",
+      "body": "ככה שומעים מי חבר של מי\nבלי לחקור",
+      "sticker": {
+        "what_he": "שני כיסאות קטנים",
+        "prompt": "two tiny wooden kindergarten chairs side by side, one blue, one red",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "אם היית הגננת, מה היית עושה?",
+      "label": "הם מנהלים",
+      "body": "גלידה בעשר בבוקר\nוחצר עד הערב",
+      "sticker": {
+        "what_he": "פעמון יד",
+        "prompt": "a golden hand bell with a red wooden handle",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "ציור מקופל",
+      "prompt": "a folded sheet of paper with colourful scribbles peeking out"
+    },
+    {
+      "what_he": "בקבוק מים",
+      "prompt": "a small turquoise water bottle with a flip lid"
+    },
+    {
+      "what_he": "נעל עם חול",
+      "prompt": "a small canvas shoe with a little pile of sand inside"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשתמיד שומע ״כיף״",
+    "sub": "ויש לו עשר דקות באוטו"
+  },
+  "caption": "6 שאלות לילדים במקום ״איך היה בגן״ 🎒\n\nבמקום ״איך היה״, שאלה אחת קטנה בדרך הביתה\n\n1 מי הצחיק אותך היום?\n2 מה היה בקופסה של מישהו אחר?\n3 איפה שיחקת בחצר?\n4 איזה שיר שרתם היום?\n5 ליד מי ישבת בארוחה?\n6 אם היית הגננת, מה היית עושה?\n\nשלחו את הפוסט להורה שתמיד שומע ״כיף״ 💌\n\n#גן #הורות #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "שאלות לדרך מהגן, נושא שעוד לא עלה"
+}

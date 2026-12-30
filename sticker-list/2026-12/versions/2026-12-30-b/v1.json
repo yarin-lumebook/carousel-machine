@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-30-b",
+  "date": "2026-12-30",
+  "option": "b",
+  "title": "6 משפטים כשהם לא רוצים לסדר",
+  "angle_he": "משימה קטנה וברורה במקום ״לכו לסדר!״",
+  "topic_id": "refuse-to-tidy",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים שעובדים",
+    "line2": "כשהם לא רוצים לסדר",
+    "sticker": {
+      "what_he": "סל צעצועים קלוע",
+      "prompt": "a woven toy basket full of colourful toy balls and wooden blocks",
+      "motion": "wobble"
+    }
+  },
+  "number_object": {
+    "what_he": "שטיח עגול ירוק מלבד",
+    "prompt": "a big round puffy green felt rug seen from above with a stitched edge and a plain empty centre"
+  },
+  "intro": {
+    "title": "למה ״לכו לסדר!״ לא עובד?",
+    "rows": [
+      "הבלגן נראה להם ענק",
+      "לא ברור מאיפה להתחיל",
+      "ולשחק כיף יותר מלסדר"
+    ],
+    "body": "משימה קטנה וברורה\nעושה את כל ההבדל",
+    "sticker": {
+      "what_he": "ערימת צעצועים מפוזרת",
+      "prompt": "a small messy pile of scattered toys: a toy car, a ball and a plush rabbit",
+      "motion": "pop"
+    }
+  },
+  "items": [
+    {
+      "line": "מה נספיק לסדר עד שהשיר נגמר?",
+      "label": "הופכים למשחק",
+      "body": "שיר אחד ברקע\nוהסידור נראה פחות גדול",
+      "sticker": {
+        "what_he": "רדיו רטרו קטן",
+        "prompt": "a little retro radio in turquoise with a round speaker grille",
+        "motion": "beat"
+      }
+    },
+    {
+      "line": "קודם רק המכוניות, אחר כך נראה",
+      "label": "משימה אחת קטנה",
+      "body": "חדר שלם זה הרבה מדי\nחלק אחד זה אפשרי",
+      "sticker": {
+        "what_he": "מכונית צעצוע אדומה",
+        "prompt": "a small red toy car with chunky black wheels",
+        "motion": "bounce"
+      }
+    },
+    {
+      "line": "איפה הבית של הקובייה הזאת?",
+      "label": "לכל דבר בית",
+      "body": "כשלכל צעצוע יש מקום\nקל להם לדעת לאן להחזיר",
+      "sticker": {
+        "what_he": "בית צעצוע עם גג אדום",
+        "prompt": "a small wooden toy house with a red roof and a round window",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "נסדר ביחד, כל אחד ערימה",
+      "label": "עושים ביחד",
+      "body": "סידור לבד זה הרבה בשבילם\nביחד זה כבר הרבה יותר קל",
+      "sticker": {
+        "what_he": "מטאטא ויעה קטנים",
+        "prompt": "a small toy broom with a matching blue dustpan",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "כשנסיים, יש זמן לעוד משחק",
+      "label": "מה קורה אחרי",
+      "body": "לא איום ולא פרס גדול\nפשוט מה שמגיע אחרי",
+      "sticker": {
+        "what_he": "עפיפון צבעוני",
+        "prompt": "a colourful diamond kite with a ribbon tail",
+        "motion": "fly"
+      }
+    },
+    {
+      "line": "וואו, תראו כמה מקום יש עכשיו",
+      "label": "רואים את התוצאה",
+      "body": "רגע להסתכל ביחד על החדר\nעושה חשק לפעם הבאה",
+      "sticker": {
+        "what_he": "מדף מסודר",
+        "prompt": "a neat little wooden shelf with tidy rows of colourful storage boxes",
+        "motion": "glow"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "דינוזאור צעצוע",
+      "prompt": "a small green toy dinosaur made of soft plastic"
+    },
+    {
+      "what_he": "יו יו",
+      "prompt": "a small bright yellow yo-yo with its string"
+    },
+    {
+      "what_he": "טיל צעצוע",
+      "prompt": "a small toy rocket in red and white"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nעם חדר מלא צעצועים",
+    "sub": "שגם אצלם הסידור יהיה קל יותר"
+  },
+  "caption": "6 משפטים שעובדים כשהם לא רוצים לסדר 🧸\n\nבמקום ״לכו לסדר!״, משימה אחת קטנה וברורה\n\n1 מה נספיק לסדר עד שהשיר נגמר?\n2 קודם רק המכוניות, אחר כך נראה\n3 איפה הבית של הקובייה הזאת?\n4 נסדר ביחד, כל אחד ערימה\n5 כשנסיים, יש זמן לעוד משחק\n6 וואו, תראו כמה מקום יש עכשיו\n\nשלחו את הפוסט להורה עם חדר מלא צעצועים 💌\n\n#הורות #ילדים #סידורהחדר #בלגן #לומיבוק",
+  "fb_text": ""
+}

@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-28-a",
+  "date": "2026-12-28",
+  "option": "a",
+  "title": "6 משפטים כשהם מתפרצים",
+  "angle_he": "משפטים קצרים ורגועים לרגע של כעס גדול",
+  "topic_id": "tantrum-sentences",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים שמרגיעים",
+    "line2": "כשהם מתפרצים",
+    "sticker": {
+      "what_he": "קומקום אדום עם אדים",
+      "prompt": "a little red enamel teapot with puffs of steam coming out of its spout",
+      "motion": "wobble"
+    }
+  },
+  "number_object": {
+    "what_he": "כרית עגולה כתומה מלבד",
+    "prompt": "a big round puffy orange felt cushion, flat on the front with a stitched edge and a plain empty centre"
+  },
+  "intro": {
+    "title": "למה ״תירגע!״ לא עובד?",
+    "rows": [
+      "באמצע כעס קשה להקשיב",
+      "הם עוד לומדים להירגע",
+      "הטון שלנו עוזר יותר"
+    ],
+    "body": "משפט קצר ורגוע\nעוזר יותר מהרצאה",
+    "sticker": {
+      "what_he": "ענן רך עם ברק קטן",
+      "prompt": "a soft grey plush rain cloud with a small yellow felt lightning bolt underneath",
+      "motion": "float"
+    }
+  },
+  "items": [
+    {
+      "line": "אני פה איתך, גם עכשיו",
+      "label": "קודם נוכחות",
+      "body": "לא צריך מילים חכמות\nמספיק שהם יודעים שמישהו לידם",
+      "sticker": {
+        "what_he": "שמיכה רכה מקופלת",
+        "prompt": "a soft folded fleece blanket in pastel blue with a satin edge",
+        "motion": "breathe"
+      }
+    },
+    {
+      "line": "רואים שזה ממש מעצבן אותך",
+      "label": "קודם שם לכעס",
+      "body": "כשמישהו רואה את הכעס\nלפעמים קצת יותר קל להירגע",
+      "sticker": {
+        "what_he": "הר געש קטן מלבד",
+        "prompt": "a small cute red felt toy volcano with a puff of fluffy smoke on top",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "מותר לכעוס, אסור להרביץ",
+      "label": "גבול ברור",
+      "body": "הכעס בסדר גמור\nרק הידיים נשארות אצלנו",
+      "sticker": {
+        "what_he": "זוג כפפות אדומות",
+        "prompt": "a pair of soft knitted red mittens joined by a string",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "רוצה חיבוק או שאני רק אשב לידך?",
+      "label": "נותנים לבחור",
+      "body": "לפעמים הם רוצים חיבוק\nולפעמים רק שמישהו יהיה קרוב",
+      "sticker": {
+        "what_he": "דובי עם ידיים פתוחות",
+        "prompt": "a soft brown teddy bear plush with its arms open wide for a hug",
+        "motion": "beat"
+      }
+    },
+    {
+      "line": "ננשום יחד, כמו לכבות נר?",
+      "label": "נושמים ביחד",
+      "body": "כשהם רואים אותנו רגועים\nקצת יותר קל להם להצטרף",
+      "sticker": {
+        "what_he": "שבשבת נייר צבעונית",
+        "prompt": "a colourful paper pinwheel on a wooden stick",
+        "motion": "spin"
+      }
+    },
+    {
+      "line": "נדבר על זה אחר כך, כשיהיה רגוע",
+      "label": "מדברים אחר כך",
+      "body": "באמצע הכעס הסברים לא נכנסים\nאחרי זה יש מקום לשיחה אמיתית",
+      "sticker": {
+        "what_he": "כרית לב רכה",
+        "prompt": "a soft red heart shaped cushion with a stitched seam",
+        "motion": "tilt"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "עפרון צבעוני שבור",
+      "prompt": "a small red wax crayon snapped in two pieces"
+    },
+    {
+      "what_he": "תוף צעצוע עם מקלות",
+      "prompt": "a small toy drum with two wooden drumsticks"
+    },
+    {
+      "what_he": "פלפל צ׳ילי אדום",
+      "prompt": "a tiny cute shiny red chili pepper with a green stem"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשמכיר את הרגע הזה",
+    "sub": "שגם להם יהיו מילים ברגע הבא"
+  },
+  "caption": "6 משפטים שמרגיעים אותם כשהם מתפרצים 🌋\n\nבאמצע הכעס משפט קצר ורגוע עוזר יותר מכל הסבר\n\n1 אני פה איתך, גם עכשיו\n2 רואים שזה ממש מעצבן אותך\n3 מותר לכעוס, אסור להרביץ\n4 רוצה חיבוק או שאני רק אשב לידך?\n5 ננשום יחד, כמו לכבות נר?\n6 נדבר על זה אחר כך, כשיהיה רגוע\n\nשלחו את הפוסט להורה שמכיר את הרגע הזה 💌\n\n#הורות #ילדים #התפרצויות #הורותרגועה #לומיבוק",
+  "fb_text": ""
+}

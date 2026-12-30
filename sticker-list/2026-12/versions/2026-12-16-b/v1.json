@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-16-b",
+ "date": "2026-12-16",
+ "option": "b",
+ "title": "6 שאלות אחרי שמסיימים לקרוא",
+ "angle_he": "שאלה אחת בסוף הופכת קריאה לשיחה",
+ "topic_id": "after-reading-questions",
+ "cover": {
+  "number": "6",
+  "line1": "שאלות לשאול",
+  "line2": "אחרי שסוגרים ספר",
+  "sticker": {
+   "what_he": "ערימת ספרי תמונות",
+   "prompt": "a cosy stack of three colourful picture books with a ribbon bookmark",
+   "motion": "float"
+  }
+ },
+ "number_object": {
+  "what_he": "כרית לבד עגולה",
+  "prompt": "a big round flat cushion in pastel purple felt with a plain empty centre and a stitched rim, seen from the front"
+ },
+ "intro": {
+  "title": "למה לשאול אחרי הסיפור?",
+  "rows": [
+   "הם חושבים על הדמויות",
+   "יש להם מה להגיד",
+   "זה רגע שקט ביחד"
+  ],
+  "body": "שאלה אחת בסוף\nהופכת קריאה לשיחה",
+  "sticker": {
+   "what_he": "כורסה אדומה קטנה",
+   "prompt": "a cozy little red velvet armchair with a round cushion",
+   "motion": "breathe"
+  }
+ },
+ "items": [
+  {
+   "line": "מה הכי אהבת בסיפור?",
+   "label": "פותחים בקל",
+   "body": "שאלה שאין בה טעות\nוכל תשובה טובה",
+   "sticker": {
+    "what_he": "סימניה בצורת שועל",
+    "prompt": "a cute felt bookmark shaped like a little orange fox",
+    "motion": "sway"
+   }
+  },
+  {
+   "line": "מה היית עושה במקום הגיבור?",
+   "label": "נכנסים לסיפור",
+   "body": "ככה הם מנסים פתרונות\nבלי לצאת מהבית",
+   "sticker": {
+    "what_he": "מגן אבירים צעצוע",
+    "prompt": "a small toy knight's shield in blue and gold",
+    "motion": "tilt"
+   }
+  },
+  {
+   "line": "מה הדמות הרגישה כשזה קרה?",
+   "label": "מדברים על רגש",
+   "body": "קל יותר לדבר על דמות\nמאשר על עצמם",
+   "sticker": {
+    "what_he": "דרקון פרווה ירוק",
+    "prompt": "a soft plush dragon toy in green felt with little wings",
+    "motion": "hop"
+   }
+  },
+  {
+   "line": "מה יקרה לדעתך בהמשך?",
+   "label": "ממציאים המשך",
+   "body": "כל רעיון מתקבל\nגם הכי משוגע",
+   "sticker": {
+    "what_he": "מפת אוצר מגולגלת",
+    "prompt": "a rolled paper treasure map tied with a red string",
+    "motion": "float"
+   }
+  },
+  {
+   "line": "מי מהדמויות הכי דומה לך?",
+   "label": "מוצאים את עצמם",
+   "body": "לפעמים התשובה מפתיעה\nותגלו עליהם משהו חדש",
+   "sticker": {
+    "what_he": "מגדל טירה מעץ",
+    "prompt": "a small wooden toy castle tower with a little flag on top",
+    "motion": "rise"
+   }
+  },
+  {
+   "line": "רוצה שנקרא אותו שוב מחר?",
+   "label": "מחכים למחר",
+   "body": "ככה הקריאה הופכת להרגל\nוהם מחכים לה",
+   "sticker": {
+    "what_he": "מדף ספרים קטן",
+    "prompt": "a little wooden bookshelf with tiny colourful books",
+    "motion": "pop"
+   }
+  }
+ ],
+ "accents": [
+  {
+   "what_he": "משקפי קריאה עגולים",
+   "prompt": "a small pair of round reading glasses"
+  },
+  {
+   "what_he": "נוצת כתיבה",
+   "prompt": "a tiny white feather quill pen"
+  },
+  {
+   "what_he": "בלוט",
+   "prompt": "a small brown acorn with a little cap"
+  }
+ ],
+ "share": {
+  "title": "שלחו להורה\nשקורא כל ערב",
+  "sub": "שגם להם יהיו שאלות לסיום"
+ },
+ "caption": "6 שאלות לשאול אחרי שסוגרים ספר 📖\n\nשאלה אחת בסוף הסיפור הופכת את הקריאה לשיחה\n\n1 מה הכי אהבת בסיפור?\n2 מה היית עושה במקום הגיבור?\n3 מה הדמות הרגישה כשזה קרה?\n4 מה יקרה לדעתך בהמשך?\n5 מי מהדמויות הכי דומה לך?\n6 רוצה שנקרא אותו שוב מחר?\n\nשלחו את הפוסט להורה שקורא כל ערב 💌\n\n#ספריילדים #קריאה #הורות #שיחהעםילדים #לומיבוק",
+ "fb_text": ""
+}

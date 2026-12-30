@@ -1134,6 +1134,11 @@ def pack_issues(pack, history=None, bank=None, voice=None, today=None):
 
     # Directions and versions
     directions = pack.get("directions", [])
+    if str(pack.get("date", "")) >= lib.KIDS_COVER_SINCE:
+        for d in directions:
+            for v in d.get("versions") or []:
+                if not lib.names_kids(_slide_text((v.get("slides") or [{}])[0]), child_speaks=d.get("id") == "kid"):
+                    issues.append(lib.Issue("ERROR", f"{v.get('id')}/slides[1]", lib.KIDS_COVER_MESSAGE))
     dids = [d.get("id") for d in directions]
     if not pair and sorted(dids) != sorted(lib.DIRECTIONS):  # two-topic packs: pair_pack_issues
         issues.append(lib.Issue("ERROR", "pack/directions", "must be exactly one kid and one expert direction"))

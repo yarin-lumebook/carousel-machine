@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-24-a",
+  "date": "2027-01-24",
+  "option": "a",
+  "title": "6 תפקידים לילדים כשמבשלים ביחד",
+  "angle_he": "לתת להם תפקיד אמיתי במטבח במקום ״לא לגעת״",
+  "topic_id": "kitchen-jobs",
+  "cover": {
+    "number": "6",
+    "line1": "תפקידים לילדים",
+    "line2": "כשמבשלים ביחד",
+    "sticker": {
+      "what_he": "כובע שף",
+      "prompt": "a tall puffy white chef hat with a tiny smiling face",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "סיר מלמעלה",
+    "prompt": "a round red cooking pot lid with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "מה מתכננים מראש?",
+    "rows": [
+      "כפול זמן",
+      "כפול קמח על הרצפה",
+      "וחולצה שלא אכפת לכם ממנה"
+    ],
+    "body": "הסכין והאש נשארים אצלכם\nכל השאר שלהם",
+    "sticker": {
+      "what_he": "סינר",
+      "prompt": "a small yellow apron with a big front pocket",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "מי שוטף את העגבניות?",
+      "label": "אחראי מים",
+      "body": "העגבניות נקיות\nוגם הרצפה",
+      "sticker": {
+        "what_he": "עגבנייה",
+        "prompt": "a shiny plump red tomato with water drops",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "החסה מחכה שמישהו יקרע אותה",
+      "label": "קורע ראשי",
+      "body": "סוף סוף מותר לקרוע משהו\nוגם מוחאים להם כפיים",
+      "sticker": {
+        "what_he": "חסה",
+        "prompt": "a fluffy green lettuce head with curly leaves",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "כמה כפות קמח ספרת?",
+      "label": "אחראי ספירה",
+      "body": "ארבע לקערה\nואחת לאף",
+      "sticker": {
+        "what_he": "כף קמח",
+        "prompt": "a wooden spoon with a soft heap of white flour",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "אפשר לערבב, לאט לאט",
+      "label": "אחראי ערבוב",
+      "body": "לאט לאט נגמר מהר\nתכינו סמרטוט",
+      "sticker": {
+        "what_he": "קערה עם מטרפה",
+        "prompt": "a blue mixing bowl with a whisk and creamy batter",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "חסר פה מלח?",
+      "label": "טועם ראשי",
+      "body": "תפקיד רציני מאוד\nדורש שבע טעימות",
+      "sticker": {
+        "what_he": "מלחייה",
+        "prompt": "a chubby white salt shaker with a silver top",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מי מודיע שהאוכל מוכן?",
+      "label": "כרוז הבית",
+      "body": "הם צועקים עד הרחוב\nוכולם באים",
+      "sticker": {
+        "what_he": "פעמון ארוחה",
+        "prompt": "a shiny silver dinner bell with a wooden handle",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "גזר",
+      "prompt": "a small bright orange carrot with leafy green top"
+    },
+    {
+      "what_he": "ביצה סדוקה",
+      "prompt": "a white egg with a tiny crack and a friendly look"
+    },
+    {
+      "what_he": "כפפת תנור",
+      "prompt": "a puffy oven mitt with red and white checks"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשמבשל לבד",
+    "sub": "ויש לו צוות בסלון"
+  },
+  "caption": "6 תפקידים לילדים כשמבשלים ביחד 🥣\n\nהסכין והאש אצלכם, כל השאר שלהם\n\n1 מי שוטף את העגבניות?\n2 החסה מחכה שמישהו יקרע אותה\n3 כמה כפות קמח ספרת?\n4 אפשר לערבב, לאט לאט\n5 חסר פה מלח?\n6 מי מודיע שהאוכל מוכן?\n\nשלחו את הפוסט להורה שמבשל לבד 💌\n\n#מבשליםעםילדים #משפחה #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "תפקידים מעשיים, פורמט חדש"
+}

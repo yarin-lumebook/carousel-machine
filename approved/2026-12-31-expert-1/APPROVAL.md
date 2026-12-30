@@ -7,8 +7,9 @@ Nothing has been generated and nothing has been paid for. Generation starts only
 <div dir="rtl" lang="he">
 
 **1 · פתיח**  
-תפסיקי להעיר אותה  
-לפיפי בשתיים בלילה  
+תפסיקי להעיר את  
+הילדה לפיפי  
+בשתיים בלילה  
 מה כן עוזר בלילות בלי טיטול  
 
 **2 · beat**  

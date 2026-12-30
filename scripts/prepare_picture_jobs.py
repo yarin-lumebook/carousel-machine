@@ -373,6 +373,11 @@ def main():
     direction, version = found[0]
 
     run_dir = Path(args.out_root) / f"{pack['date']}-{version['id']}"
+    # a new carousel of any date says kids on its first slide (Yarin, 29 Dec 2026); one already made can still be refrozen
+    if direction["id"] in lib.DIRECTIONS and run_dir.parent.resolve() == lib.APPROVED.resolve() and not (run_dir / "approved.json").exists():
+        if not lib.names_kids(validate_pack._slide_text((version.get("slides") or [{}])[0]), child_speaks=direction["id"] == "kid"):
+            print(f"{args.option} is not valid, so nothing was frozen: {lib.KIDS_COVER_MESSAGE}")
+            raise SystemExit(1)
     frozen = {
         "date": pack["date"],
         "topic": lib.option_topic(pack, version) or pack["topic"],   # the option's own topic in a two-topic pack (24 Oct 2026)

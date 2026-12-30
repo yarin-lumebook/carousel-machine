@@ -1,0 +1,118 @@
+{
+  "id": "90-old-photos-by-phone",
+  "product": "album",
+  "reader": "all",
+  "title": "איך מצלמים תמונות ישנות בטלפון בלי פס של אור",
+  "topic_id": "old-photos-howto",
+  "look_he": "בתוך הטלפון",
+  "when_he": "כל השנה",
+  "tags": [
+    "תמונות ישנות",
+    "טיפים"
+  ],
+  "slides": [
+    {
+      "t": "photo",
+      "bg": "#3B2F63",
+      "head": "איך מצלמים\nתמונות ישנות בטלפון\n==בלי פס של אור==",
+      "chiptext": "5 צעדים, בלי סורק",
+      "img": "pic:c",
+      "pos": "50% 35%"
+    },
+    {
+      "t": "phone",
+      "bg": "#3B2F63",
+      "num": "1",
+      "head": "מוציאים\nמהניילון",
+      "line": "הניילון מבריק\nוהפס הלבן מגיע ממנו",
+      "img": "pic:p1",
+      "label": "בעדינות"
+    },
+    {
+      "t": "phone",
+      "bg": "#3B2F63",
+      "num": "2",
+      "head": "ליד חלון",
+      "line": "אור יום רך\nואת המנורה מכבים",
+      "img": "pic:p2",
+      "label": "לא בשמש עצמה"
+    },
+    {
+      "t": "phone",
+      "bg": "#3B2F63",
+      "num": "3",
+      "head": "בלי פלאש",
+      "line": "הפלאש אוהב את עצמו\nורואים רק אותו",
+      "img": "pic:p3",
+      "label": "תבדקו שכבוי"
+    },
+    {
+      "t": "phone",
+      "bg": "#3B2F63",
+      "num": "4",
+      "head": "ישר מלמעלה",
+      "line": "הטלפון מקביל לתמונה\nאחרת סבא יוצא טרפז",
+      "img": "pic:p4",
+      "label": "לא בזווית"
+    },
+    {
+      "t": "phone",
+      "bg": "#3B2F63",
+      "num": "5",
+      "head": "קצת רחוק\nועם זום",
+      "line": "מתקרבים עם הזום\nולא עם הראש",
+      "img": "pic:p5",
+      "label": "בלי הצל שלכם"
+    },
+    {
+      "t": "product",
+      "bg": "#3B2F63",
+      "head": "ומשם לאלבום\nחדש",
+      "line": "מעלים את מה שצילמתם\nומקבלים מודפס",
+      "img": "lib:store/album-hero-in-hands.png",
+      "pos": "50% 40%"
+    },
+    {
+      "t": "share",
+      "bg": "#3B2F63",
+      "head": "שלחו למי ששומר\nאת הארגז",
+      "line": "הארגז בבוידעם, מאחורי המאוורר",
+      "prints": [
+        "pic:c"
+      ]
+    }
+  ],
+  "pictures": {
+    "c": {
+      "what_he": "יד מצלמת בטלפון תמונה ישנה על שולחן ליד חלון"
+    },
+    "p1": {
+      "what_he": "תמונה ישנה חצי בתוך ניילון של אלבום"
+    },
+    "p2": {
+      "what_he": "תמונה ישנה על שולחן ליד חלון"
+    },
+    "p3": {
+      "what_he": "תמונה ישנה עם כתם פלאש לבן"
+    },
+    "p4": {
+      "what_he": "תמונה ישנה של סבא מצולמת עקום"
+    },
+    "p5": {
+      "what_he": "צל של ראש על תמונה ישנה"
+    }
+  },
+  "caption": "איך מצלמים תמונות ישנות בטלפון בלי פס של אור 🎞️\n\n5 צעדים, בלי סורק\n1 מוציאים מהניילון\n2 ליד חלון\n3 בלי פלאש\n4 ישר מלמעלה\n5 קצת רחוק ועם זום\n\nשלחו למי ששומר את הארגז 💌\n\n#תמונותישנות #טיפים #אלבוםתמונות",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "מדריך שימושי, לא רשימת תמונות",
+  "sources": [
+    {
+      "title": "How to photograph an old printed photo with a smartphone (search result summaries, pages not opened)",
+      "publisher": "uniquephoto.com, support.google.com, persnicketyprints.com",
+      "url": "https://www.uniquephoto.com/community/qa/how-can-i-photograph-an-old-printed-photo-with-a-smartphone-so-it-looks-like-a-scan",
+      "accessed": "2026-12-29",
+      "supports": "window light and no direct sun, lamps off, phone parallel and straight above, step back and zoom so no shadow falls, out of plastic sleeves. Flash: off for a plain phone camera (Google PhotoScan asks for it on, so the app is not mentioned)"
+    }
+  ]
+}

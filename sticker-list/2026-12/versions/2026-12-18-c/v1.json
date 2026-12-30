@@ -1,0 +1,118 @@
+{
+  "id": "2026-12-18-c",
+  "date": "2026-12-18",
+  "option": "c",
+  "title": "6 משפטים לרגע של ״אני לא יכול״",
+  "angle_he": "לא עושים במקומם, נשארים לידם ונותנים עוד ניסיון",
+  "topic_id": "i-cant-sentences",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים כשהם אומרים",
+    "line2": "״אני לא יכול״",
+    "sticker": {
+      "what_he": "נעל ספורט עם שרוכים פתוחים",
+      "prompt": "a puffy red sneaker with untied white laces lying loose",
+      "motion": "wobble"
+    }
+  },
+  "number_object": {
+    "what_he": "מדליה כתומה מלבד",
+    "prompt": "a round puffy orange felt medal on a blue ribbon, with a plain empty centre, seen from the front"
+  },
+  "intro": {
+    "title": "למה לא לעשות במקומם?",
+    "rows": [
+      "הם מוותרים לפני שניסו",
+      "בפעם הבאה יחכו לנו שוב",
+      "כל ניסיון קטן מחזק"
+    ],
+    "body": "משפט אחד נכון\nנותן להם עוד ניסיון",
+    "sticker": {
+      "what_he": "צנצנת ריבה סגורה",
+      "prompt": "a glass jar of strawberry jam with a tight red and white checked lid",
+      "motion": "wobble"
+    }
+  },
+  "items": [
+    {
+      "line": "עוד לא, אבל זה בדרך",
+      "label": "המילה עוד",
+      "body": "״עוד לא״ אומר שזה יגיע\nוזה משנה את כל התחושה",
+      "sticker": {
+        "what_he": "נבט בעציץ",
+        "prompt": "a small terracotta pot with a green sprout growing out of the soil",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "רק את החלק הראשון, ביחד",
+      "label": "צעד קטן",
+      "body": "משימה גדולה מפחידה\nחלק אחד קטן כבר אפשר",
+      "sticker": {
+        "what_he": "שרפרף מדרגה",
+        "prompt": "a small wooden step stool painted mint green",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "מה כבר הצלחת לעשות?",
+      "label": "מה כן הלך",
+      "body": "מתחילים ממה שכבר עובד\nוזה נותן כוח להמשיך",
+      "sticker": {
+        "what_he": "לוח גיר עם וי",
+        "prompt": "a small wooden framed chalkboard with a big white check mark drawn on it",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "זה קשה, וזה בסדר שזה קשה",
+      "label": "מותר שיהיה קשה",
+      "body": "כשמסכימים שזה קשה\nהם פחות נלחמים בזה",
+      "sticker": {
+        "what_he": "משקולת ספוג",
+        "prompt": "a small pink foam dumbbell toy, soft and squishy",
+        "motion": "bounce"
+      }
+    },
+    {
+      "line": "אני פה לידך, עוד ניסיון אחד?",
+      "label": "לידם, לא במקומם",
+      "body": "לא לוקחים להם מהיד\nרק נשארים קרוב",
+      "sticker": {
+        "what_he": "פנס דולק",
+        "prompt": "a small vintage camping lantern glowing with warm light",
+        "motion": "glow"
+      }
+    },
+    {
+      "line": "פעם גם אופניים היו קשים, נכון?",
+      "label": "מזכירים הצלחה",
+      "body": "תזכורת להצלחה ישנה\nעוזרת להאמין בחדשה",
+      "sticker": {
+        "what_he": "אופניים אדומים",
+        "prompt": "a small red bicycle with a basket and a bell",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "עיפרון עם מחק",
+      "prompt": "a yellow pencil with a pink eraser on top"
+    },
+    {
+      "what_he": "מספריים בטיחותיים",
+      "prompt": "a pair of round tipped safety scissors with green handles"
+    },
+    {
+      "what_he": "פטיש צעצוע",
+      "prompt": "a small wooden toy hammer with a red head"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nששומע את זה הרבה",
+    "sub": "שגם להם יהיה מה לענות"
+  },
+  "caption": "6 משפטים לרגע של ״אני לא יכול״ 💪\n\nלא עושים במקומם, נשארים לידם ונותנים עוד ניסיון\n\n1 עוד לא, אבל זה בדרך\n2 רק את החלק הראשון, ביחד\n3 מה כבר הצלחת לעשות?\n4 זה קשה, וזה בסדר שזה קשה\n5 אני פה לידך, עוד ניסיון אחד?\n6 פעם גם אופניים היו קשים, נכון?\n\nשלחו את הפוסט להורה ששומע את זה הרבה 💌\n\n#הורות #ביטחוןעצמי #שיחהעםילדים #גילהגן #לומיבוק",
+  "fb_text": ""
+}

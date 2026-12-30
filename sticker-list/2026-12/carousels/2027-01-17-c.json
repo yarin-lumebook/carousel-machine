@@ -1,0 +1,126 @@
+{
+  "id": "2027-01-17-c",
+  "date": "2027-01-17",
+  "option": "c",
+  "title": "7 חידות לילדים לנסיעה באוטו",
+  "angle_he": "חידות עם תשובה, במקום משפטים של הורים",
+  "topic_id": "car-riddles",
+  "cover": {
+    "number": "7",
+    "line1": "חידות לילדים",
+    "line2": "לנסיעה באוטו",
+    "sticker": {
+      "what_he": "מכונית אדומה",
+      "prompt": "a round little red toy car with big shiny headlight eyes and a suitcase on the roof",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "גלגל",
+    "prompt": "a round chunky toy car wheel with a plain smooth pale centre, seen from the front"
+  },
+  "intro": {
+    "title": "מתי שולפים אותן?",
+    "rows": [
+      "פקק באיילון",
+      "״מתי מגיעים?״ בפעם ה 9",
+      "נגמרו החטיפים"
+    ],
+    "body": "קוראים את החידה בקול\nומחכים, גם אם זה קשה",
+    "sticker": {
+      "what_he": "רמזור",
+      "prompt": "a small chubby toy traffic light with three glowing round lamps",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "יש לי שיניים ואני לא נושך",
+      "label": "התשובה: מסרק",
+      "body": "מי שניחש כלב\nמקבל עוד ניסיון",
+      "sticker": {
+        "what_he": "מסרק",
+        "prompt": "a chunky pink plastic comb with wide teeth",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "ככל שאני מייבשת אני נרטבת",
+      "label": "התשובה: מגבת",
+      "body": "רמז: היא תלויה\nליד המקלחת",
+      "sticker": {
+        "what_he": "מגבת",
+        "prompt": "a fluffy blue towel hanging on a small wooden hook",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "יש לי מחוגים ואני לא רוקד",
+      "label": "התשובה: שעון",
+      "body": "הוא רץ כל היום\nולא זז מהקיר",
+      "sticker": {
+        "what_he": "שעון עגול",
+        "prompt": "a friendly round orange clock with simple hands and no digits",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "עולות ויורדות ולא זזות מהמקום",
+      "label": "התשובה: מדרגות",
+      "body": "זאת קשה\nגם לנהג",
+      "sticker": {
+        "what_he": "מדרגות",
+        "prompt": "a small staircase of colourful wooden toy blocks",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "כולי חורים ואני מחזיק מים",
+      "label": "התשובה: ספוג",
+      "body": "רמז: הוא גר בכיור\nוהוא בדרך כלל צהוב",
+      "sticker": {
+        "what_he": "ספוג",
+        "prompt": "a bright yellow kitchen sponge with round holes and a drip of water",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "יש לי כתר ואף אחד לא קד לי",
+      "label": "התשובה: רימון",
+      "body": "מי שאמר אננס\nגם צודק",
+      "sticker": {
+        "what_he": "רימון",
+        "prompt": "a shiny red pomegranate with a little crown on top",
+        "motion": "float"
+      }
+    },
+    {
+      "line": "הוא שלך, ואחרים אומרים אותו",
+      "label": "התשובה: השם שלך",
+      "body": "אחרי זאת\nהם ממציאים חידה לכם",
+      "sticker": {
+        "what_he": "תג שם ריק",
+        "prompt": "a blank round name tag badge in lilac with a safety pin",
+        "motion": "bounce"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "שקית חטיפים",
+      "prompt": "a small crinkly snack bag in orange foil with no label"
+    },
+    {
+      "what_he": "כרית צוואר",
+      "prompt": "a soft grey travel neck pillow with little ears"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשנוסע בשבת",
+    "sub": "לפני ה״מתי מגיעים״ הראשון"
+  },
+  "caption": "7 חידות לילדים לנסיעה באוטו 🚗\n\nקוראים בקול ומחכים לתשובה\n\n1 יש לי שיניים ואני לא נושך\n2 ככל שאני מייבשת אני נרטבת\n3 יש לי מחוגים ואני לא רוקד\n4 עולות ויורדות ולא זזות מהמקום\n5 כולי חורים ואני מחזיק מים\n6 יש לי כתר ואף אחד לא קד לי\n7 הוא שלך, ואחרים אומרים אותו\n\nשלחו את הפוסט להורה שנוסע בשבת 💌\n\n#חידות #משחקיםלאוטו #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "חידות עם תשובות, פורמט חדש"
+}

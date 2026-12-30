@@ -1,297 +1,273 @@
 {
- "id": "mix-2027-01",
- "title_he": "ינואר 2027 · שלושת המוצרים",
- "_about": "Written 25 Dec 2026. Sunday and Thursday kids (December's unpicked options, one topic a day, plus unpicked sticker lists), Monday and Wednesday gift books, Tuesday albums. The first album goes out on 29 / 12 / 2026, before the new year. 26 Dec 2026: 36 more gift book and album options, words only (their pictures are made after the pick), so every gift book and album day in January starts with 6.",
- "days": [
-  {
-   "date": "2026-12-29",
-   "product": "album",
-   "time": "09:30",
-   "options": [
-    "gift-album/1-photos-2026",
-    "gift-album/32-before-2026-ends",
-    "gift-album/35-trip-posted-vs-real"
-   ]
-  },
-  {
-   "date": "2027-01-03",
-   "product": "kid",
-   "time": "18:30",
-   "options": [
-    "2026-12-08/expert-3"
-   ],
-   "about": "מיטה של גדולים"
-  },
-  {
-   "date": "2027-01-04",
-   "product": "gift",
-   "time": "18:30",
-   "options": [
-    "gift-album/4-friends",
-    "gift-album/10-gifts-at-40",
-    "gift-album/24-becoming-mom",
-    "gift-album/20-dad-love",
-    "gift-album/22-office-types",
-    "gift-album/46-couple-dictionary"
-   ]
-  },
-  {
-   "date": "2027-01-05",
-   "product": "album",
-   "time": "18:30",
-   "options": [
-    "gift-album/8-choose-50",
-    "gift-album/13-soldier-home",
-    "gift-album/31-hour-before-shabbat",
-    "gift-album/37-where-photos-vanish",
-    "gift-album/39-album-1986-vs-today",
-    "gift-album/63-every-trip"
-   ]
-  },
-  {
-   "date": "2027-01-06",
-   "product": "gift",
-   "time": "18:30",
-   "options": [
-    "gift-album/6-grandma-story",
-    "gift-album/14-team-roles",
-    "gift-album/17-mother-in-law-gifts",
-    "gift-album/18-friend-17-vs-47",
-    "gift-album/30-aunt-at-weddings",
-    "gift-album/40-dad-vs-waze"
-   ]
-  },
-  {
-   "date": "2027-01-07",
-   "product": "kid",
-   "time": "18:30",
-   "options": [
-    "2026-12-10/kid-2",
-    "2026-12-10/kid-3",
-    "2026-12-10/expert-1",
-    "2026-12-10/expert-2",
-    "2026-12-10/expert-3",
-    "sticker-2026-12/2026-12-14-b",
-    "sticker-2026-12/2026-12-16-c"
-   ],
-   "about": "סערה בלילה"
-  },
-  {
-   "date": "2027-01-10",
-   "product": "kid",
-   "time": "18:30",
-   "options": [
-    "2026-12-15/kid-1",
-    "2026-12-15/kid-2",
-    "2026-12-15/kid-3",
-    "2026-12-15/expert-1",
-    "2026-12-15/expert-2",
-    "sticker-2026-12/2026-12-18-c"
-   ],
-   "about": "תספורת"
-  },
-  {
-   "date": "2027-01-11",
-   "product": "gift",
-   "time": "18:30",
-   "options": [
-    "gift-album/5-dad-has-everything",
-    "gift-album/16-grandma-dictionary",
-    "gift-album/25-sister-knows",
-    "gift-album/26-last-minute",
-    "gift-album/19-soldier-friday-lines",
-    "gift-album/43-late-friend"
-   ]
-  },
-  {
-   "date": "2027-01-12",
-   "product": "album",
-   "time": "18:30",
-   "options": [
-    "gift-album/33-army-photos",
-    "gift-album/38-grandma-opens-album",
-    "gift-album/12-wedding-then-now",
-    "gift-album/65-mom-hiding",
-    "gift-album/71-not-in-album",
-    "gift-album/73-rainy-day"
-   ]
-  },
-  {
-   "date": "2027-01-13",
-   "product": "gift",
-   "time": "18:30",
-   "options": [
-    "gift-album/15-friday-table",
-    "gift-album/27-which-grandpa",
-    "gift-album/28-release-gift",
-    "gift-album/29-voice-notes",
-    "gift-album/21-mom-packs",
-    "gift-album/47-parents-40-years"
-   ]
-  },
-  {
-   "date": "2027-01-14",
-   "product": "kid",
-   "time": "18:30",
-   "options": [
-    "2026-12-17/kid-1",
-    "2026-12-17/kid-2",
-    "2026-12-17/kid-3",
-    "2026-12-17/expert-1",
-    "2026-12-17/expert-2",
-    "2026-12-17/expert-3",
-    "sticker-2026-12/2026-12-23-c"
-   ],
-   "about": "בייביסיטר"
-  },
-  {
-   "date": "2027-01-17",
-   "product": "kid",
-   "time": "18:30",
-   "options": [
-    "2026-12-20/kid-1",
-    "2026-12-20/kid-2",
-    "2026-12-20/kid-3",
-    "2026-12-20/expert-2",
-    "2026-12-20/expert-3",
-    "sticker-2026-12/2026-12-28-a"
-   ],
-   "about": "עוברים דירה"
-  },
-  {
-   "date": "2027-01-18",
-   "product": "gift",
-   "time": "18:30",
-   "options": [
-    "gift-album/3-questions-mom",
-    "gift-album/45-retirement-day",
-    "gift-album/60-gift-group",
-    "gift-album/50-five-people",
-    "gift-album/57-new-mom-coffee",
-    "gift-album/62-wedding-speech"
-   ]
-  },
-  {
-   "date": "2027-01-19",
-   "product": "album",
-   "time": "18:30",
-   "options": [
-    "gift-album/7-grandma-photos",
-    "gift-album/36-parents-before-kids",
-    "gift-album/64-baby-first-year",
-    "gift-album/67-dads-70-album",
-    "gift-album/68-wedding-guests",
-    "gift-album/75-leaving-home"
-   ]
-  },
-  {
-   "date": "2027-01-20",
-   "product": "gift",
-   "time": "18:30",
-   "options": [
-    "gift-album/11-mom-gift-6-vs-36",
-    "gift-album/42-no-gift-needed",
-    "gift-album/44-relocation",
-    "gift-album/48-grandpa-80",
-    "gift-album/58-after-30",
-    "gift-album/61-dad-jokes"
-   ]
-  },
-  {
-   "date": "2027-01-21",
-   "product": "kid",
-   "time": "18:30",
-   "options": [
-    "2026-12-22/kid-1",
-    "2026-12-22/kid-2",
-    "2026-12-22/kid-3",
-    "2026-12-22/expert-2",
-    "2026-12-22/expert-3",
-    "sticker-2026-12/2026-12-21-c"
-   ],
-   "about": "לילה אצל סבא וסבתא"
-  },
-  {
-   "date": "2027-01-24",
-   "product": "kid",
-   "time": "18:30",
-   "options": [
-    "2026-12-24/kid-1",
-    "2026-12-24/kid-2",
-    "2026-12-24/expert-1",
-    "2026-12-24/expert-2",
-    "2026-12-24/expert-3",
-    "sticker-2026-12/2026-12-25-a"
-   ],
-   "about": "אח או אחות חדשים"
-  },
-  {
-   "date": "2027-01-25",
-   "product": "gift",
-   "time": "18:30",
-   "options": [
-    "gift-album/2-husbands",
-    "gift-album/23-anniversary-1-vs-25",
-    "gift-album/41-mom-60",
-    "gift-album/49-bachelor-plan",
-    "gift-album/52-family-group",
-    "gift-album/56-good-friend"
-   ]
-  },
-  {
-   "date": "2027-01-26",
-   "product": "album",
-   "time": "18:30",
-   "options": [
-    "gift-album/34-first-year-together",
-    "gift-album/66-take-it-again",
-    "gift-album/69-grandpa-sends",
-    "gift-album/70-mitzvah-ages",
-    "gift-album/72-dog-photos",
-    "gift-album/74-group-ten-years"
-   ]
-  },
-  {
-   "date": "2027-01-27",
-   "product": "gift",
-   "time": "18:30",
-   "options": [
-    "gift-album/9-bad-gifts-her",
-    "gift-album/51-farewell-card",
-    "gift-album/53-siblings",
-    "gift-album/54-grandma-fridge",
-    "gift-album/55-first-dinner",
-    "gift-album/59-call-with-mom"
-   ]
-  },
-  {
-   "date": "2027-01-28",
-   "product": "kid",
-   "time": "18:30",
-   "options": [
-    "2026-12-27/kid-1",
-    "2026-12-27/kid-2",
-    "2026-12-27/kid-3",
-    "2026-12-27/expert-1",
-    "2026-12-27/expert-3",
-    "sticker-2026-12/2026-12-25-c"
-   ],
-   "about": "שן מתנדנדת"
-  },
-  {
-   "date": "2027-01-31",
-   "product": "kid",
-   "time": "18:30",
-   "options": [
-    "2026-12-29/kid-1",
-    "2026-12-29/kid-2",
-    "2026-12-29/kid-3",
-    "2026-12-29/expert-1",
-    "2026-12-29/expert-3",
-    "sticker-2026-12/2026-12-28-c",
-    "sticker-2026-12/2026-12-21-b"
-   ],
-   "about": "חבר בא לבקר"
-  }
- ]
+  "id": "mix-2027-01",
+  "title_he": "ינואר 2027 · שלושת המוצרים",
+  "_about": "Written 25 Dec 2026. Sunday and Thursday kids (December's unpicked options, one topic a day, plus unpicked sticker lists), Monday and Wednesday gift books, Tuesday albums. The first album goes out on 29 / 12 / 2026, before the new year. 26 Dec 2026: 36 more gift book and album options, words only (their pictures are made after the pick), so every gift book and album day in January starts with 6. 29 Dec 2026: Yarin asked for no repeated ideas. The options that repeated an uploaded topic or one of the picks were taken out (their files stay) and 32 new ones came in (gift-album 76 to 90, sticker lists 2027-01-*). The plan before that: week-mix/versions/mix-2027-01.before-2026-12-29.json.",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "product": "album",
+      "time": "09:30",
+      "options": [
+        "gift-album/1-photos-2026",
+        "gift-album/32-before-2026-ends",
+        "gift-album/35-trip-posted-vs-real"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "product": "kid",
+      "time": "18:30",
+      "options": [
+        "2026-12-08/expert-3"
+      ],
+      "about": "מיטה של גדולים"
+    },
+    {
+      "date": "2027-01-04",
+      "product": "gift",
+      "time": "18:30",
+      "options": [
+        "gift-album/4-friends",
+        "gift-album/24-becoming-mom",
+        "gift-album/20-dad-love",
+        "gift-album/79-birthday-greeting",
+        "gift-album/81-trainer-says",
+        "gift-album/82-roommates"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "product": "album",
+      "time": "18:30",
+      "options": [
+        "gift-album/8-choose-50",
+        "gift-album/13-soldier-home",
+        "gift-album/31-hour-before-shabbat",
+        "gift-album/37-where-photos-vanish",
+        "gift-album/39-album-1986-vs-today"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "product": "gift",
+      "time": "18:30",
+      "options": [
+        "gift-album/6-grandma-story",
+        "gift-album/14-team-roles",
+        "gift-album/17-mother-in-law-gifts",
+        "gift-album/30-aunt-at-weddings",
+        "gift-album/40-dad-vs-waze"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "product": "kid",
+      "time": "18:30",
+      "options": [
+        "sticker-2026-12/2026-12-14-b",
+        "sticker-2026-12/2026-12-16-c"
+      ],
+      "about": "פחד בלילה, יום גשם בבית"
+    },
+    {
+      "date": "2027-01-10",
+      "product": "kid",
+      "time": "18:30",
+      "options": [
+        "sticker-2026-12/2027-01-10-a",
+        "sticker-2026-12/2027-01-10-b",
+        "sticker-2026-12/2027-01-10-c"
+      ],
+      "about": "תור, תירוצים לפני השינה, צחצוח"
+    },
+    {
+      "date": "2027-01-11",
+      "product": "gift",
+      "time": "18:30",
+      "options": [
+        "gift-album/5-dad-has-everything",
+        "gift-album/16-grandma-dictionary",
+        "gift-album/25-sister-knows",
+        "gift-album/26-last-minute",
+        "gift-album/43-late-friend",
+        "gift-album/76-neighbor-knows"
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "product": "album",
+      "time": "18:30",
+      "options": [
+        "gift-album/38-grandma-opens-album",
+        "gift-album/65-mom-hiding",
+        "gift-album/71-not-in-album",
+        "gift-album/73-rainy-day",
+        "gift-album/89-album-games",
+        "gift-album/90-old-photos-by-phone"
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "product": "gift",
+      "time": "18:30",
+      "options": [
+        "gift-album/15-friday-table",
+        "gift-album/27-which-grandpa",
+        "gift-album/28-release-gift",
+        "gift-album/29-voice-notes",
+        "gift-album/47-parents-40-years",
+        "gift-album/80-grandpa-interview"
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "product": "kid",
+      "time": "18:30",
+      "options": [
+        "2026-12-17/kid-1",
+        "2026-12-17/kid-2",
+        "2026-12-17/kid-3",
+        "2026-12-17/expert-1",
+        "2026-12-17/expert-2",
+        "2026-12-17/expert-3",
+        "sticker-2026-12/2026-12-23-c"
+      ],
+      "about": "בייביסיטר"
+    },
+    {
+      "date": "2027-01-17",
+      "product": "kid",
+      "time": "18:30",
+      "options": [
+        "sticker-2026-12/2027-01-17-a",
+        "sticker-2026-12/2027-01-17-b",
+        "sticker-2026-12/2027-01-17-c"
+      ],
+      "about": "רופא, שאלות אחרי הגן, חידות לאוטו"
+    },
+    {
+      "date": "2027-01-18",
+      "product": "gift",
+      "time": "18:30",
+      "options": [
+        "gift-album/3-questions-mom",
+        "gift-album/45-retirement-day",
+        "gift-album/60-gift-group",
+        "gift-album/57-new-mom-coffee",
+        "gift-album/62-wedding-speech",
+        "gift-album/77-teacher-lines",
+        "gift-album/85-birthday-world"
+      ]
+    },
+    {
+      "date": "2027-01-19",
+      "product": "album",
+      "time": "18:30",
+      "options": [
+        "gift-album/7-grandma-photos",
+        "gift-album/36-parents-before-kids",
+        "gift-album/64-baby-first-year",
+        "gift-album/67-dads-70-album",
+        "gift-album/68-wedding-guests",
+        "gift-album/75-leaving-home",
+        "gift-album/88-camera-shy-parents"
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "product": "gift",
+      "time": "18:30",
+      "options": [
+        "gift-album/11-mom-gift-6-vs-36",
+        "gift-album/42-no-gift-needed",
+        "gift-album/44-relocation",
+        "gift-album/48-grandpa-80",
+        "gift-album/58-after-30",
+        "gift-album/61-dad-jokes"
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "product": "kid",
+      "time": "18:30",
+      "options": [
+        "sticker-2026-12/2027-01-21-a",
+        "sticker-2026-12/2027-01-21-b",
+        "sticker-2026-12/2027-01-21-c"
+      ],
+      "about": "ט״ו בשבט, אחים רבים, שברו משהו"
+    },
+    {
+      "date": "2027-01-24",
+      "product": "kid",
+      "time": "18:30",
+      "options": [
+        "sticker-2026-12/2027-01-24-a",
+        "sticker-2026-12/2027-01-24-b",
+        "sticker-2026-12/2027-01-24-c"
+      ],
+      "about": "מבשלים ביחד, צעצוע בחנות, טלפון לסבתא"
+    },
+    {
+      "date": "2027-01-25",
+      "product": "gift",
+      "time": "18:30",
+      "options": [
+        "gift-album/2-husbands",
+        "gift-album/41-mom-60",
+        "gift-album/49-bachelor-plan",
+        "gift-album/52-family-group",
+        "gift-album/56-good-friend",
+        "gift-album/84-who-of-you"
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "product": "album",
+      "time": "18:30",
+      "options": [
+        "gift-album/34-first-year-together",
+        "gift-album/66-take-it-again",
+        "gift-album/69-grandpa-sends",
+        "gift-album/70-mitzvah-ages",
+        "gift-album/72-dog-photos",
+        "gift-album/74-group-ten-years"
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "product": "gift",
+      "time": "18:30",
+      "options": [
+        "gift-album/54-grandma-fridge",
+        "gift-album/55-first-dinner",
+        "gift-album/78-wrong-bus",
+        "gift-album/83-nurse-bag",
+        "gift-album/86-kitchenette-notes",
+        "gift-album/87-siblings-deal"
+      ]
+    },
+    {
+      "date": "2027-01-28",
+      "product": "kid",
+      "time": "18:30",
+      "options": [
+        "sticker-2026-12/2027-01-28-a",
+        "sticker-2026-12/2027-01-28-b",
+        "sticker-2026-12/2027-01-28-c"
+      ],
+      "about": "ניסויים באמבטיה, סיפורים, יוצאים מהגינה"
+    },
+    {
+      "date": "2027-01-31",
+      "product": "kid",
+      "time": "18:30",
+      "options": [
+        "sticker-2026-12/2027-01-31-a",
+        "sticker-2026-12/2027-01-31-b",
+        "sticker-2026-12/2026-12-28-c"
+      ],
+      "about": "הסופר, שאלות על אמא ואבא, הצקות"
+    }
+  ]
 }

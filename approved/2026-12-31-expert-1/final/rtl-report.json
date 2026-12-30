@@ -15,8 +15,8 @@
     "headSize": 104,
     "bodySize": 52,
     "splits": 0,
-    "clearance": 166,
-    "height": 394,
+    "clearance": 45,
+    "height": 515,
     "maxH": 560,
     "contrast": 0,
     "contrastAfter": 0,
@@ -24,14 +24,21 @@
     "font": true,
     "blocks": [
       {
-        "text": "תפסיקי להעיר אותה",
+        "text": "תפסיקי להעיר את",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,
         "overflow": false
       },
       {
-        "text": "לפיפי בשתיים בלילה",
+        "text": "הילדה לפיפי",
+        "direction": "rtl",
+        "textAlign": "center",
+        "mixed": false,
+        "overflow": false
+      },
+      {
+        "text": "בשתיים בלילה",
         "direction": "rtl",
         "textAlign": "center",
         "mixed": false,

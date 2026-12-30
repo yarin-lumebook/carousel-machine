@@ -79,6 +79,11 @@
       "head": "ובשבוע הבא",
       "line": "מצרפים עוד כמה מהשנה\nומכינים אלבום של 2026",
       "img": "lib:store/album-unboxing.png",
+      "album_pages": [
+        "c",
+        "p2",
+        "p6"
+      ],
       "pos": "50% 30%"
     },
     {

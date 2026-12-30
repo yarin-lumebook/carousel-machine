@@ -7,7 +7,7 @@ Nothing has been generated and nothing has been paid for. Generation starts only
 <div dir="rtl" lang="he">
 
 **1 · פתיח**  
-״ואם היא תיפול  
+״ואם הילדה תיפול  
 מהמיטה החדשה  
 בלי הסורגים?״  
 מה עושים בחדר לפני הלילה הראשון  

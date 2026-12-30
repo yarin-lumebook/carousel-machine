@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-24-c",
+  "date": "2027-01-24",
+  "option": "c",
+  "title": "6 שאלות של ילדים לטלפון עם סבתא",
+  "angle_he": "מה הילדים שואלים את סבתא, כדי שהשיחה לא תיגמר ב״ביי״",
+  "topic_id": "grandma-call",
+  "cover": {
+    "number": "6",
+    "line1": "שאלות של ילדים",
+    "line2": "לטלפון עם סבתא",
+    "sticker": {
+      "what_he": "טלפון ישן",
+      "prompt": "a chubby retro red telephone with a curly cord",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "חוגה",
+    "prompt": "a round vintage telephone dial in cream with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "איך נראית שיחה רגילה?",
+    "rows": [
+      "״שלום סבתא״",
+      "מראים לה את התקרה",
+      "״ביי״"
+    ],
+    "body": "שאלה אחת בכיס\nוהשיחה מתחילה באמת",
+    "sticker": {
+      "what_he": "כורסה עם פרחים",
+      "prompt": "a cozy flowered armchair with a small cushion",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "סבתא, מה עשית כשהיית בגיל שלי?",
+      "label": "סיפור מפעם",
+      "body": "פתאום מתברר\nשגם היא רכבה על סוס עץ",
+      "sticker": {
+        "what_he": "סוס עץ ישן",
+        "prompt": "a vintage wooden rocking horse with a red saddle",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "מה אמא עשתה ואסור היה לה?",
+      "label": "סודות על ההורים",
+      "body": "פה אתם כבר רוצים\nלסיים את השיחה",
+      "sticker": {
+        "what_he": "צנצנת עוגיות",
+        "prompt": "a round glass cookie jar with the lid slightly open",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "נחשי מה יש לי ביד?",
+      "label": "משחק בטלפון",
+      "body": "רמז אחד בכל פעם\nזה תמיד דינוזאור",
+      "sticker": {
+        "what_he": "דינוזאור כתום",
+        "prompt": "a small orange toy dinosaur with round spikes",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "רוצה לשמוע שיר מהגן?",
+      "label": "הופעה פרטית",
+      "body": "הקהל הכי טוב בעולם\nמוחא כפיים גם באמצע",
+      "sticker": {
+        "what_he": "מיקרופון צעצוע",
+        "prompt": "a chunky pink toy microphone with a glittery top",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "מה את מבשלת היום?",
+      "label": "שאלה חכמה",
+      "body": "היא כבר שומרת להם\nקופסה בצד",
+      "sticker": {
+        "what_he": "סיר מרק",
+        "prompt": "a steaming blue soup pot with a lid",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "מתי את באה אלינו?",
+      "label": "שאלת הסיום",
+      "body": "היא כבר אורזת\nתכינו את הספה",
+      "sticker": {
+        "what_he": "מזוודה קטנה",
+        "prompt": "a small brown vintage suitcase with a flower sticker",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "משקפי קריאה",
+      "prompt": "a pair of round purple reading glasses with a bead chain"
+    },
+    {
+      "what_he": "כוס תה",
+      "prompt": "a small glass cup of tea with a mint leaf"
+    },
+    {
+      "what_he": "כדור צמר",
+      "prompt": "a soft ball of pink knitting yarn"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשחייב שיחה לסבתא",
+    "sub": "והיא כבר ליד הטלפון"
+  },
+  "caption": "6 שאלות של ילדים לטלפון עם סבתא ☎️\n\nשאלה אחת בכיס והשיחה לא נגמרת ב״ביי״\n\n1 סבתא, מה עשית כשהיית בגיל שלי?\n2 מה אמא עשתה ואסור היה לה?\n3 נחשי מה יש לי ביד?\n4 רוצה לשמוע שיר מהגן?\n5 מה את מבשלת היום?\n6 מתי את באה אלינו?\n\nשלחו את הפוסט להורה שחייב שיחה לסבתא 💌\n\n#סבתא #נכדים #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "הילדים שואלים, לא ההורים"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "2027-01-28-a",
+  "date": "2027-01-28",
+  "option": "a",
+  "title": "5 ניסויים לילדים באמבטיה",
+  "angle_he": "מדע קטן עם כוסות וברווז, תמיד עם מבוגר ליד",
+  "topic_id": "bath-science",
+  "cover": {
+    "number": "5",
+    "line1": "ניסויים לילדים",
+    "line2": "באמבטיה",
+    "sticker": {
+      "what_he": "ברווז מדען",
+      "prompt": "a yellow rubber duck wearing round lab goggles",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "פקק אמבטיה",
+    "prompt": "a round rubber bath plug in bright pink with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "מה צריך להכין?",
+    "rows": [
+      "שתי כוסות פלסטיק",
+      "כף, ברווז ובקבוק ריק",
+      "ומגבת לרצפה"
+    ],
+    "body": "מבוגר נשאר צמוד\nכל הזמן, גם למדענים",
+    "sticker": {
+      "what_he": "אמבטיה קטנה",
+      "prompt": "a small white bathtub with clawed feet and foam on top",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "מי יצוף, הכף או הברווז?",
+      "label": "מנחשים ובודקים",
+      "body": "בברווז יש אוויר והוא צף\nכף ממתכת שוקעת",
+      "sticker": {
+        "what_he": "כפית מתכת",
+        "prompt": "a shiny silver teaspoon with a round friendly bowl",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "למה הכוס ההפוכה ריקה ממים?",
+      "label": "כוס של אוויר",
+      "body": "מכניסים אותה ישר למטה\nהאוויר שומר על המקום שלו",
+      "sticker": {
+        "what_he": "כוס הפוכה",
+        "prompt": "a clear plastic cup turned upside down with an air bubble inside",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "מה יקרה אם נטה אותה קצת?",
+      "label": "הבריחה הגדולה",
+      "body": "האוויר יוצא בבועות\nוהמים נכנסים במקומו",
+      "sticker": {
+        "what_he": "בועות",
+        "prompt": "a cluster of three round shiny bubbles in pale blue",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "כמה כוסות נכנסות בבקבוק?",
+      "label": "קודם מנחשים",
+      "body": "סופרים בקול\nומתחילים מחדש כשנשפך",
+      "sticker": {
+        "what_he": "בקבוק ריק",
+        "prompt": "an empty chubby plastic bottle in light green with no label",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "איך עושים גל ולא מציפים?",
+      "label": "ניסוי מסוכן לרצפה",
+      "body": "התשובה: אי אפשר\nבשביל זה הבאתם מגבת",
+      "sticker": {
+        "what_he": "גל כחול",
+        "prompt": "a curly blue ocean wave with white foam",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "סירת נייר",
+      "prompt": "a small folded paper boat in white"
+    },
+    {
+      "what_he": "ספוג אמבטיה",
+      "prompt": "a round fluffy bath sponge in lilac"
+    },
+    {
+      "what_he": "דג צעצוע",
+      "prompt": "a small orange rubber fish with big eyes"
+    },
+    {
+      "what_he": "סבון",
+      "prompt": "a round bar of pastel green soap with foam"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשמנגב עכשיו רצפה",
+    "sub": "זה היה בשביל המדע"
+  },
+  "caption": "5 ניסויים לילדים באמבטיה 🛁\n\nשתי כוסות, ברווז, ומבוגר שצמוד כל הזמן\n\n1 מי יצוף, הכף או הברווז?\n2 למה הכוס ההפוכה ריקה ממים?\n3 מה יקרה אם נטה אותה קצת?\n4 כמה כוסות נכנסות בבקבוק?\n5 איך עושים גל ולא מציפים?\n\nשלחו את הפוסט להורה שמנגב עכשיו רצפה 💌\n\n#ניסויים #פעילותלילדים #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "מידע וניסוי, פורמט חדש"
+}

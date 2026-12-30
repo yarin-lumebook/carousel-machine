@@ -1,0 +1,114 @@
+{
+  "id": "2027-01-24-b",
+  "date": "2027-01-24",
+  "option": "b",
+  "title": "5 משפטים לילדים כשלא קונים צעצוע",
+  "angle_he": "גבול ברור ליד המדף, בלי נאום",
+  "topic_id": "toy-in-store",
+  "cover": {
+    "number": "5",
+    "line1": "משפטים לילדים",
+    "line2": "כשלא קונים צעצוע",
+    "sticker": {
+      "what_he": "רובוט צעצוע",
+      "prompt": "a shiny retro toy robot in teal and orange with a pleading look",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "גלגל של עגלה",
+    "prompt": "a round supermarket token in bright purple with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "איך זה תמיד קורה?",
+    "rows": [
+      "באתם לקנות חלב",
+      "המדף בגובה שלהם",
+      "ולצעצוע יש גם כפתור"
+    ],
+    "body": "אפשר להגיד לא\nוגם להבין אותם",
+    "sticker": {
+      "what_he": "עגלת קניות",
+      "prompt": "a tiny red shopping cart with one carton inside",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "הוא באמת יפה, מה אהבת בו?",
+      "label": "מסתכלים רגע",
+      "body": "להסכים שהוא יפה\nזה לא לקנות אותו",
+      "sticker": {
+        "what_he": "מכונית נוצצת",
+        "prompt": "a glossy purple toy sports car with chunky wheels",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "היום קונים רק מה שברשימה",
+      "label": "אומרים פעם אחת",
+      "body": "הרשימה החליטה\nאתם רק עובדים אצלה",
+      "sticker": {
+        "what_he": "פנקס רשימה",
+        "prompt": "a small blank notepad with a pencil on a string",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "נצלם אותו לרשימת יום ההולדת?",
+      "label": "זוכרים אותו",
+      "body": "התמונה נשארת בטלפון\nהצעצוע נשאר בחנות",
+      "sticker": {
+        "what_he": "מצלמת צעצוע",
+        "prompt": "a small chunky yellow toy camera with a round lens",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "מותר להתבאס, אני פה",
+      "label": "לא ממהרים",
+      "body": "עומדים לידם דקה\nגם מול הקופאית",
+      "sticker": {
+        "what_he": "ענן קטן",
+        "prompt": "a small fluffy grey cloud with one raindrop",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "מי מוצא ראשון את החלב?",
+      "label": "משימה חדשה",
+      "body": "יש להם תפקיד\nויוצאים מהמעבר הזה",
+      "sticker": {
+        "what_he": "קרטון חלב",
+        "prompt": "a small milk carton in white and blue with no label",
+        "motion": "sway"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "ארנק",
+      "prompt": "a small round coin purse in green leather"
+    },
+    {
+      "what_he": "מתנה עטופה",
+      "prompt": "a small gift box in yellow paper with a purple bow"
+    },
+    {
+      "what_he": "בננה",
+      "prompt": "a small cheerful yellow banana"
+    },
+    {
+      "what_he": "שקית קניות",
+      "prompt": "a brown paper shopping bag with a baguette sticking out"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשרק קפץ לקנות חלב",
+    "sub": "וחזר אחרי ארבעים דקות"
+  },
+  "caption": "5 משפטים לילדים כשלא קונים צעצוע 🛒\n\nאפשר להגיד לא וגם להבין אותם\n\n1 הוא באמת יפה, מה אהבת בו?\n2 היום קונים רק מה שברשימה\n3 נצלם אותו לרשימת יום ההולדת?\n4 מותר להתבאס, אני פה\n5 מי מוצא ראשון את החלב?\n\nשלחו את הפוסט להורה שרק קפץ לקנות חלב 💌\n\n#הורות #קניותעםילדים #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "הרגע בחנות, נושא שעוד לא עלה"
+}

@@ -45,6 +45,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import album_mock  # noqa: E402
 import carousel_lib as lib  # noqa: E402
 
 ID = "gift-album"
@@ -126,6 +127,21 @@ def _resolve(car, o):
     if isinstance(o, list):
         return [_resolve(car, v) for v in o]
     return src_of(car, o) if isinstance(o, str) and o.startswith(("pic:", "lib:")) else o
+
+
+def album_product(car):
+    """The album slides' product picture, with this carousel's photos in it (album_mock.py). The carousel to draw."""
+    if car.get("product") != "album":
+        return car["slides"]
+    out = []
+    for s in car["slides"]:
+        refs = album_mock.pages_of(car, s) if s.get("t") == "product" else []
+        if refs:
+            files = [picture_path(car["id"], r[4:]) if r.startswith("pic:") else PICS / "library" / r[4:] for r in refs]
+            made = album_mock.build(PICS / "library", [f if f.exists() else None for f in files], picture_path(car["id"], "album-product"))
+            s = dict(s, img=made.as_uri() + f"?v={int(made.stat().st_mtime)}")
+        out.append(s)
+    return out
 
 
 def sheet_prompt(slots):
@@ -330,7 +346,7 @@ def render_many(jobs):
         for old in out.glob("[0-9][0-9].png"):   # a slide the carousel no longer has; the rest are drawn over
             if int(old.stem) > len(car["slides"]):
                 old.unlink()
-        work.append({"id": key, "slides": _resolve(car, car["slides"]), "out": str(out)})
+        work.append({"id": key, "slides": _resolve(car, album_product(car)), "out": str(out)})
     def lane(todo):
         f = Path(tempfile.mkstemp(dir=tmp, suffix=".json")[1])
         f.write_text(json.dumps(todo, ensure_ascii=False), encoding="utf-8")

@@ -329,6 +329,12 @@ def texts_of(car):
     return out
 
 
+def _produced(key):
+    """Already made into a post: its cover stays as it went out. Everything else needs kids on the first slide, whatever its date."""
+    import producer
+    return bool(key) and f"{ID}/{key}" in producer.load()["runs"]
+
+
 def lint(car, key=None):
     """The format's rules (docs/carousel-format-sticker-list.md): the house Hebrew check on every text, no periods anywhere,
     the number equals the items, sizes that fit their paper, only the last slide asks, and the caption's shape."""
@@ -338,6 +344,8 @@ def lint(car, key=None):
         issues.append(_issue("ERROR", "items", f"{len(items)} items; {MIN_ITEMS} to {MAX_ITEMS} (10 slides at most in Postiz)"))
     if str(car["cover"].get("number", "")).strip() != str(len(items)):
         issues.append(_issue("ERROR", "cover.number", f"the cover says {car['cover'].get('number')} but there are {len(items)} items"))
+    if (str(car.get("date") or key or "")[:10] >= lib.KIDS_COVER_SINCE or not _produced(key)) and not lib.names_kids(f'{car["cover"].get("line1", "")} {car["cover"].get("line2", "")}'):
+        issues.append(_issue("ERROR", "cover.line1", lib.KIDS_COVER_MESSAGE))
     if len(car["intro"].get("rows") or []) != 3:
         issues.append(_issue("ERROR", "intro.rows", "the why-now slide has exactly 3 reasons"))
     for path, text in texts_of(car):

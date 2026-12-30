@@ -1,0 +1,120 @@
+{
+  "id": "2027-01-31-a",
+  "date": "2027-01-31",
+  "option": "a",
+  "title": "6 משפטים שילדים אומרים בקול, באמצע הסופר",
+  "angle_he": "הומור: מה הם אומרים כשכולם שומעים",
+  "topic_id": "supermarket-quotes",
+  "cover": {
+    "number": "6",
+    "line1": "משפטים שילדים אומרים",
+    "line2": "בקול, באמצע הסופר",
+    "sticker": {
+      "what_he": "מגפון",
+      "prompt": "a chunky red and white toy megaphone with sound waves",
+      "motion": "float"
+    }
+  },
+  "number_object": {
+    "what_he": "תפוז",
+    "prompt": "a big round orange fruit cushion with a plain smooth centre, seen from the front"
+  },
+  "intro": {
+    "title": "מתי זה קורה?",
+    "rows": [
+      "יש שקט בתור",
+      "השכנה בדיוק מאחוריכם",
+      "ואין לאן לברוח"
+    ],
+    "body": "והם מדברים\nהכי ברור שלהם אי פעם",
+    "sticker": {
+      "what_he": "קופה",
+      "prompt": "a cute toy cash register in pastel colours with blank buttons",
+      "motion": "breathe"
+    }
+  },
+  "items": [
+    {
+      "line": "אמא, פה את תמיד אומרת שיקר",
+      "label": "הקופאית שמעה",
+      "body": "מחייכים\nומעמידים פנים שזה ילד אחר",
+      "sticker": {
+        "what_he": "תווית מחיר ריקה",
+        "prompt": "a blank yellow price tag on a string",
+        "motion": "rise"
+      }
+    },
+    {
+      "line": "אכלתי ענב, לא לספר",
+      "label": "סיפרו לכולם",
+      "body": "כולל את המספר\nשבעה ענבים",
+      "sticker": {
+        "what_he": "אשכול ענבים",
+        "prompt": "a small bunch of shiny purple grapes",
+        "motion": "pop"
+      }
+    },
+    {
+      "line": "בבית אנחנו אוכלים רק שוקולד",
+      "label": "עדות שקר",
+      "body": "בעגלה יש ברוקולי\nאף אחד לא מסתכל עליו",
+      "sticker": {
+        "what_he": "ברוקולי",
+        "prompt": "a small proud green broccoli with arms on its hips",
+        "motion": "tilt"
+      }
+    },
+    {
+      "line": "הנה האיש שאבא לא אוהב!",
+      "label": "הוא מנופף",
+      "body": "שלום לשכן\nולהתראות לסופר הזה",
+      "sticker": {
+        "what_he": "עגבניה מסמיקה",
+        "prompt": "a very red blushing tomato covering its face",
+        "motion": "hop"
+      }
+    },
+    {
+      "line": "אני צריך פיפי עכשיו",
+      "label": "הגעתם לקופה",
+      "body": "תמיד עכשיו\nאף פעם לא בכניסה",
+      "sticker": {
+        "what_he": "נייר טואלט",
+        "prompt": "a cheerful roll of toilet paper unrolling",
+        "motion": "sway"
+      }
+    },
+    {
+      "line": "זאת הגלידה שאת מחביאה?",
+      "label": "נחשפתם",
+      "body": "אין לכם תשובה\nויש תור ארוך מאחור",
+      "sticker": {
+        "what_he": "קופסת גלידה",
+        "prompt": "a round tub of pink ice cream with a small wooden spoon, no label",
+        "motion": "float"
+      }
+    }
+  ],
+  "accents": [
+    {
+      "what_he": "גבינה",
+      "prompt": "a triangle of yellow cheese with round holes"
+    },
+    {
+      "what_he": "חטיף",
+      "prompt": "a shiny snack bar in purple foil with no label"
+    },
+    {
+      "what_he": "קבלה",
+      "prompt": "a long curly blank paper receipt"
+    }
+  ],
+  "share": {
+    "title": "שלחו להורה\nשקונה עם הילדים",
+    "sub": "ומחפש סופר חדש"
+  },
+  "caption": "6 משפטים שילדים אומרים בקול, באמצע הסופר 🛍️\n\nמה הם אמרו אצלכם?\n\n1 אמא, פה את תמיד אומרת שיקר\n2 אכלתי ענב, לא לספר\n3 בבית אנחנו אוכלים רק שוקולד\n4 הנה האיש שאבא לא אוהב!\n5 אני צריך פיפי עכשיו\n6 זאת הגלידה שאת מחביאה?\n\nשלחו את הפוסט להורה שקונה עם הילדים 💌\n\n#הומורהורים #קטנטנים #ילדים #לומיבוק",
+  "fb_text": "",
+  "written": "2026-12-29",
+  "new_take": "הומור על מה שהילדים אומרים"
+}

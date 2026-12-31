@@ -306,6 +306,9 @@ def main():
     rp.add_argument("--dry-run", action="store_true")
     rp.set_defaults(func=cmd_replace)
     args = ap.parse_args()
+    if args.cmd in ("run", "replace") and not args.dry_run and lib.picture_backend() != "openai":
+        raise SystemExit("the OpenAI API is off for carousels (Yarin, 30 Dec 2026: ChatGPT in Chrome, no api). "
+                         "Use scripts/chrome_pictures.py. Nothing was called.")
     run = Run(args.run_dir)
     args.func(run, args)
 

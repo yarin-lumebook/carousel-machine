@@ -31,7 +31,8 @@
           "dad",
           "נעים מאוד, אני אבא"
         ]
-      ]
+      ],
+      "illo": "pic:j1"
     },
     {
       "t": "page",
@@ -46,7 +47,8 @@
           "dad",
           "לא, סיפרו אותי"
         ]
-      ]
+      ],
+      "illo": "pic:j2"
     },
     {
       "t": "page",
@@ -61,7 +63,8 @@
           "dad",
           "כשנפסיק לנסוע"
         ]
-      ]
+      ],
+      "illo": "pic:j3"
     },
     {
       "t": "page",
@@ -76,7 +79,8 @@
           "dad",
           "לא, בגלל זה לא נשאר כלום"
         ]
-      ]
+      ],
+      "illo": "pic:j4"
     },
     {
       "t": "page",
@@ -91,13 +95,15 @@
           "dad",
           "כבר שאלת"
         ]
-      ]
+      ],
+      "illo": "pic:j5"
     },
     {
       "t": "page",
       "p": 6,
       "running": "נעים מאוד, אני אבא, ספר לדוגמה",
-      "text": "פעם לא צחקתי\n\nאתמול תפסתי את עצמי\n==מספר אותן בעבודה=="
+      "text": "פעם לא צחקתי\n\nאתמול תפסתי את עצמי\n==מספר אותן בעבודה==",
+      "illo": "pic:j6"
     },
     {
       "t": "product",
@@ -120,7 +126,32 @@
   ],
   "pictures": {
     "c": {
-      "what_he": "אבא צוחק לבד בשולחן, המשפחה עם יד על הפנים"
+      "what_he": "אבא צוחק לבד בשולחן, המשפחה עם יד על הפנים",
+      "prompt": "a father in his fifties laughing loudly at his own joke at a family dinner table, his wife, teenage son and adult daughter all with a hand on their face"
+    },
+    "j1": {
+      "what_he": "ילד רעב ואבא לוחץ לו יד",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, formally shaking the hand of his hungry eight year old son who holds an empty plate and looks exhausted"
+    },
+    "j2": {
+      "what_he": "בן עם תספורת חדשה ואבא צוחק",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, pointing at the very fresh haircut of his teenage son, who covers his face"
+    },
+    "j3": {
+      "what_he": "אבא נוהג והילדים במושב האחורי",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, seen driving a car and laughing while two bored children in the back seat groan"
+    },
+    "j4": {
+      "what_he": "סיר ריק ואבא מחייך",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, leaning back beside completely empty dinner plates and an empty pot, patting his stomach, his wife shaking her head"
+    },
+    "j5": {
+      "what_he": "בת שואלת ואבא מרים אצבע",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, holding up one finger to his adult daughter who is rolling her eyes on the sofa"
+    },
+    "j6": {
+      "what_he": "בן מספר בדיחה במשרד",
+      "prompt": "a man in his twenties with curly dark hair in an office laughing at his own joke while two coworkers cover their faces with their hands"
     }
   },
   "caption": "5 בדיחות של אבא שכולם יודעים בעל פה 😂\n\n״אבא, אני רעב״\n״נעים מאוד, אני אבא״\n\nועוד ארבע שאתם יכולים להשלים לבד\n\nמתוך ״נעים מאוד, אני אבא״, ספר לדוגמה\n\nשלחו לאבא 💌\n\n#אבא #בדיחותאבא #ספרמתנה",

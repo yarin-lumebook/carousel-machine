@@ -121,37 +121,48 @@
   ],
   "pictures": {
     "c1": {
-      "what_he": "חברים מתכננים ערב סביב שולחן"
+      "what_he": "חברים מתכננים ערב סביב שולחן",
+      "prompt": "five men around 30 sitting around a living room table in the evening, excitedly planning with a notebook and a laptop, pointing"
     },
     "c2": {
-      "what_he": "אותם חברים רטובים וצוחקים ליד רכב"
+      "what_he": "אותם חברים רטובים וצוחקים ליד רכב",
+      "prompt": "the same kind of five men around 30, completely soaked and laughing hard beside an old small car on a dirt road"
     },
     "p1": {
-      "what_he": "וילה עם בריכה כחולה"
+      "what_he": "וילה עם בריכה כחולה",
+      "prompt": "a luxurious modern white villa with a large blue swimming pool on a sunny day, nobody there"
     },
     "p2": {
-      "what_he": "גבר בודק ג׳קוזי ריק"
+      "what_he": "גבר בודק ג׳קוזי ריק",
+      "prompt": "a man around 30 in swim shorts looking disappointed into an empty broken jacuzzi in the yard of a simple wooden cabin"
     },
     "p3": {
-      "what_he": "מגש סושי מול ים"
+      "what_he": "מגש סושי מול ים",
+      "prompt": "an elegant sushi platter on a table in front of the sea at sunset"
     },
     "p4": {
-      "what_he": "חברים אוכלים פלאפל על המדרכה בלילה"
+      "what_he": "חברים אוכלים פלאפל על המדרכה בלילה",
+      "prompt": "four men around 30 sitting on a city sidewalk at night eating falafel in pita, one of them fanning his mouth because it is too spicy"
     },
     "p5": {
-      "what_he": "יאכטה לבנה בים"
+      "what_he": "יאכטה לבנה בים",
+      "prompt": "a sleek white yacht sailing on a calm blue sea"
     },
     "p6": {
-      "what_he": "שלושה גברים בסירת פדלים צפופה"
+      "what_he": "שלושה גברים בסירת פדלים צפופה",
+      "prompt": "three men around 30 squeezed into one small pedal boat on a lake, a fourth man in the water beside it holding the edge and laughing, all wearing life vests"
     },
     "p7": {
-      "what_he": "ערימת חולצות זהות מקופלות"
+      "what_he": "ערימת חולצות זהות מקופלות",
+      "prompt": "a neat pile of identical folded plain navy T-shirts on a table, no print"
     },
     "p8": {
-      "what_he": "חברים מסתכלים על חולצה בתדהמה"
+      "what_he": "חברים מסתכלים על חולצה בתדהמה",
+      "prompt": "three men around 30 staring in shock at a plain T-shirt that one of them holds up, the shirt seen only from behind so no print is visible"
     },
     "o": {
-      "what_he": "חברים צוחקים בזריחה ליד רכב ישן"
+      "what_he": "חברים צוחקים בזריחה ליד רכב ישן",
+      "prompt": "five men around 30 laughing together at sunrise, sitting on and leaning against an old small car, tired and happy"
     }
   },
   "caption": "מסיבת הרווקים, התוכנית ומה שקרה 🕺\n\nוילה עם בריכה מול צימר עם ג׳קוזי מקולקל\nסושי בשקיעה מול פלאפל בשלוש בבוקר, עם הרבה חריף\nשייט ביאכטה מול סירת פדלים ואחד נפל\nחולצות תואמות מול חולצות עם שם של חתן אחר\n\nשלחו לוועדת הרווקים 💌\n\n#מסיבתרווקים #מתנהלחתן #ספרמתנה",

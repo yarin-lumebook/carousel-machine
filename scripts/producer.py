@@ -5,6 +5,12 @@ carousel engine, editor and producer to be viewed in one place i can easily acce
     python3 scripts/producer.py status          # every production and where it stands
     python3 scripts/producer.py export-reco 2026-10-19 reco-2   # games and books ZIP, no cost
 
+Since 30 Dec 2026 every picture comes from ChatGPT in Chrome, free (Yarin: "make it in chatgpt in chrome, thats how we make carousels
+from now on, no api"). Pressing produce freezes the text, then the carousel waits in status "pictures" until Claude has made the
+missing pictures and filed them with chrome_pictures.py; pressing produce again builds the slides. No budget, nothing to approve.
+
+Everything below about the API, budgets and approvals is the retired way (carousel_lib.PICTURE_BACKEND = "openai"), kept but off:
+
 Pictures come from the OpenAI Images API only (03 Nov 2026, Yarin: "disconnect carousel machine from any other image
 generation tool, i want it to use the gpt api from now on"; openai_pictures.py, openai_generate.py). fal.ai and ChatGPT in
 Chrome are retired. Yarin's rules for the key (memory feedback-openai-api-key-rules) are enforced here, not left to the page:
@@ -54,6 +60,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import carousel_lib as lib  # noqa: E402
+import chrome_pictures  # noqa: E402
 import openai_pictures as op  # noqa: E402
 import prepare_picture_jobs as pjobs  # noqa: E402
 import reco_lib as rl  # noqa: E402
@@ -76,8 +83,8 @@ QA_CHECKS_HE = ("הפנים של הילד אל המצלמה, עם הבעה גד�
                 "ידיים ופנים טבעיים, בלי אותיות או לוגו", "תלת ממד מונפש, לא צילום")
 ABOUT = ("Carousel Machine productions (producer.py). One entry per carousel keyed <date>/<id>; status: " + ", ".join(STATUS_HE)
          + ". Kid and expert: approved/DATE-ID, one picture; story format (29 Oct 2026): a picture per slide, the cover approved first."
-         " Games and books: export only. Since 03 Nov 2026 every picture comes from the OpenAI Images API and every stage that"
-         " spends waits in approval for Yarin's budget and yes (budget_usd, grant, approval on each entry).")
+         " Games and books: export only. Since 30 Dec 2026 every picture comes from ChatGPT in Chrome, free: a carousel waits in"
+         " pictures until Claude has made them. Older entries came from the OpenAI Images API (budget_usd, grant, approval).")
 
 _lock = threading.RLock()
 _pool = ThreadPoolExecutor(max_workers=2, thread_name_prefix="produce")
@@ -365,6 +372,10 @@ def _prepare(item):
 def _generate(key, run_dir, replace_note=None):
     """The cover (or the one picture), or another take of it. Needs Yarin's permission for this stage first (_gate)."""
     job = cover_job(run_dir)
+    if lib.picture_backend() == "chatgpt":
+        if replace_note is not None:
+            chrome_pictures.redo(run_dir, job, replace_note)
+        raise chrome_pictures.NeedsPictures(chrome_pictures.missing(run_dir))
     budget = _gate(key, run_dir, "redo" if replace_note is not None else "cover", [job])
     _update(key, status="generating", error=None)
     if replace_note is not None:
@@ -397,6 +408,8 @@ def _generate_slides(key, run_dir):
     state = lambda: lib.read_json(Path(run_dir) / "state.json").get("jobs", {})  # noqa: E731
     todo = [n for n in jobs.get("order", []) if n != cover and state().get(n, {}).get("status") != "done"]
     out = ""
+    if todo and lib.picture_backend() == "chatgpt":
+        raise chrome_pictures.NeedsPictures(todo)
     if todo:
         budget = _gate(key, run_dir, "slides", todo)
         _update(key, status="generating", error=None)
@@ -503,6 +516,8 @@ def _work(key, item, action, note=None):
             _update(key, status="review", picture=rel(pic) + f"?v={st.get('attempts', 1)}", spent_usd=spent(run_dir))
             return
         _generate(key, run_dir)
+    except chrome_pictures.NeedsPictures as np:   # free: Claude makes them in ChatGPT in Chrome, then produce again
+        _update(key, status="pictures", error=None, approval=None, pending=None, missing=np.missing)
     except NeedsApproval as na:   # nothing has been spent: the page asks for the budget and the yes, authorize() continues
         _update(key, status=APPROVAL, error=None, approval=na.info, pending={"action": action, "note": note})
     except Exception as exc:  # noqa: BLE001 - the page shows the reason and offers to try again

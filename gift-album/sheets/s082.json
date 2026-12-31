@@ -1,0 +1,25 @@
+{
+  "name": "s082",
+  "slots": [
+    {
+      "id": "43-late-friend",
+      "pic": "p4",
+      "prompt": "a hamburger and a bowl of sweet potato fries served on a restaurant table in front of an empty chair, nobody sitting there, late evening, warm lamps, dark night outside the windows"
+    },
+    {
+      "id": "43-late-friend",
+      "pic": "p6",
+      "prompt": "a tall man around 30 with messy black curls, a short beard and a mustard yellow hoodie walking into a restaurant at night with arms wide open and a huge charming smile, dark street outside the glass door, two friends seen from behind at a table with empty finished plates in the foreground"
+    },
+    {
+      "id": "39-album-1986-vs-today",
+      "pic": "p7",
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a laughing four year old boy with short hair and a striped T-shirt sitting on a patterned carpet with white glue all over his hands, a glue bottle tipped over among printed photos beside him"
+    },
+    {
+      "id": "65-mom-hiding",
+      "pic": "o",
+      "prompt": "a mother around 40 with dark hair in a bun and a plum sweater hugging her two children, a boy of 8 and a girl of 5, all three laughing at the camera in a park, the mother's whole face clearly visible in the middle"
+    }
+  ]
+}

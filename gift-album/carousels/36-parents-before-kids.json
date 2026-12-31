@@ -102,7 +102,8 @@
     },
     "p2": {
       "what_he": "זוג על קטנוע",
-      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple riding a scooter by the sea, hair flying, laughing"
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple riding a scooter slowly by the sea without helmets, hair flying, laughing",
+      "hears": "he"
     },
     "p3": {
       "what_he": "חבורה על החוף",
@@ -110,7 +111,7 @@
     },
     "p4": {
       "what_he": "דירה ראשונה של פעם",
-      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple sitting on a mattress in a nearly empty apartment with a crate as a table"
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a young couple sitting on a mattress in a nearly empty apartment with a crate as a table and two simple chairs"
     },
     "p5": {
       "what_he": "נשיקה ברחוב",

@@ -45,6 +45,7 @@ try {
   await cdp('Page.navigate', { url: 'file://' + path.join(HERE, process.env.STICKER_TEMPLATE || 'sticker_slides.html') });
   for (let i = 0; i < 100 && (await evaluate('document.title')) !== 'ready'; i++) await new Promise(r => setTimeout(r, 100));
   for (let n = 1; n <= total; n++) {
+    if (process.env.STICKER_ONLY && !process.env.STICKER_ONLY.split(',').includes(String(n))) continue;   // redraw some slides only, e.g. STICKER_ONLY=1
     const nn = String(n).padStart(2, '0');
     const found = await evaluate(`window.PROBLEMS = []; build(${JSON.stringify(deck)}, ${n})`);
     (found || []).forEach(p => problems.push(p));

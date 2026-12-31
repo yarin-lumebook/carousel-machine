@@ -4,7 +4,14 @@ Carousels for LumeBook's two other products (25 / 12 / 2026). Yarin picked the l
 
 ## The rules
 
-- **Masculine and feminine** (Yarin, 28 / 12 / 2026). Each carousel says who it talks to in `reader`, decided by what it is about and who its pictures show: `she` (a woman or a daughter: את, לך, שלחי), `he`, or `all` (anyone: אתם, שלחו). A person in a picture gets their own gender in the words beside it (a woman taking the photo is מי שתמיד מצלמת), and the picture's prompt must show the gender the words use. `lint` stops words that talk to the reader in another form; it cannot see the pictures, so compare them by eye
+- **Masculine and feminine** (Yarin, 28 / 12 / 2026). Each carousel says who it talks to in `reader`, decided by what it is about and who its pictures show: `she` (a woman or a daughter: את, לך, שלחי), `he`, or `all` (anyone: אתם, שלחו). A person in a picture gets their own gender in the words beside it (a woman taking the photo is מי שתמיד מצלמת), and the picture's prompt must show the gender the words use. `lint` stops words that talk to the reader in another form
+- **Words and picture always agree** (Yarin, 30 / 12 / 2026: "make sure text and visual creative always go hand in hand and be aware of each other"). Grandma hands the bag to her granddaughter, so she says ״תיקחי לדרך״
+  - Words said to one person in quotation marks (״תיקחי״, ״תתקשר״, ״את זוכרת?״): the slide's picture says who hears them, `"hears": "she"` or `"he"` in `pictures`. `lint` stops words in the other form, in the caption too, and warns when `hears` is missing. Zero warnings before Yarin sees it
+  - `what_he` and `prompt` name who is in the picture (בחורה, אח, הבת), never "someone", whenever the words are about or to that person
+  - The last slide too: "שלחו למי שאוגרת" beside a photo of a woman, "למי שאוגר" beside a man
+  - `lint` reads words, it cannot see. After `render`, open every slide and read its words against its picture: who, how many, doing what, holding which book
+- **Never cut the characters** (Yarin, 30 Dec 2026): ask for pictures from further away (knees up, space above every head), and match the slide's frame shape where you can (`say` slides: landscape 3:2). The slide page resizes each frame to its picture's own shape (`whole()` in `scripts/gift_album_slides.html`); never crop a person and never fill with a blur.
+- **Clear without reading** (Yarin, 30 / 12 / 2026: "i need the text for the carousels to be extremely clear and the images to be crystal clear so you wont even need to read anything to understand"). Each picture shows the people doing the thing the slide says, never an object standing in for it (a bag alone, a stack of boxes alone) and never a joke the picture cannot show ("a different version for mom"). The words say who does what in one reading. Cover the words and say what happens; if you can't, change the picture. `what_he` describes that action
 - **Casual and funny** (Yarin, 28 / 12 / 2026). Write like a friend talking, with a real joke on the slide, never like an AI: say מישהו / מישהי, never בנאדם (`lint` stops it).
 - Realistic photos of made up people, never stickers, never a cartoon. Looks (one per carousel, `look_he`): printed photos, "which type are you" with sample covers, storybook pages, one big photo, then vs now, inside a phone, a WhatsApp chat, a dictionary, notes.
 - **The product shown belongs to the carousel** (Yarin, 29 / 12 / 2026: "if you show the product, the product needs to be updated related to the context of the content itself"). Never the same stock family on every album.
@@ -35,8 +42,8 @@ Carousels for LumeBook's two other products (25 / 12 / 2026). Yarin picked the l
 2. `gift_album.py lint ID` (the house rules) and `gift_album.py check ID` (do the words fit the slides; nothing is kept)
 3. Put `gift-album/ID` in a day's `options` in `week-mix/mix-YYYY-MM.json`. The page shows it as text cards, editable, marked "טקסט". Stop here
 4. **Yarin picks it** ("להפיק" on the page). It waits in "מחכה לתמונות מ-ChatGPT"
-5. Write the English `prompt` of each picture, then `gift_album.py sheets`: it plans only the picked carousels, four photos to a sheet, and refuses the rest. Make each sheet in ChatGPT in Chrome (free, Yarin's account; about 45 sheets in a row use up its quota for some hours), save it as a PNG, then `gift_album.py import sNNN FILE.png`
-6. `gift_album.py render ID`, and look at every slide. Then "להמשיך" on the page finishes it: slides, captions, ZIP. Free
+5. Write the English `prompt` of each picture with its slide's words open beside you (the same man, woman or group the words speak to), then `gift_album.py sheets`: it plans only the picked carousels, four photos to a sheet, and refuses the rest. Make each sheet in ChatGPT in Chrome (free, Yarin's account; about 45 sheets in a row use up its quota for some hours), save it as a PNG, then `gift_album.py import sNNN FILE.png`
+6. `gift_album.py render ID`, and look at every slide, words against picture. Then "להמשיך" on the page finishes it: slides, captions, ZIP. Free
 
 The first 39 (25 / 12 / 2026) were made before this rule: 26 have all their pictures, 13 only a cover and show as text. 40 to 75 (26 / 12 / 2026) are words only.
 

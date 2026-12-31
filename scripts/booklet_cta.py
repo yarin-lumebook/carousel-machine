@@ -139,7 +139,7 @@ def main():
         print(json.dumps({"model": cfg["model"], "mode": "edit", "quality": cfg["quality"], "reference": "generated-assets/slide-01.png",
                           "booklet": {"prompt": PROMPTS["booklet"].format(scene=args.prompts), "size": OPENAI_SIZES["booklet"]},
                           "kid": {"prompt": PROMPTS["kid"], "size": OPENAI_SIZES["kid"]},
-                          "rules": "ask Yarin for a budget, give the estimated tokens and cost first, never exceed it, make nothing without his yes"},
+                          "rules": "make both in ChatGPT in Chrome, free, never the API (30 Dec 2026)"},
                          ensure_ascii=False, indent=2))
         return
     jobs = []

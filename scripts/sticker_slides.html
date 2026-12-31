@@ -23,7 +23,12 @@ img.st { display: block; will-change: transform; }
     linear-gradient(rgba(74,31,160,.07) 1.5px, transparent 1.5px), linear-gradient(90deg, rgba(74,31,160,.07) 1.5px, transparent 1.5px),
     linear-gradient(rgba(74,31,160,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(74,31,160,.03) 1px, transparent 1px);
   background-size: 135px 135px, 135px 135px, 27px 27px, 27px 27px; }
-.mat-bg .grid, .purple-bg .grid { background-image:
+/* the cover's mat is a very pale purple since 30 Dec 2026 (Yarin: "that same kind of bg just very pale and light purple instead of the dark grey") */
+.mat-bg .grid { background-image:
+    linear-gradient(rgba(74,31,160,.13) 2px, transparent 2px), linear-gradient(90deg, rgba(74,31,160,.13) 2px, transparent 2px),
+    linear-gradient(rgba(74,31,160,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(74,31,160,.05) 1px, transparent 1px);
+  background-size: 135px 135px, 135px 135px, 27px 27px, 27px 27px; }
+.purple-bg .grid { background-image:
     linear-gradient(rgba(255,255,255,.09) 2px, transparent 2px), linear-gradient(90deg, rgba(255,255,255,.09) 2px, transparent 2px),
     linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
   background-size: 135px 135px, 135px 135px, 27px 27px, 27px 27px; }
@@ -31,19 +36,19 @@ img.st { display: block; will-change: transform; }
 .purple-bg .tex { inset: 0; pointer-events: none; mix-blend-mode: soft-light; opacity: .35; background-size: cover; background-position: center; }
 .ruler { left: 0; right: 0; height: 22px; opacity: .3; background-image: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 27px); }
 .ruler.top { top: 0; } .ruler.bottom { bottom: 0; transform: scaleY(-1); }
-.paper-bg .ruler { color: var(--purple); } .mat-bg .ruler, .purple-bg .ruler { color: #fff; }
+.paper-bg .ruler, .mat-bg .ruler { color: var(--purple); } .purple-bg .ruler { color: #fff; }
 .handle { bottom: 34px; left: 0; right: 0; text-align: center; font-weight: 700; font-size: 26px; letter-spacing: .5px; direction: ltr; }
-.paper-bg .handle { color: rgba(26,20,36,.5); } .mat-bg .handle, .purple-bg .handle { color: rgba(255,255,255,.72); }
+.paper-bg .handle { color: rgba(26,20,36,.5); } .mat-bg .handle { color: rgba(26,20,36,.62); } .purple-bg .handle { color: rgba(255,255,255,.72); }
 
 /* a sticker: the whole picture, fitted in its box, never cropped */
 .sbox { }
 .sbox img.st { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 18px 20px rgba(0,0,0,.30)); }
-.mat-bg .sbox img.st, .purple-bg .sbox img.st { filter: drop-shadow(0 22px 26px rgba(0,0,0,.5)); }
+.purple-bg .sbox img.st { filter: drop-shadow(0 22px 26px rgba(0,0,0,.5)); }
 .ph { width: 100%; height: 100%; border: 6px dashed rgba(74,31,160,.45); border-radius: 50%; display: grid; place-items: center; text-align: center;
   padding: 12%; font-weight: 700; font-size: 34px; line-height: 1.2; color: rgba(74,31,160,.75); background: rgba(255,255,255,.35); }
-.mat-bg .ph, .purple-bg .ph { border-color: rgba(255,255,255,.55); color: rgba(255,255,255,.9); background: rgba(255,255,255,.08); }
+.purple-bg .ph { border-color: rgba(255,255,255,.55); color: rgba(255,255,255,.9); background: rgba(255,255,255,.08); }
 img.acc { filter: drop-shadow(0 12px 14px rgba(0,0,0,.28)); }
-.mat-bg img.acc, .purple-bg img.acc { filter: drop-shadow(0 14px 18px rgba(0,0,0,.45)); }
+.purple-bg img.acc { filter: drop-shadow(0 14px 18px rgba(0,0,0,.45)); }
 
 /* paper: the picture stretched to the box; the text sits in the paper's visible part (padding set from the picture) */
 /* the shadow is on a layer under the text: a shadow (filter) on the text's own box made headless Chrome drop the text */
@@ -148,7 +153,7 @@ async function build(D, n) {
   if (n === 1) {
     // layers, back to front: two accents behind the hero, the hero, the headline paper, the number sticker on its corner,
     // the purple strip, one small accent in front
-    html = `<section class="slide mat-bg cover" style="background:url('${K}bg-mat.png') center/cover">${frame}
+    html = `<section class="slide mat-bg cover" style="background:url('${K}bg-mat-light.png') center/cover">${frame}
       ${acc(1, 70, 150, 230, -18, "tilt", .1)}
       ${acc(2, 790, 110, 210, 14, "tilt", .6)}
       ${sbox(D.stickers.hero, "hero", 0, -3)}
@@ -286,7 +291,7 @@ function layout(n) {
     const extraX = p.classList.contains("card") ? 70 : p.classList.contains("s1") ? 46 : 40, extraY = p.classList.contains("card") ? 34 : 10;
     p.style.padding = `${a.t * H + extraY}px ${a.r * W + extraX}px ${a.b * H + extraY}px ${a.l * W + extraX}px`;
     const texts = [...p.querySelectorAll(".tx, .label")];
-    shrink(texts, () => p.scrollHeight > p.clientHeight + 1 || texts.some(t => t.scrollWidth > t.clientWidth + 1), p.classList.contains("card") ? 44 : 60, "text on paper", n);
+    shrink(texts, () => p.scrollHeight > p.clientHeight + 1 || texts.some(t => t.scrollWidth > t.clientWidth + 1 || [...t.querySelectorAll(".nb")].some(x => x.offsetWidth > W - (a.l + a.r) * W - 2 * extraX + 1)), p.classList.contains("card") ? 44 : 60, "text on paper", n);
     texts.forEach(t => { t.style.position = "relative"; t.style.top = inkShift(t) + "px"; });
   });
   // the item quote: as big as fits its block

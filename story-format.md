@@ -56,6 +56,7 @@ Shapes to rotate inside a carousel so no two neighbouring story slides look alik
 
 - `option.image` stays the cover brief (slide 1) and `option.character_anchor` stays the characters. Every slide from 2 to the last has `scene`: `{"action": "...", "setting": "..."}` in English, one concrete moment that matches that slide (same characters, same home, 3D animated). The CTA slide's scene is a calm, warm resolution.
 - Every scene keeps the upper third of the frame calm (a wall or soft background, no faces or hands there) and asks for no words, letters or numbers anywhere.
+- **Since 30 Dec 2026 the pictures are made in ChatGPT in Chrome, free, never the API** (README 2b); mentions of the OpenAI API below are history.
 - Production makes the cover first and every other slide from the approved cover as the reference image (same characters). Since 03 Nov 2026 the OpenAI Images API makes them and is the only picture source (README section 2b, `scripts/openai_generate.py`, settings in `scripts/openai_models.json`): the cover by text-to-image, the other slides as edits of it. Every stage that spends first shows its estimated tokens and cost and waits for Yarin's budget and yes.
 
 ### 5. Facts

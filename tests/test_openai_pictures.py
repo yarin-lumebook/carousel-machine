@@ -1,4 +1,5 @@
-"""Carousel Machine's pictures come from the OpenAI Images API only (03 Nov 2026), under Yarin's four rules for the key:
+"""Carousel pictures come from ChatGPT in Chrome since 30 Dec 2026 (class ChromePictures). The rest checks the retired API way, kept but off:
+Carousel Machine's pictures come from the OpenAI Images API only (03 Nov 2026), under Yarin's four rules for the key:
 always ask for a budget, never exceed it, tell the estimated tokens and cost before generating, create nothing without his
 explicit permission. No test touches the network or the real approved runs."""
 
@@ -17,6 +18,8 @@ SCRIPTS = HERE.parent / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 
 import carousel_lib as lib  # noqa: E402
+import chrome_pictures  # noqa: E402
+import openai_generate  # noqa: E402
 import openai_pictures as op  # noqa: E402
 import prepare_picture_jobs as pjobs  # noqa: E402
 import producer  # noqa: E402
@@ -135,7 +138,8 @@ class Client(unittest.TestCase):
 
 
 class Approval(unittest.TestCase):
-    """The producer never spends before Yarin approves a stage (rules 1 to 4)."""
+    """The producer never spends before Yarin approves a stage (rules 1 to 4). The retired API way."""
+    BACKEND = "openai"
 
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp(prefix="approval-"))
@@ -145,7 +149,7 @@ class Approval(unittest.TestCase):
         lib.write_json(self.run_dir / "jobs.json", jobs)
         lib.write_json(self.run_dir / "state.json", {"jobs": {"picture": {"status": "pending", "attempts": 0, "replacements": 0, "qa": None, "notes": []}}})
         self.store = self.tmp / "p.json"
-        self.patches = [mock.patch.object(producer, "PRODUCTIONS", self.store)]
+        self.patches = [mock.patch.object(producer, "PRODUCTIONS", self.store), mock.patch.object(lib, "PICTURE_BACKEND", self.BACKEND)]
         for p in self.patches:
             p.start()
         self.key = "2026-11-03/kid-1"
@@ -245,15 +249,48 @@ class Approval(unittest.TestCase):
         self.assertEqual((rec["status"], rec["grant"]), ("failed", None))
 
 
+class ChromePictures(Approval):
+    """Yarin, 30 Dec 2026: "make it in chatgpt in chrome, thats how we make carousels from now on, no api"."""
+    BACKEND = "chatgpt"
+    # the approval tests of the parent belong to the API way
+    test_a_started_carousel_stops_for_approval_and_makes_nothing = test_authorize_needs_a_clear_yes_and_a_budget_that_covers_the_estimate = None
+    test_authorize_grants_exactly_one_stage_and_resumes_it = test_another_take_asks_again_even_with_budget_left = None
+    test_declining_makes_nothing = test_an_approval_survives_a_restart_and_a_stale_permission_does_not = None
+
+    def test_a_started_carousel_waits_for_chatgpt_then_builds(self):
+        self.assertEqual(self.work_start(), [])   # nothing called, nothing to approve
+        rec = producer.get(self.key)
+        self.assertEqual((rec["status"], rec["missing"], rec["approval"]), ("pictures", ["picture"], None))
+        lib.write_placeholder_png(self.tmp / "dl.png", 1122, 1402, seed=5)
+        out = chrome_pictures.import_picture(self.run_dir, "picture", self.tmp / "dl.png")
+        self.assertEqual((lib.png_size(out), chrome_pictures.missing(self.run_dir)), ((1024, 1280), []))
+        with mock.patch.object(producer, "_compose") as compose:
+            self.work_start()
+        compose.assert_called_once()
+
+    def test_a_wrong_picture_is_kept_aside_and_asked_for_again(self):
+        lib.write_placeholder_png(self.tmp / "dl.png", 1122, 1402, seed=5)
+        chrome_pictures.import_picture(self.run_dir, "picture", self.tmp / "dl.png")
+        chrome_pictures.redo(self.run_dir, "picture", "fix the hands")
+        self.assertEqual(chrome_pictures.missing(self.run_dir), ["picture"])
+        self.assertTrue((self.run_dir / "generated-assets" / "rejected" / "picture-attempt1.png").exists())
+        ask = chrome_pictures.prompt(self.run_dir, "picture")
+        self.assertIn("fix the hands", ask)
+        self.assertNotIn("\n", ask)   # a line break would send the message early
+
+    def test_the_api_runner_refuses(self):
+        with mock.patch.object(sys, "argv", ["openai_generate.py", str(self.run_dir), "run", "--max-usd", "5"]), \
+                mock.patch.object(op, "OpenAIImages", side_effect=AssertionError("no call")):
+            with self.assertRaises(SystemExit) as ctx:
+                openai_generate.main()
+        self.assertIn("API is off", str(ctx.exception))
+
+
 class Page(unittest.TestCase):
-    def test_the_page_asks_for_the_budget_and_names_no_other_tool(self):
+    def test_the_page_says_chatgpt_and_promises_no_api(self):
         js = studio.APP_JS
-        for part in ("approvalBox", "'authorize'", "confirmed: true", "תקציב", "הערכת טוקנים", "הערכת עלות"):
-            self.assertIn(part, js)
-        # the Sticker List carousels make their stickers in ChatGPT in Chrome (Yarin, 11 Dec 2026, that format only):
-        # ChatGPT may be named in their two functions and nowhere else on the page
-        start, end = js.index("/* A Sticker List carousel"), js.index("async function saveEdits()")
-        self.assertNotIn("ChatGPT", js[:start] + js[end:])
+        self.assertIn("ב-ChatGPT בכרום, בלי עלות", js)
+        self.assertNotIn("ויתבקשו תקציב ואישור", js)
         self.assertNotIn("fal", js.lower().replace("falsy", "").replace("false", "").replace("fallback", "").replace("falls", ""))
 
     def test_nothing_in_the_pipeline_scripts_reaches_another_image_tool(self):

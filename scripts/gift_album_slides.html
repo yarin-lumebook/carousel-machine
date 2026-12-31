@@ -77,7 +77,7 @@ const R={ print(d,i){const tilt=d.straight?0:[-1.6,1.4,-1.1,1.8][i%4],top=d.num&
    (d.chiptext?`<div class="chip" style="left:50%;transform:translateX(-50%) rotate(-2deg);top:${hh+36}px;font-size:40px">${d.chiptext}</div>`:"")+AT.replace('class="at"','class="at" style="color:#fff;opacity:1;text-shadow:0 1px 8px #000"')},
  book(d){return H(d.head,46,980,132,112,{s:`color:${d.fg}`})+L(d.line,184,140,54,{s:`color:${d.fg}`})+
    `<div class="bk" style="${U(d.cover)};left:237px;top:362px;width:616px;height:862px"></div>`+NUM(d.num,790,1010)+MOCK(140,1150)+AT.replace('class="at"',`class="at" style="color:${d.fg}"`)},
- coverBooks(d){const X=[[-40,760,-13],[700,760,13],[110,690,-7],[560,690,7],[330,650,0]];
+ coverBooks(d){const X=[[30,760,-9],[630,760,9],[110,690,-7],[560,690,7],[330,650,0]];
   return H(d.head,50,1000,400,190,{s:`color:${d.fg}`})+`<div class="chip" style="left:50%;transform:translateX(-50%);top:474px;font-size:46px;background:#1A1424;color:#fff;padding:12px 34px 16px">${d.pill}</div>`+
    X.map((p,k)=>`<div class="bk" style="${U(d.covers[k])};left:${p[0]}px;top:${p[1]}px;width:420px;height:588px;transform:rotate(${p[2]}deg)"></div>`).join("")},
  shareBooks(d){const n=d.covers.length,cols=n>6?4:3,w=n>6?218:252,h=w*1.4,gx=n>6?30:52,gy=58,W=cols*w+(cols-1)*gx,x0=(1080-W)/2;let o="";
@@ -89,8 +89,9 @@ const R={ print(d,i){const tilt=d.straight?0:[-1.6,1.4,-1.1,1.8][i%4],top=d.num&
    H(d.head,924,d.num?760:980,d.head.includes("\n")?220:150,108,{s:d.num?"left:60px":""})+L(d.line,d.head.includes("\n")?1144:1082,d.head.includes("\n")?122:176,56)+AT},
  art(d){return `<div class="abs" style="inset:0;background:radial-gradient(circle at 50% 65%,#4b4bb0,#1B1B46 62%)"></div>`+H(d.head,44,990,330,150)+`<div class="bk" style="${U(d.img)};left:238px;top:400px;width:606px;height:848px;transform:rotate(-2deg)"></div>`+MOCK(150,1170)+AT},
  page(d){const run=d.running||"אל תגידו לאמא, ספר לדוגמה";let b="";
-  if(d.talk)b=`<div class="abs" style="left:110px;right:110px;top:210px;bottom:190px;display:flex;flex-direction:column;justify-content:center;gap:44px">${d.talk.map(([w,t])=>`<div style="align-self:${w=="me"?"flex-start":"flex-end"};max-width:780px;font-size:92px;line-height:1.12;font-weight:${w=="me"?500:800}">״${t.replace(/\n/g,"<br>")}״</div>`).join("")}</div>`;
-  else if(d.illo)b=`<div class="abs ph" style="${U(d.illo)};left:190px;top:140px;width:700px;height:700px;border-radius:6px;background-position:center"></div><div class="abs" style="left:100px;right:100px;top:880px;height:340px;display:grid;place-items:center;text-align:center;font-size:62px;line-height:1.26;font-weight:600"><div>${d.text.replace(/==(.+?)==/g,"<mark>$1</mark>").replace(/\n/g,"<br>")}</div></div>`;
+  if(d.talk&&d.illo)b=`<div class="abs ph" style="${U(d.illo)};left:190px;top:130px;width:700px;height:640px;border-radius:6px;background-position:center"></div><div class="abs" style="left:110px;right:110px;top:800px;height:440px;display:flex;flex-direction:column;justify-content:center;gap:14px">${d.talk.map(([w,t])=>`<div style="align-self:${w=="me"?"flex-start":"flex-end"};max-width:780px;font-size:${d.talk.length>2?58:70}px;line-height:1.15;font-weight:${w=="me"?500:800}">״${t.replace(/\n/g,"<br>")}״</div>`).join("")}</div>`;
+  else if(d.talk)b=`<div class="abs" style="left:110px;right:110px;top:210px;bottom:190px;display:flex;flex-direction:column;justify-content:center;gap:44px">${d.talk.map(([w,t])=>`<div style="align-self:${w=="me"?"flex-start":"flex-end"};max-width:780px;font-size:92px;line-height:1.12;font-weight:${w=="me"?500:800}">״${t.replace(/\n/g,"<br>")}״</div>`).join("")}</div>`;
+  else if(d.illo)b=`<div class="abs ph" style="${U(d.illo)};left:190px;top:140px;width:700px;height:700px;border-radius:6px;background-position:center"></div><div class="abs" style="left:100px;right:100px;top:865px;height:340px;display:grid;place-items:center;text-align:center;font-size:58px;line-height:1.22;font-weight:600"><div>${d.text.replace(/==(.+?)==/g,"<mark>$1</mark>").replace(/\n/g,"<br>")}</div></div>`;
   else b=H(d.text,150,900,1040,100,{s:"font-family:Ruhl;font-weight:600;line-height:1.3;letter-spacing:0"});
   return `<div class="run">${run}</div>`+b+`<div class="pn">${d.p*2+1}</div><div class="at" style="font-family:Heebo">@lumebook.il</div>`},
  spread(d){const box=q=>{const right=q[1]>=50,x=right?(q[1]-50)*2:q[1]*2;return [right,`<div class="abs ph" style="${U(q[0])};left:${x}%;top:${q[2]}%;width:${q[3]*2}%;height:${q[4]}%;${q[5]?`background-position:${q[5]}`:""}"></div>`]};const rr=d.ph.map(box);
@@ -113,13 +114,28 @@ const R={ print(d,i){const tilt=d.straight?0:[-1.6,1.4,-1.1,1.8][i%4],top=d.num&
    H(d.line.split("\n").map(x=>`==${x}==`).join("\n"),1008,940,200,86,{s:"font-family:Ruhl;letter-spacing:0;line-height:1.2"})+`<div class="pn">${+d.num*2+1}</div><div class="at" style="font-family:Heebo">@lumebook.il</div>`},
  /* two photos side by side, for then and now */
  coverSplit(d){const half=(q,x)=>`<div class="abs ph" style="${U(q.img)};left:${x}px;top:400px;width:540px;bottom:0;background-position:50% 35%"></div><div class="abs" style="left:${x}px;width:540px;bottom:86px;display:grid;place-items:center;z-index:4"><div style="background:#fff;color:#1A1424;font-weight:900;font-size:62px;border-radius:18px;padding:6px 36px 12px;box-shadow:0 10px 24px #0007">${q.who}</div></div>`;
-   return half(d.a,540)+half(d.b,0)+`<div class="abs" style="left:532px;top:400px;width:16px;bottom:0;background:#fff"></div>`+VS(470,690,140,48)+H(d.head,40,1000,320,150)+AT.replace('class="at"','class="at" style="opacity:1;z-index:6;text-shadow:0 1px 8px #000"')},
+   return half(d.a,540)+half(d.b,0)+``+VS(470,690,140,48)+H(d.head,40,1000,320,150)+AT.replace('class="at"','class="at" style="opacity:1;z-index:6;text-shadow:0 1px 8px #000"')},
  split(d){const half=(q,y,right)=>`<div class="abs" style="top:${y}px;left:0;right:0;height:675px;background:${q.bg};color:${q.fg}"><div class="abs ph" style="${U(q.img)};top:0;bottom:0;${right?"right":"left"}:0;width:560px;background-position:50% 50%"></div><div class="abs" style="${right?"left":"right"}:0;width:520px;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px"><div style="background:#fff;color:#1A1424;font-weight:900;font-size:54px;border-radius:16px;padding:4px 32px 9px">${q.who}</div><div class="fit h" data-w="470" data-h="360" data-max="96">${T(q.text)}</div></div></div>`;
    return half(d.a,0,true)+half(d.b,675,false)+`<div class="abs" style="left:0;right:0;top:668px;height:14px;background:#fff"></div>`+VS(474,609,132,46)+AT.replace('class="at"',`class="at" style="left:auto;width:520px;color:${d.b.fg}"`)},
  share(d){const n=(d.prints||[]).length,A=n>2?[[60,560,440,430,-8],[580,560,440,430,8],[300,500,480,480,-1]]:n==2?[[70,520,500,480,-6],[520,560,500,480,5]]:[[200,440,680,560,-2]],I=n>2?[0,2,1]:[0,1];let o=d.cover?"":A.map((p,k)=>POL(d.prints[I[k]],p[0],p[1],p[2],p[3],"",p[4])).join("");
    if(d.cover)o=`<div class="bk" style="${U(d.cover)};left:330px;top:440px;width:430px;height:602px;transform:rotate(-4deg)"></div>`+MOCK(230,960);
    return H(d.head,60,980,320,150)+o+PLANE(d.cover?730:800,d.cover?880:960,220)+`<div class="abs" style="left:0;right:0;top:1166px;display:grid;place-items:center;z-index:8"><div style="background:#FFEA00;color:#1A1424;border-radius:20px;padding:12px 34px 16px"><div class="fit h" data-w="900" data-h="80" data-max="60" style="font-weight:800">${T(d.line)}</div></div></div>`+AT},
 };
+/* never cut the people, and no blur (Yarin, 30 Dec 2026): each frame takes its picture's own shape, on the slide's plain colour */
+async function whole(){const q=[...document.querySelectorAll(".s .ph, .s .pol .im, .s .iph .scr > div:first-child")];
+ await Promise.all(q.map(e=>new Promise(done=>{const m=/url\(["']?(.+?)["']?\)/.exec(e.style.backgroundImage);if(!m)return done();const i=new Image();i.onerror=done;i.onload=()=>{
+  const r=i.width/i.height,s=e.closest(".s"),b=parseFloat(getComputedStyle(e).borderTopWidth)||0;
+  if(!e.clientWidth||!e.clientHeight||Math.abs(e.clientWidth/e.clientHeight/r-1)<.03)return done();
+  const pol=e.closest(".pol");
+  if(pol){const h=e.offsetHeight,w=Math.round(h*r);if(w<pol.clientWidth-52){pol.style.left=(parseFloat(pol.style.left)+(pol.offsetWidth-w-52)/2)+"px";pol.style.width=(w+52)+"px";const f=pol.querySelector(".cap .fit");if(f)f.dataset.w=w-18}else e.style.height=Math.round(e.offsetWidth/r)+"px";return done()}
+  if(e.closest(".iph")){e.style.backgroundSize="contain";e.style.backgroundRepeat="no-repeat";return done()}
+  const top=s.matches(".photo")&&s.querySelector(":scope > .chip")?92:0,bot=s.matches(".full")?44:s.matches(".photo")?58:0;
+  const bare=s.matches(".full,.photo,.product")&&!b,edge=bare?14:b;
+  const X=e.offsetLeft,Y=e.offsetTop+top+(bare&&!e.offsetTop?24:0),W=e.offsetWidth,H=e.offsetHeight-top-bot-(bare&&!e.offsetTop?24:0);
+  let w=W-2*edge,h=w/r;if(h>H-2*edge){h=H-2*edge;w=h*r}
+  Object.assign(e.style,{left:(X+(W-w-2*edge)/2)+"px",top:(Y+(H-h-2*edge)/2)+"px",width:(w+2*edge)+"px",height:(h+2*edge)+"px",right:"auto",bottom:"auto",boxSizing:"border-box",backgroundSize:"cover",backgroundPosition:"center",backgroundOrigin:"content-box",backgroundClip:"content-box"});
+  if(bare)Object.assign(e.style,{border:"0",padding:"14px",backgroundColor:"#fff",borderRadius:"14px",boxShadow:"0 18px 40px #0006"});
+  done()};i.src=m[1]})))}
 function fit(el,deck,n){const W=+el.dataset.w,HH=+el.dataset.h;let f=+el.dataset.max;const ls=[...el.querySelectorAll(".ln")];
  const ok=()=>{el.style.fontSize=f+"px";return ls.every(l=>l.offsetWidth<=W)&&ls.reduce((a,l)=>a+l.offsetHeight,0)<=HH};
  while(!ok()&&f>24)f*=.975;return f}
@@ -128,6 +144,7 @@ window.build=async(deck)=>{document.title="loading";document.body.querySelectorA
  await document.fonts.ready;await Promise.all(["900 40px Heebo","600 40px Heebo","600 40px Ruhl"].map(f=>document.fonts.load(f,"אבג")));
  const urls=new Set();document.querySelectorAll(".s *").forEach(e=>{const m=/url\("(.+?)"\)/.exec(getComputedStyle(e).backgroundImage||"");if(m)urls.add(m[1]);if(e.tagName=="IMG")urls.add(e.src)});
  await Promise.all([...urls].map(u=>new Promise(r=>{const i=new Image();i.onload=r;i.onerror=()=>{P.push("missing picture "+u);r()};i.src=u})));
+ await whole();
  document.querySelectorAll(".s").forEach((s,i)=>{s.querySelectorAll(".fit").forEach(e=>{const f=fit(e);if(f<44&&!e.closest(".pol"))P.push(`${deck.id} slide ${i+1}: small text ${Math.round(f)}px`);if(e.closest(".pol")&&f<36)P.push(`${deck.id} slide ${i+1}: small caption ${Math.round(f)}px`)});});
  return {n:deck.slides.length,problems:P}};
 document.title="ready";

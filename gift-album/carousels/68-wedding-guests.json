@@ -24,7 +24,7 @@
       "bg": "wine",
       "num": "1",
       "head": "ערימת\nהעקבים",
-      "line": "אף אחת לא לוקחת אחריות",
+      "line": "כולן רוקדות יחפות",
       "img": "pic:p1"
     },
     {
@@ -95,28 +95,36 @@
   ],
   "pictures": {
     "c": {
-      "what_he": "רחבת ריקודים מהטלפון של אורח, מטושטש ושמח"
+      "what_he": "רחבת ריקודים מהטלפון של אורח, מטושטש ושמח",
+      "prompt": "a wedding dance floor photographed by a guest's phone from inside the crowd, slightly blurry and tilted, arms in the air, very happy people, coloured lights"
     },
     "p1": {
-      "what_he": "ערימת נעלי עקב מתחת לשולחן"
+      "what_he": "ערימת נעלי עקב מתחת לשולחן",
+      "prompt": "a messy pile of many high heeled shoes under a wedding table with a long white tablecloth"
     },
     "p2": {
-      "what_he": "דוד מבוגר רוקד נמוך עם עניבה על הראש"
+      "what_he": "דוד מבוגר רוקד נמוך עם עניבה על הראש",
+      "prompt": "an uncle in his sixties with his tie around his head dancing very low with bent knees on a wedding dance floor, people cheering"
     },
     "p3": {
-      "what_he": "סבתא עם שלוש צלחות קינוח"
+      "what_he": "סבתא עם שלוש צלחות קינוח",
+      "prompt": "a grandmother in an evening dress at a wedding dessert buffet, balancing three plates full of different desserts, caught by surprise"
     },
     "p4": {
-      "what_he": "חתן אוכל עם ידיים במטבח של אולם"
+      "what_he": "חתן אוכל עם ידיים במטבח של אולם",
+      "prompt": "a groom in a white shirt and loosened bow tie standing in an event hall kitchen next to a trash bin, eating hungrily with his hands from a tray"
     },
     "p5": {
-      "what_he": "ילדים ישנים על כיסאות באולם"
+      "what_he": "ילדים ישנים על כיסאות באולם",
+      "prompt": "two children in formal clothes fast asleep across a row of banquet chairs at a wedding, a jacket over them as a blanket"
     },
     "p6": {
-      "what_he": "שלוש חברות צוחקות מול מראה, אחת עם השמלה ביד"
+      "what_he": "שלוש חברות צוחקות מול מראה, אחת עם השמלה ביד",
+      "prompt": "three women friends in evening dresses laughing in front of a restroom mirror at a wedding, one of them holding up the hem of her long dress"
     },
     "p7": {
-      "what_he": "כלה עם כפכפים אוכלת פיצה ברכב"
+      "what_he": "כלה עם כפכפים אוכלת פיצה ברכב",
+      "prompt": "a bride in her wedding dress and flip flops eating a slice of pizza in the passenger seat of a parked car at night, plain pizza box on her lap"
     }
   },
   "caption": "7 תמונות מהחתונה שהצלם לא תפס 💃\n\n1 ערימת העקבים\n2 הדוד על הרחבה\n3 סבתא והקינוח\n4 החתן אוכל סוף סוף\n5 הילדים שנרדמו\n6 השיחה בשירותים\n7 הדרך הביתה\n\nשלחו לחברים שהיו בחתונה 💌\n\n#חתונה #תמונותחתונה #אלבוםתמונות",

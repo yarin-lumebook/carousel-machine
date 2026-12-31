@@ -1,0 +1,25 @@
+{
+  "name": "s072",
+  "slots": [
+    {
+      "id": "56-good-friend",
+      "pic": "p5",
+      "prompt": "a woman of about 35 with long dark curly hair and a green sweater standing in an apartment doorway in the evening holding a big plain ice cream tub and two spoons, warm smile"
+    },
+    {
+      "id": "56-good-friend",
+      "pic": "p6",
+      "prompt": "a woman of about 35 with long dark curly hair and a green evening dress speaking into a microphone at a wedding with a mischievous grin, beside her a bride with straight light brown hair in a white dress covering her face with her hand in embarrassment and laughing"
+    },
+    {
+      "id": "61-dad-jokes",
+      "pic": "c",
+      "prompt": "a father in his fifties laughing loudly at his own joke at a family dinner table, his wife, teenage son and adult daughter all with a hand on their face"
+    },
+    {
+      "id": "65-mom-hiding",
+      "pic": "c",
+      "prompt": "a mother around 40 with dark hair in a bun taking a photo with her phone, facing us, the phone hiding most of her face, her husband and two children seen from behind posing for her in a park"
+    }
+  ]
+}

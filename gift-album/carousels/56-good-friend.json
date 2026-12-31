@@ -93,25 +93,33 @@
   ],
   "pictures": {
     "c": {
-      "what_he": "שתי חברות בנות 35 צוחקות במטבח"
+      "what_he": "שתי חברות בנות 35 צוחקות במטבח",
+      "prompt": "two best friends laughing hard in a home kitchen: a woman of about 35 with long dark curly hair and a green sweater, and a woman of about 35 with straight light brown shoulder length hair and a white shirt"
     },
     "p1": {
-      "what_he": "חברה עם ראש בתוך המקרר"
+      "what_he": "חברה עם ראש בתוך המקרר",
+      "prompt": "a woman of about 35 with long dark curly hair and a green sweater with her head deep inside an open home fridge, looking for food, seen from the side"
     },
     "p2": {
-      "what_he": "חברה מנידה בראש ליד וילון של תא מדידה"
+      "what_he": "חברה מנידה בראש ליד וילון של תא מדידה",
+      "hears": "she",
+      "prompt": "a woman of about 35 with long dark curly hair and a green sweater standing beside a clothing store fitting room curtain, shaking her head no with a funny strict face, at a woman of about 35 with straight light brown shoulder length hair and an ugly oversized orange dress who is peeking out of the fitting room"
     },
     "p3": {
-      "what_he": "שתי חברות מציצות בטלפון, אצבע על המסך"
+      "what_he": "שתי חברות מציצות בטלפון, אצבע על המסך",
+      "prompt": "two women friends close together looking at one phone, a woman of about 35 with long dark curly hair and a green sweater with her finger about to tap the screen and a critical face, and a woman of about 35 with straight light brown shoulder length hair and a white shirt laughing"
     },
     "p4": {
-      "what_he": "חברה מקשיבה בכעס מצחיק עם כרית"
+      "what_he": "חברה מקשיבה בכעס מצחיק עם כרית",
+      "prompt": "a woman of about 35 with long dark curly hair and a green sweater on a sofa hugging a pillow tightly, listening with a comically furious loyal expression to a woman of about 35 with straight light brown shoulder length hair and a white shirt"
     },
     "p5": {
-      "what_he": "חברה בפתח דלת עם גלידה ושתי כפיות"
+      "what_he": "חברה בפתח דלת עם גלידה ושתי כפיות",
+      "prompt": "a woman of about 35 with long dark curly hair and a green sweater standing in an apartment doorway in the evening holding a big plain ice cream tub and two spoons, warm smile"
     },
     "p6": {
-      "what_he": "חברה עם מיקרופון, כלה מסתירה פנים"
+      "what_he": "חברה עם מיקרופון, כלה מסתירה פנים",
+      "prompt": "a woman of about 35 with long dark curly hair and a green evening dress speaking into a microphone at a wedding with a mischievous grin, beside her a bride with straight light brown hair in a white dress covering her face with her hand in embarrassment and laughing"
     }
   },
   "caption": "6 דברים שחברה טובה עושה בלי לשאול 💗\n\n1 פותחת לך את המקרר\n2 אומרת לא\n3 מוחקת תמונות\n4 כועסת על האקס\n5 באה עם גלידה\n6 זוכרת הכול\n\nשלחי לה 💌\n\n#חברות #מתנהלחברה #ספרמתנה",

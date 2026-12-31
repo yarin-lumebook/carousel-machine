@@ -1,0 +1,25 @@
+{
+  "name": "s065",
+  "slots": [
+    {
+      "id": "43-late-friend",
+      "pic": "p4",
+      "prompt": "a hamburger and a bowl of sweet potato fries served on a restaurant table in front of an empty chair, nobody sitting there"
+    },
+    {
+      "id": "43-late-friend",
+      "pic": "p5",
+      "prompt": "a tall man around 30 with messy black curls, a short beard and a mustard yellow hoodie sitting on the stairs of an apartment building stairwell, hurriedly tying his shoe, one shoe still off"
+    },
+    {
+      "id": "43-late-friend",
+      "pic": "p6",
+      "prompt": "a tall man around 30 with messy black curls, a short beard and a mustard yellow hoodie walking into a restaurant with arms wide open and a huge charming smile, friends at a table with empty plates in the foreground"
+    },
+    {
+      "id": "49-bachelor-plan",
+      "pic": "c1",
+      "prompt": "five men around 30 sitting around a living room table in the evening, excitedly planning with a notebook and a laptop, pointing"
+    }
+  ]
+}

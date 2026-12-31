@@ -1,0 +1,25 @@
+{
+  "name": "s062",
+  "slots": [
+    {
+      "id": "17-mother-in-law-gifts",
+      "pic": "p5",
+      "prompt": "a plain blank gift envelope and a rolled white towel on a table beside a glass of tea"
+    },
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "p1",
+      "prompt": "an aunt in her sixties in an evening dress grabbing the arm of a young single man at a wedding"
+    },
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "p2",
+      "prompt": "a young woman at a wedding smiling politely and very confused at an enthusiastic older aunt who is talking to her"
+    },
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "p3",
+      "prompt": "an aunt in her sixties interviewing two adult cousins beside a wedding bar"
+    }
+  ]
+}

@@ -23,54 +23,54 @@
       "t": "full",
       "bg": "#3F4A1F",
       "num": "13:40",
-      "head": "התיק נכנס\nלפניו",
+      "head": "כל התיק\nלכביסה",
       "label": "ישר למכונה",
-      "line": "שלוש מכונות כביסה\nועוד לא פתחנו את הגרביים",
+      "line": "אמא ממלאת מכונה ראשונה\nויש עוד שתיים בתור",
       "img": "pic:p1"
     },
     {
       "t": "full",
       "bg": "#3F4A1F",
       "num": "13:50",
-      "head": "הארוחה\nשלפני הארוחה",
+      "head": "ישר\nמהסיר",
       "label": "מול המקרר",
-      "line": "ישר מהסיר, בעמידה\nצלחת זה למי שיש לו זמן",
+      "line": "לא מחכה לארוחה\nולא לצלחת",
       "img": "pic:p2"
     },
     {
       "t": "full",
       "bg": "#3F4A1F",
       "num": "14:30",
-      "head": "״רק שם את\nהראש רגע״",
-      "label": "עם הנעליים",
-      "line": "שעתיים אחר כך\nהנעליים עדיין עליו",
+      "head": "נרדם עם\nהנעליים",
+      "label": "על הספה",
+      "line": "אמר שהוא רק נח רגע\nעברו שעתיים",
       "img": "pic:p3"
     },
     {
       "t": "full",
       "bg": "#3F4A1F",
       "num": "17:00",
-      "head": "כל הבית\nלוחש",
-      "label": "ששש",
-      "line": "מי שמדליק שואב\nעף מהבית",
+      "head": "ששש\nהוא ישן",
+      "label": "אחר הצהריים",
+      "line": "אף אחד בבית\nלא מדליק שואב",
       "img": "pic:p4"
     },
     {
       "t": "full",
       "bg": "#3F4A1F",
       "num": "20:00",
-      "head": "הסיפור\nבגרסה לאמא",
+      "head": "אמא לא\nמפסיקה להעמיס",
       "label": "שולחן שישי",
-      "line": "לאמא ״שקט לגמרי״\nלחבר יש גרסה אחרת",
+      "line": "הוא עוד באמצע הצלחת\nוהיא כבר מוסיפה",
       "img": "pic:p5"
     },
     {
       "t": "full",
       "bg": "#3F4A1F",
       "num": "06:00",
-      "head": "מגדל\nהקופסאות",
+      "head": "אמא ארזה לו\nאוכל לשבוע",
       "label": "יום ראשון, חוזרים",
-      "line": "אוכל לשבועיים\nהצוות מחסל עד עשר בבוקר",
+      "line": "הצוות שלו\nמחכה לקופסאות",
       "img": "pic:p6"
     },
     {
@@ -90,7 +90,7 @@
       "t": "share",
       "bg": "#3F4A1F",
       "head": "שלחו לאמא\nשל חייל",
-      "line": "היא כבר מבשלת מיום שלישי",
+      "line": "היא מחכה לחיבוק הזה כל השבוע",
       "prints": [
         "pic:c"
       ]
@@ -102,8 +102,8 @@
       "prompt": "a mother hugging her tall son of twenty, in a plain olive uniform without any badges, at the apartment door, a big duffel bag on the floor"
     },
     "p1": {
-      "what_he": "תיק ענק ליד המכונה",
-      "prompt": "a huge olive duffel bag spilling clothes beside a washing machine in a small laundry corner"
+      "what_he": "אמא דוחפת מדים למכונת הכביסה",
+      "prompt": "a woman in her late forties with curly dark hair tied back, black long sleeve top and jeans, kneeling and pushing olive green uniform shirts and trousers into an open washing machine, a big open olive duffel bag beside her and a large pile of more olive laundry waiting"
     },
     "p2": {
       "what_he": "אוכל מהסיר מול המקרר",
@@ -114,18 +114,18 @@
       "prompt": "a young Israeli man of twenty with short hair, asleep on a living room sofa with his boots still on, a dog asleep on his legs"
     },
     "p4": {
-      "what_he": "כל הבית על קצות האצבעות",
-      "prompt": "a mother and a small girl tiptoeing past a living room door, the mother with a finger on her lips"
+      "what_he": "אמא משתיקה את האחות, החייל ישן מאחור",
+      "prompt": "in the foreground his mother, a woman in her late forties with curly dark hair tied back, black long sleeve top and jeans holds one finger on her lips and stops a small girl who was about to switch on a vacuum cleaner; clearly visible right behind them her son, a tall young Israeli man of twenty with thick short dark wavy hair, in an olive t shirt, fast asleep on the living room sofa"
     },
     "p5": {
-      "what_he": "מספר בשולחן שישי",
-      "prompt": "a young Israeli man of twenty with short hair, in a white shirt telling a story at a crowded family dinner table, his father laughing"
+      "what_he": "אמא מעמיסה אוכל על הצלחת של החייל",
+      "prompt": "at a Friday night family dinner table his mother, a woman in her late forties with curly dark hair tied back, black long sleeve top and jeans is piling a big serving spoon of food onto the already overflowing plate of her son, a tall young Israeli man of twenty with thick short dark wavy hair, in a white shirt, who is still chewing and raises both hands to say enough, laughing"
     },
     "p6": {
-      "what_he": "מגדל קופסאות ליד התיק",
-      "prompt": "a tall tower of plastic food containers beside a packed olive bag at an apartment door at dawn"
+      "what_he": "אמא מעמיסה קופסאות אוכל על החייל בדלת",
+      "prompt": "at the apartment front door at dawn his mother, a woman in her late forties with curly dark hair tied back, black long sleeve top and jeans is loading a very tall wobbling stack of clear plastic food containers into the arms of her son, a tall young Israeli man of twenty with thick short dark wavy hair, in a plain olive uniform without any badges, a big olive backpack on his back"
     }
   },
-  "caption": "מה קורה בבית כשחייל חוזר לשבת? 🧺\n\n13:40 התיק נכנס לפניו\n13:50 הארוחה שלפני הארוחה\n14:30 ״רק שם את הראש רגע״\n17:00 כל הבית לוחש\n20:00 הסיפור בגרסה לאמא\n06:00 מגדל הקופסאות\n\nשלחו לאמא של חייל 💌\n\n#חיילים #שבתבבית #אלבוםתמונות",
+  "caption": "מה קורה בבית כשחייל חוזר לשבת? 🧺\n\n13:40 כל התיק לכביסה\n13:50 ישר מהסיר\n14:30 נרדם עם הנעליים\n17:00 ששש הוא ישן\n20:00 אמא לא מפסיקה להעמיס\n06:00 אמא ארזה לו אוכל לשבוע\n\nשלחו לאמא של חייל 💌\n\n#חיילים #שבתבבית #אלבוםתמונות",
   "fb_text": ""
 }

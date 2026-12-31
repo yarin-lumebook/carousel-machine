@@ -272,7 +272,7 @@ def state(batch_id=None):
             "grades": {k: v for k, v in grades.load()["grades"].items() if k in keys},
             "runs": {k: producer.with_postiz(v) for k, v in producer.load()["runs"].items() if k in keys},
             "unsent": bool(grades_unsent()), "next_run_he": when_he(nxt), "qa": list(producer.QA_CHECKS_HE),
-            "backend": lib.picture_backend(),   # "openai" since 03 Nov 2026: the only picture source; every stage waits for Yarin's budget and yes
+            "backend": lib.picture_backend(),   # "chatgpt" since 30 Dec 2026: free, made by Claude in ChatGPT in Chrome
             "post_hour": int((lib.read_json(lib.ROOT / "shared" / "facts.json").get("postiz") or {}).get("default_hour", 6)),
             # the content calendar's weekly plan (11 Nov 2026): the time the Postiz box starts on, per weekday of the carousel's day (0 = Sunday)
             "mixes": mix_info(), "kid_times": {k: v.get("kid") for k, v in ((lib.read_json(lib.ROOT / "sites" / "content-calendar" / "posting-hours.json") or {}).get("plan") or {}).items()},
@@ -699,10 +699,10 @@ function renderPicks() {
   const lw = $('#pk-wait'); lw.textContent = '';
   if (!wait.length) lw.append(el('p', 'pk-empty', 'עוד לא נבחרה קרוסלה. ״+ להפקה״ על קרוסלה ברשת מוסיף אותה לכאן.'));
   wait.forEach(it => lw.append(pickRow(it, true)));
-  const paid = wait.some(i => i.kind === 'kid' || i.kind === 'expert');   // pictures come from the OpenAI API: each stage asks for a budget and a yes first (03 Nov 2026)
+  const paid = wait.some(i => i.kind === 'kid' || i.kind === 'expert');   // pictures come from ChatGPT in Chrome, free (30 Dec 2026)
   const tpaid = wait.filter(i => isTest(i) && i.budget && i.budget.images), tsum = tpaid.reduce((a, i) => a + Number(i.budget.budget_usd || 0), 0);
   const b = $('#hs-send'); b.disabled = !wait.length; b.textContent = wait.length > 1 ? `להפיק את כולן (${wait.length})` : 'להפיק';
-  $('#pk-cost').textContent = !wait.length ? '' : paid ? 'ההפקה מקפיאה את הטקסט בלי עלות. לפני שנוצרת תמונה תוצג הערכה של טוקנים ועלות, ויתבקשו ממך תקציב ואישור. בלי זה לא נוצרת שום תמונה.'
+  $('#pk-cost').textContent = !wait.length ? '' : paid ? 'ההפקה שומרת את הטקסט, ואז Claude מכין את התמונות ב-ChatGPT בכרום, בלי עלות.'
     : tpaid.length ? `${tpaid.length === 1 ? 'לקרוסלה אחת יש תמונה' : tpaid.length + ' קרוסלות עם תמונות'} לייצר, עד ${usd(tsum)} בסך הכול. הלחיצה היא האישור שלך לתקציב של כל אחת מהן. השאר בלי עלות.` : 'ייצוא בלי עלות.';
   const lg = $('#pk-going'); lg.textContent = ''; $('#pk-going-h').hidden = !going.length;
   going.forEach(it => lg.append(pickRow(it, false)));
@@ -1118,9 +1118,8 @@ function renderProd() {
   }
   if (!r) {
     if (!blocked) box.append(el('p', 'in-keys', it.kind === 'reco' ? 'השקופיות כבר מוכנות: ייצוא ל-ZIP עם כיתוב, בלי עלות.'
-      : (isStory(it) ? 'תמונה לכל שקופית, דרך ה-API של OpenAI. קודם השער, ואחרי שמאשרים אותו שאר התמונות. השקופיות וה-ZIP נבנים לבד.'
-        : 'תמונה אחת לכל הקרוסלה, דרך ה-API של OpenAI. אחרי שמאשרים אותה השקופיות וה-ZIP נבנים לבד.')
-      + ' לפני כל יצירה תוצג הערכת טוקנים ועלות, ויתבקשו תקציב ואישור שלך.'));
+      : (isStory(it) ? 'תמונה לכל שקופית. Claude מכין אותן ב-ChatGPT בכרום, בלי עלות, ואז השקופיות וה-ZIP נבנים.'
+        : 'תמונה אחת לכל הקרוסלה. Claude מכין אותה ב-ChatGPT בכרום, בלי עלות, ואז השקופיות וה-ZIP נבנים.')));
     const b = el('button', 'lb-btn', it.kind === 'reco' ? 'ייצוא עכשיו' : 'להפיק עכשיו'); b.type = 'button'; b.disabled = blocked; b.onclick = () => act('start'); btns.append(b); box.append(btns); return;
   }
   const top = el('div', 'st-chips'); top.style.margin = '0'; top.append(statusPill(r));
@@ -1153,6 +1152,9 @@ function renderProd() {
     btns.append(again);
   } else if (r.status === 'failed') {
     const again = el('button', 'lb-btn', 'להמשיך מאותה נקודה'); again.type = 'button'; again.disabled = blocked; again.onclick = () => act('start'); btns.append(again);
+  } else if (r.status === 'pictures') {   // free: Claude makes them in ChatGPT in Chrome (chrome_pictures.py)
+    box.append(el('p', 'in-keys', `נבחרה, ומחכה ל${(r.missing || []).length === 1 ? 'תמונה אחת' : '-' + (r.missing || []).length + ' תמונות'}. לכתוב ל-Claude: ״תכין תמונות ל ${it.key}״.`));
+    const go = el('button', 'lb-btn', 'להמשיך'); go.type = 'button'; go.onclick = () => act('start'); btns.append(go);
   } else if (r.status === 'approval') {
     approvalBox(it, r, box);
   } else {

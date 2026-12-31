@@ -94,19 +94,22 @@
     },
     "p2": {
       "what_he": "אבא שואל בסלון",
-      "prompt": "a father on a sofa leaning in curiously to his son of twenty who shrugs"
+      "prompt": "a father on a sofa leaning in curiously to his son of twenty who shrugs",
+      "hears": "he"
     },
     "p3": {
       "what_he": "אמא ליד הדלת",
-      "prompt": "a mother at an apartment door already asking something while her son of twenty still carries his big bag"
+      "prompt": "a mother at an apartment door already asking something while her son of twenty still carries his big bag",
+      "hears": "he"
     },
     "p4": {
       "what_he": "הדוד מספר",
       "prompt": "an uncle in his fifties telling a heroic story with big hand movements, a young man of twenty nodding patiently"
     },
     "p5": {
-      "what_he": "כל השולחן מסתכל",
-      "prompt": "a whole family at a dinner table staring with curiosity at an embarrassed young man of twenty"
+      "what_he": "הדודה שואלת וכל השולחן מסתכל",
+      "prompt": "an aunt at a family dinner table asking an embarrassed young man of twenty a curious question, the whole family staring at him",
+      "hears": "she"
     }
   },
   "caption": "5 משפטים שכל חייל שומע בשישי 🎒\n\n1 ״רזית״\n2 ״מה אתה עושה שם?״\n3 ״מתי אתה חוזר?״\n4 ״אצלנו היה יותר קשה״\n5 ״יש לך מישהי?״\n\nשלחו לחייל שלכם 💌\n\n#חיילים #מתנתשחרור #ספרמתנה",

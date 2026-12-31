@@ -1,0 +1,25 @@
+{
+  "name": "s069",
+  "slots": [
+    {
+      "id": "54-grandma-fridge",
+      "pic": "p2",
+      "prompt": "a small plain white plastic dairy cup with no label, filled with crushed garlic in oil, a small spoon in it"
+    },
+    {
+      "id": "54-grandma-fridge",
+      "pic": "p3",
+      "prompt": "a glass instant coffee style jar with a plain lid and no label, filled with slices of pickled lemon with paprika"
+    },
+    {
+      "id": "54-grandma-fridge",
+      "pic": "p4",
+      "prompt": "a big pot without a lid full of stuffed vegetables on a fridge shelf, a man's hand reaching for it and stopping in mid air"
+    },
+    {
+      "id": "54-grandma-fridge",
+      "pic": "p5",
+      "prompt": "a plate covered with cling film holding one single meat patty, on a fridge shelf"
+    }
+  ]
+}

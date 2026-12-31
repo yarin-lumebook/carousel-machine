@@ -55,7 +55,7 @@
         "bg": "#3B2A6B",
         "fg": "#fff",
         "who": "היום",
-        "text": "שתי דקות\nוגם זה מעצבן",
+        "text": "מחכים שתי דקות\nומתלוננים",
         "img": "pic:p4"
       }
     },
@@ -156,7 +156,7 @@
     },
     "p7": {
       "what_he": "פינות ודבק",
-      "prompt": "a glue bottle tipped over on a patterned carpet among printed photos and scissors"
+      "prompt": "an authentic faded 1980s film snapshot with soft grain, of a laughing four year old boy with short hair and a striped T-shirt sitting on a patterned carpet with white glue all over his hands, a glue bottle tipped over among printed photos beside him"
     },
     "p8": {
       "what_he": "קפה וטלפון",

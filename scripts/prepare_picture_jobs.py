@@ -95,7 +95,7 @@ def build_story_jobs(version, cfg, base, pillar):
             cfg, "edit", story_slide_prompt(anchor, scene), [STORY_COVER_JOB], base,
             purpose=f"slide {s['number']} · {s.get('role', '')} · {str(scene.get('action', '')).strip()[:90]}")
     order = [f"slide-{s['number']:02d}" for s in version["slides"]]
-    return {"order": order, "story": True, "reference_job": STORY_COVER_JOB, "backend": "openai",
+    return {"order": order, "story": True, "reference_job": STORY_COVER_JOB, "backend": lib.picture_backend(),
             "max_replacements_per_job": MAX_REPLACEMENTS, "jobs": jobs}
 
 
@@ -118,7 +118,7 @@ def build_jobs(pack, version, cfg):
         # Yarin, 14 Oct 2026: one picture that depicts the idea for the whole carousel, shown behind every slide.
         image = version["image"]
         prompt = lib.compose_image_prompt(anchor, image, 1, pillar=pillar, one_picture_prompt=True) + "\n\n" + CROP_NOTE
-        return {"order": [PICTURE_JOB], "backend": "openai", "max_replacements_per_job": MAX_REPLACEMENTS, "jobs": {PICTURE_JOB: make_job(
+        return {"order": [PICTURE_JOB], "backend": lib.picture_backend(), "max_replacements_per_job": MAX_REPLACEMENTS, "jobs": {PICTURE_JOB: make_job(
             cfg, "generate", prompt, [], base,
             purpose=f"the one picture behind all {len(version['slides'])} slides · {image['beat']}", text_zone=image["text_zone"])}}
     jobs = {"character-reference": make_job(cfg, "generate", lib.reference_prompt(anchor, pillar) + "\n\n" + CROP_NOTE, [], base,
@@ -128,7 +128,7 @@ def build_jobs(pack, version, cfg):
         jobs[name] = make_job(cfg, "edit", lib.compose_image_prompt(anchor, s["image"], s["number"], for_edit=True, pillar=pillar) + "\n\n" + CROP_NOTE,
                               ["character-reference"], base, purpose=f"slide {s['number']} · {s['role']} · {s['image']['beat']}",
                               text_zone=s["image"]["text_zone"])
-    return {"order": JOB_ORDER, "backend": "openai", "max_replacements_per_job": MAX_REPLACEMENTS, "jobs": jobs}
+    return {"order": JOB_ORDER, "backend": lib.picture_backend(), "max_replacements_per_job": MAX_REPLACEMENTS, "jobs": jobs}
 
 
 def cost_summary(jobs):
@@ -138,6 +138,9 @@ def cost_summary(jobs):
 
 
 def approval_text(pack, direction, version, jobs, run_dir, cfg):
+    if jobs["backend"] == "chatgpt":
+        return (f"# {version['id']} · {pack['date']}\n\nThe text is frozen in `approved.json`. Pictures: **{len(jobs['jobs'])}**, made in ChatGPT in Chrome, "
+                f"free, no budget to approve (Yarin, 30 Dec 2026). Steps: `{run_dir / 'README.md'}`\n")
     base, maximum = cost_summary(jobs)
     total = op.estimate_total(jobs, cfg=cfg)
     lines = [
@@ -192,6 +195,15 @@ def approval_text(pack, direction, version, jobs, run_dir, cfg):
 
 
 def readme_text(run_dir, jobs, slides=7):
+    if jobs["backend"] == "chatgpt":
+        tool, comp = lib.PIPELINE / "scripts" / "chrome_pictures.py", lib.PIPELINE / "scripts" / "compose_slides.py"
+        return f"""# Production run (pictures from ChatGPT in Chrome, free)
+
+1. `python3 {tool} {run_dir} status`: which of the {len(jobs['jobs'])} pictures are missing
+2. `python3 {tool} {run_dir} prompt {jobs['order'][0]}`: the request, on one line. Paste it into a new ChatGPT chat in Chrome, then every other picture in the same chat
+3. Look at each picture at full size next to its slide's words, then `python3 {tool} {run_dir} import NAME FILE.png`; a wrong one: `redo NAME --note "..."`
+4. Press produce again in Carousel Machine, or `python3 {comp} {run_dir}`: slides, caption, contact sheet and ZIP in `final/`
+"""
     gen = lib.PIPELINE / "scripts" / "openai_generate.py"
     comp = lib.PIPELINE / "scripts" / "compose_slides.py"
     story = bool(jobs.get("story"))
@@ -438,7 +450,7 @@ def main():
         "estimated_usd": base,
         "estimated_max_usd": maximum,
         **({"story": True} if jobs.get("story") else {}),
-        "backend": "openai",
+        "backend": lib.picture_backend(),
         "approval_sheet": str(run_dir / "APPROVAL.md"),
         "network_calls": 0,
     }, ensure_ascii=False, indent=2))

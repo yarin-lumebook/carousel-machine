@@ -1,0 +1,25 @@
+{
+  "name": "s074",
+  "slots": [
+    {
+      "id": "65-mom-hiding",
+      "pic": "p5",
+      "prompt": "the reflection of a mother around 40 with dark hair in a bun taking a photo with her phone in a closed car window, two children sitting inside the car behind the glass"
+    },
+    {
+      "id": "68-wedding-guests",
+      "pic": "c",
+      "prompt": "a wedding dance floor photographed by a guest's phone from inside the crowd, slightly blurry and tilted, arms in the air, very happy people, coloured lights"
+    },
+    {
+      "id": "68-wedding-guests",
+      "pic": "p1",
+      "prompt": "a messy pile of many high heeled shoes under a wedding table with a long white tablecloth"
+    },
+    {
+      "id": "68-wedding-guests",
+      "pic": "p2",
+      "prompt": "an uncle in his sixties with his tie around his head dancing very low with bent knees on a wedding dance floor, people cheering"
+    }
+  ]
+}

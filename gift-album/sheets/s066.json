@@ -1,0 +1,25 @@
+{
+  "name": "s066",
+  "slots": [
+    {
+      "id": "49-bachelor-plan",
+      "pic": "c2",
+      "prompt": "the same kind of five men around 30, completely soaked and laughing hard beside an old small car on a dirt road"
+    },
+    {
+      "id": "49-bachelor-plan",
+      "pic": "p1",
+      "prompt": "a luxurious modern white villa with a large blue swimming pool on a sunny day, nobody there"
+    },
+    {
+      "id": "49-bachelor-plan",
+      "pic": "p2",
+      "prompt": "a man around 30 in swim shorts looking disappointed into an empty broken jacuzzi in the yard of a simple wooden cabin"
+    },
+    {
+      "id": "49-bachelor-plan",
+      "pic": "p3",
+      "prompt": "an elegant sushi platter on a table in front of the sea at sunset"
+    }
+  ]
+}

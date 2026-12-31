@@ -853,6 +853,10 @@ def produce(key, update, sh):
         lib.write_json(state_path, state)
         prepare_refs(key, jobs)
         todo = [n for n in jobs if state["jobs"][n]["status"] != "done" or not made_picture(key, n)]
+        if todo and lib.picture_backend() == "chatgpt":
+            import chrome_pictures
+            update(run_dir="/" + str(run.relative_to(lib.PIPELINE)))
+            raise chrome_pictures.NeedsPictures(todo)
         if todo:
             update(status="generating", budget_usd=b["budget_usd"], grant={"by": "produce button", "budget_usd": b["budget_usd"],
                                                                             "at": lib.now_local().isoformat(timespec="seconds")})

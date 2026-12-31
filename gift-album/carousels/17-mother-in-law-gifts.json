@@ -4,7 +4,7 @@
   "reader": "all",
   "title": "5 מתנות לחמות שעדיף להשאיר בחנות",
   "topic_id": "mother-in-law-gifts",
-  "look_he": "המתנה ומה שהיא אומרת",
+  "look_he": "המתנה ומה שהיא חושבת",
   "when_he": "כל השנה",
   "tags": [
     "מתנות גרועות",
@@ -15,7 +15,7 @@
       "t": "photo",
       "bg": "#0E5A5A",
       "head": "5 מתנות לחמות\n==שעדיף להשאיר בחנות==",
-      "chiptext": "ומה היא אומרת עליהן",
+      "chiptext": "ומה היא חושבת עליהן",
       "img": "pic:c",
       "pos": "50% 35%"
     },
@@ -26,7 +26,7 @@
       "head": "קרם נגד\nקמטים",
       "line": "״מה, רואים עליי?״",
       "img": "pic:p1",
-      "label": "מה היא אומרת"
+      "label": "מה היא חושבת"
     },
     {
       "t": "say",
@@ -35,7 +35,7 @@
       "head": "סיר חדש",
       "line": "״מה רע בסיר שלי מ1986?״",
       "img": "pic:p2",
-      "label": "מה היא אומרת"
+      "label": "מה היא חושבת"
     },
     {
       "t": "say",
@@ -44,7 +44,7 @@
       "head": "סבון ידיים",
       "line": "״יופי, לאוסף״",
       "img": "pic:p3",
-      "label": "מה היא אומרת"
+      "label": "מה היא חושבת"
     },
     {
       "t": "say",
@@ -53,7 +53,7 @@
       "head": "משקל מטבח",
       "line": "״אני שמה עד שזה נראה נכון״",
       "img": "pic:p4",
-      "label": "מה היא אומרת"
+      "label": "מה היא חושבת"
     },
     {
       "t": "say",
@@ -62,7 +62,7 @@
       "head": "שובר לספא",
       "line": "״מקסים, מתי כולנו הולכים?״",
       "img": "pic:p5",
-      "label": "מה היא אומרת"
+      "label": "מה היא חושבת"
     },
     {
       "t": "product",
@@ -89,24 +89,24 @@
       "prompt": "an elegant woman in her sixties holding a small jar of face cream she just unwrapped, one eyebrow raised, her nervous son in law smiling beside her"
     },
     "p1": {
-      "what_he": "קרם עם סרט",
-      "prompt": "a luxury face cream jar with a gift ribbon on a kitchen table"
+      "what_he": "היא מסתכלת במראה אחרי שקיבלה קרם",
+      "prompt": "the same elegant Israeli woman in her sixties with chin length auburn brown hair, gold hoop earrings, a thin gold necklace and a navy blue v neck top, sitting or standing in her own bright home, her face large, clearly readable and in the middle of the frame, holding an open face cream jar with a gift ribbon in one hand and anxiously checking the wrinkles beside her eye in a small hand mirror, offended"
     },
     "p2": {
-      "what_he": "סיר חדש ליד סיר ותיק",
-      "prompt": "a shiny new pot with a gift bow on a stove beside a very old beloved pot"
+      "what_he": "היא מחבקת את הסיר הישן מול סיר חדש",
+      "prompt": "the same elegant Israeli woman in her sixties with chin length auburn brown hair, gold hoop earrings, a thin gold necklace and a navy blue v neck top, sitting or standing in her own bright home, her face large, clearly readable and in the middle of the frame, at the stove hugging her very old dented cooking pot protectively to her chest and looking suspiciously at a shiny new pot with a gift bow"
     },
     "p3": {
-      "what_he": "ארון מלא סבונים",
-      "prompt": "an open bathroom cabinet packed with dozens of unopened soaps"
+      "what_he": "היא מוסיפה עוד סבון לארון מלא",
+      "prompt": "the same elegant Israeli woman in her sixties with chin length auburn brown hair, gold hoop earrings, a thin gold necklace and a navy blue v neck top, sitting or standing in her own bright home, her face large, clearly readable and in the middle of the frame, holding a new gift soap with a ribbon next to an open cabinet already packed with dozens of unopened soaps, rolling her eyes with a tired smile"
     },
     "p4": {
-      "what_he": "משקל והיא שופכת קמח",
-      "prompt": "an older woman's hand pouring flour freely past an unused kitchen scale with a gift ribbon"
+      "what_he": "היא שופכת קמח לפי העין ומתעלמת מהמשקל",
+      "prompt": "the same elegant Israeli woman in her sixties with chin length auburn brown hair, gold hoop earrings, a thin gold necklace and a navy blue v neck top, sitting or standing in her own bright home, her face large, clearly readable and in the middle of the frame, confidently pouring flour straight from the bag into a mixing bowl by eye, giving a sceptical side look at an unused new kitchen scale with a gift ribbon pushed aside"
     },
     "p5": {
-      "what_he": "שובר בתוך מעטפה",
-      "prompt": "a plain blank gift envelope and a rolled white towel on a table beside a glass of tea"
+      "what_he": "היא עם שובר לספא מזמינה את כולם",
+      "prompt": "an elegant woman in her sixties with chin length auburn brown hair, gold hoop earrings and a navy blue v neck top, holding up a blank voucher card and a rolled white spa towel and cheerfully waving her whole surprised family behind her to come along, her face large and clear"
     }
   },
   "caption": "5 מתנות לחמות שעדיף להשאיר בחנות 🎁\n\n1 קרם נגד קמטים\n2 סיר חדש\n3 סבון ידיים\n4 משקל מטבח\n5 שובר לספא\n\nשלחו לחתן שמתלבט 💌\n\n#מתנהלחמות #מתנהלאמא #ספרמתנה",

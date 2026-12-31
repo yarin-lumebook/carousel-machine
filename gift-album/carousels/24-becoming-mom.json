@@ -97,24 +97,25 @@
       "prompt": "a woman in her thirties and her mother in her sixties standing side by side in a kitchen in exactly the same pose, hands on hips, same expression"
     },
     "p1": {
-      "what_he": "שקית מלאה שקיות",
-      "prompt": "a plastic bag stuffed with dozens of folded plastic bags hanging under a kitchen sink"
+      "what_he": "היא דוחפת שקית לשקית של שקיות",
+      "prompt": "a woman in her thirties with dark curly hair in a bun and an olive t shirt kneeling at the open cabinet under the kitchen sink, stuffing one more plastic bag into a huge bulging bag full of plastic bags"
     },
     "p2": {
       "what_he": "סוודר ביום חם",
-      "prompt": "a woman in her thirties at the door on a bright summer day handing a sweater to a puzzled friend in a tank top"
+      "prompt": "a woman in her thirties at the door on a bright summer day handing a sweater to a puzzled friend in a tank top",
+      "hears": "she"
     },
     "p3": {
-      "what_he": "יד על מתג",
-      "prompt": "a hand switching off a light in an empty room while a surprised man still stands inside in the dark"
+      "what_he": "היא מכבה אור ומישהו נשאר בחושך",
+      "prompt": "a woman in her thirties with dark curly hair in a bun and an olive t shirt cheerfully walking out of a room with her finger on the light switch, leaving a confused man sitting with a book in the dark behind her"
     },
     "p4": {
       "what_he": "שיחה במטבח",
       "prompt": "a woman in her thirties on the phone in the kitchen, phone held by her shoulder, stirring a pot, smiling"
     },
     "p5": {
-      "what_he": "קופסת עוגיות עם חוטים",
-      "prompt": "an open round blue cookie tin full of sewing threads, buttons and needles, a disappointed child's hand above it"
+      "what_he": "היא פותחת קופסת עוגיות ומוצאת חוטים",
+      "prompt": "a woman in her thirties with dark curly hair in a bun and an olive t shirt opening a round blue butter cookie tin full of sewing threads and buttons, her face falling in disappointment, her face large and clear"
     },
     "p6": {
       "what_he": "שולחן עמוס",

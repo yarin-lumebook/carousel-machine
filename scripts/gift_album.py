@@ -263,22 +263,65 @@ def _words(list_):
 
 
 PLURAL = "אתם|לכם|שלכם|אתכם|איתכם|עליכם|אצלכם|בשבילכם|מכם|שלחו|תשלחו|ותשאלו|תשאלו|תבקשו|תחליטו|תראו|נחשו|תגללו"
-FEMALE = "שלחי|תשלחי|תשאלי|תבקשי|תחליטי|תראי|נחשי|תגללי"
-WRONG_FOR = {"she": _words(PLURAL), "he": _words(PLURAL + "|" + FEMALE), "all": _words(FEMALE)}
+FEMALE = "שלחי|תשלחי|תשאלי|תבקשי|תחליטי|תראי|נחשי|תגללי|שאת(?! ה)|עלייך|אלייך|בלעדייך"
+MALE = "אתה"
+WRONG_FOR = {"she": _words(PLURAL + "|" + MALE), "he": _words(PLURAL + "|" + FEMALE), "all": _words(FEMALE + "|" + MALE)}
+
+# Words said to one person on the slide (״תיקחי לדרך״): the picture decides if it is a man or a woman (Yarin, 30 Dec 2026, on
+# ״תיקח לדרך״ under a photo of a granddaughter: "text and visual creative always go hand in hand and be aware of each other").
+# The picture says who hears them: "hears": "she" or "he". A form after היא or הוא speaks about someone and is left alone.
+TO_HER = re.compile(r"(?<![א-ת])(?<!היא )[וש]?(ת[א-ת]{2,6}י|קחי|בואי|שבי|תני|חכי|לכי|עזבי|שימי|אכלי|את(?= (?!ה)[א-ת]+ת(?![א-ת]))|עלייך|אלייך|בלעדייך)(?![א-ת])")
+TO_HIM = re.compile(r"(?<![א-ת])(?<!היא )[וש]?(אתה|קח|בוא|שב|תן|חכה|עזוב|שים|תיקח|תבוא|תשב|תיתן|תחכה|תשים|תאכל|תשתה|תגיד|תספר|תשלח|תתקשר|תכתוב|תרשום|"
+                    r"תחזור|תזמין|תזכיר|תביא|תראה|תשמע|תוציא|תזיז|תעביר|תלבש|תישן|תנוח|תפסיק|תנסה|תעשה|תקנה|תשאיר|תיזהר|תמות|תגיע|תצא|תיכנס|תרד|תעלה|תחזיר|תסתכל|תקשיב)(?![א-ת])")
 
 
 def gender_issues(car):
-    """Words that talk to the reader in another gender than the carousel's `reader`. Quoted speech is left alone."""
+    """Words that talk to the reader in another gender than the carousel's `reader`. Quoted speech is left alone (picture_issues
+    checks it), and so are story pages, where the storyteller talks to the people in the story."""
     reader = car.get("reader")
     if reader not in READERS:
         return [_issue("ERROR", "reader", 'say who it talks to, by what the pictures show: "she", "he" or "all"')]
     out = []
     for path, text in [("title", car.get("title", ""))] + texts_of(car) + [("caption", car.get("caption", "")), ("fb_text", car.get("fb_text") or "")]:
+        if path.startswith("slides.") and car["slides"][int(path.split(".")[1])].get("t") == "page":
+            continue
         found = WRONG_FOR[reader].search(QUOTED.sub("", text.replace("==", "")))
         if found:
             out.append(_issue("ERROR", path, {"she": "this carousel talks to a woman: write it in the feminine singular (את, לך, שלחי)",
                                               "he": "this carousel talks to a man: write it in the masculine singular (אתה, לך, שלח)",
                                               "all": "this carousel talks to everyone: the plural (אתם, שלחו), not the feminine"}[reader], found.group(1)))
+    return out
+
+
+def _said_to(quote):
+    """"she" or "he" when the quoted words talk to one woman or one man, else None (both forms, or neither)."""
+    her, him = TO_HER.search(quote), TO_HIM.search(quote)
+    return "she" if her and not him else "he" if him and not her else None
+
+
+def picture_issues(car):
+    """Words said to someone beside a picture that shows someone else. Each half of a then / now slide has its own picture. A
+    picture that does not say who hears the words ("hears") is a warning: look at it and write it down."""
+    out, he_of = [], {"she": "a woman", "he": "a man"}
+    for i, s in enumerate(car["slides"]):
+        for where, box in [("", {k: v for k, v in s.items() if k not in ("a", "b")})] + [(f"{x}.", s[x]) for x in ("a", "b") if isinstance(s.get(x), dict)]:
+            pics = [n for n in dict.fromkeys(_pic_names(box)) if n in (car.get("pictures") or {})]
+            if len(pics) != 1:   # no picture of its own (a store photo), or a pile of several
+                continue
+            hears = car["pictures"][pics[0]].get("hears")
+            for field in ("head", "text", "line", "label", "pill"):
+                for quote in QUOTED.findall(" ".join(str(box.get(field) or "").replace("==", "").split())):
+                    to, path = _said_to(quote), f"slides.{i}.{where}{field}"
+                    if to and not hears:
+                        out.append(_issue("WARN", path, f'said to {he_of[to]}: look at the picture and write who hears it, pictures.{pics[0]}.hears ("she" or "he")', quote))
+                    elif to and hears != to:
+                        out.append(_issue("ERROR", path, f"said to {he_of[to]}, and the picture shows {he_of.get(hears, 'a group')} (Yarin, 30 Dec 2026: the words follow the picture)", quote))
+    said = {w for _, t in texts_of(car) for x in re.findall("[א-ת]+", t) for w in (x, x[1:] if x[0] in "וש" else x)}
+    for path in ("caption", "fb_text"):
+        for quote in QUOTED.findall(car.get(path) or ""):
+            for found in (TO_HER.search(quote), TO_HIM.search(quote)):
+                if found and found.group(1) not in said:
+                    out.append(_issue("ERROR", path, "the slides say it in another form", quote))
     return out
 
 
@@ -313,6 +356,7 @@ def lint(car, key=None):
         if path.startswith("slides.") and int(path.split(".")[1]) < n - 1 and ASK.search(QUOTED.sub("", plain)) and "קישור\n" not in plain:
             issues.append(_issue("ERROR", path, "only the last slide asks", plain[:40]))
     issues.extend(gender_issues(car))
+    issues.extend(picture_issues(car))
     if not re.search(r"(שלחו|תשלחו|שלחי|תשלחי|שלח(?![א-ת]))", car["slides"][-1].get("head", "")):
         issues.append(_issue("ERROR", f"slides.{n - 1}.head", "the last slide asks to send it to a person (שלחו ...)"))
     lines = [x for x in car.get("caption", "").split("\n") if x.strip()]

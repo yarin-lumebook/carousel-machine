@@ -1,0 +1,25 @@
+{
+  "name": "s093",
+  "slots": [
+    {
+      "id": "55-first-dinner",
+      "pic": "p2",
+      "prompt": "a stern father in his sixties with grey hair, glasses and a dark shirt firmly shaking hands with a thin nervous young man with short brown hair and a light blue shirt at the apartment door and leaning in to ask one question, pointing toward the parking outside"
+    },
+    {
+      "id": "55-first-dinner",
+      "pic": "p3",
+      "prompt": "a mother with dark hair piling more food onto the full plate of a thin nervous young man with short brown hair and a light blue shirt, who raises both hands, his girlfriend with dark curly hair trying to stop her mother"
+    },
+    {
+      "id": "55-first-dinner",
+      "pic": "p4",
+      "prompt": "a small grandmother with white hair and a purple cardigan holding the cheeks of a thin nervous young man with short brown hair and a light blue shirt and inspecting his face very closely over her glasses"
+    },
+    {
+      "id": "55-first-dinner",
+      "pic": "p5",
+      "prompt": "a brother with dark curly hair holding a football and staring hard at a thin nervous young man with short brown hair and a light blue shirt, waiting for an answer, a thin nervous young man with short brown hair and a light blue shirt sweating, the family frozen at the table, no logos"
+    }
+  ]
+}

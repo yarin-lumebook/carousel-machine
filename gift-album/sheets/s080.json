@@ -1,0 +1,25 @@
+{
+  "name": "s080",
+  "slots": [
+    {
+      "id": "74-group-ten-years",
+      "pic": "p1",
+      "prompt": "six friends, three men and three women, around 25, badly sunburned and full of confidence, arms around each other on a beach, summer 2016 phone photo"
+    },
+    {
+      "id": "74-group-ten-years",
+      "pic": "p2",
+      "prompt": "five friends around 27, three men and two women, on a balcony holding up a phone toward the camera, on its screen a video call with a smiling woman in loose colourful travel clothes"
+    },
+    {
+      "id": "74-group-ten-years",
+      "pic": "p3",
+      "prompt": "a laptop on a kitchen table showing a video call grid of six smiling faces, three men and three women around 29, no text on the screen"
+    },
+    {
+      "id": "74-group-ten-years",
+      "pic": "p4",
+      "prompt": "six friends, three men and three women, around 31, crowded around one baby on a sofa, all of them looking at the baby and making faces, only the baby looks at the camera"
+    }
+  ]
+}

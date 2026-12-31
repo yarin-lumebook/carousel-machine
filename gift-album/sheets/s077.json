@@ -1,0 +1,25 @@
+{
+  "name": "s077",
+  "slots": [
+    {
+      "id": "70-mitzvah-ages",
+      "pic": "p3",
+      "prompt": "a small six year old girl seen from behind walking to school with an enormous backpack that hides almost all of her, only little legs visible"
+    },
+    {
+      "id": "70-mitzvah-ages",
+      "pic": "p4",
+      "prompt": "an eight year old boy with a huge proud smile and missing front teeth"
+    },
+    {
+      "id": "70-mitzvah-ages",
+      "pic": "p5",
+      "prompt": "four ten year old classmates, two boys and two girls, making silly faces at the camera in a schoolyard"
+    },
+    {
+      "id": "70-mitzvah-ages",
+      "pic": "p6",
+      "prompt": "a twelve year old girl in a hoodie covering her face with her hand and laughing, refusing to be photographed, at home"
+    }
+  ]
+}

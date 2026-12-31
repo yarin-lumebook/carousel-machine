@@ -2,7 +2,7 @@
 
 > **Its own repo since 17 Dec 2026** (Yarin: "move the carousel machine and both ways to create a carousel ... to its own separate git/repo cleanly"). Before that it was the folder `carousel/carousel-pipeline/` inside the LumeBook project, and `git log` here still shows that history (pictures and ZIPs were taken out of the history: they stay on disk only, see `.gitignore`). Commands in this manual run from this folder: `python3 scripts/nightly.py start`.
 >
-> **The two ways to make a carousel**, one app on :8777: the child-voice carousels (packs of options, pictures from the OpenAI Images API, `story-format.md`) and the Sticker List (torn paper pieces and stickers, `sticker-list/2026-12/README.md`, `docs/carousel-format-sticker-list.md`). The kit of paper pieces, tape and share icons is `assets/sticker-kit/`. The November test batch, the Black Friday and Hanukkah carousels and the old games and books carousels live here too.
+> **The two ways to make a carousel**, one app on :8777: the child-voice carousels (packs of options, pictures from ChatGPT in Chrome, `story-format.md`) and the Sticker List (torn paper pieces and stickers, `sticker-list/2026-12/README.md`, `docs/carousel-format-sticker-list.md`). The kit of paper pieces, tape and share icons is `assets/sticker-kit/`. The November test batch, the Black Friday and Hanukkah carousels and the old games and books carousels live here too.
 >
 > **Three products since 25 Dec 2026**: kid books (both ways above), gift books for adults and photo albums (`gift-album/README.md`: realistic photos, free, pictures from ChatGPT in Chrome), split 40 / 40 / 20 over the week (`week-mix/README.md`). The page opens on that month.
 >
@@ -10,7 +10,7 @@
 
 Named Hook Studio on 10 Oct 2026, renamed Carousel Machine on 22 Oct 2026 (Yarin: "change hook studio name to carousel machine"). The work goes in this order: the hook (the loudest true cover the topic allows), the content (every slide worth the swipe on its own), the slide design (very large type, one highlighted phrase per slide). Sources and rotation are guardrails. The folder, the skill, the scheduled task, the cloud routine, the login item (`hook_studio_login.py`, `com.yarinbruner.hook-studio`), the `/hook-studio/` path and `hook-studio.html` keep their old names.
 
-Every night at 22:00 Claude prepares six complete Hebrew carousel options on one topic for the next morning. No picture is made until Yarin picks an option. Since 03 Nov 2026 the pictures come from the OpenAI Images API only (fal.ai and ChatGPT in Chrome are retired), and nothing is generated without Yarin's budget and yes (see "Pictures from the OpenAI API" below).
+Every night at 22:00 Claude prepares six complete Hebrew carousel options on one topic for the next morning. No picture is made until Yarin picks an option. Since 30 Dec 2026 the pictures come from ChatGPT in Chrome, free, with no API and no budget (see "Pictures from ChatGPT in Chrome" below).
 
 ```
 nightly or monthly run (free)       Yarin                        after picking (free since 30 Oct 2026)
@@ -153,7 +153,21 @@ and open http://localhost:8777 (or start `carousel-review-editor` from Claude De
 
 Nothing is chosen automatically. Tell Claude, for example: `produce kid-2 from the 2026-10-08 pack` (edits welcome: "change slide 3 to ...").
 
-## 2b · Pictures from the OpenAI API (since 03 Nov 2026)
+## 2b · Pictures from ChatGPT in Chrome (since 30 Dec 2026)
+
+Yarin, 30 Dec 2026: "make it in chatgpt in chrome, thats how we make carousels from now on, no api".
+
+1. Pressing produce freezes the text (free). The carousel waits in "מחכה לתמונות מ-ChatGPT"
+2. Claude opens a new ChatGPT chat in Yarin's Chrome and makes the cover first, then every other slide in the same chat, so the people stay the same. `scripts/chrome_pictures.py RUN status` lists the missing pictures, `prompt NAME` prints the request on one line, `import NAME FILE.png` crops and files it, `redo NAME --note "..."` drops a wrong one.
+3. Each request is written with its slide's words open: who is in it, day or evening, what they do. The frozen scene is the starting point, not the last word: when it disagrees with the slide (evening light on a slide about the day), follow the slide
+4. Claude looks at every picture at full size next to its words before importing it: importing marks it as checked. Yarin does not approve the cover separately any more
+5. Pressing produce again builds the slides, caption and ZIP
+
+Tests: `ChromePictures` in `tests/test_openai_pictures.py`.
+
+## 2c · The OpenAI API (03 Nov to 30 Dec 2026, off)
+
+`openai_generate.py` refuses `run` and `replace` while `carousel_lib.PICTURE_BACKEND` is `"chatgpt"`. The code and its budget rules are kept only in case Yarin asks for it back. What follows describes how it worked.
 
 Yarin, 03 Nov 2026: "disconnect carousel machine from any other image generation tool, i want it to use the gpt api from now on". The picture sources before it, fal.ai (until 30 Oct 2026) and ChatGPT in Yarin's Chrome (30 Oct to 03 Nov 2026), are retired: their files are in `_to-delete/`, and `tests/test_openai_pictures.py` fails if a script reaches them again.
 

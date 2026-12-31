@@ -68,8 +68,8 @@
       "bg": "#6A1B5B",
       "head": "ספר שלם עליה",
       "line": "כל מה שהיא סיפרה\nחוץ ממה שאסור",
-      "img": "lib:store/U12.jpg",
-      "pos": "42% 20%",
+      "img": "lib:store/S37p.jpg",
+      "pos": "50% 30%",
       "chip": 1
     },
     {
@@ -89,11 +89,13 @@
     },
     "p1": {
       "what_he": "חברה בחנות נעליים",
-      "prompt": "a woman in her thirties in a shoe shop recording a voice message, one shoe on"
+      "prompt": "a woman in her thirties in a shoe shop recording a voice message, one shoe on",
+      "hears": "she"
     },
     "p2": {
       "what_he": "מדברת בהתרגשות ברחוב",
-      "prompt": "a woman walking on a street talking into her phone with huge hand gestures"
+      "prompt": "a woman walking on a street talking into her phone with huge hand gestures",
+      "hears": "she"
     },
     "p3": {
       "what_he": "עושה פרצופים במטבח",

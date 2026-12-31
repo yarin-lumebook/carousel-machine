@@ -162,7 +162,8 @@
     },
     "p8": {
       "what_he": "קניות בטלפון במיטה",
-      "prompt": "a woman in her fifties in bed choosing something on her phone while her husband snores"
+      "prompt": "a woman in her fifties in bed choosing something on her phone while her husband snores",
+      "hears": "she"
     },
     "o": {
       "what_he": "זוג צוחק במטבח",

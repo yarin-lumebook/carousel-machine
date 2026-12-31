@@ -1,0 +1,25 @@
+{
+  "name": "s071",
+  "slots": [
+    {
+      "id": "56-good-friend",
+      "pic": "p1",
+      "prompt": "a woman of about 35 with long dark curly hair and a green sweater with her head deep inside an open home fridge, looking for food, seen from the side"
+    },
+    {
+      "id": "56-good-friend",
+      "pic": "p2",
+      "prompt": "a woman of about 35 with long dark curly hair and a green sweater standing beside a clothing store fitting room curtain, shaking her head no with a funny strict face, at a woman of about 35 with straight light brown shoulder length hair and an ugly oversized orange dress who is peeking out of the fitting room"
+    },
+    {
+      "id": "56-good-friend",
+      "pic": "p3",
+      "prompt": "two women friends close together looking at one phone, a woman of about 35 with long dark curly hair and a green sweater with her finger about to tap the screen and a critical face, and a woman of about 35 with straight light brown shoulder length hair and a white shirt laughing"
+    },
+    {
+      "id": "56-good-friend",
+      "pic": "p4",
+      "prompt": "a woman of about 35 with long dark curly hair and a green sweater on a sofa hugging a pillow tightly, listening with a comically furious loyal expression to a woman of about 35 with straight light brown shoulder length hair and a white shirt"
+    }
+  ]
+}

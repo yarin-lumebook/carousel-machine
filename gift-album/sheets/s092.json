@@ -1,0 +1,25 @@
+{
+  "name": "s092",
+  "slots": [
+    {
+      "id": "5-dad-has-everything",
+      "pic": "p3",
+      "prompt": "a father in his sixties with silver grey hair and a grey shirt tasting a stuffed vine leaf with his eyes closed in pure happiness, his adult daughter watching him and waiting"
+    },
+    {
+      "id": "5-dad-has-everything",
+      "pic": "p5",
+      "prompt": "a father in his sixties with silver grey hair and a grey shirt happily strumming his old scratched acoustic guitar with a ribbon on its neck, his family smiling"
+    },
+    {
+      "id": "24-becoming-mom",
+      "pic": "p1",
+      "prompt": "a woman in her thirties with dark curly hair in a bun and an olive t shirt kneeling at the open cabinet under the kitchen sink, stuffing one more plastic bag into a huge bulging bag full of plastic bags"
+    },
+    {
+      "id": "24-becoming-mom",
+      "pic": "p3",
+      "prompt": "a woman in her thirties with dark curly hair in a bun and an olive t shirt cheerfully walking out of a room with her finger on the light switch, leaving a confused man sitting with a book in the dark behind her"
+    }
+  ]
+}

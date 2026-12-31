@@ -1,0 +1,25 @@
+{
+  "name": "s095",
+  "slots": [
+    {
+      "id": "61-dad-jokes",
+      "pic": "j4",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, leaning back beside completely empty dinner plates and an empty pot, patting his stomach, his wife shaking her head"
+    },
+    {
+      "id": "61-dad-jokes",
+      "pic": "j5",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, holding up one finger to his adult daughter who is rolling her eyes on the sofa"
+    },
+    {
+      "id": "61-dad-jokes",
+      "pic": "j6",
+      "prompt": "a man in his twenties with curly dark hair in an office laughing at his own joke while two coworkers cover their faces with their hands"
+    },
+    {
+      "id": "24-becoming-mom",
+      "pic": "p5",
+      "prompt": "a woman in her thirties with dark curly hair in a bun and an olive t shirt opening a round blue butter cookie tin full of sewing threads and buttons, her face falling in disappointment, her face large and clear"
+    }
+  ]
+}

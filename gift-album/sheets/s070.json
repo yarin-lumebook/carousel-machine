@@ -1,0 +1,25 @@
+{
+  "name": "s070",
+  "slots": [
+    {
+      "id": "54-grandma-fridge",
+      "pic": "p6",
+      "prompt": "an open bottom fridge drawer with lettuce lifted aside by a hand, revealing many plain wrapped chocolate bars hidden underneath"
+    },
+    {
+      "id": "55-first-dinner",
+      "pic": "c",
+      "prompt": "a very nervous thin young man in his twenties holding a bouquet of flowers in the doorway of a family apartment, his girlfriend with dark curly hair beside him, her mother, father, grandmother and brother all staring at him from inside"
+    },
+    {
+      "id": "55-first-dinner",
+      "pic": "p1",
+      "prompt": "a family dinner table overloaded with far too many dishes of home cooked food, one thin nervous young man in his twenties sitting alone beside it, eyes wide"
+    },
+    {
+      "id": "56-good-friend",
+      "pic": "c",
+      "prompt": "two best friends laughing hard in a home kitchen: a woman of about 35 with long dark curly hair and a green sweater, and a woman of about 35 with straight light brown shoulder length hair and a white shirt"
+    }
+  ]
+}

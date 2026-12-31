@@ -23,8 +23,8 @@
       "t": "say",
       "bg": "#6B1E3F",
       "num": "1",
-      "head": "״בקרוב אצלך?״",
-      "line": "״בקרוב אצלך, במצגת״",
+      "head": "״בקרוב\nאצלך?״",
+      "line": "״אחרייך, דודה״",
       "img": "pic:p1",
       "label": "מה עונים"
     },
@@ -42,7 +42,7 @@
       "bg": "#6B1E3F",
       "num": "3",
       "head": "״ומה אתם\nעושים היום?״",
-      "line": "״בדיוק מה ששאלת בפסח״",
+      "line": "״אותו דבר כמו בפסח״",
       "img": "pic:p3",
       "label": "מה עונים"
     },
@@ -93,12 +93,13 @@
       "prompt": "an aunt in her sixties in an evening dress grabbing the arm of a young single man at a wedding"
     },
     "p2": {
-      "what_he": "חיוך מבולבל",
-      "prompt": "a young couple at a wedding smiling politely and very confused at an enthusiastic older woman"
+      "what_he": "בחורה עם חיוך מבולבל מול הדודה",
+      "prompt": "a young woman at a wedding smiling politely and very confused at an enthusiastic older aunt who is talking to her",
+      "hears": "she"
     },
     "p3": {
-      "what_he": "שיחה ליד הבר",
-      "prompt": "an aunt in her sixties interviewing two adult cousins beside a wedding bar"
+      "what_he": "הדודה תופסת זוג ליד הבר",
+      "prompt": "an aunt in her sixties with reddish brown hair, big gold hoops and a black sequin dress leaning in very close to question a young couple cornered beside a wedding bar, the couple smiling stiffly"
     },
     "p4": {
       "what_he": "לוחשת ליד השולחן",

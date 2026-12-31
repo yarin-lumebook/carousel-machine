@@ -1,0 +1,25 @@
+{
+  "name": "s075",
+  "slots": [
+    {
+      "id": "68-wedding-guests",
+      "pic": "p3",
+      "prompt": "a grandmother in an evening dress at a wedding dessert buffet, balancing three plates full of different desserts, caught by surprise"
+    },
+    {
+      "id": "68-wedding-guests",
+      "pic": "p4",
+      "prompt": "a groom in a white shirt and loosened bow tie standing in an event hall kitchen next to a trash bin, eating hungrily with his hands from a tray"
+    },
+    {
+      "id": "68-wedding-guests",
+      "pic": "p5",
+      "prompt": "two children in formal clothes fast asleep across a row of banquet chairs at a wedding, a jacket over them as a blanket"
+    },
+    {
+      "id": "68-wedding-guests",
+      "pic": "p6",
+      "prompt": "three women friends in evening dresses laughing in front of a restroom mirror at a wedding, one of them holding up the hem of her long dress"
+    }
+  ]
+}

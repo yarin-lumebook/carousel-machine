@@ -848,8 +848,11 @@ class Production(unittest.TestCase):
         self.assertEqual([p for n, j in jobs["jobs"].items() for p in prepare_picture_jobs.job_issues(n, j, cfg)], [])
         self.assertTrue((run / "APPROVAL.md").exists())
         sheet = (run / "APPROVAL.md").read_text(encoding="utf-8")
-        self.assertIn("Estimated maximum", sheet)
-        self.assertIn("Estimated tokens", sheet)
+        self.assertIn("ChatGPT in Chrome", sheet)
+        self.assertNotIn("Estimated", sheet)   # free: no budget to approve (30 Dec 2026)
+        with mock.patch.object(lib, "PICTURE_BACKEND", "openai"):
+            old, _ = self.prepare()
+        self.assertIn("Estimated maximum", next(Path(old).glob("*/APPROVAL.md")).read_text(encoding="utf-8"))
         self.assertGreater(summary["estimated_max_usd"], summary["estimated_usd"])
 
     def test_job_schema_check_catches_bad_input(self):
@@ -917,7 +920,10 @@ class Production(unittest.TestCase):
     def gen(self, run, *args):
         e = dict(os.environ)
         e.pop("OPENAI_API_KEY", None)
-        return subprocess.run([sys.executable, str(SCRIPTS / "openai_generate.py"), str(run), *args], capture_output=True, text=True, env=e)
+        # the runner of the retired API way (off since 30 Dec 2026), switched on for these checks of its limits only
+        code = (f"import sys; sys.path.insert(0, {str(SCRIPTS)!r}); import carousel_lib as lib; lib.PICTURE_BACKEND = 'openai'; "
+                "import openai_generate; openai_generate.main()")
+        return subprocess.run([sys.executable, "-c", code, str(run), *args], capture_output=True, text=True, env=e)
 
     def test_slides_run_in_parallel_and_budget_is_checked_first(self):
         import openai_generate

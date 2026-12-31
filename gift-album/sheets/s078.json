@@ -1,0 +1,25 @@
+{
+  "name": "s078",
+  "slots": [
+    {
+      "id": "72-dog-photos",
+      "pic": "c",
+      "prompt": "a medium sized scruffy light brown mixed breed dog with one floppy ear and one standing ear looking straight into the camera from much too close, big nose, living room behind"
+    },
+    {
+      "id": "72-dog-photos",
+      "pic": "p1",
+      "prompt": "a medium sized scruffy light brown mixed breed dog with one floppy ear and one standing ear sleeping on its back on a sofa, belly up, legs in the air"
+    },
+    {
+      "id": "72-dog-photos",
+      "pic": "p2",
+      "prompt": "a medium sized scruffy light brown mixed breed dog with one floppy ear and one standing ear peeking from under a dining table with huge begging eyes"
+    },
+    {
+      "id": "72-dog-photos",
+      "pic": "p3",
+      "prompt": "a medium sized scruffy light brown mixed breed dog with one floppy ear and one standing ear lying beside one badly chewed sneaker on the floor, guilty look"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "id": "16-grandma-dictionary",
   "product": "gift",
   "reader": "all",
-  "title": "מה סבתא אומרת ומה היא מתכוונת",
+  "title": "מה סבתא אומרת ולמה היא מתכוונת",
   "topic_id": "grandma-dictionary",
   "look_he": "עמודי מילון",
   "when_he": "כל השנה, לא בשבת",
@@ -14,7 +14,7 @@
     {
       "t": "photo",
       "bg": "#1E3A8A",
-      "head": "מה סבתא אומרת\n==ומה היא מתכוונת==",
+      "head": "מה סבתא אומרת\n==ולמה היא מתכוונת==",
       "chiptext": "מילון קצר לנכדים",
       "img": "pic:c",
       "pos": "50% 35%"
@@ -41,7 +41,7 @@
       "t": "dict",
       "bg": "",
       "num": "3",
-      "head": "״תיקח לדרך״",
+      "head": "״תיקחי לדרך״",
       "label": "הכוונה",
       "line": "הקופסה חוזרת\nאו שאין יותר קציצות",
       "img": "pic:p3"
@@ -98,17 +98,18 @@
     },
     "p3": {
       "what_he": "שקית לדרך",
-      "prompt": "a grandmother at an apartment door pushing a heavy bag of food containers into her granddaughter's hands"
+      "prompt": "a grandmother at an apartment door pushing a heavy bag of food containers into her granddaughter's hands",
+      "hears": "she"
     },
     "p4": {
       "what_he": "לא צריך מתנה",
       "prompt": "a grandmother waving away a wrapped gift with a smile while secretly looking at it"
     },
     "p5": {
-      "what_he": "מחכה ליד החלון",
-      "prompt": "a grandmother looking out of the window beside a dinner table that is already set"
+      "what_he": "סבתא מבשלת בסירים ענקיים",
+      "prompt": "a grandmother in her seventies with a grey curly bun and a floral dress cooking happily with four huge steaming pots at once, a calendar with no readable text behind her"
     }
   },
-  "caption": "מה סבתא אומרת ומה היא מתכוונת 💙\n\n״אכלת משהו?״ גם אם אכלתם לפני דקה תאכלו שוב\n״בלי עין הרע״ אני גאה בך\n״תיקח לדרך״ הקופסה חוזרת או שאין יותר קציצות\n״לא צריך מתנה״ תבואו, ותביאו תיאבון ואולי בכל זאת משהו קטן\n״בעזרת השם בשישי״ היא כבר מבשלת והיום יום ראשון\n\nשלחו לסבתא 💌\n\n#סבתא #שולחןשישי #ספרמתנה",
+  "caption": "מה סבתא אומרת ולמה היא מתכוונת 💙\n\n״אכלת משהו?״ גם אם אכלתם לפני דקה תאכלו שוב\n״בלי עין הרע״ אתם מהממים אבל לא אומרים בקול, שלא יתקלקל\n״תיקחי לדרך״ הקופסה חוזרת או שאין יותר קציצות\n״לא צריך מתנה״ תבואו, ותביאו תיאבון ואולי בכל זאת משהו קטן\n״בעזרת השם בשישי״ היא כבר מבשלת והיום יום ראשון\n\nשלחו לסבתא 💌\n\n#סבתא #שולחןשישי #ספרמתנה",
   "fb_text": ""
 }

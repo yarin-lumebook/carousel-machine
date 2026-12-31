@@ -1,0 +1,25 @@
+{
+  "name": "s067",
+  "slots": [
+    {
+      "id": "49-bachelor-plan",
+      "pic": "p4",
+      "prompt": "four men around 30 sitting on a city sidewalk at night eating falafel in pita, one of them fanning his mouth because it is too spicy"
+    },
+    {
+      "id": "49-bachelor-plan",
+      "pic": "p5",
+      "prompt": "a sleek white yacht sailing on a calm blue sea"
+    },
+    {
+      "id": "49-bachelor-plan",
+      "pic": "p6",
+      "prompt": "three men around 30 squeezed into one small pedal boat on a lake, a fourth man in the water beside it holding the edge and laughing, all wearing life vests"
+    },
+    {
+      "id": "49-bachelor-plan",
+      "pic": "p7",
+      "prompt": "a neat pile of identical folded plain navy T-shirts on a table, no print"
+    }
+  ]
+}

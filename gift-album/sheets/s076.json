@@ -1,0 +1,25 @@
+{
+  "name": "s076",
+  "slots": [
+    {
+      "id": "68-wedding-guests",
+      "pic": "p7",
+      "prompt": "a bride in her wedding dress and flip flops eating a slice of pizza in the passenger seat of a parked car at night, plain pizza box on her lap"
+    },
+    {
+      "id": "70-mitzvah-ages",
+      "pic": "c",
+      "prompt": "a mother and father in their forties sitting on a living room floor surrounded by many printed photos of children, smiling at one photo together"
+    },
+    {
+      "id": "70-mitzvah-ages",
+      "pic": "p1",
+      "prompt": "a one year old baby in a high chair with birthday cake cream in the hair and all over the face, toothless happy smile"
+    },
+    {
+      "id": "70-mitzvah-ages",
+      "pic": "p2",
+      "prompt": "a three year old boy in a green dragon costume standing in a supermarket aisle beside a shopping cart, very serious"
+    }
+  ]
+}

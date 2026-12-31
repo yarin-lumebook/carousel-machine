@@ -1,0 +1,25 @@
+{
+  "name": "s064",
+  "slots": [
+    {
+      "id": "43-late-friend",
+      "pic": "c",
+      "prompt": "four friends around 30, two men and two women, at a restaurant table all looking with tired faces at one empty chair, plates and glasses on the table, evening"
+    },
+    {
+      "id": "43-late-friend",
+      "pic": "p1",
+      "prompt": "a tall man around 30 with messy black curls, a short beard in a bathroom doorway wearing a bathrobe with a towel on his head, recording a voice message on his phone, steam behind him"
+    },
+    {
+      "id": "43-late-friend",
+      "pic": "p2",
+      "prompt": "a tall man around 30 with messy black curls, a short beard and a mustard yellow hoodie frantically lifting sofa cushions in a messy living room, searching for keys"
+    },
+    {
+      "id": "43-late-friend",
+      "pic": "p3",
+      "prompt": "a tall man around 30 with messy black curls, a short beard and a mustard yellow hoodie strolling calmly on foot along a completely empty quiet residential street in the evening, no cars moving, talking on his phone"
+    }
+  ]
+}

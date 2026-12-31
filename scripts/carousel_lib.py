@@ -46,15 +46,15 @@ VOICE_SKILL = ROOT / ".claude" / "skills" / "lumebook-hebrew-voice"
 APPROVED_EXAMPLES = VOICE_SKILL / "examples" / "approved"
 REJECTED_EXAMPLES = VOICE_SKILL / "examples" / "rejected"
 VOICE_EDITS = VOICE_SKILL / "examples" / "edits.jsonl"
-# Where production pictures come from: the OpenAI Images API only (Yarin, 03 Nov 2026: "disconnect carousel machine from any other
-# image generation tool, i want it to use the gpt api from now on"). Model, size, quality and rates: scripts/openai_models.json.
-# fal.ai (until 30 Oct 2026) and ChatGPT in Chrome (30 Oct to 03 Nov 2026) are retired, their files are in _to-delete/.
-PICTURE_BACKEND = "openai"
+# Where production pictures come from: ChatGPT in Chrome, free (Yarin, 30 Dec 2026: "make it in chatgpt in chrome, thats how we make
+# carousels from now on, no api"; chrome_pictures.py). The OpenAI Images API (03 Nov to 30 Dec 2026) is off: openai_generate.py
+# refuses to run while this says "chatgpt". Its code stays, with its budget rules, only in case Yarin asks for it back.
+PICTURE_BACKEND = "chatgpt"
 OPENAI_MODELS = PIPELINE / "scripts" / "openai_models.json"
 
 
 def picture_backend():
-    """Always "openai". Kept as a function so producer.py, the page and the tests ask one place."""
+    """"chatgpt" since 30 Dec 2026. Producer.py, the page and the tests ask one place."""
     return PICTURE_BACKEND
 
 
@@ -1566,6 +1566,7 @@ HEBREW_GENDER_RULES = """Masculine and feminine forms (Yarin, 27 Dec 2026: "mind
 - The slides decide who is a man, a woman, a boy, a girl or a group. When a slide changed someone's gender or number, every word about that same person changes with it (verb, adjective, pronoun, שלו / שלה / שלהם), in every line, also in lines that do not repeat the slide
 - Do not change the gender of anyone else, and never guess one: where the slides leave it open, use words that fit both, or the plural
 - Who the piece is about and who its pictures show decide the form: a piece about a woman or a daughter, or whose pictures show women as the reader, talks to her in the feminine singular (שהפכת לאמא שלך, שלחי לאחות שלך), never the mixed plural; a person in a picture gets their own gender (a woman taking the photo is מי שתמיד מצלמת)
+- The words and the picture of one slide always agree (Yarin, 30 Dec 2026): words said to the person in the picture take that person's form, also inside quotation marks. A grandmother handing a bag to her granddaughter says ״תיקחי לדרך״, never ״תיקח לדרך״; to a grandson ״תיקח לדרך״. Several people in the picture are spoken to in the plural
 - Address the reader the way the text already does (plural שלחו, תפתחו; a mother in the feminine singular תגידי, תשמרי) and never mix the two"""
 
 SLIDE_DISCLAIMER = ("אין במוצג או באמור כדי להוות תחליף לייעוץ רפואי או המלצה לפעולה. בכל ספק יש לפנות לגורם רפואי "

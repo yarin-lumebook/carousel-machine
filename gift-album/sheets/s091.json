@@ -1,0 +1,25 @@
+{
+  "name": "s091",
+  "slots": [
+    {
+      "id": "28-release-gift",
+      "pic": "p5",
+      "prompt": "his parents, a mother with dark curly hair and a teal blouse and a father with grey hair, glasses and a light blue shirt, fussing over a young man of twenty one with short dark curly hair and fitting a grey travel neck pillow with a ribbon around his neck while he rolls his eyes"
+    },
+    {
+      "id": "25-sister-knows",
+      "pic": "p1",
+      "prompt": "two young sisters with long wavy brown hair, one in a beige cardigan and one in a black top, each pointing at the other over a broken vase on the living room floor"
+    },
+    {
+      "id": "30-aunt-at-weddings",
+      "pic": "p3",
+      "prompt": "an aunt in her sixties with reddish brown hair, big gold hoops and a black sequin dress leaning in very close to question a young couple cornered beside a wedding bar, the couple smiling stiffly"
+    },
+    {
+      "id": "5-dad-has-everything",
+      "pic": "p1",
+      "prompt": "a father in his sixties with silver grey hair and a grey shirt laughing out loud and wiping a tear while reading many messages on his phone on the sofa"
+    }
+  ]
+}

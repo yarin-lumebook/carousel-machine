@@ -1,108 +1,123 @@
 {
-  "id": "65-mom-hiding",
-  "product": "album",
-  "reader": "all",
-  "title": "5 מקומות שאמא מסתתרת בהם בתמונות",
-  "topic_id": "mom-hiding",
-  "look_he": "תמונה גדולה",
-  "when_he": "כל השנה, חזק לפני יום המשפחה 07 / 02 / 2027",
-  "tags": [
-    "אמא",
-    "משפחה"
-  ],
-  "slides": [
-    {
-      "t": "photo",
-      "bg": "#4A1D4F",
-      "head": "5 מקומות שאמא\n==מסתתרת בהם בתמונות==",
-      "chiptext": "יש אותם בכל אלבום משפחתי",
-      "img": "pic:c",
-      "pos": "50% 35%"
-    },
-    {
-      "t": "full",
-      "bg": "#4A1D4F",
-      "num": "1",
-      "head": "מאחורי\nהמצלמה",
-      "line": "כולם מחייכים אליה\nואותה אף אחד לא רואה",
-      "img": "pic:p1",
-      "label": "רוב התמונות"
-    },
-    {
-      "t": "full",
-      "bg": "#4A1D4F",
-      "num": "2",
-      "head": "בתור צל\nעל החול",
-      "line": "הצל עם הכובע הענק\nזאת אמא",
-      "img": "pic:p2",
-      "label": "חוף הים, קיץ"
-    },
-    {
-      "t": "full",
-      "bg": "#4A1D4F",
-      "num": "3",
-      "head": "בקצה\nשל התמונה",
-      "line": "היא בדיוק הלכה\nלהביא לכולם מים",
-      "img": "pic:p3",
-      "label": "חצי כתף"
-    },
-    {
-      "t": "full",
-      "bg": "#4A1D4F",
-      "num": "4",
-      "head": "מאחורי מי\nשהכי גבוה",
-      "line": "״אני לא מסודרת״\nונשארה ממנה יד",
-      "img": "pic:p4",
-      "label": "״אני לא מסודרת״"
-    },
-    {
-      "t": "full",
-      "bg": "#4A1D4F",
-      "num": "5",
-      "head": "בהשתקפות",
-      "line": "עם הטלפון ביד\nוהאצבע על הכפתור",
-      "img": "pic:p5",
-      "label": "חלון של רכב"
-    },
-    {
-      "t": "product",
-      "bg": "#4A1D4F",
-      "head": "הפעם\nגם אמא באלבום",
-      "line": "אוספים מכולם\nאת התמונות שהיא כן נמצאת בהן",
-      "img": "lib:store/album-hero-in-hands.png",
-      "pos": "50% 40%"
-    },
-    {
-      "t": "share",
-      "bg": "#4A1D4F",
-      "head": "שלחו למי שיש לו\nתמונות של אמא",
-      "line": "גם אם היא ״לא מסודרת״",
-      "prints": [
-        "pic:c"
-      ]
-    }
-  ],
-  "pictures": {
-    "c": {
-      "what_he": "אמא מצלמת את המשפחה, רואים אותה מאחורי הטלפון"
-    },
-    "p1": {
-      "what_he": "ילדים מחייכים למצלמה, אצבע של אמא בקצה"
-    },
-    "p2": {
-      "what_he": "צל של אישה עם כובע על חול ליד ילדים"
-    },
-    "p3": {
-      "what_he": "תמונה משפחתית, כתף יוצאת מהמסגרת"
-    },
-    "p4": {
-      "what_he": "אישה מתחבאת מאחורי נער גבוה בתמונה"
-    },
-    "p5": {
-      "what_he": "השתקפות של אמא מצלמת בחלון רכב"
-    }
+ "id": "65-mom-hiding",
+ "product": "album",
+ "reader": "all",
+ "title": "5 מקומות שאמא מסתתרת בהם בתמונות",
+ "topic_id": "mom-hiding",
+ "look_he": "תמונה גדולה",
+ "when_he": "כל השנה, חזק לפני יום המשפחה 07 / 02 / 2027",
+ "tags": [
+  "אמא",
+  "משפחה"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#4A1D4F",
+   "head": "5 מקומות שאמא\n==מסתתרת בהם בתמונות==",
+   "chiptext": "יש אותם בכל אלבום משפחתי",
+   "img": "pic:c",
+   "pos": "50% 35%"
   },
-  "caption": "5 מקומות שאמא מסתתרת בהם בתמונות 📷\n\n1 מאחורי המצלמה\n2 בתור צל על החול\n3 בקצה של התמונה\n4 מאחורי מי שהכי גבוה\n5 בהשתקפות\n\nשלחו למי שיש לו תמונות של אמא 💌\n\n#אמא #תמונותמשפחתיות #אלבוםתמונות",
-  "fb_text": "",
-  "written": "2026-12-26"
+  {
+   "t": "full",
+   "bg": "#4A1D4F",
+   "num": "1",
+   "head": "מאחורי\nהמצלמה",
+   "line": "כולם מחייכים אליה\nואותה אף אחד לא רואה",
+   "img": "pic:p1",
+   "label": "רוב התמונות"
+  },
+  {
+   "t": "full",
+   "bg": "#4A1D4F",
+   "num": "2",
+   "head": "בתור צל\nעל החול",
+   "line": "הצל עם הכובע הענק\nזאת אמא",
+   "img": "pic:p2",
+   "label": "חוף הים, קיץ"
+  },
+  {
+   "t": "full",
+   "bg": "#4A1D4F",
+   "num": "3",
+   "head": "בקצה\nשל התמונה",
+   "line": "היא בדיוק הלכה\nלהביא לכולם מים",
+   "img": "pic:p3",
+   "label": "חצי כתף"
+  },
+  {
+   "t": "full",
+   "bg": "#4A1D4F",
+   "num": "4",
+   "head": "מאחורי מי\nשהכי גבוה",
+   "line": "״אני לא מסודרת״\nונשארה ממנה יד",
+   "img": "pic:p4",
+   "label": "״אני לא מסודרת״"
+  },
+  {
+   "t": "full",
+   "bg": "#4A1D4F",
+   "num": "5",
+   "head": "בהשתקפות",
+   "line": "עם הטלפון ביד\nוהאצבע על הכפתור",
+   "img": "pic:p5",
+   "label": "חלון של רכב"
+  },
+  {
+   "t": "product",
+   "bg": "#4A1D4F",
+   "head": "הפעם\nגם אמא באלבום",
+   "line": "אוספים מכולם\nאת התמונות שהיא כן נמצאת בהן",
+   "img": "lib:store/album-hero-in-hands.png",
+   "pos": "50% 40%",
+   "album_pages": [
+    "o",
+    "p5",
+    "c"
+   ]
+  },
+  {
+   "t": "share",
+   "bg": "#4A1D4F",
+   "head": "שלחו למי שיש לו\nתמונות של אמא",
+   "line": "גם אם היא ״לא מסודרת״",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "אמא מצלמת את המשפחה, רואים אותה מאחורי הטלפון",
+   "prompt": "a mother around 40 with dark hair in a bun taking a photo with her phone, facing us, the phone hiding most of her face, her husband and two children seen from behind posing for her in a park"
+  },
+  "p1": {
+   "what_he": "ילדים מחייכים למצלמה, אצבע של אמא בקצה",
+   "prompt": "two children, a boy of 8 and a girl of 5, smiling straight at the camera in a park, a blurry pink fingertip covering one corner of the picture"
+  },
+  "p2": {
+   "what_he": "צל של אישה עם כובע על חול ליד ילדים",
+   "prompt": "two children playing on beach sand, and on the sand in front of them the long clear shadow of a woman in a huge sun hat taking the photo"
+  },
+  "p3": {
+   "what_he": "תמונה משפחתית, כתף יוצאת מהמסגרת",
+   "prompt": "a family snapshot of a smiling father and two children on a picnic blanket in a park, and at the left edge of the frame, in the foreground at the height of the father's head, half of a woman's shoulder in a plum sweater, cut off by the edge of the picture, her face not in the picture"
+  },
+  "p4": {
+   "what_he": "אישה מתחבאת מאחורי נער גבוה בתמונה",
+   "prompt": "a family photo in a living room, a very tall teenage boy standing in front, a woman almost completely hidden behind him so only her hand and a bit of dark hair are visible"
+  },
+  "p5": {
+   "what_he": "השתקפות של אמא מצלמת בחלון רכב",
+   "prompt": "the reflection of a mother around 40 with dark hair in a bun taking a photo with her phone in a closed car window, two children sitting inside the car behind the glass"
+  },
+  "o": {
+   "what_he": "אמא מחבקת את שני הילדים ורואים אותה",
+   "prompt": "a mother around 40 with dark hair in a bun and a plum sweater hugging her two children, a boy of 8 and a girl of 5, all three laughing at the camera in a park, the mother's whole face clearly visible in the middle"
+  }
+ },
+ "caption": "5 מקומות שאמא מסתתרת בהם בתמונות 📷\n\n1 מאחורי המצלמה\n2 בתור צל על החול\n3 בקצה של התמונה\n4 מאחורי מי שהכי גבוה\n5 בהשתקפות\n\nשלחו למי שיש לו תמונות של אמא 💌\n\n#אמא #תמונותמשפחתיות #אלבוםתמונות",
+ "fb_text": "",
+ "written": "2026-12-26"
 }

@@ -1,0 +1,27 @@
+{
+  "name": "s081",
+  "slots": [
+    {
+      "id": "74-group-ten-years",
+      "pic": "p5",
+      "prompt": "six friends, three men and three women, around 33, all sitting low in camping chairs on a lawn, relaxed, one man holding his lower back"
+    },
+    {
+      "id": "74-group-ten-years",
+      "pic": "p6",
+      "prompt": "six friends, three men and three women, around 35, with four small children around one long garden dinner table, noisy and happy"
+    },
+    {
+      "id": "74-group-ten-years",
+      "pic": "p5",
+      "prompt": "six friends, three men and three women, around 33, all sitting low in camping chairs on a lawn, relaxed, one man holding his lower back",
+      "spare": true
+    },
+    {
+      "id": "74-group-ten-years",
+      "pic": "p6",
+      "prompt": "six friends, three men and three women, around 35, with four small children around one long garden dinner table, noisy and happy",
+      "spare": true
+    }
+  ]
+}

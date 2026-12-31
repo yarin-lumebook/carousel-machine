@@ -180,6 +180,9 @@ The edits:
 All the slide texts now:
 {json.dumps([{"slide_text": p, "text": t} for p, t in texts if str(t).strip()], ensure_ascii=False, indent=1)}
 
+What the slides' pictures show (the words agree with who is in them):
+{json.dumps(car.pictures(), ensure_ascii=False, indent=1)}
+
 The post's text, line by line:
 {json.dumps(numbered, ensure_ascii=False, indent=1)}
 {again}
@@ -220,6 +223,10 @@ class _Car:
     def fixed(self, name, lines):
         return {n for n, line in enumerate(lines) if re.search(r"https?://", line)}
 
+    def pictures(self):
+        """[{"slide": n, "picture_shows": words}], so the text agrees with who is in the picture (30 Dec 2026)."""
+        return []
+
 
 class _File(_Car):
     """A gift book, album or Sticker List carousel: one JSON file with its own lint (gift_album.py, sticker_list.py)."""
@@ -249,6 +256,10 @@ class _File(_Car):
 
     def reload(self):
         self.car = self.m.load(self.id)
+
+    def pictures(self):
+        shown = [(r["n"], r.get("picture") or r.get("sticker")) for r in self.m.slide_rows(self.car)]
+        return [{"slide": n, "picture_shows": what} for n, what in shown if what]
 
     def brief(self):
         who = {"gift": "a gift book for adults", "album": "a photo album"}.get(self.car.get("product"), "a tip list for parents of small children")

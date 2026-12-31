@@ -30,7 +30,8 @@
       "t": "page",
       "p": 2,
       "running": "הוא רזה אבל יפה, ספר לדוגמה",
-      "text": "אבא לחץ לו את היד\nושאל רק שאלה אחת\n\n==״איפה חנית?״=="
+      "text": "אבא לחץ לו את היד\nושאל רק שאלה אחת\n\n==״איפה חנית?״==",
+      "illo": "pic:p2"
     },
     {
       "t": "page",
@@ -57,25 +58,29 @@
           "mom",
           "הוא מתבייש"
         ]
-      ]
+      ],
+      "illo": "pic:p3"
     },
     {
       "t": "page",
       "p": 4,
       "running": "הוא רזה אבל יפה, ספר לדוגמה",
-      "text": "סבתא הסתכלה עליו\nשתי דקות שלמות\n\nואז אמרה לי בקול\n==״הוא רזה, אבל יפה״=="
+      "text": "סבתא הסתכלה עליו\nשתי דקות שלמות\n\nואז אמרה לי בקול\n==״הוא רזה, אבל יפה״==",
+      "illo": "pic:p4"
     },
     {
       "t": "page",
       "p": 5,
       "running": "הוא רזה אבל יפה, ספר לדוגמה",
-      "text": "אחי שאל אותו\nאיזו קבוצה הוא אוהד\n\n==זו הייתה השאלה==\n==הכי קשה באותו ערב=="
+      "text": "אחי שאל אותו\nאיזו קבוצה הוא אוהד\n\n==זו הייתה השאלה==\n==הכי קשה באותו ערב==",
+      "illo": "pic:p5"
     },
     {
       "t": "page",
       "p": 6,
       "running": "הוא רזה אבל יפה, ספר לדוגמה",
-      "text": "בדלת אמא נתנה לו\nשלוש קופסאות\n\n==ככה הבנתי שהוא התקבל=="
+      "text": "בדלת אמא נתנה לו\nשלוש קופסאות\n\n==ככה הבנתי שהוא התקבל==",
+      "illo": "pic:p6"
     },
     {
       "t": "product",
@@ -98,10 +103,32 @@
   ],
   "pictures": {
     "c": {
-      "what_he": "בחור צעיר לחוץ עם פרחים בפתח דלת, משפחה שלמה מסתכלת"
+      "what_he": "בחור צעיר לחוץ עם פרחים בפתח דלת, משפחה שלמה מסתכלת",
+      "prompt": "a very nervous thin young man in his twenties holding a bouquet of flowers in the doorway of a family apartment, his girlfriend with dark curly hair beside him, her mother, father, grandmother and brother all staring at him from inside"
     },
     "p1": {
-      "what_he": "שולחן עמוס באוכל ובחור אחד לידו"
+      "what_he": "שולחן עמוס באוכל ובחור אחד לידו",
+      "prompt": "a family dinner table overloaded with far too many dishes of home cooked food, one thin nervous young man in his twenties sitting alone beside it, eyes wide"
+    },
+    "p2": {
+      "what_he": "אבא לוחץ לו יד ושואל שאלה",
+      "prompt": "a stern father in his sixties with grey hair, glasses and a dark shirt firmly shaking hands with a thin nervous young man with short brown hair and a light blue shirt at the apartment door and leaning in to ask one question, pointing toward the parking outside"
+    },
+    "p3": {
+      "what_he": "אמא מוסיפה לו אוכל והוא מרים ידיים",
+      "prompt": "a mother with dark hair piling more food onto the full plate of a thin nervous young man with short brown hair and a light blue shirt, who raises both hands, his girlfriend with dark curly hair trying to stop her mother"
+    },
+    "p4": {
+      "what_he": "סבתא בוחנת אותו מקרוב",
+      "prompt": "a small grandmother with white hair and a purple cardigan holding the cheeks of a thin nervous young man with short brown hair and a light blue shirt and inspecting his face very closely over her glasses"
+    },
+    "p5": {
+      "what_he": "האח שואל אותו איזו קבוצה",
+      "prompt": "a brother with dark curly hair holding a football and staring hard at a thin nervous young man with short brown hair and a light blue shirt, waiting for an answer, a thin nervous young man with short brown hair and a light blue shirt sweating, the family frozen at the table, no logos"
+    },
+    "p6": {
+      "what_he": "אמא נותנת לו קופסאות בדלת",
+      "prompt": "a mother with dark hair stacking three food containers into the arms of a thin nervous young man with short brown hair and a light blue shirt at the apartment door, his girlfriend with dark curly hair smiling behind"
     }
   },
   "caption": "הפעם הראשונה שהבאתי אותו להורים 🍽️\n\nאמא בישלה כאילו באים עשרים אנשים\nאבא שאל רק ״איפה חנית?״\nוסבתא קבעה ״הוא רזה, אבל יפה״\n\nמתוך ״הוא רזה אבל יפה״, ספר לדוגמה\n\nשלחו למי שהבאתם הביתה 💌\n\n#זוגיות #מתנהלבןזוג #ספרמתנה",

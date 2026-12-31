@@ -1,0 +1,25 @@
+{
+  "name": "s079",
+  "slots": [
+    {
+      "id": "72-dog-photos",
+      "pic": "p4",
+      "prompt": "a badly motion blurred photo of a medium sized scruffy light brown mixed breed dog with one floppy ear and one standing ear in the middle of running across a living room, only ears and legs recognisable"
+    },
+    {
+      "id": "72-dog-photos",
+      "pic": "p5",
+      "prompt": "a medium sized scruffy light brown mixed breed dog with one floppy ear and one standing ear with its head out of a moving car window, ears flying in the wind, blissful"
+    },
+    {
+      "id": "72-dog-photos",
+      "pic": "p6",
+      "prompt": "a woman around 30 asleep on a small sofa squeezed against a medium sized scruffy light brown mixed breed dog with one floppy ear and one standing ear who takes up most of the space"
+    },
+    {
+      "id": "74-group-ten-years",
+      "pic": "c",
+      "prompt": "six friends, three men and three women, around 35, on a beach laughing while awkwardly recreating an old group pose, one of them holding up a small old printed photo seen from the back"
+    }
+  ]
+}

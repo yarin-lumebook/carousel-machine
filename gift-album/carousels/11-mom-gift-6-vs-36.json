@@ -39,7 +39,7 @@
         "bg": "#0B5D5A",
         "fg": "#fff",
         "who": "גיל 36",
-        "text": "שרשרת, ושקט\nאיפה פתק ההחלפה",
+        "text": "יפה, ואיפה\nפתק ההחלפה?",
         "img": "pic:p2"
       }
     },
@@ -135,40 +135,40 @@
       "prompt": "a woman of thirty six in work clothes hurrying up apartment stairs with a small gift bag, phone between shoulder and ear"
     },
     "p1": {
-      "what_he": "שרשרת ממקרוני",
-      "prompt": "a childish necklace made of painted macaroni on a wooden table, close up"
+      "what_he": "ילדה שמה לאמא שרשרת מקרוני",
+      "prompt": "a six year old girl with straight brown hair in a lilac t shirt and her mother, a woman in her thirties with dark hair pulled back and a teal top: the girl proudly puts a necklace of painted macaroni around her kneeling mother's neck in the kitchen"
     },
     "p2": {
-      "what_he": "שרשרת בקופסה",
-      "prompt": "a thin gold necklace in an open jewellery box with a small blank slip of paper, close up"
+      "what_he": "אמא פותחת שרשרת ומחפשת פתק החלפה",
+      "prompt": "a woman in her sixties with short grey brown hair and a teal top holding a new gold necklace in an open jewellery box and peeking inside the gift bag looking for an exchange slip, her adult daughter with a dark bun watching awkwardly"
     },
     "p3": {
-      "what_he": "פרחים מהגינה של השכנה",
-      "prompt": "a small child's hands holding a messy bunch of garden flowers with roots still on"
+      "what_he": "ילדה מגישה לאמא פרחים עם שורשים",
+      "prompt": "a six year old girl with straight brown hair in a lilac t shirt and her mother, a woman in her thirties with dark hair pulled back and a teal top: the girl holds up to her surprised mother a messy bunch of garden flowers with the roots and soil still on"
     },
     "p4": {
-      "what_he": "משלוח פרחים בדלת",
-      "prompt": "a wrapped flower delivery standing alone on a doormat outside an apartment door"
+      "what_he": "שליח מוסר לאמא זר פרחים",
+      "prompt": "a woman in her sixties with short grey brown hair and a teal top at her apartment door receiving a wrapped bouquet from a delivery courier with a helmet, looking past him for her daughter"
     },
     "p5": {
-      "what_he": "ציור של ילדה בטושים",
-      "prompt": "a childish felt pen drawing of a mother and child holding hands with hearts, markers around it, no writing"
+      "what_he": "ילדה מראה לאמא ציור",
+      "prompt": "a six year old girl with straight brown hair in a lilac t shirt and her mother, a woman in her thirties with dark hair pulled back and a teal top: the girl holds up a big felt pen drawing of a mother and child with hearts, no writing, her mother delighted"
     },
     "p6": {
-      "what_he": "הודעה עם לב",
-      "prompt": "a hand holding a phone that shows only one big red heart on a white screen"
+      "what_he": "אמא מסתכלת על לב אדום בטלפון",
+      "prompt": "a woman in her sixties with short grey brown hair and a teal top at her kitchen table looking at her phone turned so we see one big red heart on the screen, a flat unimpressed half smile"
     },
     "p7": {
-      "what_he": "קורנפלקס במיטה",
-      "prompt": "a breakfast tray on a bed with a spilled bowl of cornflakes and a wild flower in a glass"
+      "what_he": "ילדה מגישה לאמא קורנפלקס במיטה",
+      "prompt": "a six year old girl with straight brown hair in a lilac t shirt and her mother, a woman in her thirties with dark hair pulled back and a teal top: the girl climbs onto the bed with a tray and a spilling bowl of cornflakes, her mother just waking up in pyjamas and laughing"
     },
     "p8": {
-      "what_he": "שובר ליד קפה",
-      "prompt": "a plain blank white envelope with a ribbon beside a cup of coffee on a cafe table"
+      "what_he": "אמא בבית קפה, המלצרית אומרת שהשובר פג",
+      "prompt": "a woman in her sixties with short grey brown hair and a teal top at a cafe counter holding out a paper gift voucher while the waitress shakes her head apologetically and points at a wall calendar with no readable text"
     },
     "o": {
-      "what_he": "המגירה של אמא",
-      "prompt": "an open bedside drawer with an old macaroni necklace and a pile of children's drawings, an older woman's hand reaching in"
+      "what_he": "אמא מחזיקה את שרשרת המקרוני הישנה",
+      "prompt": "a woman in her sixties with short grey brown hair and a teal top sitting beside an open drawer full of children's drawings, holding an old macaroni necklace against her chest, moved"
     }
   },
   "caption": "מתנה לאמא בגיל 6 מול גיל 36 🌼\n\nאז שרשרת ממקרוני, היום שרשרת, ושקט איפה פתק ההחלפה\nאז פרחים מהגינה של השכנה, היום משלוח\nאז דף שלם בטושים, היום לב אדום ו״אוהבים״\n\nנחשי מה היא שמרה שלושים שנה\n\nשלחי לאמא 💌\n\n#מתנהלאמא #יוםהמשפחה #ספרמתנה",

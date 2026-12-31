@@ -1,0 +1,25 @@
+{
+  "name": "s094",
+  "slots": [
+    {
+      "id": "55-first-dinner",
+      "pic": "p6",
+      "prompt": "a mother with dark hair stacking three food containers into the arms of a thin nervous young man with short brown hair and a light blue shirt at the apartment door, his girlfriend with dark curly hair smiling behind"
+    },
+    {
+      "id": "61-dad-jokes",
+      "pic": "j1",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, formally shaking the hand of his hungry eight year old son who holds an empty plate and looks exhausted"
+    },
+    {
+      "id": "61-dad-jokes",
+      "pic": "j2",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, pointing at the very fresh haircut of his teenage son, who covers his face"
+    },
+    {
+      "id": "61-dad-jokes",
+      "pic": "j3",
+      "prompt": "a father in his fifties with curly grey black hair and a maroon sweater grinning very proudly at his own joke, seen driving a car and laughing while two bored children in the back seat groan"
+    }
+  ]
+}

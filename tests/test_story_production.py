@@ -98,7 +98,7 @@ class StoryJobs(unittest.TestCase):
         v = story_option(count=12)
         jobs = prepare_picture_jobs.build_jobs({"copy_style": "story"}, v, cfg)
         self.assertEqual(jobs["order"], [f"slide-{n:02d}" for n in range(1, 13)])
-        self.assertEqual((jobs["story"], jobs["reference_job"], jobs["backend"]), (True, "slide-01", "openai"))
+        self.assertEqual((jobs["story"], jobs["reference_job"], jobs["backend"]), (True, "slide-01", "chatgpt"))
         self.assertNotIn("max_usd", jobs)   # no built-in cap: the budget is whatever Yarin approves (03 Nov 2026)
         cover, slide = jobs["jobs"]["slide-01"], jobs["jobs"]["slide-05"]
         self.assertEqual((cover["mode"], cover["model"], cover["refs"]), ("generate", cfg["model"], []))
@@ -200,7 +200,8 @@ class StoryRun(unittest.TestCase):
                 lib.write_json(self.run_dir / "state.json", st)
             return 0, ""
 
-        with mock.patch.object(producer, "_sh", side_effect=fake_sh), mock.patch.object(producer, "PRODUCTIONS", self.tmp / "p.json"):
+        with mock.patch.object(producer, "_sh", side_effect=fake_sh), mock.patch.object(producer, "PRODUCTIONS", self.tmp / "p.json"), \
+                mock.patch.object(lib, "PICTURE_BACKEND", "openai"):   # the retired API way
             producer._update("k", budget_usd=5.0, grant={"stage": "slides"})
             with self.assertRaises(RuntimeError) as ctx:
                 producer._generate_slides("k", self.run_dir)

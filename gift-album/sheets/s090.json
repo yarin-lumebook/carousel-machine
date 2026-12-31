@@ -1,0 +1,25 @@
+{
+  "name": "s090",
+  "slots": [
+    {
+      "id": "28-release-gift",
+      "pic": "p1",
+      "prompt": "his parents, a mother with dark curly hair and a teal blouse and a father with grey hair, glasses and a light blue shirt, proudly rolling a new grey suitcase with a red bow to a young man of twenty one with short dark curly hair in the living room"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "p2",
+      "prompt": "a young man of twenty one with short dark curly hair wearing a white bucket hat completely covered in colourful marker scribbles with no readable letters, four friends around him laughing and holding markers"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "p3",
+      "prompt": "his parents, a mother with dark curly hair and a teal blouse and a father with grey hair, glasses and a light blue shirt, handing a folded turquoise towel with a ribbon to a young man of twenty one with short dark curly hair, who smiles politely"
+    },
+    {
+      "id": "28-release-gift",
+      "pic": "p4",
+      "prompt": "a young man of twenty one with short dark curly hair shocked, holding a paper list so long it rolls onto the floor, unreadable scribbles, his friends grinning and holding out their open hands for money"
+    }
+  ]
+}

@@ -1,113 +1,120 @@
 {
-  "id": "74-group-ten-years",
-  "product": "album",
-  "reader": "all",
-  "title": "אותה חבורה, 6 תמונות, 10 שנים",
-  "topic_id": "group-ten-years",
-  "look_he": "תמונות מודפסות",
-  "when_he": "כל השנה",
-  "tags": [
-    "חברים"
-  ],
-  "slides": [
-    {
-      "t": "photo",
-      "bg": "#1E5148",
-      "head": "אותה חבורה\n==6 תמונות, 10 שנים==",
-      "chiptext": "כולם עוד בקבוצה",
-      "img": "pic:c",
-      "pos": "50% 35%"
-    },
-    {
-      "t": "print",
-      "bg": "mat",
-      "num": "2016",
-      "head": "כולם\nבחוף",
-      "line": "אפס קרם, מלא ביטחון",
-      "img": "pic:p1"
-    },
-    {
-      "t": "print",
-      "bg": "mat",
-      "num": "2018",
-      "head": "אחת בשיחת\nוידאו",
-      "line": "בהודו, וכבר ״מוארת״",
-      "img": "pic:p2"
-    },
-    {
-      "t": "print",
-      "bg": "mat",
-      "num": "2020",
-      "head": "ריבועים\nעל מסך",
-      "line": "ומישהו עדיין על השתק",
-      "img": "pic:p3"
-    },
-    {
-      "t": "print",
-      "bg": "mat",
-      "num": "2022",
-      "head": "הופיע\nתינוק",
-      "line": "היחיד שמסתכל למצלמה",
-      "img": "pic:p4"
-    },
-    {
-      "t": "print",
-      "bg": "mat",
-      "num": "2024",
-      "head": "כולם\nיושבים",
-      "line": "פעם עמדנו, עכשיו גב",
-      "img": "pic:p5"
-    },
-    {
-      "t": "print",
-      "bg": "mat",
-      "num": "2026",
-      "head": "שוב\nכולם",
-      "line": "לקח רק חצי שנה לקבוע",
-      "img": "pic:p6"
-    },
-    {
-      "t": "product",
-      "bg": "#1E5148",
-      "head": "עשר שנים\nשל חבורה",
-      "line": "כל אחד מביא את התמונות שלו",
-      "img": "lib:store/album-hero-in-hands.png",
-      "pos": "50% 40%"
-    },
-    {
-      "t": "share",
-      "bg": "mat",
-      "head": "שלחו לקבוצה",
-      "line": "תתחילו עכשיו, שתספיקו",
-      "prints": [
-        "pic:c"
-      ]
-    }
-  ],
-  "pictures": {
-    "c": {
-      "what_he": "חבורת חברים בני 35 משחזרת תמונה ישנה"
-    },
-    "p1": {
-      "what_he": "חבורה צעירה ושרופה מהשמש בחוף"
-    },
-    "p2": {
-      "what_he": "חברים מחזיקים טלפון עם חברה בווידאו"
-    },
-    "p3": {
-      "what_he": "מסך מחשב עם שישה ריבועים של אנשים"
-    },
-    "p4": {
-      "what_he": "חברים מסביב לתינוק, רק הוא מסתכל"
-    },
-    "p5": {
-      "what_he": "אותם חברים יושבים בכיסאות נוח"
-    },
-    "p6": {
-      "what_he": "חבורה גדולה עם ילדים סביב שולחן"
-    }
+ "id": "74-group-ten-years",
+ "product": "album",
+ "reader": "all",
+ "title": "אותה חבורה, 6 תמונות, 10 שנים",
+ "topic_id": "group-ten-years",
+ "look_he": "תמונות מודפסות",
+ "when_he": "כל השנה",
+ "tags": [
+  "חברים"
+ ],
+ "slides": [
+  {
+   "t": "photo",
+   "bg": "#1E5148",
+   "head": "אותה חבורה\n==6 תמונות, 10 שנים==",
+   "chiptext": "כולם עוד בקבוצה",
+   "img": "pic:c",
+   "pos": "50% 35%"
   },
-  "caption": "אותה חבורה, 6 תמונות, 10 שנים 🍻\n\n2016 כולם בחוף\n2018 אחת בשיחת וידאו\n2020 ריבועים על מסך\n2022 הופיע תינוק\n2024 כולם יושבים\n2026 שוב כולם\n\nשלחו לקבוצה 💌\n\n#חברים #חבורה #אלבוםתמונות",
-  "fb_text": "",
-  "written": "2026-12-26"
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "2016",
+   "head": "כולם\nבחוף",
+   "line": "אפס קרם, מלא ביטחון",
+   "img": "pic:p1"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "2018",
+   "head": "אחת בשיחת\nוידאו",
+   "line": "בהודו, וכבר ״מוארת״",
+   "img": "pic:p2"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "2020",
+   "head": "ריבועים\nעל מסך",
+   "line": "ומישהו עדיין על השתק",
+   "img": "pic:p3"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "2022",
+   "head": "הופיע\nתינוק",
+   "line": "היחיד שמסתכל למצלמה",
+   "img": "pic:p4"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "2024",
+   "head": "כולם\nיושבים",
+   "line": "פעם עמדנו, עכשיו גב",
+   "img": "pic:p5"
+  },
+  {
+   "t": "print",
+   "bg": "mat",
+   "num": "2026",
+   "head": "שוב\nכולם",
+   "line": "לקח רק חצי שנה לקבוע",
+   "img": "pic:p6"
+  },
+  {
+   "t": "product",
+   "bg": "#1E5148",
+   "head": "עשר שנים\nשל חבורה",
+   "line": "כל אחד מביא את התמונות שלו",
+   "img": "lib:store/album-hero-in-hands.png",
+   "pos": "50% 40%"
+  },
+  {
+   "t": "share",
+   "bg": "mat",
+   "head": "שלחו לקבוצה",
+   "line": "תתחילו עכשיו, שתספיקו",
+   "prints": [
+    "pic:c"
+   ]
+  }
+ ],
+ "pictures": {
+  "c": {
+   "what_he": "חבורת חברים בני 35 משחזרת תמונה ישנה",
+   "prompt": "six friends, three men and three women, around 35, on a beach laughing while awkwardly recreating an old group pose, one of them holding up a small old printed photo seen from the back"
+  },
+  "p1": {
+   "what_he": "חבורה צעירה ושרופה מהשמש בחוף",
+   "prompt": "six friends, three men and three women, around 25, badly sunburned and full of confidence, arms around each other on a beach, summer 2016 phone photo"
+  },
+  "p2": {
+   "what_he": "חברים מחזיקים טלפון עם חברה בווידאו",
+   "prompt": "five friends around 27, three men and two women, on a balcony holding up a phone toward the camera, on its screen a video call with a smiling woman in loose colourful travel clothes"
+  },
+  "p3": {
+   "what_he": "מסך מחשב עם שישה ריבועים של אנשים",
+   "prompt": "a laptop on a kitchen table showing a video call grid of six smiling faces, three men and three women around 29, no text on the screen"
+  },
+  "p4": {
+   "what_he": "חברים מסביב לתינוק, רק הוא מסתכל",
+   "prompt": "six friends, three men and three women, around 31, crowded around one baby on a sofa, all six looking down at the baby and making funny faces, only the baby looks at the camera"
+  },
+  "p5": {
+   "what_he": "אותם חברים יושבים בכיסאות נוח",
+   "prompt": "six friends, three men and three women, around 33, all sitting low in camping chairs on a lawn, relaxed, one man holding his lower back"
+  },
+  "p6": {
+   "what_he": "חבורה גדולה עם ילדים סביב שולחן",
+   "prompt": "six friends, three men and three women, around 35, with four small children around one long garden dinner table, noisy and happy"
+  }
+ },
+ "caption": "אותה חבורה, 6 תמונות, 10 שנים 🍻\n\n2016 כולם בחוף\n2018 אחת בשיחת וידאו\n2020 ריבועים על מסך\n2022 הופיע תינוק\n2024 כולם יושבים\n2026 שוב כולם\n\nשלחו לקבוצה 💌\n\n#חברים #חבורה #אלבוםתמונות",
+ "fb_text": "",
+ "written": "2026-12-26"
 }

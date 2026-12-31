@@ -1,5 +1,7 @@
 # Production mode, step by step
 
+**Since 30 Dec 2026 every picture is made in ChatGPT in Chrome, free, never an API** (Yarin, 30 Dec 2026: "make it in chatgpt in chrome, thats how we make carousels from now on, no api"). The steps are in README 2b. `scripts/chrome_pictures.py RUN status` lists the missing pictures, `prompt NAME` prints the request on one line, `import NAME FILE.png` crops and files it, `redo NAME --note "..."` drops a wrong one. The OpenAI commands below are off (the runner refuses them) and stay only as history; everything about composing, checking and exporting still holds.
+
 **Since 03 Nov 2026 the only picture source is the OpenAI Images API, under Yarin's four rules for the key** (always ask for a budget, never exceed it, tell the estimated tokens and cost before generating, create nothing without his explicit permission). The older flows are retired: fal.ai (standing approval $0.50, story cap $1.00, until 30 Oct 2026) and ChatGPT in Chrome (30 Oct to 03 Nov 2026). Their scripts are in `_to-delete/`. SKILL.md, Mode 2, and `README.md` section 2b are the main text; this file is the command reference.
 
 Scripts live in `scripts/`. Run everything that calls OpenAI through `zsh -ic '...'` so `OPENAI_API_KEY` comes from the Keychain, and never print the key.

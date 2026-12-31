@@ -1,0 +1,25 @@
+{
+  "name": "s073",
+  "slots": [
+    {
+      "id": "65-mom-hiding",
+      "pic": "p1",
+      "prompt": "two children, a boy of 8 and a girl of 5, smiling straight at the camera in a park, a blurry pink fingertip covering one corner of the picture"
+    },
+    {
+      "id": "65-mom-hiding",
+      "pic": "p2",
+      "prompt": "two children playing on beach sand, and on the sand in front of them the long clear shadow of a woman in a huge sun hat taking the photo"
+    },
+    {
+      "id": "65-mom-hiding",
+      "pic": "p3",
+      "prompt": "a family snapshot of a father and two children on a picnic blanket smiling, at the very edge of the frame only a woman's shoulder and arm as she walks out of the picture"
+    },
+    {
+      "id": "65-mom-hiding",
+      "pic": "p4",
+      "prompt": "a family photo in a living room, a very tall teenage boy standing in front, a woman almost completely hidden behind him so only her hand and a bit of dark hair are visible"
+    }
+  ]
+}

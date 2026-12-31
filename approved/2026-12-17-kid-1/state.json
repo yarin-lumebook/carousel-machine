@@ -1,0 +1,76 @@
+{
+  "jobs": {
+    "slide-01": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [],
+      "source": "chatgpt"
+    },
+    "slide-02": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [],
+      "source": "chatgpt"
+    },
+    "slide-03": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [],
+      "source": "chatgpt"
+    },
+    "slide-04": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [],
+      "source": "chatgpt"
+    },
+    "slide-05": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [],
+      "source": "chatgpt"
+    },
+    "slide-06": {
+      "status": "done",
+      "attempts": 2,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [],
+      "source": "chatgpt"
+    },
+    "slide-07": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [],
+      "source": "chatgpt"
+    },
+    "slide-08": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [],
+      "source": "chatgpt"
+    },
+    "slide-09": {
+      "status": "done",
+      "attempts": 1,
+      "replacements": 0,
+      "qa": "pass",
+      "notes": [],
+      "source": "chatgpt"
+    }
+  }
+}

@@ -10,7 +10,7 @@ In the Carousel Machine since 11 / 12 / 2026: three options every Monday, Wednes
 
 | Slide | What it is | Background |
 |---|---|---|
-| 1 Cover | The number on a 3D object (the carousel's own number object) right next to the sentence it counts, on a torn card; a second line on a purple torn strip; one centred hero picture above (the POC: a sleepy moon over an open book) | Dark cutting mat |
+| 1 Cover | The number on a 3D object (the carousel's own number object) right next to the sentence it counts, on a torn card; a second line on a purple torn strip; one centred hero picture above (the POC: a sleepy moon over an open book) | Very pale purple cutting mat with the same grid (`bg-mat-light.png`; Yarin, 30 Dec 2026, was dark grey) |
 | 2 Why now | A centred title question, 3 short reasons each with a star number, 2 calm lines under them | Cream graph paper |
 | 3 to N-1 Items | One item per slide: star number beside the item's line (big, purple), a torn card with a yellow label and 2 body lines, one 3D sticker object centred below | Cream graph paper |
 | N Share | Headline that asks to send it to someone, one supporting line on a yellow strip, the four icons שמרו / שתפו / הגיבו / עשו לייק with שתפו bigger and glowing | Deep purple |
@@ -40,7 +40,7 @@ Since 11 / 12 / 2026 (Yarin: "make all text bigger and give more weight to the v
 - **Headroom.** Text sits only inside the solid part of a paper piece, with clear space on every side. A torn strip is only about 60% solid in height, so headlines go on the bigger torn card. If text crowds, make the paper bigger before making the text smaller; headlines stay about 84 to 120 px.
 - **Stickers**: puffy 3D, soft Pixar-like style with texture (felt, glitter, plastic), made in ChatGPT in Chrome from words only, one sheet of 12 per carousel in a new chat, cut with `sticker_list.py import`. Never photo-real. New stickers for every carousel, on its topic (Yarin, 11 / 12 / 2026); the stars and sparkles are topic objects too: the numbers sit on a topic object, and small topic accents take the sparkles' places. Only the paper, the tape and the four share icons stay the same.
 - **Paper**: torn cream card, purple and yellow torn strips, yellow and purple tape; never moved or stretched out of shape.
-- **Colours**: deep purple, bright yellow, cream, near black. Text purple on cream, white on purple and on the mat. Heebo.
+- **Colours**: deep purple, bright yellow, cream, near black. Text purple on cream, white on purple. The cover's mat is very pale purple, never dark grey (30 Dec 2026). Heebo.
 - **Handle** @lumebook.il small at the bottom centre. No logo.
 
 ## Motion

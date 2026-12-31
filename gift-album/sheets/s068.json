@@ -1,0 +1,25 @@
+{
+  "name": "s068",
+  "slots": [
+    {
+      "id": "49-bachelor-plan",
+      "pic": "p8",
+      "prompt": "three men around 30 staring in shock at a plain T-shirt that one of them holds up, the shirt seen only from behind so no print is visible"
+    },
+    {
+      "id": "49-bachelor-plan",
+      "pic": "o",
+      "prompt": "five men around 30 laughing together at sunrise, sitting on and leaning against an old small car, tired and happy"
+    },
+    {
+      "id": "54-grandma-fridge",
+      "pic": "c",
+      "prompt": "a grandmother in her seventies with short silver hair, glasses and a floral blouse opening a home fridge packed to the top with reused plastic boxes and jars, proud smile"
+    },
+    {
+      "id": "54-grandma-fridge",
+      "pic": "p1",
+      "prompt": "an open reused ice cream tub with no label on a kitchen counter, filled with frozen yellow chicken soup with carrot pieces"
+    }
+  ]
+}
